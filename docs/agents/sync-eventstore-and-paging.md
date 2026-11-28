@@ -1,5 +1,42 @@
 # The sync, EventStore, upserts, paging, cursors, fingerprints and series
 
+- **ONE TICKET SELLER CAN LIST THE SAME PERFORMANCE UNDER TWO TITLES
+  (2026-11-28).** Over the live UTC windows from November 28 through
+  December 11, an initial snapshot listed 252,207 public imported rows and
+  7,129 candidate pairs. The standalone report replay listed 252,094 rows
+  and 7,127 pairs (340 GETs across 261 listing pages, all 14 windows complete).
+  Of 34 Ticketmaster pairs with different titles, identical stored start,
+  end and coordinates, and equivalent venue names, four differed only by
+  an extra number. All four were Billy Crystal performances at the Imperial
+  Theatre. The report corroborated three. It requires the full title and
+  local date in one Ticketmaster event URL, an opaque Ticketmaster event URL
+  on the shorter row, and a SeatGeek occurrence link on that shorter row
+  with the full title and exact local date and time. The fourth performance
+  (December 1 at 7 p.m. local) had its SeatGeek link on the full-title row,
+  so the short-title row still needs review. The short row's SeatGeek link
+  was inherited through the existing deduper's earlier decision to hide a
+  SeatGeek copy behind it. The seller page identifies the full title and
+  occurrence independently. The connection between the two Ticketmaster
+  event IDs is still an inference from the stored rows and links.
+
+  The same scan counted 1,742 same-slot pairs protected by the booking or
+  level guards. Eston Leisure Centre lists fast and slow lane swims at the
+  same pin and time. Ticketmaster gave both the Kansas City DII volleyball
+  tournament pass and its first quarterfinal the exact same stored slot.
+  Paradis Latin had separate show-only and champagne tickets at one slot.
+  Each pair stayed separate under the experiment. The observations cover
+  one numbered production at one venue. The numerical-title case across
+  distinct editions is exercised offline.
+
+  Run `python mapsee_report_ticket_aliases.py --days 14 --report <path>` with
+  the existing Python dependencies and Supabase environment variables. The
+  opt-in command reads upcoming and ongoing public imported rows in UTC date
+  windows, excluding pins and standing rows. It uses GET only and reports
+  evidence for review. It flags windows with expired budgets or failed
+  reads and returns a nonzero exit code when a scan is incomplete. Its
+  results are outside the production planner. `test_report_ticket_aliases.py`
+  passes 16 offline checks and runs in the public Tests workflow.
+
 - **ONE EVENT, EVERY SELLER: THE KEPT ROW NAMES THE SELLERS OF THE COPIES HIDDEN
   BEHIND IT (2026-11-28).** A report over three UTC days of live rows (50,331
   listed, 148 GETs, 29 s, read-only) planned 1,667 hides, 475 of them a

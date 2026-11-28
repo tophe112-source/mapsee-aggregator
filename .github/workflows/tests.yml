@@ -216,6 +216,9 @@ jobs:
       - name: Duplicate imported events (which rows are one event, what is hidden)
         run: python test_dedupe_events.py
 
+      - name: Read-only Ticketmaster title review
+        run: python test_report_ticket_aliases.py
+
       # The other half of the import's "a product, not a show" rule: the stored
       # Ticketmaster add-on rows (a lounge upgrade, a parking permit) it hides,
       # what it must never touch (the show, a meet-up, a claimed or engaged
