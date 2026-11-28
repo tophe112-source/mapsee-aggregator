@@ -40956,6 +40956,112 @@
       "_found": "chamber-music presenter https://vanrecital.com/ -> jsonld (listing corrected by hand 2026-11-28: the probe proposed one concert page)",
       "_metro": "Vancouver, BC",
       "_note": "2026-11-28: 8 recitals with full street addresses at the Chan Centre, the Roy Barnett Recital Hall (UBC) and the Vancouver Playhouse."
+    },
+    {
+      "name": "Evangelisch Refoormierte Kirchgemeinde Olten",
+      "category": "community",
+      "_found": "osm:place_of_worship -> jsonld-event",
+      "listing": [
+        "https://www.ref-olten.ch/kg/untergaeu/veranstaltung/27794"
+      ],
+      "link_pattern": "https://www\\.ref\\-olten\\.ch/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Evangelisch Refoormierte Kirchgemeinde Olten",
+        "lat": 47.3411194,
+        "lon": 7.8717763
+      },
+      "_metro": "Basel, Switzerland"
+    },
+    {
+      "name": "La Filature",
+      "category": "arts",
+      "_found": "osm:arts_centre -> jsonld-event",
+      "listing": [
+        "https://www.lafilature.org/programme/same-same"
+      ],
+      "link_pattern": "https://www\\.lafilature\\.org/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "La Filature",
+        "lat": 47.7536115,
+        "lon": 7.349445
+      },
+      "_metro": "Basel, Switzerland"
+    },
+    {
+      "name": "Zwinglihaus",
+      "category": "community",
+      "_found": "osm:place_of_worship -> jsonld-event",
+      "listing": [
+        "https://www.erk-bs.ch/kg/baselwest/veranstaltung/219622"
+      ],
+      "link_pattern": "https://www\\.erk\\-bs\\.ch/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Zwinglihaus",
+        "address": "370 Gundeldingerstrasse",
+        "city": "Basel",
+        "postal_code": "4053",
+        "lat": 47.5388298,
+        "lon": 7.5965657
+      },
+      "_metro": "Basel, Switzerland"
+    },
+    {
+      "name": "D! Club",
+      "category": "music",
+      "_found": "osm:nightclub -> jsonld-event",
+      "listing": [
+        "https://dclub.ch/agenda"
+      ],
+      "link_pattern": "https://dclub\\.ch/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "D! Club",
+        "address": "1 Place Centrale",
+        "lat": 46.5209497,
+        "lon": 6.631138
+      },
+      "_metro": "Lausanne, Switzerland"
+    },
+    {
+      "name": "Le Romandie",
+      "category": "music",
+      "_found": "osm:nightclub -> jsonld-event",
+      "listing": [
+        "https://www.leromandie.ch/event/paradykes-club4"
+      ],
+      "link_pattern": "https://www\\.leromandie\\.ch/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Le Romandie",
+        "address": "1A Place de l'Europe",
+        "city": "Lausanne",
+        "postal_code": "1003",
+        "lat": 46.5202199,
+        "lon": 6.6315396
+      },
+      "_metro": "Lausanne, Switzerland"
+    },
+    {
+      "name": "Théâtre Oxymore",
+      "category": "theater",
+      "_found": "osm:theatre -> events-manager+jsonld-event",
+      "listing": [
+        "https://www.oxymore.ch/events/"
+      ],
+      "link_pattern": "https://www\\.oxymore\\.ch/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Théâtre Oxymore",
+        "address": "14 Chemin de Versailles",
+        "city": "Cully",
+        "postal_code": "1096",
+        "lat": 46.4875978,
+        "lon": 6.7273727
+      },
+      "_metro": "Lausanne, Switzerland"
     }
   ],
   "_not_included": {

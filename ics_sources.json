@@ -79508,5 +79508,95 @@
     "geocode_suffix": ", Zurich, Switzerland",
     "limit": 300,
     "_metro": "Zurich, Switzerland"
+  },
+  {
+    "name": "Parohia Ortodoxă Română „Sfântul Apostol Andrei” Basel",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/8cd7ece506bfb3b45dfd35fed7170e797183a1dcaa402419edae1a1ed057c7e2%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Reinach BL",
+    "limit": 300,
+    "_metro": "Basel, Switzerland"
+  },
+  {
+    "name": "Zen Dôjô Mokushinzan",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/fs0g2i1c8kkofr6i21bcrmvf5k%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Basel",
+    "limit": 300,
+    "_metro": "Basel, Switzerland"
+  },
+  {
+    "name": "Baptistengemeinde",
+    "category": "community",
+    "_found": "osm:place_of_worship -> event-organiser",
+    "url": "https://baptistenloerrach.de/?feed=eo-events",
+    "geocode_suffix": ", Lörrach",
+    "limit": 300,
+    "_metro": "Basel, Switzerland"
+  },
+  {
+    "name": "?",
+    "category": "fitness",
+    "_found": "osm:sports_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/4tu2tcad5tnpod6s4tild4vqcs%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Basel, Switzerland",
+    "limit": 300,
+    "_metro": "Basel, Switzerland"
+  },
+  {
+    "name": "Zofingia Bernensis",
+    "category": "community",
+    "_found": "osm:club -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/91c96e8f8a66e4baa9f41cb6ab05676f609c578c10e6d7dbb0109eeb17233408%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Bern, Switzerland",
+    "limit": 300,
+    "_metro": "Bern, Switzerland"
+  },
+  {
+    "name": "Berna Bernensis",
+    "category": "community",
+    "_found": "osm:club -> ics",
+    "url": "https://1881.ch/sites/default/files/icsfiles/be287823314745ac39420fc000845ac8_event.ics",
+    "geocode_suffix": ", Bern, Switzerland",
+    "limit": 300,
+    "_metro": "Bern, Switzerland"
+  },
+  {
+    "name": "Sphinx",
+    "category": "fitness",
+    "_found": "osm:dance -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/d885e79f3ba127cab275a6b7a0f197cc802f6b69fc6794edad385811b73624d0%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Bern, Switzerland",
+    "limit": 300,
+    "_metro": "Bern, Switzerland"
+  },
+  {
+    "name": "Buddhistischer Tempel",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/info%40buddhismus-bern.ch/public/basic.ics",
+    "geocode_suffix": ", Bern",
+    "limit": 300,
+    "_metro": "Bern, Switzerland"
+  },
+  {
+    "name": "Gemeinde für Christus",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/rvb9gkn8vjqft9isv9ecioftrg%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Biel/Bienne",
+    "limit": 300,
+    "_metro": "Bern, Switzerland"
+  },
+  {
+    "name": "KCBM",
+    "category": "community",
+    "_found": "osm:club -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/fd8520a6323d7ef6166be7a26353d6e769aa568180af336bf743bdb6529253aa%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Bern, Switzerland",
+    "limit": 300,
+    "_metro": "Bern, Switzerland"
   }
 ]

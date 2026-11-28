@@ -50621,6 +50621,24 @@
       "default_country": "CA",
       "_metro": "Victoria, BC",
       "_note": "2026-11-28: the conservatory's own Faculty and Student Performances, VCM Concerts and Events, and Masterclasses and Workshops. Independent Concerts (72, hall rentals: an escape-room show, a cabaret, Fever's Candlelight) and Building Closure (7) are left out by include_categories."
+    },
+    {
+      "name": "Jüdisches Museum der Schweiz",
+      "category": "arts",
+      "_found": "osm:museum -> tribe+jsonld-event+ics",
+      "base_url": "https://www.juedisches-museum.ch",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Jüdisches Museum der Schweiz",
+        "address": "5 Vesalgasse",
+        "city": "Basel",
+        "postal_code": "4051",
+        "country": "CH",
+        "lat": 47.5576405,
+        "lon": 7.583168
+      },
+      "_metro": "Basel, Switzerland"
     }
   ],
   "_not_included": {
