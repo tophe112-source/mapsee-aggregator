@@ -240582,6 +240582,13 @@
     "status": "fail",
     "type": "civic-city"
   },
+  "cityofgrants.org": {
+    "checked": 20261129,
+    "name": "Grants",
+    "reason": "civic probe: robots.txt Disallow: / (http://www.cityofgrants.org/robots.txt)",
+    "status": "refused",
+    "type": "civic-city"
+  },
   "cityofgreen.org/common/modules/iCalendar/iCalendar.aspx?catID=24&feed=calendar": {
     "checked": 20261122,
     "name": "Green \u2014 Community",
@@ -300024,6 +300031,20 @@
     "status": "fail",
     "type": "tribe"
   },
+  "desperesmo.org/common/modules/iCalendar/iCalendar.aspx?catID=16&feed=calendar": {
+    "checked": 20261129,
+    "name": "Des Peres \u2014 The Lodge",
+    "reason": "2 vevents / 2 future",
+    "status": "ok",
+    "type": "ics"
+  },
+  "desperesmo.org/common/modules/iCalendar/iCalendar.aspx?catID=26&feed=calendar": {
+    "checked": 20261129,
+    "name": "Des Peres \u2014 SOD",
+    "reason": "64 vevents / 64 future",
+    "status": "ok",
+    "type": "ics"
+  },
   "despeye.nl": {
     "cal_key": "calendar.google.com/calendar/ical/0c56382e2e5c9cba6379333ee22390fe036185c121486805eb2c051a5da3ac42%40group.calendar.google.com/public/basic.ics",
     "checked": 20261127,
@@ -328589,6 +328610,13 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "eastgarafraxa.ca": {
+    "checked": 20261129,
+    "name": "East Garafraxa",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
   "eastgatebiblechapel.com": {
     "cal_key": "held:b3837a5be314468d",
     "checked": 20261125,
@@ -328632,6 +328660,27 @@
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
+  },
+  "eastgrandforks.gov/common/modules/iCalendar/iCalendar.aspx?catID=19&feed=calendar": {
+    "checked": 20261129,
+    "name": "East Grand Forks \u2014 Library Calendar",
+    "reason": "145 vevents / 110 future",
+    "status": "ok",
+    "type": "ics"
+  },
+  "eastgrandforks.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar": {
+    "checked": 20261129,
+    "name": "East Grand Forks \u2014 Senior Center Lunch Menu",
+    "reason": "1 vevents / 1 future",
+    "status": "ok",
+    "type": "ics"
+  },
+  "eastgrandforks.gov/common/modules/iCalendar/iCalendar.aspx?catID=39&feed=calendar": {
+    "checked": 20261129,
+    "name": "East Grand Forks \u2014 Senior Center Activity Calendar",
+    "reason": "155 vevents / 155 future",
+    "status": "ok",
+    "type": "ics"
   },
   "eastgreenwichlibrary.org": {
     "cal_url": "https://eastgreenwichlibrary.org/calendar",
@@ -446559,6 +446608,13 @@
     "status": "unreachable",
     "type": "osm-venue"
   },
+  "greatermadawaska.com": {
+    "checked": 20261129,
+    "name": "Greater Madawaska",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
   "greatermankato.com": {
     "checked": 20261122,
     "name": "Mankato (visitgreatermankato.com)",
@@ -458466,6 +458522,13 @@
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
+  },
+  "haileycityhall.org": {
+    "checked": 20261129,
+    "name": "Hailey",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
+    "type": "tribe"
   },
   "hailsham-tc.gov.uk": {
     "checked": 20260927,
@@ -610222,6 +610285,13 @@
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
+  },
+  "lakeofbays.on.ca": {
+    "checked": 20261129,
+    "name": "Lake of Bays",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
   },
   "lakeoswego.city/LORAC": {
     "cal_url": "https://www.ci.oswego.or.us/calendar",
@@ -774745,6 +774815,13 @@
     "status": "ok",
     "type": "jsonld"
   },
+  "northkawartha.ca": {
+    "checked": 20261129,
+    "name": "North Kawartha",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
   "northkensingtonlibrary.org": {
     "checked": 20261009,
     "name": "North Kensington Library",
@@ -888005,6 +888082,13 @@
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
+  },
+  "rensselaerny.gov": {
+    "checked": 20261129,
+    "name": "Rensselaer",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
   },
   "renstrust.org": {
     "checked": 20260928,
@@ -1043580,6 +1043664,20 @@
     "status": "ok",
     "type": "jsonld"
   },
+  "sunset-hills.com/common/modules/iCalendar/iCalendar.aspx?catID=23&feed=calendar": {
+    "checked": 20261129,
+    "name": "Sunset Hills \u2014 Special Events",
+    "reason": "1 vevents / 1 future",
+    "status": "ok",
+    "type": "ics"
+  },
+  "sunset-hills.com/common/modules/iCalendar/iCalendar.aspx?catID=31&feed=calendar": {
+    "checked": 20261129,
+    "name": "Sunset Hills \u2014 Parks + Recreation",
+    "reason": "4 vevents / 4 future",
+    "status": "ok",
+    "type": "ics"
+  },
   "sunset-nightclub.com": {
     "checked": 20261111,
     "name": "Sunset Nightclub",
@@ -1073134,6 +1073232,13 @@
     "reason": "253 vevents / 253 future",
     "status": "ok",
     "type": "ics"
+  },
+  "termine.ffb.chat": {
+    "checked": 20261129,
+    "name": "termine.ffb.chat",
+    "reason": "discover mobilizon: robots.txt http 403, a refusal; not asked again for 90 days",
+    "status": "fail",
+    "type": "mobilizon"
   },
   "termine.gzd-online.org/20261025-gottesdienst-am-25.-oktober-um-10:00-uhr.ics": {
     "checked": 20261122,

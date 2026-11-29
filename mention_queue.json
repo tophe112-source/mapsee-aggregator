@@ -399,9 +399,10 @@
     "copenhagen jazz festival": {
       "dates": [],
       "first_seen": "2026-11-08",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-11-29",
       "name": "Copenhagen Jazz Festival",
       "ref_keys": [
+        "0255d511df19",
         "0a6b63126c7f",
         "405eb11cd6d7",
         "47df42a26d55",
@@ -458,7 +459,7 @@
       ],
       "sample": "Our Sunday services are also an integral part of the annual Copenhagen Jazz Festival. We welcome everyone equally, regardless of nationality, denomination, gender or sexuality. Pastor: Maria Fihl Music Morten Kjær – vokal Claus Waidtløw – tenorsax Olivier Antunes – piano 8 November 2026 1 pm – 2 pm ",
       "state": "pending",
-      "times_seen": 21,
+      "times_seen": 22,
       "venue": null
     },
     "dagen van de sociale film festival": {
@@ -720,6 +721,27 @@
       "times_seen": 1,
       "venue": null
     },
+    "february vacation week": {
+      "dates": [],
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "name": "February Vacation Week",
+      "ref_keys": [
+        "66fb9f5113ed"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-02-13",
+          "title": "Making History: Sailor’s Valentines",
+          "url": "https://historicbeverly.net/event/making-history-sailors-valentines/"
+        }
+      ],
+      "sample": "Celebrate February Vacation Week with a little creativity and a lot of maritime history! Join Historic Beverly for Making History, a FREE, family-friendly drop-in craft program at the John Cabot House. Inspired by the nineteenth-century tradition of Sailor’s Valentines, decorative keepsakes made",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
     "fold kids book fest": {
       "dates": [],
       "first_seen": "2026-11-08",
@@ -738,6 +760,27 @@
       ],
       "sample": "Celebrate FOLD Kids Book Fest with a day of storytelling magic. Enjoy live interactive storytimes presented by authors and special guests, followed by authors signings and photos.",
       "state": "covered",
+      "times_seen": 1,
+      "venue": null
+    },
+    "fortnight festival": {
+      "dates": [],
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "name": "Fortnight Festival",
+      "ref_keys": [
+        "b480d20492b1"
+      ],
+      "referrers": [
+        {
+          "source": "ics:riverbank-arts-centre-(newbridge,-ireland)",
+          "start": "2027-01-08",
+          "title": "FIRST FORTNIGHT 2027: VESSELS: What We Carry — Individuals, Migration, Memory & Belonging",
+          "url": "https://www.riverbank.ie/event/first-fortnight-2027-vessels-what-we-carry-individuals-migration-memory-belonging/"
+        }
+      ],
+      "sample": "VESSELS: What We Carry is supported by Riverbank Arts Centre in conjunction with First Fortnight Festival 2027, Kildare County Council Arts Services, Africa Centre Ireland (Dublin), Cindy’s Deli & Grocer (Leixlip), Culture Space Intercultural Group (Leixlip), African Day 2026 (Leixlip Community",
+      "state": "pending",
       "times_seen": 1,
       "venue": null
     },
@@ -1457,7 +1500,7 @@
     "midsumma festival": {
       "dates": [],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "name": "Midsumma Festival",
       "ref_keys": [
         "a2a394cd7125"
@@ -1471,7 +1514,7 @@
         }
       ],
       "sample": "Queer Archives and Thorne Harbour Health for a vibrant journey through St Kilda’s LGBTQIA+ history as part of Midsumma Festival! Guided by a fabulous local queer historian Nick Henderson, this immersive walking tour explores the landmarks, venues, and stories that shaped St Kilda’s queer",
-      "state": "pending",
+      "state": "covered",
       "times_seen": 1,
       "venue": null
     },
@@ -1791,7 +1834,7 @@
     "petit festival": {
       "dates": [],
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-09",
+      "last_seen": "2026-11-29",
       "name": "Petit festival",
       "ref_keys": [
         "abd91cbc5c48",
@@ -1812,7 +1855,7 @@
         }
       ],
       "sample": "Dans le cadre du Petit festival des langues bien pendues ______________ Ecriture et jeu : Sophie Wilhelm Regard chorégraphique : Aïcha AOUAD Composition musicale et création de l’instrumentarium : Jean-François VROD Event data: OpenAgenda (openagenda.com), via the Opendatasoft public dataset",
-      "state": "covered",
+      "state": "pending",
       "times_seen": 2,
       "venue": null
     },

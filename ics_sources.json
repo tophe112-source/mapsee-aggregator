@@ -79598,5 +79598,75 @@
     "geocode_suffix": ", Bern, Switzerland",
     "limit": 300,
     "_metro": "Bern, Switzerland"
+  },
+  {
+    "name": "Sunset Hills — Parks + Recreation",
+    "category": "community",
+    "url": "https://www.sunset-hills.com/common/modules/iCalendar/iCalendar.aspx?catID=31&feed=calendar",
+    "geocode_suffix": ", Sunset Hills, Missouri",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Parks + Recreation]",
+    "_metro": "Sunset Hills, Missouri",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Sunset Hills — Special Events",
+    "category": "community",
+    "url": "https://www.sunset-hills.com/common/modules/iCalendar/iCalendar.aspx?catID=23&feed=calendar",
+    "geocode_suffix": ", Sunset Hills, Missouri",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Special Events]",
+    "_metro": "Sunset Hills, Missouri",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Des Peres — SOD",
+    "category": "community",
+    "url": "https://www.desperesmo.org/common/modules/iCalendar/iCalendar.aspx?catID=26&feed=calendar",
+    "geocode_suffix": ", Des Peres, Missouri",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[SOD]",
+    "_metro": "Des Peres, Missouri",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Des Peres — The Lodge",
+    "category": "community",
+    "url": "https://www.desperesmo.org/common/modules/iCalendar/iCalendar.aspx?catID=16&feed=calendar",
+    "geocode_suffix": ", Des Peres, Missouri",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[The Lodge]",
+    "_metro": "Des Peres, Missouri",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "East Grand Forks — Senior Center Activity Calendar",
+    "category": "community",
+    "url": "https://www.eastgrandforks.gov/common/modules/iCalendar/iCalendar.aspx?catID=39&feed=calendar",
+    "geocode_suffix": ", East Grand Forks, Minnesota",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Senior Center Activity Calendar]",
+    "_metro": "East Grand Forks, Minnesota",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "East Grand Forks — Library Calendar",
+    "category": "learning",
+    "url": "https://www.eastgrandforks.gov/common/modules/iCalendar/iCalendar.aspx?catID=19&feed=calendar",
+    "geocode_suffix": ", East Grand Forks, Minnesota",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Library Calendar]",
+    "_metro": "East Grand Forks, Minnesota",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "East Grand Forks — Senior Center Lunch Menu",
+    "category": "community",
+    "url": "https://www.eastgrandforks.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
+    "geocode_suffix": ", East Grand Forks, Minnesota",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Senior Center Lunch Menu]",
+    "_metro": "East Grand Forks, Minnesota",
+    "crawl_delay": 10.0
   }
 ]
