@@ -41062,6 +41062,63 @@
         "lon": 6.7273727
       },
       "_metro": "Lausanne, Switzerland"
+    },
+    {
+      "name": "Libreria Ghirigoro",
+      "category": "learning",
+      "_found": "osm:books -> jsonld-event",
+      "listing": [
+        "https://libreriaghirigoro.com/pages/evento/tisane-ceramica-2026-12-05"
+      ],
+      "link_pattern": "https://libreriaghirigoro\\.com/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Libreria Ghirigoro",
+        "address": "18 Viale Rimembranze",
+        "city": "Garbagnate Milanese",
+        "postal_code": "20024",
+        "lat": 45.5794677,
+        "lon": 9.0803687
+      },
+      "_metro": "Milan, Italy"
+    },
+    {
+      "name": "Amnesty International Lombardia",
+      "category": "community",
+      "_found": "osm:ngo -> jsonld-event",
+      "listing": [
+        "https://www.amnesty-lombardia.it/eventi/"
+      ],
+      "link_pattern": "https://www\\.amnesty\\-lombardia\\.it/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Amnesty International Lombardia",
+        "address": "5 Via Guido Mazzali",
+        "city": "Milano",
+        "postal_code": "20132",
+        "lat": 45.4913931,
+        "lon": 9.2339736
+      },
+      "_metro": "Milan, Italy"
+    },
+    {
+      "name": "La Feltrinelli",
+      "category": "learning",
+      "_found": "osm:books -> jsonld-event",
+      "listing": [
+        "https://www.lafeltrinelli.it/eventi/TO557-00079/torino/ms-torino"
+      ],
+      "link_pattern": "https://www\\.lafeltrinelli\\.it/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "La Feltrinelli",
+        "address": "251 Piazza C.L.N.",
+        "city": "Torino",
+        "postal_code": "10123",
+        "lat": 45.0662462,
+        "lon": 7.6820146
+      },
+      "_metro": "Turin, Italy"
     }
   ],
   "_not_included": {

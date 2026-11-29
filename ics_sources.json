@@ -79668,5 +79668,158 @@
     "_found": "civic:city -> civicplus[Senior Center Lunch Menu]",
     "_metro": "East Grand Forks, Minnesota",
     "crawl_delay": 10.0
+  },
+  {
+    "name": "Cattedrale dei Sacri Cuori di Gesù e Maria",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/5faq7pmv5rvdeq6l9vgr73jkus%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Roma",
+    "limit": 300,
+    "_metro": "Rome, Italy"
+  },
+  {
+    "name": "Chiesa di Nostra Signora di Valme",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/parrocchia%40valme.org/public/basic.ics",
+    "geocode_suffix": ", Roma",
+    "limit": 300,
+    "_metro": "Rome, Italy"
+  },
+  {
+    "name": "Chiesa San Benedetto",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/cjqumjlie2pmotfu96ieicstjg%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Milan, Italy",
+    "limit": 300,
+    "_metro": "Milan, Italy"
+  },
+  {
+    "name": "Santa Rita Volley",
+    "category": "fitness",
+    "_found": "osm:sports_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c_66c0d0117262e85b31ac22640ed2340aa7237aa009f23ff53b3b2e25b03f9765%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Milano",
+    "limit": 300,
+    "_metro": "Milan, Italy"
+  },
+  {
+    "name": "Pista comunale di atletica Piero Ferrazzi",
+    "category": "fitness",
+    "_found": "osm:sports_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c_c1dc68c4a1d7d27e0a67110fb383bf7f94f0d1ded869c91df18f23224c9a0202%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Olgiate Olona",
+    "limit": 300,
+    "_metro": "Milan, Italy"
+  },
+  {
+    "name": "Chiesa parrocchiale dei Santi Eusebio e Maccabei martiri",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/calendariogenerale%40oratorigarbagnate.com/public/basic.ics",
+    "geocode_suffix": ", Milan, Italy",
+    "limit": 300,
+    "_metro": "Milan, Italy"
+  },
+  {
+    "name": "Oratorio San Giorgio",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/15b8d149dde7c79d497c7a18f64fc70daa82649b2e6cb4942aed624ad6cc88d5%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Milan, Italy",
+    "limit": 300,
+    "_metro": "Milan, Italy"
+  },
+  {
+    "name": "Sky Dream Center",
+    "category": "fitness",
+    "_found": "osm:sports_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c_rhidmr79cbi4t0tackpt6o1plg%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Turin, Italy",
+    "limit": 300,
+    "_metro": "Turin, Italy"
+  },
+  {
+    "name": "Circolo Red",
+    "category": "music",
+    "_found": "osm:nightclub -> event-organiser",
+    "url": "https://www.redbologna.it/?feed=eo-events",
+    "geocode_suffix": ", Bologna, Italy",
+    "limit": 300,
+    "_metro": "Bologna, Italy"
+  },
+  {
+    "name": "San Giovanni Bosco",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/oratorio.bolognadb%40salesiani.it/public/basic.ics",
+    "geocode_suffix": ", Bologna, Italy",
+    "limit": 300,
+    "_metro": "Bologna, Italy"
+  },
+  {
+    "name": "San Bartolomeo di Bondanello",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/3jkeenhhhjnp4dvcqba9qmgf7g%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Bologna, Italy",
+    "limit": 300,
+    "_metro": "Bologna, Italy"
+  },
+  {
+    "name": "Piscina Sogese Sasso Marconi",
+    "category": "fitness",
+    "_found": "osm:sports_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/g7fdp9j336p3etq2mho5h2coc0%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Bologna, Italy",
+    "limit": 300,
+    "_metro": "Bologna, Italy"
+  },
+  {
+    "name": "跡見学園女子大学花蹊記念資料館",
+    "category": "arts",
+    "_found": "osm:museum -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/b63206ee3ad60d81becb686ec50d2778273b30d689ea678299a8a7d31ea33a5b%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Tokyo, Japan",
+    "limit": 300,
+    "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "くにたち郷土文化館",
+    "category": "arts",
+    "_found": "osm:museum -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/mtntittaa4ab3d2387clngdtj4%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Tokyo, Japan",
+    "limit": 300,
+    "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "東京農工大学工学部附属繊維博物館",
+    "category": "arts",
+    "_found": "osm:museum -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/fz3132%40go.tuat.ac.jp/public/basic.ics",
+    "geocode_suffix": ", Tokyo, Japan",
+    "limit": 300,
+    "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "賀川豊彦記念松沢資料館",
+    "category": "arts",
+    "_found": "osm:museum -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c_4ra1g7e2ba7c30l6f4bkq77mg4%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Tokyo, Japan",
+    "limit": 300,
+    "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "駒澤大学禅文化歴史博物館",
+    "category": "arts",
+    "_found": "osm:museum -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c_66d260c32d30cee3c90c36241e0bb35900295802e2da20c12b4a36521cb77021%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Tokyo, Japan",
+    "limit": 300,
+    "_metro": "Tokyo, Japan"
   }
 ]
