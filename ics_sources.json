@@ -80158,5 +80158,23 @@
     "geocode_suffix": ", 読谷村, 沖縄県",
     "limit": 300,
     "_metro": "Naha, Japan"
+  },
+  {
+    "name": "Paróquia Coração de Jesus",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/uu914d6nanl4om9ig863dig57c%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Porto Alegre, Brazil",
+    "limit": 300,
+    "_metro": "Porto Alegre, Brazil"
+  },
+  {
+    "name": "Indian National Trust for Art and Cultural Heritage Headquarters",
+    "category": "community",
+    "_found": "osm:ngo -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/b51f895745a610a92e10fcb3d4d5a06d9ec775f0387aad800e77913fcb49b54a%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Delhi, India",
+    "limit": 300,
+    "_metro": "Delhi, India"
   }
 ]

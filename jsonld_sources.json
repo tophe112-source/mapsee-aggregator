@@ -41188,6 +41188,43 @@
         "lon": 132.4733314
       },
       "_metro": "Hiroshima, Japan"
+    },
+    {
+      "name": "Bolerama Coyoacán",
+      "category": "fitness",
+      "_found": "osm:sports_centre -> jsonld-event",
+      "listing": [
+        "https://www.eventbrite.com.mx/e/romantic-bowl-tickets-2004993239753?aff=ctntntshareoninstagram"
+      ],
+      "link_pattern": "https://www\\.eventbrite\\.com\\.mx/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Bolerama Coyoacán",
+        "address": "526 José María Rico",
+        "lat": 19.3674635,
+        "lon": -99.171048
+      },
+      "_metro": "Mexico City, Mexico"
+    },
+    {
+      "name": "C3 Stage",
+      "category": "community",
+      "_found": "osm:events_venue -> jsonld-event",
+      "listing": [
+        "https://c3stage.com/eventos"
+      ],
+      "link_pattern": "https://c3stage\\.com/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "C3 Stage",
+        "address": "1488 Avenida Ignacio L. Vallarta",
+        "city": "Guadalajara",
+        "region": "Jalisco",
+        "postal_code": "44600",
+        "lat": 20.6747411,
+        "lon": -103.3695314
+      },
+      "_metro": "Guadalajara, Mexico"
     }
   ],
   "_not_included": {

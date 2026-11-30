@@ -248,8 +248,8 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 59,
-  "metro_key": "ZA:Cape Town",
+  "metro": 93,
+  "metro_key": "IN:Jaipur",
   "stuck": {}
  },
  "osm|community_centre,library": {
