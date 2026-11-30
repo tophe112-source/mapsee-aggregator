@@ -27170,6 +27170,55 @@
     "_note": "Repair Cafe Aotearoa network: 30 upcoming free repair cafes at 18 venues (Levin, Rotorua, Timaru, Feilding), all LOCATIONs ending 'New Zealand'; 6 of 6 sampled placed in the right town.",
     "wall_clock_tzids": [
       "Europe/London"
+    ],
+    "location_overrides": [
+      {
+        "location": "67 O'Shannessey Street, Papakura, Auckland 2110, New Zealand",
+        "venue": {
+          "name": "67 O'Shannessey Street, Papakura, Auckland 2110, New Zealand",
+          "lat": -37.0611328,
+          "lon": 174.9430468,
+          "coords_exact": true,
+          "_coords": "LINZ NZ Addresses 1270502 matches the organizer's address at https://sustainablepapakura.org/?page_id=600 and the existing map pin to seven decimal places (2026-11-30)."
+        }
+      },
+      {
+        "location": "1 Montgomery Street, Levin, New Zealand",
+        "venue": {
+          "name": "1 Montgomery Street, Levin, New Zealand",
+          "lat": -40.6199139,
+          "lon": 175.2913304,
+          "coords_exact": true,
+          "_coords": "LINZ NZ Addresses 955850 matches the publisher's event address and the existing map pin to seven decimal places (2026-11-30)."
+        }
+      }
+    ]
+  },
+  {
+    "name": "Upper Hutt Repair Cafe Trust (Restarters, Wellington, New Zealand)",
+    "url": "https://restarters.net/calendar/group-area/Wellington",
+    "category": "community",
+    "geocode_suffix": "",
+    "limit": 30,
+    "skip_title": "^(?!.*\\(Upper Hutt Repair Cafe Trust\\)$)",
+    "_metro": "Upper Hutt, New Zealand",
+    "_found": "https://www.uhrepaircafe.org.nz/index.php/calendar",
+    "_note": "2026-11-30: the Wellington area calendar had 131 VEVENTs, 126 with UIDs also in the national feed. All five entries attributed to Upper Hutt Repair Cafe Trust were absent from the national feed, including the one upcoming session (UID 22931, December 12, 10:00-14:00 NZDT). The publisher's street-only address is pinned at the church using the Upper Hutt City Council event's coordinates.",
+    "location_overrides": [
+      {
+        "location": "Fergusson Drive, Trentham, Upper Hutt 5018, New Zealand",
+        "venue": {
+          "name": "Upper Hutt Baptist Church",
+          "address": "1 Milton Street, Trentham, Upper Hutt 5018, New Zealand",
+          "city": "Upper Hutt",
+          "region": "Wellington",
+          "country": "NZ",
+          "lat": -41.1270194,
+          "lon": 175.0504457,
+          "coords_exact": true,
+          "_coords": "https://www.upperhutt.govt.nz/events/Upper-Hutt-Repair-Cafe"
+        }
+      }
     ]
   },
   {

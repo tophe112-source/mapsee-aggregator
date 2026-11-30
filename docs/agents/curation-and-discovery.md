@@ -1,5 +1,23 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **New Zealand repair cafés and Auckland conservation programs (November 30, 2026).**
+  The national Restarters export contained 1,084 VEVENTs and three upcoming
+  sessions. The Wellington export shared 126 historical IDs with it. Filtering
+  the Wellington feed to Upper Hutt Repair Cafe Trust kept five distinct IDs
+  across its history, including the December 12 session at Upper Hutt Baptist
+  Church. Exact address matches for Papakura and Levin reduced Photon lookups
+  from three to one in a replay of the national feed. All three database rows
+  compared equal. Sandringham's LINZ address point was 101 m from the live pin.
+
+  Five individually dated sessions qualified in Auckland: two Ōrewa repair
+  cafés, the Lynn Reserve playground community day and two Kaipātiki EcoHub
+  gatherings. The two EcoHub booking pages supplied their own map links.
+  The generic JSON-LD reader kept both listings but produced zero geolocated
+  database rows from their street addresses alone. The dated program entries
+  preserve both organizer pins and the registration links. Two program passes
+  produced the same five IDs. Wider public venue and time searches found zero
+  copies of the six additions before publication.
+
 - **Library programs, volunteer shifts and Arizona star parties (November 29, 2026).**
   The BiblioCommons adapter kept 390 unique SDG Library programs at 15 eastern
   Ontario venues and 65 at Ocean City Free Public Library in New Jersey over

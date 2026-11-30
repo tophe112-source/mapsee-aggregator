@@ -2092,5 +2092,146 @@
       }
     ],
     "admission": 0
+  },
+  {
+    "name": "Ōrewa Repair Café",
+    "category": "community",
+    "categories": [
+      "learning"
+    ],
+    "url": "https://orewabeach.co.nz/event/orewa-repair-cafe-2/2026-12-05/",
+    "timezone": "Pacific/Auckland",
+    "season_start": "2026-12-05",
+    "season_end": "2027-02-06",
+    "days": "Saturday",
+    "horizon_days": 90,
+    "admission": 0,
+    "title_prefix": "Ōrewa Repair Café",
+    "blurb": "Bring a broken household item and stay with a volunteer while they help repair it. Arrive by 12:30 pm. Repairs are free and optional koha is welcome.",
+    "_source": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/11/deanz-orewa-repair-cafe/",
+    "_measured": "Auckland Council confirms two 10:00–13:00 NZDT sessions, December 5 and February 6, at Ōrewa Community Centre. Destination Ōrewa Beach's two dated pages agree. January is outside the verified dates. OSM community centre node 14205351001 matches the council's venue name and 40–46 Ōrewa Square address.",
+    "sites": [
+      {
+        "name": "Ōrewa Community Centre",
+        "address": "40–46 Ōrewa Square, Ōrewa 0931, New Zealand",
+        "city": "Ōrewa",
+        "region": "Auckland",
+        "country": "NZ",
+        "lat": -36.5857121,
+        "lon": 174.6947216,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/node/14205351001",
+        "url": "https://orewabeach.co.nz/event/orewa-repair-cafe-2/2026-12-05/",
+        "season_start": "2026-12-05",
+        "season_end": "2026-12-05",
+        "start": "10:00",
+        "end": "13:00"
+      },
+      {
+        "name": "Ōrewa Community Centre",
+        "address": "40–46 Ōrewa Square, Ōrewa 0931, New Zealand",
+        "city": "Ōrewa",
+        "region": "Auckland",
+        "country": "NZ",
+        "lat": -36.5857121,
+        "lon": 174.6947216,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/node/14205351001",
+        "url": "https://orewabeach.co.nz/event/orewa-repair-cafe-2/2027-02-06/",
+        "season_start": "2027-02-06",
+        "season_end": "2027-02-06",
+        "start": "10:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "name": "Lynn Reserve Community Day (Auckland, December 2026)",
+    "category": "community",
+    "categories": [
+      "outdoors",
+      "kids"
+    ],
+    "url": "https://www.pfk.org.nz/bayview",
+    "timezone": "Pacific/Auckland",
+    "season_start": "2026-12-05",
+    "season_end": "2026-12-05",
+    "days": "Saturday",
+    "title_prefix": "Lynn Reserve Community Day",
+    "blurb": "Meet Pest Free Kaipātiki at the playground for outdoor games, a sausage sizzle and advice on caring for the reserve. The organizer lists no rain date.",
+    "admission": 0,
+    "sites": [
+      {
+        "name": "Lynn Reserve Playground",
+        "address": "107 Lynn Road, Bayview",
+        "city": "Auckland",
+        "region": "Auckland",
+        "country": "NZ",
+        "lat": -36.7736862,
+        "lon": 174.7031349,
+        "coords_exact": true,
+        "_coords": "Named playground and mapped point: https://www.northshoreplaygrounds.co.nz/playgrounds/lynn-reserve-playground",
+        "start": "10:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "name": "Host Connect Hui: Creating EcoFest Together (Auckland, December 2026)",
+    "category": "community",
+    "categories": [],
+    "url": "https://events.humanitix.com/host-connect",
+    "timezone": "Pacific/Auckland",
+    "season_start": "2026-12-02",
+    "season_end": "2026-12-02",
+    "days": "Wednesday",
+    "title_prefix": "Host Connect Hui: Creating EcoFest Together",
+    "blurb": "Meet the EcoFest North team and other hosts. People considering hosting in 2027 are welcome. Register with Kaipātiki Project.",
+    "admission": 0,
+    "sites": [
+      {
+        "name": "Kaipātiki Project EcoHub",
+        "address": "17 Lauderdale Road, Birkdale, Auckland 0626, New Zealand",
+        "city": "Auckland",
+        "region": "Auckland",
+        "country": "NZ",
+        "lat": -36.7917727,
+        "lon": 174.7071919,
+        "coords_exact": true,
+        "_coords": "Organizer's Get directions link on the event booking page.",
+        "start": "17:30",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "name": "Hands On Ecology: Ngahere & Interconnected Biodiversity (Auckland, December 2026)",
+    "category": "learning",
+    "categories": [
+      "outdoors"
+    ],
+    "url": "https://events.humanitix.com/hands-on-ecology-series-ngahere-and-interconnected-biodiversity-11-dec-2026",
+    "timezone": "Pacific/Auckland",
+    "season_start": "2026-12-11",
+    "season_end": "2026-12-11",
+    "days": "Friday",
+    "title_prefix": "Hands On Ecology: Ngahere & Interconnected Biodiversity",
+    "blurb": "Explore plant identification and habitat restoration through te ao Māori. Register in advance. The session may include up to two hours of walking. Koha is optional.",
+    "admission": 0,
+    "sites": [
+      {
+        "name": "Kaipātiki Project EcoHub",
+        "address": "17 Lauderdale Road, Birkdale, Auckland 0626, New Zealand",
+        "city": "Auckland",
+        "region": "Auckland",
+        "country": "NZ",
+        "lat": -36.7918254,
+        "lon": 174.7070014,
+        "coords_exact": true,
+        "_coords": "Organizer's Get directions link on the event booking page.",
+        "start": "09:30",
+        "end": "12:30"
+      }
+    ]
   }
 ]
