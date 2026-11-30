@@ -8,7 +8,7 @@ The event-ingest pipeline behind mapsee.me. Public repo (MIT). It has no server:
 GitHub Actions runs a set of Python scripts on a schedule, and they write into
 the same Supabase the product reads.
 
-**Keep this map small.** The measured notes — 679 of them — live in
+**Keep this map small.** The measured notes — 680 of them — live in
 [`docs/agents/`](docs/agents/). Grep `docs/agents/INDEX.md` for the symptom,
 then open ONE topic. Preserve each note's measurements.
 
@@ -46,7 +46,7 @@ front doors it reaches (the roster is live at `mapsee.me/api/lenses`).
 | What is on at a community centre (drop-in timetables) | the `rec` feed group: `mapsee_ingest_toronto_rec.py`, `_perfectmind.py` (18 cities), `_linkedevents.py` (Helsinki, Espoo), `_montreal_loisirs.py`, `_phl_parks.py` (Philadelphia), `_drupal_fullcalendar.py` (Fairfax County, OC Parks), `_revize.py` (Manassas + 3 towns), `_glenecho.py` (Glen Echo Park's dances), `_barcelona.py`, `_lcsd.py` (Hong Kong); `docs/agents/community-centres.md`, and `platforms-probed.md` for the booking platforms that refuse |
 | When a community or seniors' centre is OPEN (not events) | `mapsee_ingest_facility_hours.py` — city open data (Seattle, NYC, Chicago, Cleveland, Phoenix), one standing row per centre; `osm_amenities` skips the OSM centres it writes (`claimed_osm_refs`) |
 | Walks for a cause, volksmarches | `mapsee_ingest_luminate.py`, `_rallybound.py`, `_ava.py`; `_CAUSE_WALK_RX` |
-| North American public library programmes | `mapsee_ingest_bibliocommons.py` + `bibliocommons_sources.json` - 69 systems, with publisher-supplied branch or offsite coordinates and times. BiblioCommons tenants are added by hand |
+| North American public library programmes | `mapsee_ingest_bibliocommons.py` + `bibliocommons_sources.json` - 71 systems, with publisher-supplied branch or offsite coordinates and times. BiblioCommons tenants are added by hand |
 | Public swimming pools | the `leisure=swimming_pool` Kind in `mapsee_ingest_osm_amenities.py`. The only Kind with an extra Overpass filter: most pools on earth are in back gardens |
 | Whether a platform has already been probed and refused | `curation_ledger.json` - `verify` skips a `fail` for 90 days without a network call. `platforms-probed.md` is the durable half |
 | Whether robots.txt lets us read a feed | `robots_txt.py` (RFC 9309). The owner's line (2026-09-30): robots.txt binds a publisher's own pages and feeds, which `verify` refuses (ledger status `refused`) before fetching. A documented public API used within its usage policy is exempt (`DOCUMENTED_API_TYPES` in `catalog_curate.py`). A Gancio or Mobilizon host whose robots.txt refuses its whole site binds even the API (2026-10-05). `python catalog_curate.py robots` reports what a host refuses and changes nothing; the 76 it refused on 2026-09-30 were retired into `_not_included`. Re-run it: a challenge can refuse on the next fetch |
@@ -89,7 +89,7 @@ Source lists are the `*_sources.json` files; `CONFIG` at the top of
 - **The three daily jobs run in a load-bearing order**, every ingest step is
   deliberately failure-tolerant, and a step cancelled by `timeout-minutes` skips
   every step after it unless `always()` saves the work (`docs/agents/ci-and-jobs.md`).
-- **The 112 `test_*.py` scripts in tests.yml are the CI gate.** They print one line per case
+- **The 113 `test_*.py` scripts in tests.yml are the CI gate.** They print one line per case
   and exit non-zero; no runner. `MAPSEE_TODAY=YYYYMMDD` fixes "today".
 - **Never add `pull_request:` to a workflow that reads secrets.**
   `SUPABASE_SERVICE_ROLE_KEY` bypasses RLS; nothing in the repo holds a real key.
@@ -125,7 +125,7 @@ Source lists are the `*_sources.json` files; `CONFIG` at the top of
 
 | File | Notes | Covers |
 |---|---|---|
-| `docs/agents/curation-and-discovery.md` | 169 | the ledger, statuses, `_not_included`, sitemaps, robots, bot challenges, site builders, plugins, deep pages, licences, the coverage report's arithmetic, the per-door census, row-level review, LibCal, Communico, Google Sites calendars, retiring what robots.txt refuses, empty calendars by platform, CivicPlus's lowercase Disallow, Mobilizon and Gancio discovery, named-event mentions, reported misses |
+| `docs/agents/curation-and-discovery.md` | 170 | the ledger, statuses, `_not_included`, sitemaps, robots, bot challenges, site builders, plugins, deep pages, licences, the coverage report's arithmetic, the per-door census, row-level review, LibCal, Communico, Google Sites calendars, retiring what robots.txt refuses, empty calendars by platform, CivicPlus's lowercase Disallow, Mobilizon and Gancio discovery, named-event mentions, reported misses |
 | `docs/agents/osm-amenities.md` | 35 | which civic places earn a pin or a sheet, the four buildings that list without hours, deny-lists, facts vs names, the cached element list, hall contacts |
 | `docs/agents/openactive-and-standing-rows.md` | 26 | RPDE paging, `ScheduledSession`, booking grids, collapse, standing rows, retirements |
 | `docs/agents/ci-and-jobs.md` | 53 | timeouts, `always()`, budgets, job order, the one-deep concurrency queue, secrets, configs a guarded job needs, a sweep that resumes where it stopped, the weekly audit's budget, rotation, Crawl-delay and robots.txt, who pays for an adapter's rows, the gate's path filter |

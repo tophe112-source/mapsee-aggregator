@@ -690,6 +690,34 @@
       "skip_title": "\\bReg ['’]n['’] Go\\b",
       "_found": "https://www.lakeforestlibrary.org/",
       "_note": "90-day adapter read on November 22 produced 92 distinct active programmes at 3 venues. Reg 'n' Go is a take-home kit pickup (7 listings). The in-person book groups also offer Zoom."
+    },
+    {
+      "name": "SDG Library",
+      "slug": "sdglibrary",
+      "city": "Stormont, Dundas and Glengarry",
+      "country": "CA",
+      "category": "learning",
+      "measured_2026_11_29": 390,
+      "horizon_days": 90,
+      "max_pages": 40,
+      "crawl_delay": 1.1,
+      "skip_title": "^(?:Blind Date With a Library Book|Maxville Spice Club|Spice Club: Morrisburg)$",
+      "_found": "https://www.sdglibrary.ca/birth-to-5/",
+      "_note": "90-day adapter read on November 29 produced 390 distinct upcoming programmes with publisher coordinates at 15 venues. The source lists six days to browse wrapped books and six spice kit pickups. Lancaster's Spice Club includes an in-person discussion."
+    },
+    {
+      "name": "Ocean City Free Public Library",
+      "slug": "oceancity",
+      "city": "Ocean City NJ",
+      "country": "US",
+      "category": "learning",
+      "measured_2026_11_29": 65,
+      "horizon_days": 90,
+      "max_pages": 40,
+      "crawl_delay": 1.1,
+      "skip_title": "^Bring Your Letter to Santa Claus$",
+      "_found": "https://www.oceancitylibrary.org/adult/",
+      "_note": "90-day adapter read on November 29 produced 65 distinct upcoming programmes at the library. The Santa letter collection is a seven-day drop-off. The gift-wrapping workshop provides supplies and space to participate on site."
     }
   ],
   "_not_included": {

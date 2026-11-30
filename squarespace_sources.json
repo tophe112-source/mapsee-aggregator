@@ -4,6 +4,44 @@
   "_a_venue_block_is_effectively_required": "The page carries NO coordinates - mapLat does not appear in the markup at all - and the only address it offers is a Google Maps link with the street and city glued together, which the adapter refuses to split unless this config's own `city` confirms the boundary. So placement comes from `venue` {name, address, city, region, postal_code, lat, lon}; a site without one will have most of its events skipped as unplaceable. Measured on Volunteer Park Trust: 4 of 16 upcoming events carry an address at all.",
   "sites": [
     {
+      "name": "Nature in the City (San Francisco)",
+      "collection": "https://natureinthecity.org/events",
+      "category": "volunteer",
+      "timezone": "America/Los_Angeles",
+      "venue": {
+        "city": "San Francisco"
+      },
+      "meeting_places": {
+        "Natives Plant Nursery Workday": {
+          "source_venue": "McAteer Campus",
+          "source_address": "555 Portola Drive",
+          "name": "McAteer Campus Community Farm",
+          "address": "555 Portola Drive",
+          "city": "San Francisco",
+          "region": "CA",
+          "postal_code": "94131",
+          "country": "United States",
+          "lat": 37.74421,
+          "lon": -122.447117,
+          "_source": "https://maps.app.goo.gl/XhbL9iZw8q86kwJu8"
+        },
+        "Adah's Stairway Volunteer Workday": {
+          "source_venue": "Adah's Stairway",
+          "source_address": "101 Buena Vista Avenue East",
+          "name": "Adah's Stairway",
+          "address": "883 Waller St",
+          "city": "San Francisco",
+          "region": "CA",
+          "postal_code": "94117",
+          "country": "United States",
+          "lat": 37.76991,
+          "lon": -122.43839,
+          "_source": "https://www.eventbrite.com/e/neighbors-of-adahs-stairway-volunteer-workday-tickets-2003839888047"
+        }
+      },
+      "_measured": "2026-11-29: 37 out of 57 dated upcoming listings match the two public workday series. The organizer links the nursery meeting point behind the field bleachers, about 304 m from the street-address geocode, and its booking page pins the bottom of Adah's Stairway at 883 Waller Street. Other calendar entries use separate or rotating venues."
+    },
+    {
       "name": "Volunteer Park Trust",
       "collection": "https://www.volunteerparktrust.org/events",
       "category": "community",

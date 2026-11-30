@@ -314,6 +314,8 @@ jobs:
       # it in a line that looks like the host was down.
       - name: Feed shapes (one bad record must not cost a whole site)
         run: python test_ingest_tribe.py
+      - name: Squarespace meeting places
+        run: python test_ingest_squarespace.py
       # Localist read range(1, 11): ten pages of 100 occurrence wraps, whatever
       # the calendar held. 18 of 56 tenants held more (10,274 occurrences unread,
       # 2026-10-11). Read to the end, events.in.gov's town halls came too (151

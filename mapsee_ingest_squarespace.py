@@ -72,6 +72,10 @@ So a `venue` block is effectively REQUIRED per site now, not a fallback of last
 resort. An event that ends up with neither is skipped LOUDLY, because an
 unplaceable event is worse than no event.
 
+A multi-venue calendar can use `meeting_places` to admit named events only when
+their published venues and streets match the configured meeting points. The
+city in `venue` still tells the parser where to split the published address.
+
 PAGINATION. Squarespace paginates event lists with `?month=`, which robots.txt
 also disallows, so this reads the single page it is given. That page leads with
 the upcoming events, which is the half we want; a site with more upcoming events
@@ -343,7 +347,18 @@ def to_event(item: Dict[str, Any], site: Dict[str, Any], tzname: Optional[str],
     date_key = (start_local or start_utc)[:10]
     if date_key < datetime.now(timezone.utc).strftime("%Y-%m-%d"):
         return None                               # past - the sync would drop it anyway
-    place = resolve_place(item.get("location") or {}, site.get("venue"))
+    location = item.get("location") or {}
+    meeting_places = site.get("meeting_places")
+    meeting = None
+    if meeting_places is not None:
+        # An opt-in allowlist for a multi-venue calendar. Match the event and
+        # its published venue and street before assigning the meeting point.
+        meeting = meeting_places.get(name)
+        if (not meeting or location.get("addressTitle") != meeting["source_venue"]
+                or location.get("addressLine1") != meeting["source_address"]):
+            return None
+        location = {}
+    place = resolve_place(location, meeting or site.get("venue"))
     if not place:
         print(f"[squarespace] {site.get('name','?')}: unplaceable, skipped: {name!r} - "
               f"the event sets no address and the config has no `venue` fallback")
@@ -367,6 +382,7 @@ def to_event(item: Dict[str, Any], site: Dict[str, Any], tzname: Optional[str],
         timezone=tzname,
         venue_name=place["venue"],
         latitude=place["lat"], longitude=place["lon"],
+        coords_exact=meeting is not None,
         address=place["address"], city=place["city"], region=place["region"],
         country=place["country"], postal_code=place["postal_code"],
         category=primary,

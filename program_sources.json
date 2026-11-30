@@ -2033,5 +2033,64 @@
         "end": "20:30"
       }
     ]
+  },
+  {
+    "name": "Stargazing at Catalina State Park (Arizona, December 2026)",
+    "category": "learning",
+    "categories": [
+      "outdoors"
+    ],
+    "url": "https://tucsonastronomy.org/event/stargazing-at-catalina-state-park-13/",
+    "timezone": "America/Phoenix",
+    "season_start": "2026-12-11",
+    "season_end": "2026-12-11",
+    "days": "Friday",
+    "title_prefix": "Stargazing",
+    "blurb": "Join the Tucson Amateur Astronomy Association at Ringtail for telescope viewing, weather permitting. State park entrance fees apply. Park at the Gila Monster or Flycatcher group areas.",
+    "sites": [
+      {
+        "name": "Ringtail Group Campsite, Catalina State Park",
+        "address": "11570 N Oracle Rd",
+        "city": "Oro Valley",
+        "region": "Arizona",
+        "country": "United States",
+        "lat": 32.4276584,
+        "lon": -110.916428,
+        "coords_exact": true,
+        "_coords": "OpenStreetMap node 10568268213, the Ringtail Loop campsite named by the club.",
+        "start": "18:00",
+        "end": "20:00"
+      }
+    ]
+  },
+  {
+    "name": "Stargazing at Agua Caliente Park (Arizona, December 2026)",
+    "category": "learning",
+    "categories": [
+      "outdoors"
+    ],
+    "url": "https://tucsonastronomy.org/event/stargazing-at-agua-caliente-park-13/",
+    "timezone": "America/Phoenix",
+    "season_start": "2026-12-26",
+    "season_end": "2026-12-26",
+    "days": "Saturday",
+    "title_prefix": "Stargazing",
+    "blurb": "Register through Pima County in advance. The club sets up telescopes at the bus lanes at the north end of the parking lot. Arrive near the start, as the gate may close before the session ends. Weather permitting.",
+    "sites": [
+      {
+        "name": "Agua Caliente Park",
+        "address": "12325 E Roger Rd",
+        "city": "Tucson",
+        "region": "Arizona",
+        "country": "United States",
+        "lat": 32.281904,
+        "lon": -110.732649,
+        "coords_exact": true,
+        "_coords": "Tucson Amateur Astronomy Association venue directions on the Night Sky Network: https://nightsky.jpl.nasa.gov/events/127898/",
+        "start": "18:00",
+        "end": "20:00"
+      }
+    ],
+    "admission": 0
   }
 ]

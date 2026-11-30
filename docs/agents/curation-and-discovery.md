@@ -1,5 +1,25 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Library programs, volunteer shifts and Arizona star parties (November 29, 2026).**
+  The BiblioCommons adapter kept 390 unique SDG Library programs at 15 eastern
+  Ontario venues and 65 at Ocean City Free Public Library in New Jersey over
+  90 days. All 455 had publisher coordinates. Nineteen browse, pickup and
+  drop-off listings were excluded. Lancaster's in-person spice discussion
+  and Ocean City's gift-wrapping workshop qualified.
+
+  Nature in the City published 57 dated calendar entries. The Squarespace
+  reader kept 24 nursery shifts and 13 Adah's Stairway workdays. Each requires
+  the organizer's title, venue name and street to match before using its
+  published meeting point. The nursery meets behind the bleachers, about
+  304 m from the campus street geocode. All 37 local time ranges matched the
+  organizer's visible dates and hours.
+
+  The Tucson club's December 11 Catalina State Park and December 26 Agua
+  Caliente Park sessions qualified as two date-bounded programs. The club
+  moved the Agua Caliente session from December 12. Its December 20 solar
+  session already appeared in Mapsee under the park's title, “Sun Party”
+  Solar Viewing (East District), at the same time and visitor center.
+
 - **CHAMBER-MUSIC PRESENTERS: 81 HOMEPAGES, 15 CANDIDATES, 7 PLACEABLE
   CALENDARS (2026-11-28).** Asked for Seattle Chamber Music Society's "related
   events in all cities", a hand list of **91** presenters (US, Canada, UK,
