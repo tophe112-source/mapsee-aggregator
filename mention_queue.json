@@ -1271,7 +1271,7 @@
     "melbourne women's international jazz festival": {
       "dates": [],
       "first_seen": "2026-11-08",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-30",
       "name": "Melbourne Women's International Jazz Festival",
       "ref_keys": [
         "0ee3b10ee6da",
@@ -1287,6 +1287,7 @@
         "65b459ee18ec",
         "6fbd7b8d2f83",
         "75f0f4d0868c",
+        "7b7faa15ddbf",
         "8915a0d5396d",
         "95520f3d7ef6",
         "a93ad3eae2f6",
@@ -1296,6 +1297,7 @@
         "c54b78eea10b",
         "c9faf81ffa64",
         "cb0472f9248d",
+        "d0b946c033c8",
         "d4597d62d50a",
         "e2a599ee48cd",
         "e3f105cce684"
@@ -1334,7 +1336,7 @@
       ],
       "sample": "The workshop series culminates in a live performance at the Jazzlab, as part of the Melbourne Women's International Jazz Festival in December. Registration The program is designed as a series of five workshops culminating in a live concert - please note that bookings for individual workshops are not",
       "state": "pending",
-      "times_seen": 25,
+      "times_seen": 27,
       "venue": null
     },
     "melt festival": {
@@ -2253,6 +2255,34 @@
       "sample": "Presented in partnership with SoBe Jazz Festival, the event also features live performances by acclaimed vocalist Ari Reinoso and Broadway, television and film performer Lindsey Alley, making her Normandy Fountain debut. This free community celebration brings residents and visitors together to kick",
       "state": "pending",
       "times_seen": 1,
+      "venue": null
+    },
+    "source song festival": {
+      "dates": [],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "name": "Source Song Festival",
+      "ref_keys": [
+        "9587bf0c0b23",
+        "ec533e6fbe1e"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-02-25",
+          "title": "FREE Courtroom Concert: featuring Kristina Rodel Sorum, mezzo-soprano; Lux String Quartet",
+          "url": "https://schubert.org/event/free-courtroom-concert-featuring-kristina-rodel-sorum-mezzo-soprano-lux-string-quartet/"
+        },
+        {
+          "source": "tribe",
+          "start": "2027-02-26",
+          "title": "FREE Lunchtime Concert: featuring Kristina Rodel Sorum, mezzo-soprano; Lux String Quartet",
+          "url": "https://schubert.org/event/free-lunchtime-concert-featuring-kristina-rodel-sorum-mezzo-soprano-lux-string-quartet/"
+        }
+      ],
+      "sample": "The event, which highlights new art song, is jointly presented by Source Song Festival and Sparks & Wiry Cries. In high demand as a chorister, Kristina has appeared with ensembles such as the VocalEssence Ensemble Singers (2016-present), Bach Society of Minnesota, Bach Roots Festival, the Minnesota",
+      "state": "pending",
+      "times_seen": 2,
       "venue": null
     },
     "spectacular week": {

@@ -79821,5 +79821,293 @@
     "geocode_suffix": ", Tokyo, Japan",
     "limit": 300,
     "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "Eschweiler",
+    "category": "community",
+    "_found": "civic:city -> ics",
+    "url": "https://www.eschweiler.de/kalender/event.ics?weekends=false&amp;tagMode=ANY",
+    "geocode_suffix": ", Eschweiler, Germany",
+    "limit": 300,
+    "_metro": "Eschweiler, Germany"
+  },
+  {
+    "name": "湿性植物園",
+    "category": "outdoors",
+    "_found": "osm:garden -> event-organiser",
+    "url": "https://www.nozuta-park.com/?feed=eo-events",
+    "geocode_suffix": ", Tokyo, Japan",
+    "limit": 300,
+    "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "ゴールドジム 東陽町スーパーセンター",
+    "category": "fitness",
+    "_found": "osm:sports_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c_0f584cea350c7f2e91b264fc2ba2bed468fb854c5dcb92314445420f1bd83d98%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", 江東区, 東京都",
+    "limit": 300,
+    "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "浅草木馬館",
+    "category": "theater",
+    "_found": "osm:theatre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/60cf0b5600de74cf7aa9c0623d1ba6684af985835eff2dea0f9557f445e92a08%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", 台東区, 東京都",
+    "limit": 300,
+    "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "江戸川乱歩大衆文化研究センター",
+    "category": "arts",
+    "_found": "osm:museum -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/rampo-museum%40rikkyo.ac.jp/public/basic.ics",
+    "geocode_suffix": ", Tokyo, Japan",
+    "limit": 300,
+    "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "了善寺",
+    "category": "community",
+    "_found": "osm:place_of_worship -> event-organiser",
+    "url": "https://ryouzenji.or.jp/?feed=eo-events",
+    "geocode_suffix": ", Tokyo, Japan",
+    "limit": 300,
+    "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "くにたち市民芸術小ホール",
+    "category": "theater",
+    "_found": "osm:theatre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/7kd851ebmb5vs6emso5l4vt82s%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", 国立市, 東京都",
+    "limit": 300,
+    "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "植村冒険館",
+    "category": "arts",
+    "_found": "osm:museum -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/bb644400ebf21cbd87570172faaef328ab95149fbb8910e719bb0f4e391e056e%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", 板橋区, 東京都",
+    "limit": 300,
+    "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "早稲田大学坪内博士記念演劇博物館",
+    "category": "arts",
+    "_found": "osm:museum -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c3nu228hk0oo0jh13p12gdrf7g%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", 新宿区, 東京都",
+    "limit": 300,
+    "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "オアフクラブ 多摩川",
+    "category": "fitness",
+    "_found": "osm:sports_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/86bfca95bb19b87ba21cbc3fe0bab008319ebbf20edc5ed67be94a2f5ad34d40%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", 大田区, 東京都",
+    "limit": 300,
+    "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "グリーンヒルズ緑山フットサルパーク",
+    "category": "fitness",
+    "_found": "osm:sports_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/s9k20eaurrb04drqh677r7ashc%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", 町田市, 東京都",
+    "limit": 300,
+    "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "町田リス園",
+    "category": "outdoors",
+    "_found": "osm:zoo -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/23mph7r5bfae0u7b8govdehpms%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", 町田市, 東京都",
+    "limit": 300,
+    "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "学園前 インターナショナル テニス クラブ",
+    "category": "fitness",
+    "_found": "osm:sports_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/uata4aco50me2r1tr9umvu14r0%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Osaka, Japan",
+    "limit": 300,
+    "_metro": "Osaka, Japan"
+  },
+  {
+    "name": "心斎橋SUNHALL",
+    "category": "theater",
+    "_found": "osm:theatre -> event-organiser",
+    "url": "https://sunhall.jp/?feed=eo-events",
+    "geocode_suffix": ", Osaka, Japan",
+    "limit": 300,
+    "_metro": "Osaka, Japan"
+  },
+  {
+    "name": "京都芸術大学芸術館",
+    "category": "arts",
+    "_found": "osm:museum -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/3ednkemqrg89tblrm7ta07bfsc%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", 京都市, 京都府",
+    "limit": 300,
+    "_metro": "Kyoto, Japan"
+  },
+  {
+    "name": "太秦キリスト教会",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/dlko2dbqrcg91p23egd8j9m398%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Kyoto, Japan",
+    "limit": 300,
+    "_metro": "Kyoto, Japan"
+  },
+  {
+    "name": "京都国立近代美術館",
+    "category": "arts",
+    "_found": "osm:museum -> event-organiser",
+    "url": "https://www.momak.go.jp/?feed=eo-events",
+    "geocode_suffix": ", Kyoto, Japan",
+    "limit": 300,
+    "_metro": "Kyoto, Japan"
+  },
+  {
+    "name": "漢検 漢字博物館・図書館 漢字ミュージアム",
+    "category": "arts",
+    "_found": "osm:museum -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/km-info%40kanken.or.jp/public/basic.ics",
+    "geocode_suffix": ", Kyoto, Japan",
+    "limit": 300,
+    "_metro": "Kyoto, Japan"
+  },
+  {
+    "name": "茅ヶ崎市美術館",
+    "category": "arts",
+    "_found": "osm:museum -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/bijutsukan%40chigasaki-arts.jp/public/basic.ics",
+    "geocode_suffix": ", 茅ヶ崎市, 神奈川県",
+    "limit": 300,
+    "_metro": "Yokohama, Japan"
+  },
+  {
+    "name": "大佛次郎記念館",
+    "category": "arts",
+    "_found": "osm:museum -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/48ed8054d118bf8bf78975b0bd08f584e0b0192d1b4e7a7afd1eec72657844dd%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Yokohama, Japan",
+    "limit": 300,
+    "_metro": "Yokohama, Japan"
+  },
+  {
+    "name": "特別養護老人ホーム シェ・モア",
+    "category": "community",
+    "_found": "osm:social_facility -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/n02911q1spml78oqmi7cfelinc%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", 海老名市, 神奈川県",
+    "limit": 300,
+    "_metro": "Yokohama, Japan"
+  },
+  {
+    "name": "特別養護老人ホーム陽だまり",
+    "category": "community",
+    "_found": "osm:social_facility -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/43btgs86vbatpjpk7qrugtbne4%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", 海老名市, 神奈川県",
+    "limit": 300,
+    "_metro": "Yokohama, Japan"
+  },
+  {
+    "name": "岐阜県美術館",
+    "category": "arts",
+    "_found": "osm:museum -> event-organiser",
+    "url": "https://kenbi.pref.gifu.lg.jp/?feed=eo-events",
+    "geocode_suffix": ", Nagoya, Japan",
+    "limit": 300,
+    "_metro": "Nagoya, Japan"
+  },
+  {
+    "name": "あま市七宝焼アートヴィレッジ",
+    "category": "arts",
+    "_found": "osm:museum -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/d9463fc8d9537c7560ba1777602f367031cd7aea5de7b8aea2b82b0b470eb2e4%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Nagoya, Japan",
+    "limit": 300,
+    "_metro": "Nagoya, Japan"
+  },
+  {
+    "name": "International Christian Fellowship",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/calendar%40icfire.com/public/basic.ics",
+    "geocode_suffix": ", Sapporo, Japan",
+    "limit": 300,
+    "_metro": "Sapporo, Japan"
+  },
+  {
+    "name": "北海道開拓の村",
+    "category": "arts",
+    "_found": "osm:museum -> event-organiser",
+    "url": "https://www.kaitaku.or.jp/?feed=eo-events",
+    "geocode_suffix": ", 札幌市, 北海道",
+    "limit": 300,
+    "_metro": "Sapporo, Japan"
+  },
+  {
+    "name": "神戸聖ミカエル教会",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/fe14c942e137ca686b97e390d99b6baca253989fe1b7fceaa23b9ca9f5f58494%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Kobe, Japan",
+    "limit": 300,
+    "_metro": "Kobe, Japan"
+  },
+  {
+    "name": "六甲山牧場",
+    "category": "outdoors",
+    "_found": "osm:zoo -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/b966dd97f73f233ae08826b4cd2d6c9ccd5ba39adcb98d2339d402f723d2b8ff%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Kobe, Japan",
+    "limit": 300,
+    "_metro": "Kobe, Japan"
+  },
+  {
+    "name": "タブラオ ロス・アスレホス",
+    "category": "theater",
+    "_found": "osm:theatre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/4pknnjnipbeq1i87n4i4tiakfc%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Sendai, Japan",
+    "limit": 300,
+    "_metro": "Sendai, Japan"
+  },
+  {
+    "name": "Live Studio Ripple",
+    "category": "theater",
+    "_found": "osm:theatre -> event-organiser",
+    "url": "https://www.ripple.tv/?feed=eo-events",
+    "geocode_suffix": ", Sendai, Japan",
+    "limit": 300,
+    "_metro": "Sendai, Japan"
+  },
+  {
+    "name": "ANAまじゅんらんど浦添",
+    "category": "fitness",
+    "_found": "osm:sports_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/majyunland%40fosta.co.jp/public/basic.ics",
+    "geocode_suffix": ", Naha, Japan",
+    "limit": 300,
+    "_metro": "Naha, Japan"
+  },
+  {
+    "name": "ユンタンザ博物館",
+    "category": "arts",
+    "_found": "osm:museum -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/1ina7o9vtv3b09unpnf1pvhn9o%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", 読谷村, 沖縄県",
+    "limit": 300,
+    "_metro": "Naha, Japan"
   }
 ]

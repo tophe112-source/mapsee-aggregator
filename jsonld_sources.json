@@ -41119,6 +41119,75 @@
         "lon": 7.6820146
       },
       "_metro": "Turin, Italy"
+    },
+    {
+      "name": "Unit",
+      "category": "music",
+      "_found": "osm:nightclub -> jsonld-event",
+      "listing": [
+        "https://www.unit-tokyo.com/schedule/"
+      ],
+      "link_pattern": "https://www\\.unit\\-tokyo\\.com/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Unit",
+        "address": "17",
+        "city": "渋谷区",
+        "region": "東京都",
+        "postal_code": "150-0021",
+        "country": "JP",
+        "lat": 35.6470517,
+        "lon": 139.702382
+      },
+      "_metro": "Tokyo, Japan"
+    },
+    {
+      "name": "Paz Coffee shop",
+      "category": "community",
+      "_found": "osm:place_of_worship -> jsonld-event",
+      "listing": [
+        "https://pazchurch.org/japan/events/christmas-2026"
+      ],
+      "link_pattern": "https://pazchurch\\.org/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Paz Coffee shop",
+        "lat": 35.6200175,
+        "lon": 139.5616646
+      },
+      "_metro": "Tokyo, Japan"
+    },
+    {
+      "name": "鞍馬寺",
+      "category": "community",
+      "_found": "osm:place_of_worship -> jsonld-event",
+      "listing": [
+        "https://wabunka-lux.jp/experiences/en_sone-zoen/?ref=pluvcusc"
+      ],
+      "link_pattern": "https://wabunka\\-lux\\.jp/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "鞍馬寺",
+        "lat": 35.1178389,
+        "lon": 135.7707261
+      },
+      "_metro": "Kyoto, Japan"
+    },
+    {
+      "name": "現代美術館",
+      "category": "arts",
+      "_found": "osm:museum -> jsonld-event",
+      "listing": [
+        "https://www.hiroshima-moca.jp/event_list"
+      ],
+      "link_pattern": "https://www\\.hiroshima\\-moca\\.jp/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "現代美術館",
+        "lat": 34.386388,
+        "lon": 132.4733314
+      },
+      "_metro": "Hiroshima, Japan"
     }
   ],
   "_not_included": {
