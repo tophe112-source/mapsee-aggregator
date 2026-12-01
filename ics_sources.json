@@ -80176,5 +80176,101 @@
     "geocode_suffix": ", Delhi, India",
     "limit": 300,
     "_metro": "Delhi, India"
+  },
+  {
+    "name": "Little Falls — Housing and Redevelopment Authority",
+    "category": "community",
+    "url": "https://www.cityoflittlefalls.com/common/modules/iCalendar/iCalendar.aspx?catID=29&feed=calendar",
+    "geocode_suffix": ", Little Falls, Minnesota",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Housing and Redevelopment Authority]",
+    "_metro": "Little Falls, Minnesota",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Commerce",
+    "category": "community",
+    "_found": "civic:city -> civicplus+ics",
+    "url": "https://www.commercetx.org/calendar/ical/calendar.ics",
+    "geocode_suffix": ", Commerce, Texas",
+    "limit": 300,
+    "_metro": "Commerce, Texas"
+  },
+  {
+    "name": "Wasilla — Wasilla Public Library Events",
+    "category": "learning",
+    "url": "https://www.cityofwasilla.gov/common/modules/iCalendar/iCalendar.aspx?catID=23&feed=calendar",
+    "geocode_suffix": ", Wasilla, Alaska",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Wasilla Public Library Events]",
+    "_metro": "Wasilla, Alaska",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Wasilla — Recreation Events",
+    "category": "community",
+    "url": "https://www.cityofwasilla.gov/common/modules/iCalendar/iCalendar.aspx?catID=24&feed=calendar",
+    "geocode_suffix": ", Wasilla, Alaska",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Recreation Events]",
+    "_metro": "Wasilla, Alaska",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Island Bay Presbyterian Church",
+    "category": "community",
+    "_found": "osm:place_of_worship -> my-calendar+jsonld-event",
+    "url": "https://www.ibpc.org.nz/?feed=my-calendar-ics",
+    "geocode_suffix": ", Wellington",
+    "limit": 300,
+    "_metro": "Wellington, New Zealand"
+  },
+  {
+    "name": "MotorVereniging Almere",
+    "category": "community",
+    "_found": "osm:community_centre -> ics",
+    "url": "https://www.motorvereniging.nl/index.php?option=com_dpcalendar&task=ical.download&id=gic-1",
+    "geocode_suffix": ", Almere",
+    "limit": 300,
+    "venue": {
+      "name": "MotorVereniging Almere",
+      "city": "Almere",
+      "postal_code": "1359HZ",
+      "lat": 52.3435019,
+      "lon": 5.2011488,
+      "street_hint": "55 Meerveldstraat",
+      "aliases": [
+        "MVA"
+      ],
+      "pin_unnamed": false
+    },
+    "_metro": "Amsterdam, Netherlands"
+  },
+  {
+    "name": "Ontmoetingskerk",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/u97jhdt2uja8vlcd7eu6777mh4%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Amsterdam, Netherlands",
+    "limit": 300,
+    "_metro": "Amsterdam, Netherlands"
+  },
+  {
+    "name": "Squash Delft",
+    "category": "fitness",
+    "_found": "osm:sports_centre -> events-manager",
+    "url": "https://www.squash-delft.nl/activiteiten/?ical=1",
+    "geocode_suffix": ", Delft",
+    "limit": 300,
+    "_metro": "Rotterdam, Netherlands"
+  },
+  {
+    "name": "Hervormde gemeente Maranatha",
+    "category": "community",
+    "_found": "osm:place_of_worship -> ics",
+    "url": "https://www.hgmaranatha.nl/activiteiten.ics",
+    "geocode_suffix": ", Rotterdam, Netherlands",
+    "limit": 300,
+    "_metro": "Rotterdam, Netherlands"
   }
 ]

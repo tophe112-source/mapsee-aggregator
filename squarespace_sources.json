@@ -11237,6 +11237,21 @@
         "lon": -79.375174
       },
       "_venue_source": "OpenStreetMap way 59259490 (St. Lawrence Centre for the Arts, which houses the Jane Mallett Theatre) via Photon, 2026-11-28. Every one of the 8 upcoming 2026-27 concerts names the Jane Mallett Theatre."
+    },
+    {
+      "name": "The Open Book",
+      "category": "learning",
+      "_found": "osm:books -> squarespace",
+      "collection": "https://theopenbook.co.nz/events",
+      "max_events": 200,
+      "venue": {
+        "name": "The Open Book",
+        "address": "201 Ponsonby Road",
+        "postal_code": "1011",
+        "lat": -36.8525307,
+        "lon": 174.7454484
+      },
+      "_metro": "Auckland, New Zealand"
     }
   ],
   "_not_included": {

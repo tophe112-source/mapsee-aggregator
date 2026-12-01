@@ -50639,6 +50639,38 @@
         "lon": 7.583168
       },
       "_metro": "Basel, Switzerland"
+    },
+    {
+      "name": "Plantage Dok",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe+jsonld-event+ics",
+      "base_url": "https://plantagedok.nl",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Plantage Dok",
+        "city": "Amsterdam",
+        "postal_code": "1018CM",
+        "country": "NL",
+        "lat": 52.3682877,
+        "lon": 4.911169,
+        "street_hint": "8-12 Plantage Doklaan"
+      },
+      "_metro": "Amsterdam, Netherlands"
+    },
+    {
+      "name": "Saint Mary's Cathedral",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe+jsonld-event+ics",
+      "base_url": "https://saintmaryscathedral.ie",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Saint Mary's Cathedral",
+        "lat": 52.6682643,
+        "lon": -8.623509
+      },
+      "_metro": "Limerick, Ireland"
     }
   ],
   "_not_included": {

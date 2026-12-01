@@ -41225,6 +41225,198 @@
         "lon": -103.3695314
       },
       "_metro": "Guadalajara, Mexico"
+    },
+    {
+      "name": "Kiri Te Kanawa Theatre",
+      "category": "theater",
+      "_found": "osm:theatre -> jsonld-event",
+      "listing": [
+        "https://www.aucklandlive.co.nz/event/nz-opera"
+      ],
+      "link_pattern": "https://www\\.aucklandlive\\.co\\.nz/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Kiri Te Kanawa Theatre",
+        "lat": -36.8517526,
+        "lon": 174.761968
+      },
+      "_metro": "Auckland, New Zealand"
+    },
+    {
+      "name": "Otahuhu Community Baptist Church",
+      "category": "community",
+      "_found": "osm:place_of_worship -> wix",
+      "listing": [
+        "https://www.ocbc.church/church-schedule"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Otahuhu Community Baptist Church",
+        "address": "45 Mason Avenue",
+        "city": "Auckland",
+        "postal_code": "1062",
+        "lat": -36.9438452,
+        "lon": 174.8398148
+      },
+      "_metro": "Auckland, New Zealand"
+    },
+    {
+      "name": "Cedar Centre Birkdale & Beachhaven Anglican Church",
+      "category": "community",
+      "_found": "osm:place_of_worship -> wix",
+      "listing": [
+        "https://www.cedarcentre.org.nz/event"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/events/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Cedar Centre Birkdale & Beachhaven Anglican Church",
+        "address": "56A Tramway Road",
+        "city": "Auckland",
+        "postal_code": "0626",
+        "lat": -36.7927652,
+        "lon": 174.6895599
+      },
+      "_metro": "Auckland, New Zealand"
+    },
+    {
+      "name": "Hutt Repertory Theatre",
+      "category": "theater",
+      "_found": "osm:theatre -> wix+jsonld-event",
+      "listing": [
+        "https://www.huttrep.co.nz/events-1/a-very-christmas-concert-2026-12-05-19-00"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/events-1/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Hutt Repertory Theatre",
+        "address": "108 Oxford Terrace",
+        "city": "Lower Hutt",
+        "postal_code": "5011",
+        "lat": -41.2069836,
+        "lon": 174.929492
+      },
+      "_metro": "Wellington, New Zealand"
+    },
+    {
+      "name": "The Loons Club",
+      "category": "theater",
+      "_found": "osm:theatre -> wix",
+      "listing": [
+        "https://www.theloons.org.nz/shows"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/events/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "The Loons Club",
+        "address": "16 Canterbury Street",
+        "city": "Lyttelton",
+        "postal_code": "8082",
+        "lat": -43.6027862,
+        "lon": 172.7205147
+      },
+      "_metro": "Christchurch, New Zealand"
+    },
+    {
+      "name": "Classics Museum",
+      "category": "arts",
+      "_found": "osm:museum -> wix",
+      "listing": [
+        "https://www.classicsmuseum.co.nz/event-list"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Classics Museum",
+        "address": "11 Railside Place",
+        "city": "Hamilton",
+        "lat": -37.7843833,
+        "lon": 175.2534337
+      },
+      "_metro": "Hamilton, New Zealand"
+    },
+    {
+      "name": "Taradale Anglican Church",
+      "category": "community",
+      "_found": "osm:place_of_worship -> wix",
+      "listing": [
+        "https://www.taradaleanglican.church/events"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/events-1/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Taradale Anglican Church",
+        "address": "23 Puketapu Road",
+        "city": "Napier",
+        "postal_code": "4112",
+        "lat": -39.5359959,
+        "lon": 176.8430825
+      },
+      "_metro": "Napier, New Zealand"
+    },
+    {
+      "name": "International Institute for Environment and Development",
+      "category": "community",
+      "_found": "osm:ngo -> jsonld-event",
+      "listing": [
+        "https://www.iied.org/community-eco-credit-origins-practice-evidence"
+      ],
+      "link_pattern": "https://www\\.iied\\.org/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "International Institute for Environment and Development",
+        "address": "2K Plantage Middenlaan",
+        "city": "Amsterdam",
+        "postal_code": "1018DD",
+        "lat": 52.3671166,
+        "lon": 4.9087256
+      },
+      "_metro": "Amsterdam, Netherlands"
+    },
+    {
+      "name": "Tea & Tales",
+      "category": "learning",
+      "_found": "osm:books -> jsonld-event",
+      "listing": [
+        "https://teatales.nl/pages/evenementen"
+      ],
+      "link_pattern": "https://teatales\\.nl/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Tea & Tales",
+        "address": "142A Van Oldenbarneveltstraat",
+        "city": "Rotterdam",
+        "postal_code": "3012GX",
+        "lat": 51.9188561,
+        "lon": 4.4734202
+      },
+      "_metro": "Rotterdam, Netherlands"
+    },
+    {
+      "name": "Jesus Central Church",
+      "category": "community",
+      "_found": "osm:place_of_worship -> jsonld-event",
+      "listing": [
+        "https://www.jesuscentral.church/activiteiten/2026/12/041226-jc-youth"
+      ],
+      "link_pattern": "https://www\\.jesuscentral\\.church/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Jesus Central Church",
+        "address": "1 Rijsselseweg",
+        "city": "Gouda",
+        "postal_code": "2803PZ",
+        "lat": 52.0205584,
+        "lon": 4.6859306
+      },
+      "_metro": "Rotterdam, Netherlands"
     }
   ],
   "_not_included": {

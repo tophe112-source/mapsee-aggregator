@@ -2285,6 +2285,27 @@
       "times_seen": 2,
       "venue": null
     },
+    "south carolina bar convention": {
+      "dates": [],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "name": "South Carolina Bar Convention",
+      "ref_keys": [
+        "9ebc28e93f7e"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-01-21",
+          "title": "Alumni & Friends Reception: Greenville, SC",
+          "url": "https://www.cityclubgreenville.com/"
+        }
+      ],
+      "sample": "Charleston School of Law is hosting an Alumni & Friends Reception in conjunction with the South Carolina Bar Convention. The event will be held in Greenville, S.C., on Thursday, January 21, 2027, at 7:00 p.m. in the Wofford Ballroom, City Club of Greenville. Join fellow alumni and friends for an",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
     "spectacular week": {
       "dates": [],
       "first_seen": "2026-11-14",
