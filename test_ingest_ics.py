@@ -2,7 +2,7 @@
 import os
 import sys
 import tempfile
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -575,7 +575,16 @@ t5, _ = ICS._decode_ics(_response(FOLDED, "text/calendar"))
 check("a fold that splits a character is joined before decoding", "Médiathèque" in t5, repr(t5))
 
 mis = lambda s: s.encode("utf-8").decode("latin-1")      # what requests made of it
-with patch.object(ICS, "_fetch_ics", return_value=(fr_text, "200", fr_enc)), \
+
+
+def migration_clock(day):
+    clock = Mock(wraps=ICS.datetime)
+    clock.now.return_value = ICS.datetime.fromisoformat(day + "T12:00:00+00:00")
+    return patch.object(ICS, "datetime", clock)
+
+
+with migration_clock("2026-11-30"), \
+     patch.object(ICS, "_fetch_ics", return_value=(fr_text, "200", fr_enc)), \
      patch.object(ICS, "make_location_geocoder", side_effect=_no_hit_geocoder):
     vstore = VenueStore()
     ICS.ingest_ics(vstore, None, {"name": "oa", "url": "x",
@@ -602,7 +611,7 @@ from mapsee_ingest import EventStore as _CxStore  # noqa: E402
 CX_RAW = FR_ICS.replace("SUMMARY:Ateliers Numériques\r\n",
                         "SUMMARY:CANCELLED - Ateliers Numériques\r\nSTATUS:CANCELLED\r\n").encode("utf-8")
 cx_text, cx_enc = ICS._decode_ics(_response(CX_RAW, "text/calendar"))
-with tempfile.TemporaryDirectory() as _d, \
+with migration_clock("2026-11-30"), tempfile.TemporaryDirectory() as _d, \
         patch.object(ICS, "_fetch_ics", return_value=(cx_text, "200", cx_enc)), \
         patch.object(ICS, "make_location_geocoder", side_effect=_no_hit_geocoder), \
         redirect_stdout(io.StringIO()):
@@ -614,6 +623,15 @@ check("a cancelled VEVENT is tombstoned under the live row's key",
       tomb is not None and tomb["source_id"] == "a", sorted(cstore.tombstones))
 check("...and under its old key, unwrapped from the notice like the title",
       tomb is not None and tomb.get("legacy") == a.legacy_fingerprints, tomb)
+
+with migration_clock("2026-12-01"), \
+     patch.object(ICS, "_fetch_ics", return_value=(fr_text, "200", fr_enc)), \
+     patch.object(ICS, "make_location_geocoder", side_effect=_no_hit_geocoder):
+    after = VenueStore()
+    ICS.ingest_ics(after, None, {"name": "oa", "url": "x"})
+clean = next((r for r in after.rows if r.source_id == "a"), None)
+check("after the migration the accented row keeps its clean key and omits the legacy key",
+      clean is not None and a is not None and clean.fingerprint == a.fingerprint and not clean.legacy_fingerprints)
 
 
 class _Feed:
