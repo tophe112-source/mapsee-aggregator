@@ -57,6 +57,7 @@ import tempfile
 import threading
 import types
 from contextlib import redirect_stdout
+from unittest.mock import Mock, patch
 
 import yaml
 
@@ -324,6 +325,42 @@ check("...and the adapter keeps the row with the raw value as its start, for Pos
       lambda: adapter_keeps(pm) == [True] and od.row_to_event(pm[0], CAL).start_local == clock_txt)
 check("...while a value with no date in its first ten characters is still refused",
       not verify_rows(rows_of("TBD"))[0] and not verify_rows(rows_of("Fall season"))[0])
+
+window = "start > '{now}' AND start < '{now+21d}' AND org_name != 'Public Library'"
+session = Mock()
+session.get.return_value = Resp(200, '[{}]', URL, "application/json")
+probe_entry = {"url": URL, "where": window, "order": "start", "timeout": 90}
+with patch.dict(os.environ, {"MAPSEE_TODAY": "20261201"}):
+    check("Socrata verifier expands the entire pinned date window", cc.verify_opendata(session, probe_entry)[0])
+check("...and uses the source timeout, configured order and three-row sample",
+      session.get.call_args.args == (URL,) and session.get.call_args.kwargs == {
+          "params": {"$limit": 3, "$order": "start", "$where":
+                     "start > '2026-12-01T00:00:00' AND start < '2026-12-22T00:00:00'"
+                     " AND org_name != 'Public Library'"},
+          "timeout": 90,
+      }, session.get.call_args)
+
+real_datetime = datetime.datetime
+
+
+class SocrataClock(real_datetime):
+    @classmethod
+    def now(cls, tz=None):
+        return real_datetime(2027, 1, 1, 2, 30, tzinfo=datetime.timezone.utc).astimezone(tz)
+
+
+with patch.dict(os.environ, {"MAPSEE_TODAY": ""}), patch.object(cc.datetime, "datetime", SocrataClock):
+    cc.verify_opendata(session, dict(probe_entry, timeout=10_000, timezone="America/Chicago"))
+check("an unpinned Socrata verifier uses the source clock across a year boundary and bounds the timeout",
+      session.get.call_args.kwargs == {
+          "params": {"$limit": 3, "$order": "start", "$where":
+                     "start > '2026-12-31T20:30:00' AND start < '2027-01-21T20:30:00'"
+                     " AND org_name != 'Public Library'"},
+          "timeout": 180,
+      }, session.get.call_args)
+cc.verify_opendata(session, {"url": URL})
+check("an unconfigured Socrata probe still asks for three rows with a 25-second timeout",
+      session.get.call_args.kwargs == {"params": {"$limit": 3}, "timeout": 25}, session.get.call_args)
 os.environ["MAPSEE_TODAY"] = TODAY
 
 # ============================================================================

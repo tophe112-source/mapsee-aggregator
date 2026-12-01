@@ -1036,13 +1036,21 @@ def verify_ics(s, e):
 
 
 def verify_opendata(s, e):
-    where = e.get("where", "").replace("{now}", _now_iso())
+    import mapsee_ingest_opendata as od
+
     params = {"$limit": 3}
+    where = e.get("where")
     if where:
-        params["$where"] = where
+        # Socrata wants floating timestamps. Use the ingest's source clock
+        # and expand both bounds. A pinned audit keeps its midnight clock.
+        if re.fullmatch(r"\d{8}", os.environ.get("MAPSEE_TODAY", "")):
+            now = datetime.datetime.fromisoformat(_now_iso())
+        else:
+            now = datetime.datetime.now(od._src_tz(e.get("timezone")) or datetime.timezone.utc)
+        params["$where"] = od._fill_where(where, now)
     if e.get("order"):
         params["$order"] = e["order"]
-    r = s.get(e["url"], params=params, timeout=25)
+    r = s.get(e["url"], params=params, timeout=od._src_timeout(e))
     if r.status_code != 200 or "json" not in r.headers.get("content-type", ""):
         return False, f"http {r.status_code}"
     rows = r.json()
@@ -1087,7 +1095,6 @@ def verify_opendata(s, e):
     # opposite for this value without measuring it.)
     start_col = m.get("start")
     if start_col:
-        import mapsee_ingest_opendata as od
         today = _as_date(_today_int()).isoformat()
         iso_rx = re.compile(r"\d{4}-\d{2}-\d{2}")
         raw = [row.get(start_col) for row in rows]

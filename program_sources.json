@@ -2233,5 +2233,278 @@
         "end": "12:30"
       }
     ]
+  },
+  {
+    "name": "Ocean Purpose Project Pay-it-Forward Beach Cleanup with MINDS (Singapore)",
+    "title_prefix": "Pay-it-Forward Beach Cleanup with MINDS",
+    "category": "volunteer",
+    "categories": [
+      "outdoors"
+    ],
+    "url": "https://www.oceanpurposeproject.com/event-details/pay-it-forward-beach-clean-up-with-minds",
+    "timezone": "Asia/Singapore",
+    "season_start": "2026-12-03",
+    "season_end": "2026-12-03",
+    "days": "Thursday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "SGD"
+    },
+    "blurb": "Join Ocean Purpose Project volunteers and MINDS participants to collect litter on the beach and learn about ocean conservation. Reserve a free place through the organiser.",
+    "_measured": "2026-12-01: organiser booking page returned HTTP 200 under robots Allow /. Its one general admission offer was in stock at SGD 0. The booking page gives December 3, 10:00-12:00 SGT and identifies the meeting point as the OPP Beach Hub in front of 125 Elias Road. Its location object supplies the point, so there are no geocoding calls.",
+    "sites": [
+      {
+        "name": "OPP Beach Hub",
+        "address": "In front of 125 Elias Road",
+        "city": "Singapore",
+        "country": "SG",
+        "postal_code": "519926",
+        "lat": 1.3859486,
+        "lon": 103.9431055,
+        "coords_exact": true,
+        "_coords": "Organiser event venue coordinates in the public booking page's location object",
+        "start": "10:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "name": "Ocean Purpose Project Year-End Community Beach Cleanup (Singapore)",
+    "title_prefix": "Let's End the Year on a Cleaner Shore!",
+    "category": "volunteer",
+    "categories": [
+      "outdoors"
+    ],
+    "url": "https://www.oceanpurposeproject.com/event-details/lets-end-the-year-on-a-cleaner-shore",
+    "timezone": "Asia/Singapore",
+    "season_start": "2026-12-12",
+    "season_end": "2026-12-12",
+    "days": "Saturday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "SGD"
+    },
+    "blurb": "Help clear litter from the Pasir Ris shoreline at Ocean Purpose Project’s year-end community cleanup. Reserve a free place through the organiser. Follow the organiser’s directions from Pasir Ris Car Park E to the Beach Hub.",
+    "_measured": "2026-12-01: organiser booking page returned HTTP 200 under robots Allow /. Its one general admission offer was in stock at SGD 0. The event runs December 12, 09:00-12:00 SGT. The event directions link identifies the OPP Beach Hub at a different point from the street address in the event schema. The config uses the actual hub point.",
+    "sites": [
+      {
+        "name": "OPP Beach Hub",
+        "address": "In front of 125 Elias Road",
+        "city": "Singapore",
+        "country": "SG",
+        "postal_code": "519926",
+        "lat": 1.3858752,
+        "lon": 103.9431011,
+        "coords_exact": true,
+        "_coords": "Organiser's event directions link https://maps.app.goo.gl/Sw9oUaWewBkXjDXKA resolves to the named hub, not the generic street address",
+        "start": "09:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "name": "Grow Market (Hin Bus Depot, Penang)",
+    "title_prefix": "Grow Market",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "url": "https://hinbusdepot.com/events/",
+    "timezone": "Asia/Kuala_Lumpur",
+    "days": "Saturday",
+    "horizon_days": 28,
+    "nth": 1,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "MYR"
+    },
+    "free_for": "everyone",
+    "blurb": "Visit the community market on the first Saturday of the month. Free admission for everyone.",
+    "sites": [
+      {
+        "name": "Hin Bus Depot, Deck & Lawn",
+        "address": "31A Jalan Gurdwara",
+        "city": "George Town",
+        "region": "Penang",
+        "country": "Malaysia",
+        "lat": 5.4120257,
+        "lon": 100.327806,
+        "coords_exact": true,
+        "_coords": "Hin Bus Depot Art Center, OpenStreetMap way 1073004859, matches the visitor guide at 31A Jalan Gurdwara. The venue lists the Deck & Lawn as the meeting area.",
+        "start": "10:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "name": "Collectors Market (Hin Bus Depot, Penang)",
+    "title_prefix": "Collectors Market",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "url": "https://hinbusdepot.com/events/",
+    "timezone": "Asia/Kuala_Lumpur",
+    "days": "Saturday",
+    "horizon_days": 28,
+    "nth": 2,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "MYR"
+    },
+    "free_for": "everyone",
+    "blurb": "Meet collectors at the depot on the second Saturday of the month. Free admission for everyone.",
+    "sites": [
+      {
+        "name": "Hin Bus Depot, Deck & Lawn",
+        "address": "31A Jalan Gurdwara",
+        "city": "George Town",
+        "region": "Penang",
+        "country": "Malaysia",
+        "lat": 5.4120257,
+        "lon": 100.327806,
+        "coords_exact": true,
+        "_coords": "Hin Bus Depot Art Center, OpenStreetMap way 1073004859, matches the visitor guide at 31A Jalan Gurdwara. The venue lists the Deck & Lawn as the meeting area.",
+        "start": "10:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "name": "The Makers Market (Christmas Edition) (Hin Bus Depot, Penang)",
+    "title_prefix": "The Makers Market (Christmas Edition)",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "url": "https://hinbusdepot.com/events/",
+    "timezone": "Asia/Kuala_Lumpur",
+    "days": "Saturday",
+    "horizon_days": 28,
+    "season_start": "2026-12-19",
+    "season_end": "2026-12-19",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "MYR"
+    },
+    "blurb": "Meet local makers at the December edition of the depot’s market.",
+    "sites": [
+      {
+        "name": "Hin Bus Depot, Deck & Lawn",
+        "address": "31A Jalan Gurdwara",
+        "city": "George Town",
+        "region": "Penang",
+        "country": "Malaysia",
+        "lat": 5.4120257,
+        "lon": 100.327806,
+        "coords_exact": true,
+        "_coords": "Hin Bus Depot Art Center, OpenStreetMap way 1073004859, matches the visitor guide at 31A Jalan Gurdwara. The venue lists the Deck & Lawn as the meeting area.",
+        "start": "10:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "name": "The Makers Market (Hin Bus Depot, Penang)",
+    "title_prefix": "The Makers Market",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "url": "https://hinbusdepot.com/events/",
+    "timezone": "Asia/Kuala_Lumpur",
+    "days": "Saturday",
+    "horizon_days": 28,
+    "nth": 3,
+    "season_start": "2027-01-01",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "MYR"
+    },
+    "free_for": "everyone",
+    "blurb": "Meet local makers on the third Saturday of the month. Free admission for everyone.",
+    "sites": [
+      {
+        "name": "Hin Bus Depot, Deck & Lawn",
+        "address": "31A Jalan Gurdwara",
+        "city": "George Town",
+        "region": "Penang",
+        "country": "Malaysia",
+        "lat": 5.4120257,
+        "lon": 100.327806,
+        "coords_exact": true,
+        "_coords": "Hin Bus Depot Art Center, OpenStreetMap way 1073004859, matches the visitor guide at 31A Jalan Gurdwara. The venue lists the Deck & Lawn as the meeting area.",
+        "start": "10:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "name": "Pasar Hin (Hin Bus Depot, Penang)",
+    "title_prefix": "Pasar Hin",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "url": "https://hinbusdepot.com/events/",
+    "timezone": "Asia/Kuala_Lumpur",
+    "days": "Saturday",
+    "horizon_days": 28,
+    "nth": 4,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "MYR"
+    },
+    "free_for": "everyone",
+    "blurb": "Visit the depot’s community market on the fourth Saturday of the month. Free admission for everyone.",
+    "sites": [
+      {
+        "name": "Hin Bus Depot, Deck & Lawn",
+        "address": "31A Jalan Gurdwara",
+        "city": "George Town",
+        "region": "Penang",
+        "country": "Malaysia",
+        "lat": 5.4120257,
+        "lon": 100.327806,
+        "coords_exact": true,
+        "_coords": "Hin Bus Depot Art Center, OpenStreetMap way 1073004859, matches the visitor guide at 31A Jalan Gurdwara. The venue lists the Deck & Lawn as the meeting area.",
+        "start": "10:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "name": "Hin Sunday Market (Hin Bus Depot, Penang)",
+    "title_prefix": "Hin Sunday Market",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "url": "https://hinbusdepot.com/events/",
+    "timezone": "Asia/Kuala_Lumpur",
+    "days": "Sunday",
+    "horizon_days": 28,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "MYR"
+    },
+    "blurb": "Browse stalls from the local creative community at the depot’s Sunday market.",
+    "sites": [
+      {
+        "name": "Hin Bus Depot, Deck & Lawn",
+        "address": "31A Jalan Gurdwara",
+        "city": "George Town",
+        "region": "Penang",
+        "country": "Malaysia",
+        "lat": 5.4120257,
+        "lon": 100.327806,
+        "coords_exact": true,
+        "_coords": "Hin Bus Depot Art Center, OpenStreetMap way 1073004859, matches the visitor guide at 31A Jalan Gurdwara. The venue lists the Deck & Lawn as the meeting area.",
+        "start": "10:00",
+        "end": "17:00"
+      }
+    ]
   }
 ]

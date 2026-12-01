@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+from unittest.mock import patch
 
 for _s in (sys.stdout, sys.stderr):
     try:
@@ -56,6 +57,16 @@ check(days(weekdays=(0, 1, 2, 3, 4), horizon=14, nth=None) == [
 class NoNetwork:
     def get(self, *a, **k):
         raise AssertionError("geocoder called for a site that carries its own coordinates")
+
+
+with patch.object(P, "_geocode", return_value=(47.6, -122.3)) as lookup:
+    lookup_sites = {"name": "Volunteer day", "days": "Sunday", "horizon_days": 1,
+                    "sites": [{"name": "Closed", "address": "Closed site", "exclude_dates": ["2026-09-27"]},
+                              {"name": "Open", "address": "Open site"}]}
+    active = P.program_events(lookup_sites, None)
+    check([row.venue_name for row in active] == ["Open"]
+          and lookup.call_count == 1 and lookup.call_args.args == (None, "Open site"),
+          "geocode only the site with an occurrence in this window")
 
 
 prog = {"name": "Domenica al museo", "category": "arts", "categories": ["learning"],
@@ -152,7 +163,7 @@ for p in monthly:
         check(True, f"{name}: every site carries coordinates with a provenance ({len(p.get('sites', []))} sites)")
     # A swapped lat/lon or a namesake in another country still parses as a number.
     boxes = {"Italy": (35.3, 6.6, 47.1, 18.6), "France": (41.3, -5.2, 51.1, 9.6),
-             "United States": (18.9, -179.9, 71.4, -66.9)}
+             "United States": (18.9, -179.9, 71.4, -66.9), "Malaysia": (0.8, 99.5, 7.5, 119.5)}
     stray = [s.get("name") for s in p.get("sites", [])
              if s.get("country") not in boxes
              or not (boxes[s["country"]][0] <= (s.get("lat") or 0) <= boxes[s["country"]][2]

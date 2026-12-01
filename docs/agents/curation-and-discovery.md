@@ -1,5 +1,28 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Two Pasir Ris cleanups and eight George Town markets (December 1, 2026).**
+  Ocean Purpose Project published two free December beach cleanups. For the
+  December 12 session the organizer's directions identify the hub 65 m from
+  the booking system's generic address point. Hin Bus Depot publishes four
+  named Saturday markets by week of month and a Sunday market. Its 28-day
+  window produced eight dates. December 19 has its own Christmas edition;
+  the regular third-Saturday title resumes in January. A repeat of the
+  programs produced the same ten identities. A proposed Jurong library
+  activity was already visible under a different title at the same time.
+
+  Checking applicable dates before geocoding was measurable on the previous
+  44-program catalog. Two December 1 replays produced identical normalized
+  output for all 2,772 rows. With an empty cache, the ten geocoder requests
+  and 11 seconds of mandatory waits for sites without dates fell to zero.
+  Both warm-cache replays made zero external requests.
+
+- **The Chicago Socrata audit must expand both ends of the ingest window (December 1, 2026).**
+  The verifier sent a literal `{now+21d}` and reported HTTP 400 for My CHI.
+  My Future. Using the adapter's date formatter and bounded source timeout
+  gave HTTP 200 and three sampled records with the same verifier limit. A
+  separate full-width request returned 639 source records. The November 30
+  Civic ingest's HTTP 503 was a separate failure.
+
 - **New Zealand repair cafés and Auckland conservation programs (November 30, 2026).**
   The national Restarters export contained 1,084 VEVENTs and three upcoming
   sessions. The Wellington export shared 126 historical IDs with it. Filtering

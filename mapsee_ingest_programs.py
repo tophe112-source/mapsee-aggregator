@@ -388,6 +388,9 @@ def program_events(prog: Dict[str, Any], session) -> List[NormalizedEvent]:
         sname = (site.get("name") or "").strip()
         if not sname:
             continue
+        site_dates = _site_dates(site, dates)
+        if not site_dates:
+            continue
         addr = site.get("address")
         lat, lon = site.get("lat"), site.get("lon")
         if lat is None or lon is None:
@@ -407,7 +410,7 @@ def program_events(prog: Dict[str, Any], session) -> List[NormalizedEvent]:
                 prog.get("admission"), url=site.get("url") or url, context=desc or "")
             desc = admission_description(desc, admission)
         start_t, end_t = site.get("start"), site.get("end")
-        for d in _site_dates(site, dates):
+        for d in site_dates:
             ds = d.isoformat()
             fp = make_fingerprint(title, ds, addr or sname)
             sl, su = _localize(ds, start_t, tz)
