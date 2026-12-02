@@ -80272,5 +80272,32 @@
     "geocode_suffix": ", Rotterdam, Netherlands",
     "limit": 300,
     "_metro": "Rotterdam, Netherlands"
+  },
+  {
+    "name": "Buddhistisches Tor Berlin",
+    "category": "community",
+    "_found": "osm:place_of_worship -> ics",
+    "url": "https://buddhistisches-tor-berlin.de/de/programm/lunchtime-class.ics",
+    "geocode_suffix": ", Berlin",
+    "limit": 300,
+    "_metro": "Berlin, Germany"
+  },
+  {
+    "name": "Landesruderverband - Leistungszentrum",
+    "category": "fitness",
+    "_found": "osm:sports_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/or3chblekhohnctng6pocr8a60%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Berlin",
+    "limit": 300,
+    "_metro": "Berlin, Germany"
+  },
+  {
+    "name": "Kunstzentrum Wachsfabrik",
+    "category": "arts",
+    "_found": "osm:arts_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/f0g1m0sgde2567ad707oigfj5o%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Köln",
+    "limit": 300,
+    "_metro": "Cologne, Germany"
   }
 ]

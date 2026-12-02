@@ -248,9 +248,14 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 115,
-  "metro_key": "DE:Berlin",
-  "stuck": {}
+  "metro": 120,
+  "metro_key": "DE:Leipzig",
+  "stuck": {
+   "DE:Leipzig": {
+    "day": 20261202,
+    "n": 1
+   }
+  }
  },
  "osm|community_centre,library": {
   "metro": 225,

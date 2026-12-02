@@ -50671,6 +50671,27 @@
         "lon": -8.623509
       },
       "_metro": "Limerick, Ireland"
+    },
+    {
+      "name": "Zentrum für Sprache und Bewegung",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe+jsonld-event",
+      "base_url": "https://www.campus-efeuweg.de",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Zentrum für Sprache und Bewegung",
+        "city": "Berlin",
+        "postal_code": "12357",
+        "country": "DE",
+        "lat": 52.4262674,
+        "lon": 13.4736528,
+        "street_hint": "38 Efeuweg",
+        "aliases": [
+          "ZSB"
+        ]
+      },
+      "_metro": "Berlin, Germany"
     }
   ],
   "_not_included": {

@@ -41417,6 +41417,85 @@
         "lon": 4.6859306
       },
       "_metro": "Rotterdam, Netherlands"
+    },
+    {
+      "name": "Kino Spreehöfe",
+      "category": "theater",
+      "_found": "osm:cinema -> jsonld-event",
+      "listing": [
+        "https://www.kino-spreehoefe.de/programm?filter=today"
+      ],
+      "link_pattern": "https://www\\.kino\\-spreehoefe\\.de/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Kino Spreehöfe",
+        "address": "89 Wilhelminenhofstraße",
+        "city": "Berlin",
+        "postal_code": "12459",
+        "country": "DE",
+        "lat": 52.4620593,
+        "lon": 13.5121795
+      },
+      "_metro": "Berlin, Germany"
+    },
+    {
+      "name": "Cadillac & Veranda",
+      "category": "theater",
+      "_found": "osm:cinema -> jsonld-event",
+      "listing": [
+        "https://cadillac.movieplace.de/programm"
+      ],
+      "link_pattern": "https://cadillac\\.movieplace\\.de/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Cadillac & Veranda",
+        "address": "12 Rosenkavalierplatz",
+        "city": "München",
+        "postal_code": "81925",
+        "lat": 48.1510573,
+        "lon": 11.6197878
+      },
+      "_metro": "Munich, Germany"
+    },
+    {
+      "name": "Bücherei Seevetal",
+      "category": "learning",
+      "_found": "osm:library -> jsonld-event",
+      "listing": [
+        "https://www.buecherei-seevetal.de/regional/veranstaltungen/mein-papa-ich-910027783-20200.html"
+      ],
+      "link_pattern": "https://www\\.buecherei\\-seevetal\\.de/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Bücherei Seevetal",
+        "city": "Seevetal",
+        "postal_code": "21217",
+        "country": "DE",
+        "lat": 53.4222634,
+        "lon": 10.0200972,
+        "street_hint": "1 Am Schulteich"
+      },
+      "_metro": "Hamburg, Germany"
+    },
+    {
+      "name": "Altes Forsthaus",
+      "category": "community",
+      "_found": "osm:events_venue -> wix",
+      "listing": [
+        "https://www.altes-forsthaus-odenthal.de/event-list"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Altes Forsthaus",
+        "address": "42 Altenberger-Dom-Straße",
+        "city": "Odenthal",
+        "postal_code": "51519",
+        "lat": 51.0335706,
+        "lon": 7.1178585
+      },
+      "_metro": "Cologne, Germany"
     }
   ],
   "_not_included": {
