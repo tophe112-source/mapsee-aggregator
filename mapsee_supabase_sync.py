@@ -89,7 +89,7 @@ MAPSEE_CATEGORY_KEYS = {"running", "fitness", "sports", "music", "food", "commun
 # onto the volunteer layer (rose pins) by keyword, but ONLY out of generic categories,
 # so a stray word in a concert/theatre title can't hijack a strong one.
 _VOLUNTEER_RX = re.compile(
-    r"\b(volunteers?|volunteering|clean[\s-]?ups?|stewardship|litter|"
+    r"\b(volunteers?(?!\s+Park\s+Conservatory\b)|volunteering|clean[\s-]?ups?|stewardship|litter|"
     r"food\s?bank|habitat\s+restoration|mutual\s+aid|work\s+part(?:y|ies)|"
     r"trail\s+work|tree\s+planting|beach\s+clean|park\s+clean|blood\s+drive|"
     r"days?\s+of\s+service|working\s+bees?|bushcare)\b", re.I)   # AU/NZ: a work party

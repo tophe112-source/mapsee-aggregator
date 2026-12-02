@@ -1048,4 +1048,11 @@ for rec, want_party in (
           f"{'keeps' if want_party else 'is kept off'} the party door -> {p} + {e}")
     if not ok:
         cfails.append(rec["name"])
+for title, is_volunteering in [
+        ("Free First Thursdays - Volunteer Park Conservatory", False),
+        ("Volunteer Work Party - Volunteer Park Conservatory", True)]:
+    primary, extras = derive_categories({"name": title, "category": "community"})
+    if ("volunteer" in {primary, *(extras or [])}) != is_volunteering:
+        cfails.append(title)
+        print(f"FAIL {title}: {primary}, {extras}")
 sys.exit(1 if (fails or cfails or bfails or ifails) else 0)

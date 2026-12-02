@@ -1,6 +1,10 @@
 {
   "_comment": "Sources the owner reported the map was missing, and what now finds each KIND of miss. A seed is one reported URL; its class names the kind of site it is, and _classes says which generator finds that kind from now on, so a miss is fixed once for its class and not only for itself. resolution.state: configured (the host is in a *_sources.json config), annual (a hand-checked entry in annual_sources.json, read every run by mapsee_ingest_annual.py), held (deliberately waiting, with a dated reason), declined (an editorial no: in a _not_included map, or a dated reason here), pending (not yet resolved; a pending seed older than 30 days is a WARN line in test_seeds.py, a ::warning:: annotation under GitHub Actions, and a failure when MAPSEE_TODAY is set). URLs only: never a contact address, which on a small organiser's site is usually a person's own mailbox. Checked by test_seeds.py, no network.",
   "_classes": {
+    "public programs on park and conservatory calendars": {
+      "generator": "mapsee_ingest_squarespace.py reads the Volunteer Park Trust calendar. The daily Mapsee catalog job also reviews Seattle park and conservatory organizers, compares venue activities against park-wide events, and uses mapsee_ingest_programs.py for verified dated sessions without structured locations.",
+      "since": "2026-12-01"
+    },
     "prose-only annual festival on an organiser's own site": {
       "generator": "catalog_mentions.py (named-event mentions in configured feeds, daily in curate-catalog.yml, queued in mention_queue.json) feeding hand-checked entries in annual_sources.json, read every run by mapsee_ingest_annual.py",
       "since": "2026-11-08"
@@ -17,6 +21,17 @@
         "ref": "annual_sources.json#short-run",
         "reason": "Hand-checked into annual_sources.json; catalog_mentions.py finds the next one of its kind from the feeds we already read (the SPL row above is in mention_queue.json, state configured).",
         "date": "2026-11-08"
+      }
+    },
+    {
+      "url": "https://www.volunteerparkconservatory.org/calendar/holiday-in-the-park",
+      "reported": "2026-12-01",
+      "why": "The free December 3 celebration appeared under the park trust's title, a second festival listing, and a separately hosted Meetup. The Conservatory and Trust both describe a park-wide event but advertise different start times, 5:00 pm and 5:30 pm respectively. Both end at 7:30 pm.",
+      "class": "public programs on park and conservatory calendars",
+      "resolution": {
+        "state": "held",
+        "reason": "The park-wide event is already covered through the Trust. Automatic import of the entire Conservatory calendar is held because all 11 inspected entries lacked structured venues and the calendar included park-wide events and opening-hours notices. Review dated event pages separately.",
+        "date": "2026-12-01"
       }
     }
   ]

@@ -2506,5 +2506,186 @@
         "end": "17:00"
       }
     ]
+  },
+  {
+    "name": "Free First Thursdays (Volunteer Park Conservatory, December 2026)",
+    "title_prefix": "Free First Thursdays",
+    "category": "community",
+    "url": "https://www.volunteerparkconservatory.org/calendar/free-first-thursdays-2",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-03",
+    "season_end": "2026-12-03",
+    "days": "Thursday",
+    "horizon_days": 32,
+    "blurb": "Visit Volunteer Park Conservatory’s greenhouses for free during the daytime first-Thursday admission window. No reservations or tickets are needed.",
+    "listing_type": "visit_window",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_source": "https://www.volunteerparkconservatory.org/visitus",
+    "sites": [
+      {
+        "name": "Volunteer Park Conservatory",
+        "address": "1400 E Galer St",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "lat": 47.6320797,
+        "lon": -122.3157586,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/40790435",
+        "start": "10:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "name": "Photos with Shanta Claus! (Volunteer Park Conservatory, December 2026)",
+    "title_prefix": "Photos with Shanta Claus!",
+    "category": "kids",
+    "url": "https://www.volunteerparkconservatory.org/calendar/photos-with-shanta-claus",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-05",
+    "season_end": "2026-12-12",
+    "days": "Saturday",
+    "horizon_days": 32,
+    "blurb": "Meet Shanta Claus, Mrs. Shanta, and their elves. Photos cost $10. Volunteer Park Conservatory admission is separate and paid at the onsite kiosks when applicable.",
+    "_source": "https://www.volunteerparkconservatory.org/visitus",
+    "sites": [
+      {
+        "name": "Volunteer Park Conservatory",
+        "address": "1400 E Galer St",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "lat": 47.6320797,
+        "lon": -122.3157586,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/40790435",
+        "url": "https://www.volunteerparkconservatory.org/calendar/photos-with-shanta-claus",
+        "season_start": "2026-12-05",
+        "season_end": "2026-12-05",
+        "start": "10:30",
+        "end": "14:30"
+      },
+      {
+        "name": "Volunteer Park Conservatory",
+        "address": "1400 E Galer St",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "lat": 47.6320797,
+        "lon": -122.3157586,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/40790435",
+        "url": "https://www.volunteerparkconservatory.org/calendar/photos-with-shanta-claus-1",
+        "season_start": "2026-12-12",
+        "season_end": "2026-12-12",
+        "start": "10:30",
+        "end": "14:30"
+      }
+    ]
+  },
+  {
+    "name": "Classical Harpist Bill McJohn Concert (Volunteer Park Conservatory, December 2026)",
+    "title_prefix": "Classical Harpist Bill McJohn Concert",
+    "category": "music",
+    "url": "https://www.volunteerparkconservatory.org/calendar/classical-harpist-bill-mcjohn-concert",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-13",
+    "season_end": "2026-12-27",
+    "days": "Sunday",
+    "horizon_days": 32,
+    "blurb": "Hear classical harp at Volunteer Park Conservatory. The performance is included with admission. Day passes are $6 for adults, $4 for youth and eligible discounts, and free for children five and under. Buy admission at the venue.",
+    "admission": {
+      "lowPrice": 4,
+      "highPrice": 6,
+      "priceCurrency": "USD"
+    },
+    "_source": "https://parkways.seattle.gov/2026/11/17/2026-holiday-events-with-seattle-parks-and-recreation/",
+    "sites": [
+      {
+        "name": "Volunteer Park Conservatory",
+        "address": "1400 E Galer St",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "lat": 47.6320797,
+        "lon": -122.3157586,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/40790435",
+        "url": "https://www.volunteerparkconservatory.org/calendar/classical-harpist-bill-mcjohn-concert",
+        "season_start": "2026-12-13",
+        "season_end": "2026-12-13",
+        "start": "13:00",
+        "end": "14:00"
+      },
+      {
+        "name": "Volunteer Park Conservatory",
+        "address": "1400 E Galer St",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "lat": 47.6320797,
+        "lon": -122.3157586,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/40790435",
+        "url": "https://www.volunteerparkconservatory.org/calendar/classical-harpist-bill-mcjohn-concert-1",
+        "season_start": "2026-12-20",
+        "season_end": "2026-12-20",
+        "start": "13:00",
+        "end": "14:00"
+      },
+      {
+        "name": "Volunteer Park Conservatory",
+        "address": "1400 E Galer St",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "lat": 47.6320797,
+        "lon": -122.3157586,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/40790435",
+        "url": "https://www.volunteerparkconservatory.org/calendar/fnknkqa6s6mls2ny11pqqpbtjmccsk",
+        "season_start": "2026-12-27",
+        "season_end": "2026-12-27",
+        "start": "13:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "name": "Afternoon Concert with Evelyn Frances (Volunteer Park Conservatory, December 2026)",
+    "title_prefix": "Afternoon Concert with Evelyn Frances",
+    "category": "music",
+    "url": "https://www.volunteerparkconservatory.org/calendar/afternoon-concert-with-evelyn-frances",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-19",
+    "season_end": "2026-12-19",
+    "days": "Saturday",
+    "horizon_days": 32,
+    "blurb": "Hear flutist and jazz musician Evelyn Frances blend live instrumentation and electronics. The performance is included with Conservatory admission. Day passes are $6 for adults, $4 for youth and eligible discounts, and free for children five and under. Buy admission at the venue.",
+    "admission": {
+      "lowPrice": 4,
+      "highPrice": 6,
+      "priceCurrency": "USD"
+    },
+    "_source": "https://www.volunteerparkconservatory.org/visitus",
+    "sites": [
+      {
+        "name": "Volunteer Park Conservatory",
+        "address": "1400 E Galer St",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "lat": 47.6320797,
+        "lon": -122.3157586,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/40790435",
+        "start": "13:00",
+        "end": "14:00"
+      }
+    ]
   }
 ]
