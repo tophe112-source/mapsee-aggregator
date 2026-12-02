@@ -1,12 +1,12 @@
 {
- "Chicago": 366,
- "London": 0,
+ "Chicago": 2366,
+ "London": 2000,
  "Melbourne": 232,
- "New York": 856,
- "Paris": 1152,
+ "New York": 2856,
+ "Paris": 3152,
  "Portland": 373,
  "Rio de Janeiro": 0,
- "Seattle": 445,
+ "Seattle": 2445,
  "S\u00e3o Paulo": 0,
- "Tokyo": 2006
+ "Tokyo": 1560
 }
