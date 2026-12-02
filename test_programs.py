@@ -5,6 +5,7 @@ import os
 import sys
 import tempfile
 from pathlib import Path
+from unittest.mock import patch
 
 for _s in (sys.stdout, sys.stderr):
     try:
@@ -230,8 +231,9 @@ established_visit_configs = {
 expected_visit_configs = new_visit_configs | established_visit_configs
 live_programs = json.loads(Path("program_sources.json").read_text(encoding="utf-8"))
 actual_visit_configs = {p.get("name") for p in live_programs if p.get("listing_type") == "visit_window"}
-check(actual_visit_configs == expected_visit_configs,
-      "the fourteen curated museum, fort and gallery visits opt into visit_window")
+conservatory_name = "Free First Thursdays (Volunteer Park Conservatory, December 2026)"
+check(actual_visit_configs == expected_visit_configs | {conservatory_name},
+      "the fifteen curated visits opt into visit_window")
 unmarked_event_configs = {"Seattle Free Summer Meals", "Free Guided Gallery Tour: Tour for Tots",
                           "Tauranga Civic Choir", "Harp over the Harbour"}
 check(all("listing_type" not in p for p in live_programs if p.get("name") in unmarked_event_configs),
@@ -253,6 +255,16 @@ check(all(event.source_details.get("free") is True
           and event.source_details.get("offer", {}).get("price") == "0"
           for event in new_tagged_events),
       "the ten new configs retain their explicit zero-price evidence")
+conservatory = next(program for program in live_programs if program.get("name") == conservatory_name)
+with patch.dict(os.environ, {"MAPSEE_TODAY": "20261201"}):
+    conservatory_events = P.program_events(conservatory, NoNetwork())
+check(len(conservatory_events) == 1
+      and conservatory_events[0].start_utc == "2026-12-03T18:00:00Z"
+      and conservatory_events[0].end_utc == "2026-12-04T00:00:00Z"
+      and conservatory_events[0].source_details.get("free") is True
+      and conservatory_events[0].source_details.get("listing_type") == "visit_window",
+      "the dated Conservatory visit keeps its daytime hours and free admission")
+tagged_events.extend(conservatory_events)
 with tempfile.TemporaryDirectory(prefix="mapsee-live-visit-windows-") as temp:
     path = Path(temp) / "events.json"
     store = EventStore(str(path))
