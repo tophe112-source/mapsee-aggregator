@@ -248,9 +248,14 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 129,
-  "metro_key": "FR:Paris",
-  "stuck": {}
+  "metro": 144,
+  "metro_key": "CA:Vancouver",
+  "stuck": {
+   "CA:Vancouver": {
+    "day": 20261203,
+    "n": 1
+   }
+  }
  },
  "osm|community_centre,library": {
   "metro": 225,

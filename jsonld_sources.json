@@ -41744,6 +41744,40 @@
         "lon": 2.0956209
       },
       "_metro": "Paris, France"
+    },
+    {
+      "name": "Centre Paris Anim' Censier",
+      "category": "community",
+      "_found": "osm:community_centre -> wix",
+      "listing": [
+        "https://www.actisce.eu/evenements"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Centre Paris Anim' Censier",
+        "lat": 48.8410403,
+        "lon": 2.3544602
+      },
+      "_metro": "Paris, France"
+    },
+    {
+      "name": "Urban Latino Dance Studio",
+      "category": "fitness",
+      "_found": "osm:dance -> jsonld-event",
+      "listing": [
+        "https://urbanlatinoacademy.com/evenements/ski-latino-2027"
+      ],
+      "link_pattern": "https://urbanlatinoacademy\\.com/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Urban Latino Dance Studio",
+        "address": "200 Allée Jean-François Lesueur",
+        "lat": 43.5778847,
+        "lon": 3.8557219
+      },
+      "_metro": "Montpellier, France"
     }
   ],
   "_not_included": {

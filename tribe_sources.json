@@ -50749,6 +50749,23 @@
         "lon": 2.2575639
       },
       "_metro": "Paris, France"
+    },
+    {
+      "name": "Maison des Jeunes et de la Culture Lillebonne Saint-Epvre",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe",
+      "base_url": "https://mjclillebonne.fr",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Maison des Jeunes et de la Culture Lillebonne Saint-Epvre",
+        "lat": 48.6952335,
+        "lon": 6.1783169,
+        "aliases": [
+          "MJC Lillebonne"
+        ]
+      },
+      "_metro": "Nancy, France"
     }
   ],
   "_not_included": {

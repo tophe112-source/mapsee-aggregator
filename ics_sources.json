@@ -80375,5 +80375,14 @@
     "geocode_suffix": ", Paris, France",
     "limit": 300,
     "_metro": "Paris, France"
+  },
+  {
+    "name": "Alliance Judo Jiu Jitsu Dojo",
+    "category": "fitness",
+    "_found": "osm:sports_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c_e2ead6400a933ac338574c45acb149788769093dfc047b6aa69b507f35dca2e3%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Lyon, France",
+    "limit": 300,
+    "_metro": "Lyon, France"
   }
 ]
