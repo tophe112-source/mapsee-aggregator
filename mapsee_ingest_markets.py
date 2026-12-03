@@ -285,6 +285,11 @@ def market_events(mk: Dict[str, Any], src: Dict[str, Any], session) -> List[Norm
     # every real one: measured on Seattle Local Markets' own published 2026
     # dates, 7 real Fremont evenings would have shipped as 27.
     nths = _nth_set(mk.get("nth"))
+    dates = _occurrences(weekdays, src.get("horizon_days", 42),
+                         _as_date(mk.get("season_start")), _as_date(mk.get("season_end")),
+                         nths)
+    if not dates:
+        return []
     start_t, end_t = _parse_hours(mk.get("hours") or "")
     lat, lon = _to_float(mk.get("lat")), _to_float(mk.get("lon"))
     if lat is None or lon is None:
@@ -331,9 +336,7 @@ def market_events(mk: Dict[str, Any], src: Dict[str, Any], session) -> List[Norm
     if mk.get("hours"):
         description += f" · {mk['hours']}"
     out: List[NormalizedEvent] = []
-    for d in _occurrences(weekdays, src.get("horizon_days", 42),
-                          _as_date(mk.get("season_start")), _as_date(mk.get("season_end")),
-                          nths):
+    for d in dates:
         ds = d.isoformat()
         fp = make_fingerprint(name, ds, ident)
         sl, su = _localize(ds, start_t, tz)

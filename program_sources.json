@@ -2687,5 +2687,229 @@
         "end": "14:00"
       }
     ]
+  },
+  {
+    "name": "Root in Reciprocity: Tend Together (Seattle, December 2026)",
+    "title_prefix": "Root in Reciprocity: Tend Together",
+    "category": "volunteer",
+    "url": "https://seattle.greencitypartnerships.org/event/44984/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-05",
+    "season_end": "2026-12-05",
+    "days": "Saturday",
+    "horizon_days": 30,
+    "blurb": "Remove invasive plants or plant native species with Seward Park Audubon Center. Meet at the restroom building next to Picnic Shelter 3 in upper Seward Park. Tools and materials are provided. All ages welcome. Register through the organizer.",
+    "sites": [
+      {
+        "name": "Seward Park, upper loop restrooms",
+        "address": "5900 Lake Washington Blvd S",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98118",
+        "lat": 47.5512602,
+        "lon": -122.2548617,
+        "coords_exact": true,
+        "_coords": "Publisher names the upper-loop restroom next to Shelter 3; OSM restroom way 1361607938 and City of Seattle Seward Park picnic map.",
+        "start": "10:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "name": "Gateway Park North Planting (Seattle, December 2026)",
+    "title_prefix": "Gateway Park North Planting",
+    "category": "volunteer",
+    "url": "https://seattle.greencitypartnerships.org/event/44524/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-05",
+    "season_end": "2026-12-05",
+    "days": "Saturday",
+    "horizon_days": 30,
+    "blurb": "Plant native species along the Duwamish with Dirt Corps and Georgetown Youth Council. Meet at the entrance at the end of 8th Avenue South. Tools and gloves are provided. All ages and experience levels welcome. Register through the organizer.",
+    "sites": [
+      {
+        "name": "Gateway Park North entrance",
+        "address": "7551 8th Ave S",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98108",
+        "lat": 47.5356259,
+        "lon": -122.322499,
+        "coords_exact": true,
+        "_coords": "Publisher meeting point is the 8th Avenue South street end (OSM node 4041042554), near Washington Ecology site 17002.",
+        "start": "10:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "name": "Licton Springs Habitat Restoration Work Party (Seattle, December 2026)",
+    "title_prefix": "Licton Springs Habitat Restoration Work Party",
+    "category": "volunteer",
+    "url": "https://seattle.greencitypartnerships.org/event/45036/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-12",
+    "season_end": "2026-12-12",
+    "days": "Saturday",
+    "horizon_days": 30,
+    "blurb": "Remove invasive plants and help replant with native species. Meet at the playground by Ashworth Avenue North and North 97th Street. Tools and gloves are provided. Bring water and dress for wet ground. All ages welcome. Register through the organizer.",
+    "sites": [
+      {
+        "name": "Licton Springs Playground",
+        "address": "9536 Ashworth Ave N",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98103",
+        "lat": 47.6984608,
+        "lon": -122.3393551,
+        "coords_exact": true,
+        "_coords": "Publisher names the playground on Ashworth Avenue North; OpenStreetMap playground way 35022232 and Seattle Parks verify the location.",
+        "start": "10:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "name": "BibloRed Navidad en palabras e imágenes - escritura - FUGA",
+    "title_prefix": "Taller de escritura: Navidad en palabras e imágenes",
+    "category": "kids",
+    "categories": [
+      "arts",
+      "learning"
+    ],
+    "url": "https://www.biblored.gov.co/noticias/Navidad-concurso-Candelaria-Usaqu%C3%A9n-SantaFe",
+    "timezone": "America/Bogota",
+    "season_start": "2026-12-04",
+    "season_end": "2026-12-04",
+    "days": "Thursday Friday",
+    "horizon_days": 21,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "COP"
+    },
+    "blurb": "Taller gratuito de escritura para niñas y niños a partir de los 6 años, como parte de Navidad en palabras e imágenes de BibloRed.",
+    "_measured": "2026-12-02: BibloRed publicó el horario completo y confirmó que los talleres son gratuitos y abiertos a niñas y niños de 6 años en adelante. Fechas limitadas a esta programación.",
+    "sites": [
+      {
+        "name": "Biblioteca Pública FUGA",
+        "address": "Calle 10 # 3-16",
+        "city": "Bogotá",
+        "country": "CO",
+        "lat": 4.5953883,
+        "lon": -74.0726531,
+        "coords_exact": true,
+        "_coords": "https://visitbogota.co/es/que-hacer-en-bogota/cultura/biblioteca-publica-fuga",
+        "start": "10:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "name": "BibloRed Navidad en palabras e imágenes - ilustración - FUGA",
+    "title_prefix": "Taller de ilustración: Navidad en palabras e imágenes",
+    "category": "kids",
+    "categories": [
+      "arts",
+      "learning"
+    ],
+    "url": "https://www.biblored.gov.co/noticias/Navidad-concurso-Candelaria-Usaqu%C3%A9n-SantaFe",
+    "timezone": "America/Bogota",
+    "season_start": "2026-12-10",
+    "season_end": "2026-12-11",
+    "days": "Thursday Friday",
+    "horizon_days": 21,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "COP"
+    },
+    "blurb": "Taller gratuito de ilustración para niñas y niños a partir de los 6 años, como parte de Navidad en palabras e imágenes de BibloRed.",
+    "_measured": "2026-12-02: BibloRed publicó el horario completo y confirmó que los talleres son gratuitos y abiertos a niñas y niños de 6 años en adelante. Fechas limitadas a esta programación.",
+    "sites": [
+      {
+        "name": "Biblioteca Pública FUGA",
+        "address": "Calle 10 # 3-16",
+        "city": "Bogotá",
+        "country": "CO",
+        "lat": 4.5953883,
+        "lon": -74.0726531,
+        "coords_exact": true,
+        "_coords": "https://visitbogota.co/es/que-hacer-en-bogota/cultura/biblioteca-publica-fuga",
+        "start": "10:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "name": "BibloRed Navidad en palabras e imágenes - ilustración - La Peña",
+    "title_prefix": "Taller de ilustración: Navidad en palabras e imágenes",
+    "category": "kids",
+    "categories": [
+      "arts",
+      "learning"
+    ],
+    "url": "https://www.biblored.gov.co/noticias/Navidad-concurso-Candelaria-Usaqu%C3%A9n-SantaFe",
+    "timezone": "America/Bogota",
+    "season_start": "2026-12-04",
+    "season_end": "2026-12-04",
+    "days": "Thursday Friday",
+    "horizon_days": 21,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "COP"
+    },
+    "blurb": "Taller gratuito de ilustración para niñas y niños a partir de los 6 años, como parte de Navidad en palabras e imágenes de BibloRed.",
+    "_measured": "2026-12-02: BibloRed publicó el horario completo y confirmó que los talleres son gratuitos y abiertos a niñas y niños de 6 años en adelante. Fechas limitadas a esta programación.",
+    "sites": [
+      {
+        "name": "Biblioteca Pública La Peña",
+        "address": "Carrera 7 Este # 5-57",
+        "city": "Bogotá",
+        "country": "CO",
+        "lat": 4.5875052,
+        "lon": -74.0669076,
+        "coords_exact": true,
+        "_coords": "https://www.biblored.gov.co/bibliotecas/biblioteca-pena",
+        "start": "10:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "name": "BibloRed Navidad en palabras e imágenes - ilustración - Usaquén - Servitá",
+    "title_prefix": "Taller de ilustración: Navidad en palabras e imágenes",
+    "category": "kids",
+    "categories": [
+      "arts",
+      "learning"
+    ],
+    "url": "https://www.biblored.gov.co/noticias/Navidad-concurso-Candelaria-Usaqu%C3%A9n-SantaFe",
+    "timezone": "America/Bogota",
+    "season_start": "2026-12-09",
+    "season_end": "2026-12-11",
+    "days": "Wednesday Friday",
+    "horizon_days": 21,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "COP"
+    },
+    "blurb": "Taller gratuito de ilustración para niñas y niños a partir de los 6 años, como parte de Navidad en palabras e imágenes de BibloRed.",
+    "_measured": "2026-12-02: BibloRed publicó el horario completo y confirmó que los talleres son gratuitos y abiertos a niñas y niños de 6 años en adelante. Fechas limitadas a esta programación.",
+    "sites": [
+      {
+        "name": "Biblioteca Pública Usaquén - Servitá",
+        "address": "Calle 165 # 7-52",
+        "city": "Bogotá",
+        "country": "CO",
+        "lat": 4.7424075,
+        "lon": -74.0240014,
+        "coords_exact": true,
+        "_coords": "https://biblored.gov.co/index.php/bibliotecas/biblioteca-usaquen",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
   }
 ]

@@ -24,6 +24,7 @@ import json
 import os
 import sys
 from contextlib import redirect_stdout
+from unittest.mock import patch
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -318,6 +319,15 @@ check("mixed rules and offset weekdays never silently become weekly markets",
       all(M.parse_opening_hours(tag) is None for tag in (
           'Sa[3] 08:00-18:00; Su 09:00-12:00', 'Su[1],Su[1] +1 day 06:00-12:00',
           'Sa[-2] 08:00-18:00', 'Sa[3] 08:00-18:00; PH off')))
+
+with patch.object(M, "_geocode", return_value=(47.65, -122.38)) as lookup:
+    market = {"name": "Seasonal market", "days": "Saturday", "season_end": "2000-01-01"}
+    source = {"name": "test", "horizon_days": 14, "timezone": "America/Los_Angeles"}
+    check("an expired market spends no geocoding requests",
+          M.market_events(market, source, None) == [] and not lookup.called)
+    del market["season_end"]
+    check("an active market still looks up its missing coordinates once",
+          M.market_events(market, source, None) and lookup.call_count == 1)
 
 # A monthly market must not be DESCRIBED as weekly either; the description line
 # is the only place a reader learns the cadence.
