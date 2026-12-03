@@ -50692,6 +50692,63 @@
         ]
       },
       "_metro": "Berlin, Germany"
+    },
+    {
+      "name": "La 20e chaise",
+      "category": "community",
+      "_found": "osm:social_facility -> tribe+jsonld-event+ics",
+      "base_url": "https://www.la20emechaise.org",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "La 20e chaise",
+        "lat": 48.8648762,
+        "lon": 2.389858
+      },
+      "_metro": "Paris, France"
+    },
+    {
+      "name": "La Pomme d'Ève",
+      "category": "music",
+      "_found": "osm:nightclub -> tribe",
+      "base_url": "https://lapommedeve.com",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "La Pomme d'Ève",
+        "lat": 48.8471623,
+        "lon": 2.3479012
+      },
+      "_metro": "Paris, France"
+    },
+    {
+      "name": "Église Saint-Ambroise",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe+jsonld-event+ics",
+      "base_url": "https://saint-ambroise.com",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Église Saint-Ambroise",
+        "address": "71 Boulevard Voltaire",
+        "lat": 48.8612993,
+        "lon": 2.3760466
+      },
+      "_metro": "Paris, France"
+    },
+    {
+      "name": "Église Saints-Pierre-et-Paul",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe+jsonld-event+ics",
+      "base_url": "https://spsp-courbevoie.fr",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Église Saints-Pierre-et-Paul",
+        "lat": 48.8966581,
+        "lon": 2.2575639
+      },
+      "_metro": "Paris, France"
     }
   ],
   "_not_included": {

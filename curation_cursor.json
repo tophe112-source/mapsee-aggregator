@@ -1,6 +1,6 @@
 {
  "civic": {
-  "country": "US",
+  "country": "JM",
   "offset": 2140,
   "offsets": {
    "AE": 0,
@@ -17,7 +17,7 @@
    "IE": 0,
    "IN": 240,
    "IS": 157,
-   "JM": 0,
+   "JM": 4,
    "JP": 520,
    "KR": 235,
    "LT": 124,
@@ -248,14 +248,9 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 120,
-  "metro_key": "DE:Leipzig",
-  "stuck": {
-   "DE:Leipzig": {
-    "day": 20261202,
-    "n": 1
-   }
-  }
+  "metro": 129,
+  "metro_key": "FR:Paris",
+  "stuck": {}
  },
  "osm|community_centre,library": {
   "metro": 225,
@@ -269,21 +264,21 @@
  },
  "socrata": {
   "art events": 0,
-  "community events": 0,
-  "events": 800,
+  "community events": 100,
+  "events": 900,
   "farmers markets": 0,
   "festivals": 0,
   "fitness classes": 0,
   "library events": 0,
-  "library programs": 0,
-  "parks events": 100,
+  "library programs": 100,
+  "parks events": 0,
   "races permits": 0,
   "recreation classes": 0,
-  "recreation programs": 100,
+  "recreation programs": 200,
   "road races": 0,
-  "special events": 0,
-  "volunteer": 300,
-  "wellness programs": 0,
-  "youth programs": 200
+  "special events": 100,
+  "volunteer": 0,
+  "wellness programs": 100,
+  "youth programs": 0
  }
 }

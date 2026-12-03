@@ -41496,6 +41496,254 @@
         "lon": 7.1178585
       },
       "_metro": "Cologne, Germany"
+    },
+    {
+      "name": "Corso",
+      "category": "theater",
+      "_found": "osm:cinema -> jsonld-event",
+      "listing": [
+        "https://www.corso-kino.com/en/program/365312/46349615"
+      ],
+      "link_pattern": "https://www\\.corso\\-kino\\.com/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Corso",
+        "lat": 48.7300405,
+        "lon": 9.1120327
+      },
+      "_metro": "Stuttgart, Germany"
+    },
+    {
+      "name": "Herz Jesu",
+      "category": "community",
+      "_found": "osm:place_of_worship -> jsonld-event",
+      "listing": [
+        "https://www.katholisch-elberfeld.de/aktuelles/veranstaltungen/detail/LauBentalk-2026.12.04/?instancedate=1796407200000"
+      ],
+      "link_pattern": "https://www\\.katholisch\\-elberfeld\\.de/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Herz Jesu",
+        "address": "54 Ludwigstraße",
+        "city": "Wuppertal",
+        "postal_code": "42105",
+        "country": "DE",
+        "lat": 51.2626638,
+        "lon": 7.1425099
+      },
+      "_metro": "Essen, Germany"
+    },
+    {
+      "name": "Comödie",
+      "category": "theater",
+      "_found": "osm:theatre -> jsonld-event",
+      "listing": [
+        "https://comoedie.de/events/krebs"
+      ],
+      "link_pattern": "https://comoedie\\.de/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Comödie",
+        "address": "1 Comödien-Platz",
+        "city": "Fürth",
+        "postal_code": "90762",
+        "country": "DE",
+        "lat": 49.4710236,
+        "lon": 10.9871998
+      },
+      "_metro": "Nuremberg, Germany"
+    },
+    {
+      "name": "St. Otto",
+      "category": "community",
+      "_found": "osm:place_of_worship -> jsonld-event",
+      "listing": [
+        "https://st-otto-nuernberg.de/aktuelles/Veranstaltungen-und-Termine/veranstaltung-im-detail/St.-Nikolaus-2026.12.06/?instancedate=1796545800000"
+      ],
+      "link_pattern": "https://st\\-otto\\-nuernberg\\.de/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "St. Otto",
+        "lat": 49.4678571,
+        "lon": 11.1680084
+      },
+      "_metro": "Nuremberg, Germany"
+    },
+    {
+      "name": "St. Karl Borromäus",
+      "category": "community",
+      "_found": "osm:place_of_worship -> jsonld-event",
+      "listing": [
+        "https://st-karl-nuernberg.de/aktuelles/veranstaltungen/veranstaltung-im-detail/Krippenspielprobe-2026.12.04/?instancedate=1796398200000"
+      ],
+      "link_pattern": "https://st\\-karl\\-nuernberg\\.de/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "St. Karl Borromäus",
+        "lat": 49.4570774,
+        "lon": 11.1252088
+      },
+      "_metro": "Nuremberg, Germany"
+    },
+    {
+      "name": "Théâtre de l'Opprimé",
+      "category": "theater",
+      "_found": "osm:theatre -> wix",
+      "listing": [
+        "https://www.theatredelopprime.com/spectacles"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/d-tails-et-inscription/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Théâtre de l'Opprimé",
+        "lat": 48.8431227,
+        "lon": 2.3830354
+      },
+      "_metro": "Paris, France"
+    },
+    {
+      "name": "Rock 4 You",
+      "category": "fitness",
+      "_found": "osm:dance -> wix",
+      "listing": [
+        "https://www.rock4you.dance/soirees-rock"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Rock 4 You",
+        "address": "16 Rue du Moulin Vert",
+        "city": "Paris",
+        "postal_code": "75014",
+        "lat": 48.8295775,
+        "lon": 2.3245668
+      },
+      "_metro": "Paris, France"
+    },
+    {
+      "name": "Centre Mandapa",
+      "category": "theater",
+      "_found": "osm:theatre -> wix",
+      "listing": [
+        "https://www.centre-mandapa.fr/programmation-jp"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Centre Mandapa",
+        "lat": 48.8276174,
+        "lon": 2.3451825
+      },
+      "_metro": "Paris, France"
+    },
+    {
+      "name": "Artivistas",
+      "category": "arts",
+      "_found": "osm:gallery -> wix",
+      "listing": [
+        "https://www.artivistas.fr/evenements"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/d-tails-et-inscription/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Artivistas",
+        "lat": 48.879997,
+        "lon": 2.3312883
+      },
+      "_metro": "Paris, France"
+    },
+    {
+      "name": "Patronage Laïque. Jules Vallès",
+      "category": "arts",
+      "_found": "osm:arts_centre -> wix",
+      "listing": [
+        "https://www.patronagelaique.eu/agenda"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Patronage Laïque. Jules Vallès",
+        "lat": 48.8401366,
+        "lon": 2.2850791
+      },
+      "_metro": "Paris, France"
+    },
+    {
+      "name": "Montmartre Galabru",
+      "category": "theater",
+      "_found": "osm:theatre -> modern-events+jsonld-event",
+      "listing": [
+        "https://theatregalabru.com/calendrier/"
+      ],
+      "link_pattern": "https://theatregalabru\\.com/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Montmartre Galabru",
+        "lat": 48.8872429,
+        "lon": 2.3345311
+      },
+      "_metro": "Paris, France"
+    },
+    {
+      "name": "La Croisée des Chemins",
+      "category": "theater",
+      "_found": "osm:theatre -> wix",
+      "listing": [
+        "https://www.theatrelacroiseedeschemins.com/agenda"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/d-tails-et-inscription/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "La Croisée des Chemins",
+        "lat": 48.8388515,
+        "lon": 2.3086817
+      },
+      "_metro": "Paris, France"
+    },
+    {
+      "name": "Maison Léon Blum",
+      "category": "arts",
+      "_found": "osm:museum -> wix",
+      "listing": [
+        "https://www.maisonleonblum.fr/event-list"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Maison Léon Blum",
+        "address": "4 Rue Léon Blum",
+        "city": "Jouy-en-Josas",
+        "postal_code": "78350",
+        "lat": 48.7700406,
+        "lon": 2.1684317
+      },
+      "_metro": "Paris, France"
+    },
+    {
+      "name": "Musée d’archéologie nationale",
+      "category": "arts",
+      "_found": "osm:museum -> jsonld-event",
+      "listing": [
+        "https://musee-archeologienationale.fr/agenda/evenement/atelier-de-photographie-le-double"
+      ],
+      "link_pattern": "https://musee\\-archeologienationale\\.fr/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Musée d’archéologie nationale",
+        "address": "1 Place Charles de Gaulle",
+        "city": "Saint-Germain-en-Laye",
+        "postal_code": "78100",
+        "lat": 48.8978956,
+        "lon": 2.0956209
+      },
+      "_metro": "Paris, France"
     }
   ],
   "_not_included": {

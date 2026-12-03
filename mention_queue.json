@@ -237,7 +237,7 @@
     "brisasia festival": {
       "dates": [],
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-03",
       "name": "BrisAsia Festival",
       "ref_keys": [
         "0b9c44f312ae",
@@ -249,6 +249,7 @@
         "22981baca62c",
         "27bc87a2eb96",
         "3cb7e7650434",
+        "754b560f1912",
         "7d0ebd02f1f9",
         "8483e81fd7e1",
         "88f7183722c0",
@@ -302,7 +303,7 @@
       ],
       "sample": "Bookings required: Yes BrisAsia Comedy Gala is presented as part of BrisAsia Festival . Stories, surprises and seriously opinionated Aunties are taking over the stage for one unforgettable night! Discover multicultural and multilingual improv comedy inspired by real stories from Asian-Australian",
       "state": "pending",
-      "times_seen": 27,
+      "times_seen": 28,
       "venue": null
     },
     "cascadia nw arts and music festival": {
@@ -460,6 +461,27 @@
       "sample": "Our Sunday services are also an integral part of the annual Copenhagen Jazz Festival. We welcome everyone equally, regardless of nationality, denomination, gender or sexuality. Pastor: Maria Fihl Music Morten Kjær – vokal Claus Waidtløw – tenorsax Olivier Antunes – piano 8 November 2026 1 pm – 2 pm ",
       "state": "pending",
       "times_seen": 22,
+      "venue": null
+    },
+    "coventry village's winter wonder holiday fest": {
+      "dates": [],
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "name": "Coventry Village's Winter Wonder Holiday Fest",
+      "ref_keys": [
+        "53a09a24544e"
+      ],
+      "referrers": [
+        {
+          "source": "ics:heights-libraries---coventry-village-(cleveland-heights)",
+          "start": "2026-12-12",
+          "title": "Arctic Blast: Polar Animal Storytime",
+          "url": "https://events.heightslibrary.org/event/18124826"
+        }
+      ],
+      "sample": "This is just one of many exciting events part of Coventry Village's Winter Wonder Holiday Fest and Lantern Parade. All ages welcome, ideal for ages 2 - 7.",
+      "state": "pending",
+      "times_seen": 1,
       "venue": null
     },
     "dagen van de sociale film festival": {
@@ -802,6 +824,29 @@
       ],
       "sample": "For this event, held in conjunction with the FreePsy festival at the Freud Museum, Professor Raluca Soreanu will be in conversation with the Freud Museum Research Manager Tom DeRose to discuss the history of free psychoanalytic clinics, starting with Freud’s famous ‘Budapest address’ of 1918, and",
       "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
+    "friday art walk": {
+      "dates": [
+        "2026-12-11"
+      ],
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "name": "Friday Art Walk",
+      "ref_keys": [
+        "505dc7d30555"
+      ],
+      "referrers": [
+        {
+          "source": "ics:seattle-city-calendar",
+          "start": "2026-12-11",
+          "title": "Anatomy of a Canvas",
+          "url": "https://www.kennethshowell.com/anatomy-of-a-canvas"
+        }
+      ],
+      "sample": "Stop by during the Second Friday Art Walk on December 11 from 6 to 9 p.m. for the opening reception, or visit during regular gallery hours through January 31.",
+      "state": "covered",
       "times_seen": 1,
       "venue": null
     },
@@ -1271,7 +1316,7 @@
     "melbourne women's international jazz festival": {
       "dates": [],
       "first_seen": "2026-11-08",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-03",
       "name": "Melbourne Women's International Jazz Festival",
       "ref_keys": [
         "0ee3b10ee6da",
@@ -1285,6 +1330,7 @@
         "53f3d138558c",
         "5f9e3039ac8a",
         "65b459ee18ec",
+        "6c8336ca03cb",
         "6fbd7b8d2f83",
         "75f0f4d0868c",
         "7b7faa15ddbf",
@@ -1292,6 +1338,7 @@
         "95520f3d7ef6",
         "a93ad3eae2f6",
         "b2332f16add5",
+        "bc5998ab0d38",
         "bc6767d7ee5b",
         "be92c7e1eb1e",
         "c54b78eea10b",
@@ -1336,7 +1383,7 @@
       ],
       "sample": "The workshop series culminates in a live performance at the Jazzlab, as part of the Melbourne Women's International Jazz Festival in December. Registration The program is designed as a series of five workshops culminating in a live concert - please note that bookings for individual workshops are not",
       "state": "pending",
-      "times_seen": 27,
+      "times_seen": 29,
       "venue": null
     },
     "melt festival": {
@@ -1639,7 +1686,7 @@
     "new york comedy festival": {
       "dates": [],
       "first_seen": "2026-11-08",
-      "last_seen": "2026-11-09",
+      "last_seen": "2026-12-03",
       "name": "New York Comedy Festival",
       "ref_keys": [
         "02339beeb748",
@@ -1652,6 +1699,7 @@
         "60b10575e532",
         "63fb548d1d64",
         "87ba229c6ec6",
+        "9c1fa3448ebb",
         "b2456d5f5130",
         "c12fc02e9753",
         "c2f88a03e63b",
@@ -1694,7 +1742,7 @@
       ],
       "sample": "Presented as part of the 2026 New York Comedy Festival, and following an acclaimed 2023 run at the Edinburgh Fringe Festival, LOVE ME is the off-Broadway debut from Emmy-nominated comedian Drew Michael, directed by Peabody Award winner Prashanth Venkataramanujam. In this immersive and hilarious thea",
       "state": "pending",
-      "times_seen": 17,
+      "times_seen": 18,
       "venue": null
     },
     "north country festival of trees": {
@@ -1714,6 +1762,27 @@
         }
       ],
       "sample": "35th Annual North Country Festival of Trees presented by Beacon Bank! November 27th-29th, 2026 at The Queensbury Hotel The downtown Glens Falls landmark Queensbury Hotel will be transformed into a holiday wonderland, with beautifully decorated trees, wreaths, and more all available to purchase at",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
+    "nova scotia human rights week": {
+      "dates": [],
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "name": "Nova Scotia Human Rights Week",
+      "ref_keys": [
+        "0d49ebdfd7e1"
+      ],
+      "referrers": [
+        {
+          "source": "bibliocommons",
+          "start": "2026-12-10",
+          "title": "Human Rights Awards",
+          "url": "https://halifax.bibliocommons.com/events/6b0f1c77dd9a8c0062773d44"
+        }
+      ],
+      "sample": "Celebrate Nova Scotia Human Rights Week with us! Join us on International Human Rights Day for the 2026 Nova Scotia Human Rights Awards, recognizing the inspiring contributions of individuals and organizations working to advance equity, dignity and human rights in communities across our province.",
       "state": "pending",
       "times_seen": 1,
       "venue": null
@@ -2024,6 +2093,27 @@
         }
       ],
       "sample": "to “Weird Al” Yankovic, is poised to make its Massachusetts debut at the Decibels Film Festival, co-presented by the Salem Film Festival on Saturday, November 21 at 2 p.m. Tickets are available via TightAndNerdyMovie.com or Decibels.eventive.org This feature-length documentary follows the Tight &",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
+    "salem's so sweet festival": {
+      "dates": [],
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "name": "Salem’s So Sweet Festival",
+      "ref_keys": [
+        "0cc66d906d21"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-02-14",
+          "title": "The Good Witch of Salem’s Teddy Bear Tea Party | 2027",
+          "url": "https://goodwitchofsalem.com/products/happy-hearts-teddy-bear-tea-party-2027-copy?_pos=1&amp;_sid=cffb5ceca&amp;_ss=r"
+        }
+      ],
+      "sample": "| Salem, MA 🧸✨ The Good Witch of Salem’s Teddy Bear Tea Party Is Back! ✨🧸 Join us for a loved-filled adventure during Salem’s So Sweet Festival! The Good Witch of Salem invites you to the Historic Hawthorne Hotel in Downtown Salem for her magical Teddy Bear Tea Party, featuring the Polar Bear!",
       "state": "pending",
       "times_seen": 1,
       "venue": null
@@ -2404,6 +2494,27 @@
       "sample": " Ave, Poughkeepsie, NY, United States Open to the Public The Growing STEMz Foundation will be hosting it's first annual STEMz Fest at the Northside Hub! This day will feature an exploration of science, technology, engineering, arts, math as well […] Tue 17 Northside Collaborative Meeting November 17",
       "state": "covered",
       "times_seen": 5,
+      "venue": null
+    },
+    "stratford festival": {
+      "dates": [],
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "name": "Stratford Festival",
+      "ref_keys": [
+        "d16d7adbc782"
+      ],
+      "referrers": [
+        {
+          "source": "bibliocommons",
+          "start": "2027-03-02",
+          "title": "Shakespeare Lectures: Prof. Misha Teramura on Hamlet",
+          "url": "https://tpl.bibliocommons.com/events/6afdbb25d7e98e002c53ac29"
+        }
+      ],
+      "sample": "Misha Teramura will examine Shakespeare’s Hamlet as part of this year’s Shakespeare Lectures in collaboration with the Stratford Festival. No registration is required.",
+      "state": "pending",
+      "times_seen": 1,
       "venue": null
     },
     "sun valley music festival": {

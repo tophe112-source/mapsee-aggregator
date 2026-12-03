@@ -80299,5 +80299,81 @@
     "geocode_suffix": ", Köln",
     "limit": 300,
     "_metro": "Cologne, Germany"
+  },
+  {
+    "name": "Hoffnungszentrum",
+    "category": "community",
+    "_found": "osm:community_centre -> events-manager",
+    "url": "https://hoffnungszentrum.de/events/tags/gebet/?ical=1",
+    "geocode_suffix": ", Leipzig",
+    "limit": 300,
+    "venue": {
+      "name": "Hoffnungszentrum",
+      "city": "Leipzig",
+      "postal_code": "04157",
+      "country": "DE",
+      "lat": 51.3740174,
+      "lon": 12.3743711,
+      "street_hint": "32 Renoirstraße",
+      "aliases": [
+        "centro de esperanza"
+      ],
+      "pin_unnamed": false
+    },
+    "_metro": "Leipzig, Germany"
+  },
+  {
+    "name": "Herz Jesu",
+    "category": "community",
+    "_found": "osm:place_of_worship -> ics",
+    "url": "https://www.st-peterundpaul.de/termine.ics",
+    "geocode_suffix": ", Ratingen",
+    "limit": 300,
+    "_metro": "Dusseldorf, Germany"
+  },
+  {
+    "name": "Hildesheimer Ruder-Club e.V.",
+    "category": "fitness",
+    "_found": "osm:sports_centre -> event-organiser+ics",
+    "url": "https://hildesheimerrc.de/feed/eo-events/",
+    "geocode_suffix": ", Hannover, Germany",
+    "limit": 300,
+    "_metro": "Hannover, Germany"
+  },
+  {
+    "name": "Cimes 19",
+    "category": "community",
+    "_found": "osm:club -> ics",
+    "url": "https://www.cimes19.fr/eventpost/14836.ics",
+    "geocode_suffix": ", Paris",
+    "limit": 300,
+    "_metro": "Paris, France"
+  },
+  {
+    "name": "Quatre Plus",
+    "category": "community",
+    "_found": "osm:club -> my-calendar+jsonld-event",
+    "url": "https://quatreplus.org/?feed=my-calendar-ics",
+    "geocode_suffix": ", Vitry-sur-Seine",
+    "limit": 300,
+    "_metro": "Paris, France"
+  },
+  {
+    "name": "Maison des ensembles",
+    "category": "arts",
+    "_found": "osm:arts_centre -> events-manager",
+    "url": "https://ligueparis.org/informer/evenements/?ical=1",
+    "geocode_suffix": ", Paris, France",
+    "limit": 300,
+    "_metro": "Paris, France"
+  },
+  {
+    "name": "Église protestante unie de l'Annonciation",
+    "category": "community",
+    "_found": "osm:place_of_worship -> ics",
+    "url": "https://annonciation.org/wp-content/uploads/2026/11/pierre-et-le-loup.ics",
+    "geocode_suffix": ", Paris, France",
+    "limit": 300,
+    "_metro": "Paris, France"
   }
 ]
