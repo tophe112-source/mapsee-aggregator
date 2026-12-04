@@ -2911,5 +2911,42 @@
         "end": "17:00"
       }
     ]
+  },
+  {
+    "name": "Pathway of Lights at Green Lake (Seattle, December 2026)",
+    "title_prefix": "Pathway of Lights",
+    "category": "community",
+    "categories": [
+      "outdoors"
+    ],
+    "url": "https://parkways.seattle.gov/2026/11/10/seattle-parks-and-recreation-annual-pathway-of-lights-at-green-lake-park-2026/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-12",
+    "season_end": "2026-12-12",
+    "days": "Saturday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Walk Green Lake's candlelit loop and hear live music from local schools and groups. The Community Center lakeside is one of three music and optional food-donation stops, along with the Aqua Theater and Bathhouse Theater. Illuminated hot-air balloons are weather permitting.",
+    "_flyer": "https://arcseattle.org/wp-content/uploads/2026/10/2026-Pathway-of-Lights.pdf",
+    "_measured": "Seattle Parks, its registration activity #93558, and the Associated Recreation Council corroborate the free 16:30–19:30 PST lake-wide festival. The existing park rows are two separately organised attendee meetups and the separate City renovation consultation.",
+    "sites": [
+      {
+        "name": "Green Lake Park",
+        "address": "7201 E Green Lake Dr N",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98115",
+        "lat": 47.6802687,
+        "lon": -122.3285063,
+        "coords_exact": true,
+        "_coords": "Pin names one official music/food-drive location at Green Lake Community Center. Existing facility_hours_sources.json uses OSM way 34148647 within 19 m of Seattle's facility point.",
+        "start": "16:30",
+        "end": "19:30"
+      }
+    ]
   }
 ]
