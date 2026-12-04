@@ -80512,5 +80512,50 @@
     "geocode_suffix": ", London",
     "limit": 300,
     "_metro": "London, United Kingdom"
+  },
+  {
+    "name": "Dudley and Stourbridge Harriers AC",
+    "category": "community",
+    "_found": "osm:club -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/rdk7kod1bi4md6hv8nbguq0fvk%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Birmingham, United Kingdom",
+    "limit": 300,
+    "_metro": "Birmingham, United Kingdom"
+  },
+  {
+    "name": "Church of All Saints",
+    "category": "community",
+    "_found": "osm:place_of_worship -> events-manager",
+    "url": "https://www.publow-with-pensford-pc.gov.uk/events/?ical=1",
+    "geocode_suffix": ", Bristol",
+    "limit": 300,
+    "_metro": "Bristol, United Kingdom"
+  },
+  {
+    "name": "The Adventurers Club of Los Angeles",
+    "category": "community",
+    "_found": "osm:club -> events-manager",
+    "url": "https://www.adventurersclub.org/events/?ical=1",
+    "geocode_suffix": ", Los Angeles, CA",
+    "limit": 300,
+    "_metro": "Los Angeles, United States"
+  },
+  {
+    "name": "Ukrainian Institute of Modern Art",
+    "category": "arts",
+    "_found": "osm:museum -> ics",
+    "url": "https://uima-chicago.org/calendar/structures-of-exchange-opening-reception.ics",
+    "geocode_suffix": ", Chicago, IL",
+    "limit": 300,
+    "_metro": "Chicago, United States"
+  },
+  {
+    "name": "Ciudad De Alabanza",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/0368c4472b1117c0b702d0d5537c9c8f3b30af847fdf489308491dedaf76b9ef%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Berwyn, IL",
+    "limit": 300,
+    "_metro": "Chicago, United States"
   }
 ]

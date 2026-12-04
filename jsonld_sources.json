@@ -41834,6 +41834,45 @@
         "lon": 151.1332856
       },
       "_metro": "Sydney, Australia"
+    },
+    {
+      "name": "St George's",
+      "category": "community",
+      "_found": "osm:place_of_worship -> wix+jsonld-event",
+      "listing": [
+        "https://www.stgeorgesbrighton.com/"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details-registration/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "St George's",
+        "city": "Brighton",
+        "postal_code": "BN2 1ED",
+        "lat": 50.8181769,
+        "lon": -0.119277
+      },
+      "_metro": "Brighton, United Kingdom"
+    },
+    {
+      "name": "Field Museum",
+      "category": "arts",
+      "_found": "osm:museum -> jsonld-event",
+      "listing": [
+        "https://www.fieldmuseum.org/our-events/meet-a-scientist/meet-a-scientist-armadillos"
+      ],
+      "link_pattern": "https://www\\.fieldmuseum\\.org/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Field Museum",
+        "address": "1400 South DuSable Lake Shore Drive",
+        "city": "Chicago",
+        "region": "IL",
+        "postal_code": "60605",
+        "lat": 41.8662111,
+        "lon": -87.6168966
+      },
+      "_metro": "Chicago, United States"
     }
   ],
   "_not_included": {

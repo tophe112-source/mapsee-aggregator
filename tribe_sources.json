@@ -50799,6 +50799,21 @@
       },
       "_metro": "Canberra, Australia",
       "crawl_delay": 30.0
+    },
+    {
+      "name": "St Nicholas Cathedral",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe+jsonld-event+ics",
+      "base_url": "https://newcastlecathedral.org.uk",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "St Nicholas Cathedral",
+        "city": "Newcastle upon Tyne",
+        "lat": 54.9700797,
+        "lon": -1.6112088
+      },
+      "_metro": "Newcastle upon Tyne, United Kingdom"
     }
   ],
   "_not_included": {
