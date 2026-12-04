@@ -2328,6 +2328,14 @@ def pg_refused_stamp(value: Any) -> Optional[str]:
     return None
 
 
+@functools.lru_cache(maxsize=1)
+def _curated_posters() -> Dict[str, str]:
+    # Key on the import identity so every source for the same row keeps the
+    # selected edition's artwork, including when a later feed omits its image.
+    with open(os.path.join(os.path.dirname(__file__), "curated_posters.json"), encoding="utf-8") as posters:
+        return json.load(posters)
+
+
 def to_row(rec: Dict[str, Any], host_id: str) -> Dict[str, Any]:
     """Map one normalized event -> a public.events row for PostgREST upsert."""
     if "agenda" in rec and rec.get("agenda") is not None:
@@ -2459,7 +2467,7 @@ def to_row(rec: Dict[str, Any], host_id: str) -> Dict[str, Any]:
         "category": category_key,                    # PRIMARY key -> pin colour + emoji (site/js/app.js)
         "categories": extra_categories,              # up to 2 secondaries (migration 0108), or None
         "color_hex": color,                          # provenance pin color (see above)
-        "poster_path": rec.get("poster_image_url") or None,   # external URL → banner + og:image (client/worker pass http(s) through)
+        "poster_path": _curated_posters().get(rec["fingerprint"]) or rec.get("poster_image_url") or None,
         # The ADAPTER's glyph when it has one, else None and the app renders the
         # CATEGORY's emoji — which is what every adapter but the civic-amenity
         # one wants, since a music event should look like a music event. Only
