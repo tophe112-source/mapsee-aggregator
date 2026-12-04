@@ -1,9 +1,9 @@
 {
  "civic": {
-  "country": "JM",
+  "country": "AE",
   "offset": 2140,
   "offsets": {
-   "AE": 0,
+   "AE": 13,
    "AT": 360,
    "AU": 204,
    "BE": 342,
@@ -29,7 +29,7 @@
    "PT": 360,
    "SE": 120,
    "SI": 240,
-   "US": 2521,
+   "US": 2544,
    "ZA": 200
   },
   "visited": [
@@ -248,14 +248,9 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 144,
-  "metro_key": "CA:Vancouver",
-  "stuck": {
-   "CA:Vancouver": {
-    "day": 20261203,
-    "n": 1
-   }
-  }
+  "metro": 166,
+  "metro_key": "GB:Manchester",
+  "stuck": {}
  },
  "osm|community_centre,library": {
   "metro": 225,
@@ -269,21 +264,21 @@
  },
  "socrata": {
   "art events": 0,
-  "community events": 100,
-  "events": 900,
+  "community events": 200,
+  "events": 1000,
   "farmers markets": 0,
   "festivals": 0,
   "fitness classes": 0,
   "library events": 0,
-  "library programs": 100,
-  "parks events": 0,
+  "library programs": 200,
+  "parks events": 100,
   "races permits": 0,
   "recreation classes": 0,
-  "recreation programs": 200,
+  "recreation programs": 300,
   "road races": 0,
-  "special events": 100,
-  "volunteer": 100,
-  "wellness programs": 100,
-  "youth programs": 100
+  "special events": 200,
+  "volunteer": 200,
+  "wellness programs": 200,
+  "youth programs": 200
  }
 }

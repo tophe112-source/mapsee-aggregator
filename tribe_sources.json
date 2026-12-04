@@ -50766,6 +50766,39 @@
         ]
       },
       "_metro": "Nancy, France"
+    },
+    {
+      "name": "Tibetan Association of Alberta",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe+jsonld-event+ics",
+      "base_url": "http://albertatibetan.org",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Tibetan Association of Alberta",
+        "city": "Calgary",
+        "region": "AB",
+        "postal_code": "T2G 3S8",
+        "lat": 51.0321222,
+        "lon": -114.021024,
+        "street_hint": "2339 16A Street SE"
+      },
+      "_metro": "Calgary, Canada"
+    },
+    {
+      "name": "Tuggeranong 55 Plus Club",
+      "category": "community",
+      "_found": "osm:club -> tribe+jsonld-event+ics",
+      "base_url": "https://55plusclub.org.au",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Tuggeranong 55 Plus Club",
+        "lat": -35.4124344,
+        "lon": 149.0671821
+      },
+      "_metro": "Canberra, Australia",
+      "crawl_delay": 30.0
     }
   ],
   "_not_included": {

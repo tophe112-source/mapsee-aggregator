@@ -41778,6 +41778,62 @@
         "lon": 3.8557219
       },
       "_metro": "Montpellier, France"
+    },
+    {
+      "name": "Fairview Presbyterian Church",
+      "category": "community",
+      "_found": "osm:place_of_worship -> wix",
+      "listing": [
+        "https://www.fairviewchurch.ca/"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/events-1/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Fairview Presbyterian Church",
+        "address": "2725 Fir Street",
+        "city": "Vancouver",
+        "region": "BC",
+        "lat": 49.2615037,
+        "lon": -123.1414275
+      },
+      "_metro": "Vancouver, Canada"
+    },
+    {
+      "name": "The Union",
+      "category": "music",
+      "_found": "osm:music_venue -> wix",
+      "listing": [
+        "https://www.theunionkw.com/shows"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/events/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "The Union",
+        "lat": 43.4385636,
+        "lon": -80.4728262
+      },
+      "_metro": "Kitchener, Canada"
+    },
+    {
+      "name": "Climb Fit Macquarie",
+      "category": "fitness",
+      "_found": "osm:sports_centre -> modern-events+jsonld-event",
+      "listing": [
+        "https://www.climbfit.com.au/whats-on/events/"
+      ],
+      "link_pattern": "https://www\\.climbfit\\.com\\.au/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Climb Fit Macquarie",
+        "address": "3 Waterloo Road",
+        "region": "NSW",
+        "postal_code": "2113",
+        "lat": -33.7881212,
+        "lon": 151.1332856
+      },
+      "_metro": "Sydney, Australia"
     }
   ],
   "_not_included": {

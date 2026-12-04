@@ -237,9 +237,10 @@
     "brisasia festival": {
       "dates": [],
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "name": "BrisAsia Festival",
       "ref_keys": [
+        "0281b6700883",
         "0b9c44f312ae",
         "0e0519d4cf47",
         "1237cc32a57f",
@@ -303,7 +304,7 @@
       ],
       "sample": "Bookings required: Yes BrisAsia Comedy Gala is presented as part of BrisAsia Festival . Stories, surprises and seriously opinionated Aunties are taking over the stage for one unforgettable night! Discover multicultural and multilingual improv comedy inspired by real stories from Asian-Australian",
       "state": "pending",
-      "times_seen": 28,
+      "times_seen": 29,
       "venue": null
     },
     "cascadia nw arts and music festival": {
@@ -374,6 +375,27 @@
       "sample": "Join The Nomads for our annual morning walk as part of the Chillout Festival, along the Lerderderg Track and through the Wombat State Forest, and make new friends along the way. GRADE | LENGTH | TYPE: Choice of two circuit walks (graded according to the AWTGS: Australian Walking Tracks Grading",
       "state": "pending",
       "times_seen": 2,
+      "venue": null
+    },
+    "china's laba festival": {
+      "dates": [],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "name": "China’s Laba Festival",
+      "ref_keys": [
+        "23ce87e28884"
+      ],
+      "referrers": [
+        {
+          "source": "bibliocommons",
+          "start": "2027-01-15",
+          "title": "Betwixt & BeTWEEN: Miniature Meal Magnets",
+          "url": "https://halifax.bibliocommons.com/events/6ae25246de300e00451d8a8b"
+        }
+      ],
+      "sample": "In honour of China’s Laba Festival we’re making miniature food magnets with polymer clay. Eating Laba Porridge is an important element of the Laba Festival and it is considered lucky to include at least eight ingredients, so we’re going to try to add eight tiny elements to our miniature meal",
+      "state": "pending",
+      "times_seen": 1,
       "venue": null
     },
     "contemporanea film festival": {
@@ -501,6 +523,27 @@
         }
       ],
       "sample": "19u00 deuren open 19u30 inleiding 20u15 start film Vertoning in het kader van Dagen van de Sociale Film festival.",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
+    "data privacy week": {
+      "dates": [],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "name": "Data Privacy Week",
+      "ref_keys": [
+        "85cd75ccb3d9"
+      ],
+      "referrers": [
+        {
+          "source": "ics:the-seattle-public-library---events-(seattle)",
+          "start": "2027-01-26",
+          "title": "Data and Ethics",
+          "url": "https://www.spl.org/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D214829236"
+        }
+      ],
+      "sample": "Join Seattle IT to learn more during Data Privacy Week.",
       "state": "pending",
       "times_seen": 1,
       "venue": null
@@ -655,6 +698,27 @@
         }
       ],
       "sample": "The Dixon Public Library is hosting two special holiday storytelling sessions during the Downtown Dixon Christmas Tree Lighting Festival. Bring the family and join us for a magical seasonal story!",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
+    "el fresco artspace and littlest art fair": {
+      "dates": [],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "name": "El Fresco ArtSpace and Littlest Art Fair",
+      "ref_keys": [
+        "513dacda7b86"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2026-12-05",
+          "title": "Cafecito Conversations—Littlest Art Fair",
+          "url": "https://museumofmiami.org/event/cafecito-conversations-littlest-art-fair/"
+        }
+      ],
+      "sample": "Presented in partnership with El Fresco ArtSpace and Littlest Art Fair. Cafecito Conversations is presented in collaboration with Cienfuegos Coffee. About Littlest Art Fair December 1–7, 2026 | Little Havana, Miami Miami artists take center stage during Art Week! The second annual Littlest Art Fair",
       "state": "pending",
       "times_seen": 1,
       "venue": null
@@ -2825,6 +2889,36 @@
       "sample": "CAM is pleased to partner with the 35th Annual Whitaker St. Louis International Film Festival to present a gallery talk and film screening event that explores the world of contemporary art through a cinematic lens. In collaboration with the Goethe-Institut St. Louis, the event explores connections b",
       "state": "pending",
       "times_seen": 1,
+      "venue": null
+    },
+    "winter break week": {
+      "dates": [
+        "2026-12-21"
+      ],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "name": "Winter Break week",
+      "ref_keys": [
+        "2684d388333f",
+        "4206138e02e9"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2026-12-21",
+          "title": "OPEN Holiday Break",
+          "url": "https://discoveryworld.org/calendar-of-events/open-holiday-break-3/"
+        },
+        {
+          "source": "tribe",
+          "start": "2026-12-26",
+          "title": "OPEN Holiday Break",
+          "url": "https://discoveryworld.org/calendar-of-events/open-holiday-break-2/"
+        }
+      ],
+      "sample": "Discovery World is OPEN with special hours during Winter Break week. – Monday, December 21, 2026 – Wednesday, December 23, 2026 – Saturday, December 26, 2026 – Sunday, January 3, 2026 CLOSED – Thursday, December 24, 2026 & Friday, December 26, 2026",
+      "state": "pending",
+      "times_seen": 2,
       "venue": null
     },
     "winter festival of lights": {

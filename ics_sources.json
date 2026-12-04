@@ -80384,5 +80384,133 @@
     "geocode_suffix": ", Lyon, France",
     "limit": 300,
     "_metro": "Lyon, France"
+  },
+  {
+    "name": "St. Pete Beach — Library Events",
+    "category": "learning",
+    "url": "https://www.stpetebeach.org/common/modules/iCalendar/iCalendar.aspx?catID=25&feed=calendar",
+    "geocode_suffix": ", St. Pete Beach, Florida",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Library Events]",
+    "_metro": "St. Pete Beach, Florida",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "St. Pete Beach — Community Events",
+    "category": "community",
+    "url": "https://www.stpetebeach.org/common/modules/iCalendar/iCalendar.aspx?catID=28&feed=calendar",
+    "geocode_suffix": ", St. Pete Beach, Florida",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Community Events]",
+    "_metro": "St. Pete Beach, Florida",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "St. Pete Beach — Parks & Rec Catalog Calendar",
+    "category": "community",
+    "url": "https://www.stpetebeach.org/common/modules/iCalendar/iCalendar.aspx?catID=30&feed=calendar",
+    "geocode_suffix": ", St. Pete Beach, Florida",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Parks & Rec Catalog Calendar]",
+    "_metro": "St. Pete Beach, Florida",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Sanger — Library",
+    "category": "learning",
+    "url": "https://www.sangertexas.org/common/modules/iCalendar/iCalendar.aspx?catID=27&feed=calendar",
+    "geocode_suffix": ", Sanger, Texas",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Library]",
+    "_metro": "Sanger, Texas",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Port Jervis — Emergency Warning Siren Test",
+    "category": "community",
+    "url": "https://www.portjervisny.gov/common/modules/iCalendar/iCalendar.aspx?catID=37&feed=calendar",
+    "geocode_suffix": ", Port Jervis, New York",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Emergency Warning Siren Test]",
+    "_metro": "Port Jervis, New York",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Port Jervis — Community Events",
+    "category": "community",
+    "url": "https://www.portjervisny.gov/common/modules/iCalendar/iCalendar.aspx?catID=26&feed=calendar",
+    "geocode_suffix": ", Port Jervis, New York",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Community Events]",
+    "_metro": "Port Jervis, New York",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Cortez — Cortez Public Library Events Calendar",
+    "category": "learning",
+    "url": "https://www.cortezco.gov/common/modules/iCalendar/iCalendar.aspx?catID=33&feed=calendar",
+    "geocode_suffix": ", Cortez, Colorado",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Cortez Public Library Events Calendar]",
+    "_metro": "Cortez, Colorado",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Cortez — Youth Activities",
+    "category": "kids",
+    "url": "https://www.cortezco.gov/common/modules/iCalendar/iCalendar.aspx?catID=30&feed=calendar",
+    "geocode_suffix": ", Cortez, Colorado",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Youth Activities]",
+    "_metro": "Cortez, Colorado",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Cortez — Educational Opportunities",
+    "category": "community",
+    "url": "https://www.cortezco.gov/common/modules/iCalendar/iCalendar.aspx?catID=29&feed=calendar",
+    "geocode_suffix": ", Cortez, Colorado",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Educational Opportunities]",
+    "_metro": "Cortez, Colorado",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Cortez — Cultural / Community Events",
+    "category": "community",
+    "url": "https://www.cortezco.gov/common/modules/iCalendar/iCalendar.aspx?catID=28&feed=calendar",
+    "geocode_suffix": ", Cortez, Colorado",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Cultural / Community Events]",
+    "_metro": "Cortez, Colorado",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Mascoutah",
+    "category": "community",
+    "_found": "civic:city -> civicplus",
+    "url": "https://www.cityofmascoutah.gov/common/modules/iCalendar/iCalendar.aspx?catID=24&feed=calendar",
+    "geocode_suffix": ", Mascoutah, Illinois",
+    "limit": 300,
+    "_metro": "Mascoutah, Illinois",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "The Jewish Museum",
+    "category": "arts",
+    "_found": "osm:museum -> events-manager",
+    "url": "https://jewishmuseum.org.uk/whats-on/events/?ical=1",
+    "geocode_suffix": ", London",
+    "limit": 300,
+    "_metro": "London, United Kingdom"
+  },
+  {
+    "name": "Carribbean Hindu Cultural Society",
+    "category": "community",
+    "_found": "osm:place_of_worship -> ics",
+    "url": "https://calendar.google.com/calendar/ical/688493520a99bf5168987b9398726f53c8d3b0ede4b0f60bb4663474e234c76b%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", London",
+    "limit": 300,
+    "_metro": "London, United Kingdom"
   }
 ]
