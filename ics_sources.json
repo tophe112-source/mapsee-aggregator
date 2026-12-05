@@ -80557,5 +80557,44 @@
     "geocode_suffix": ", Berwyn, IL",
     "limit": 300,
     "_metro": "Chicago, United States"
+  },
+  {
+    "name": "Chanute — Memorial Auditorium",
+    "category": "community",
+    "url": "https://www.chanute.org/common/modules/iCalendar/iCalendar.aspx?catID=24&feed=calendar",
+    "geocode_suffix": ", Chanute, Kansas",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Memorial Auditorium]",
+    "_metro": "Chanute, Kansas",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Socorro",
+    "category": "community",
+    "_found": "civic:city -> events-manager",
+    "url": "https://www.socorronm.gov/events/?ical=1",
+    "geocode_suffix": ", Socorro, New Mexico",
+    "limit": 300,
+    "_metro": "Socorro, New Mexico"
+  },
+  {
+    "name": "Milton — Milton Activity Center & City Events",
+    "category": "community",
+    "url": "https://www.miltonwa.gov/common/modules/iCalendar/iCalendar.aspx?catID=33&feed=calendar",
+    "geocode_suffix": ", Milton, Washington",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Milton Activity Center & City Events]",
+    "_metro": "Milton, Washington",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Anthony",
+    "category": "community",
+    "_found": "civic:city -> civicplus",
+    "url": "https://www.cityofanthonynm.gov/common/modules/iCalendar/iCalendar.aspx?catID=25&feed=calendar",
+    "geocode_suffix": ", Anthony, New Mexico",
+    "limit": 300,
+    "_metro": "Anthony, New Mexico",
+    "crawl_delay": 10.0
   }
 ]

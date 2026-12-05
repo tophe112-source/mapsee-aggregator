@@ -237,7 +237,7 @@
     "brisasia festival": {
       "dates": [],
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "name": "BrisAsia Festival",
       "ref_keys": [
         "0281b6700883",
@@ -248,8 +248,10 @@
         "15a6781699d3",
         "18c4af52ef8c",
         "22981baca62c",
+        "25cfe13ebef3",
         "27bc87a2eb96",
         "3cb7e7650434",
+        "5d3eb19306bf",
         "754b560f1912",
         "7d0ebd02f1f9",
         "8483e81fd7e1",
@@ -304,7 +306,7 @@
       ],
       "sample": "Bookings required: Yes BrisAsia Comedy Gala is presented as part of BrisAsia Festival . Stories, surprises and seriously opinionated Aunties are taking over the stage for one unforgettable night! Discover multicultural and multilingual improv comedy inspired by real stories from Asian-Australian",
       "state": "pending",
-      "times_seen": 29,
+      "times_seen": 31,
       "venue": null
     },
     "cascadia nw arts and music festival": {

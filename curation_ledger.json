@@ -213127,6 +213127,13 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "chanute.org/common/modules/iCalendar/iCalendar.aspx?catID=24&feed=calendar": {
+    "checked": 20261205,
+    "name": "Chanute \u2014 Memorial Auditorium",
+    "reason": "2 vevents / 2 future",
+    "status": "ok",
+    "type": "ics"
+  },
   "chaosbloom.com": {
     "cal_key": "chaosbloom.com/shows",
     "checked": 20261124,
@@ -228412,6 +228419,13 @@
     "status": "fail",
     "type": "civic-city"
   },
+  "ci.lamesa.tx.us": {
+    "checked": 20261205,
+    "name": "Lamesa",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
   "ci.lapeer.mi.us": {
     "checked": 20261201,
     "name": "Lapeer",
@@ -228516,6 +228530,13 @@
     "name": "Oak Grove",
     "reason": "civic probe: no-calendar",
     "status": "fail",
+    "type": "civic-city"
+  },
+  "ci.olney.il.us": {
+    "checked": 20261205,
+    "name": "Olney",
+    "reason": "civic probe: robots.txt Disallow: / (http://www.ci.olney.il.us/robots.txt)",
+    "status": "refused",
     "type": "civic-city"
   },
   "ci.oswego.or.us/library": {
@@ -242286,6 +242307,13 @@
     "status": "fail",
     "type": "civic-city"
   },
+  "cityofanthonynm.gov/common/modules/iCalendar/iCalendar.aspx?catID=25&feed=calendar": {
+    "checked": 20261205,
+    "name": "Anthony",
+    "reason": "64 vevents / 64 future",
+    "status": "ok",
+    "type": "ics"
+  },
   "cityofartesia.us/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar": {
     "checked": 20261129,
     "name": "Artesia \u2014 Home Calendar",
@@ -243392,6 +243420,13 @@
     "checked": 20261129,
     "name": "Graham",
     "reason": "62 events, 10/10 on page 1 future",
+    "status": "ok",
+    "type": "tribe"
+  },
+  "cityofgrahamtexas.com": {
+    "checked": 20261205,
+    "name": "Graham",
+    "reason": "1 events, 1/1 on page 1 future",
     "status": "ok",
     "type": "tribe"
   },
@@ -246216,6 +246251,13 @@
     "reason": "osm probe: http404",
     "status": "probed",
     "type": "osm-venue"
+  },
+  "cityofwharton.com": {
+    "checked": 20261205,
+    "name": "Wharton",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
   },
   "cityofwhitehouse.com": {
     "checked": 20260917,
@@ -271511,6 +271553,13 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "covingtontn.com": {
+    "checked": 20261205,
+    "name": "Covington",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
   "covingtonwa.gov": {
     "checked": 20260913,
     "name": "Covington",
@@ -280479,6 +280528,13 @@
     "reason": "4 events, 4/4 on page 1 future",
     "status": "ok",
     "type": "tribe"
+  },
+  "ctyofsandpoint.com": {
+    "checked": 20261205,
+    "name": "Sandpoint",
+    "reason": "civic probe: robots.txt Disallow: / (http://www.ctyofsandpoint.com/robots.txt)",
+    "status": "refused",
+    "type": "civic-city"
   },
   "ctz.ch": {
     "cal_key": "ctz.ch/kalender",
@@ -715548,6 +715604,13 @@
     "status": "found",
     "type": "osm-venue"
   },
+  "miltonwa.gov/common/modules/iCalendar/iCalendar.aspx?catID=33&feed=calendar": {
+    "checked": 20261205,
+    "name": "Milton \u2014 Milton Activity Center & City Events",
+    "reason": "15 vevents / 15 future",
+    "status": "ok",
+    "type": "ics"
+  },
   "miltton.com/miltton-house": {
     "cal_url": "https://miltton.com/promptready/",
     "checked": 20261113,
@@ -758756,6 +758819,14 @@
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
+  },
+  "mytecumseh.org": {
+    "checked": 20261205,
+    "name": "Tecumseh",
+    "offsite_url": "https://tecumsehparksandrec.recdesk.com/Community/Page?pageId=4143",
+    "reason": "civic probe: offsite:recdesk.com",
+    "status": "fail",
+    "type": "civic-city"
   },
   "mythicclub.ch": {
     "cal_url": "https://mythicclub.ch/events/",
@@ -989082,6 +989153,13 @@
     "reason": "7 events, 7/7 on page 1 future",
     "status": "ok",
     "type": "tribe"
+  },
+  "socorronm.gov/events/?ical=1": {
+    "checked": 20261205,
+    "name": "Socorro",
+    "reason": "95 vevents / 1 future",
+    "status": "ok",
+    "type": "ics"
   },
   "socstjames.com": {
     "checked": 20261105,

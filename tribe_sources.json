@@ -50814,6 +50814,18 @@
         "lon": -1.6112088
       },
       "_metro": "Newcastle upon Tyne, United Kingdom"
+    },
+    {
+      "name": "Graham",
+      "category": "community",
+      "_found": "civic:city -> tribe+jsonld-event+ics",
+      "base_url": "https://www.cityofgrahamtexas.com",
+      "within_days": 365,
+      "max_pages": 15,
+      "default_city": "Graham",
+      "default_region": "Texas",
+      "default_country": "US",
+      "_metro": "Graham, Texas"
     }
   ],
   "_not_included": {
