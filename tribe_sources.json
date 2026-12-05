@@ -50826,6 +50826,59 @@
       "default_region": "Texas",
       "default_country": "US",
       "_metro": "Graham, Texas"
+    },
+    {
+      "name": "Fourth Presbyterian Church",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe+jsonld-event",
+      "base_url": "https://4thpres.org",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Fourth Presbyterian Church",
+        "address": "5500 River Road",
+        "city": "Bethesda",
+        "region": "MD",
+        "postal_code": "20816",
+        "lat": 38.9688029,
+        "lon": -77.1109142
+      },
+      "_metro": "Washington DC, United States"
+    },
+    {
+      "name": "Hillside Community Church",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe+jsonld-event+ics",
+      "base_url": "https://www.hillsidemedford.org",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Hillside Community Church",
+        "address": "144 North Street",
+        "city": "Medford",
+        "postal_code": "02155",
+        "lat": 42.4111446,
+        "lon": -71.1274591
+      },
+      "_metro": "Boston, United States"
+    },
+    {
+      "name": "NRG Ballroom",
+      "category": "fitness",
+      "_found": "osm:dance -> tribe+jsonld-event+ics",
+      "base_url": "https://nrgballroom.com",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "NRG Ballroom",
+        "address": "931 East Elliot Road",
+        "city": "Tempe",
+        "region": "AZ",
+        "postal_code": "85284",
+        "lat": 33.3479286,
+        "lon": -111.9269048
+      },
+      "_metro": "Phoenix, United States"
     }
   ],
   "_not_included": {

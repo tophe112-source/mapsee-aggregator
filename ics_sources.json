@@ -80596,5 +80596,40 @@
     "limit": 300,
     "_metro": "Anthony, New Mexico",
     "crawl_delay": 10.0
+  },
+  {
+    "name": "DC Dream Center",
+    "category": "community",
+    "_found": "osm:community_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c_e77859003ec936dec149e05217a00062c5fde51e93816bab1a6d995d884267f3%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Washington DC, United States",
+    "limit": 300,
+    "venue": {
+      "name": "DC Dream Center",
+      "postal_code": "20020",
+      "lat": 38.8709163,
+      "lon": -76.9665297,
+      "street_hint": "2826 Q Street Southeast",
+      "pin_unnamed": false
+    },
+    "_metro": "Washington DC, United States"
+  },
+  {
+    "name": "Bent Water Brewing Company",
+    "category": "food",
+    "_found": "osm:brewery -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/9d3050c94b0b12999715ed2aa79be9db62b5fc4d5edd2fa6e204c9f7e5ac79d3%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Lynn, MA",
+    "limit": 300,
+    "_metro": "Boston, United States"
+  },
+  {
+    "name": "Diamond Factory",
+    "category": "arts",
+    "_found": "osm:gallery -> events-manager",
+    "url": "https://somartspace.org/events/tags/sale/?ical=1",
+    "geocode_suffix": ", Somerville, MA",
+    "limit": 300,
+    "_metro": "Boston, United States"
   }
 ]

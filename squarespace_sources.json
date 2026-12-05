@@ -11281,6 +11281,39 @@
         "street_hint": "97 Green Street"
       },
       "_metro": "New York, United States"
+    },
+    {
+      "name": "Saint Thomas Aquinas Catholic Church",
+      "category": "community",
+      "_found": "osm:place_of_worship -> squarespace",
+      "collection": "https://www.stadallas.org/events",
+      "max_events": 200,
+      "venue": {
+        "name": "Saint Thomas Aquinas Catholic Church",
+        "address": "6306 Kenwood Avenue",
+        "city": "Dallas",
+        "region": "TX",
+        "postal_code": "75214",
+        "lat": 32.8321743,
+        "lon": -96.7545798
+      },
+      "_metro": "Dallas, United States"
+    },
+    {
+      "name": "The First Parish in Cambridge",
+      "category": "community",
+      "_found": "osm:place_of_worship -> squarespace",
+      "collection": "https://www.firstparishcambridge.org/events",
+      "max_events": 200,
+      "venue": {
+        "name": "The First Parish in Cambridge",
+        "address": "3 Church Street",
+        "city": "Cambridge",
+        "postal_code": "02138",
+        "lat": 42.3745642,
+        "lon": -71.1194329
+      },
+      "_metro": "Boston, United States"
     }
   ],
   "_not_included": {

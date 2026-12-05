@@ -248,14 +248,9 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 182,
-  "metro_key": "US:Dallas",
-  "stuck": {
-   "US:Dallas": {
-    "day": 20261205,
-    "n": 1
-   }
-  }
+  "metro": 190,
+  "metro_key": "US:Seattle",
+  "stuck": {}
  },
  "osm|community_centre,library": {
   "metro": 225,
