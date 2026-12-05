@@ -2948,5 +2948,76 @@
         "end": "19:30"
       }
     ]
+  },
+  {
+    "name": "The Great Gingerbread Bash (Seattle, December 2026)",
+    "title_prefix": "The Great Gingerbread Bash",
+    "category": "community",
+    "categories": [
+      "music"
+    ],
+    "url": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/87936?from_original_cui=true&locale=en-US&onlineSiteId=0",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-18",
+    "season_end": "2026-12-18",
+    "days": "Friday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Build gingerbread, hear holiday music and share food at a free all-ages celebration in the Hiawatha Community Center gym. Register through Seattle Parks for activity #93827.",
+    "_measured": "Seattle Parks' holiday roundup, fall brochure and ActiveNet activity #93827 agree on December 18 from 17:00–19:00 PST, free. Public Mapsee readback found no matching event in 26 West Seattle rows for December 18.",
+    "sites": [
+      {
+        "name": "Hiawatha Community Center",
+        "address": "2700 California Ave SW",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98116",
+        "lat": 47.5781549,
+        "lon": -122.3843997,
+        "coords_exact": true,
+        "_coords": "The event listing names Hiawatha CC Gym. The city's venue page places the gym on the lower level. facility_hours_sources.json uses the building footprint, OSM way 53610787 within 15 m of the City's facility point.",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "name": "Field Market Christmas Edition (Johannesburg, South Africa)",
+    "title_prefix": "Field Market Christmas Edition",
+    "category": "market",
+    "categories": [
+      "food",
+      "outdoors"
+    ],
+    "url": "https://fieldmarket.co.za/day-market/",
+    "timezone": "Africa/Johannesburg",
+    "season_start": "2026-12-12",
+    "season_end": "2026-12-12",
+    "days": "Saturday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "ZAR"
+    },
+    "blurb": "Shop for locally made goods and enjoy live acoustic music and a children's play area at this open-air Christmas market. Parking in the main field costs R10 per car.",
+    "_measured": "2026-12-05: organizer's official day-market page returned HTTP 200 under robots permission with a 20-second crawl delay. It lists the December 12 Christmas market, 09:00–15:00 SAST, free entry and R10 main-field parking. A December 12 public Nearby query found two other events within a roughly 6 km box and zero matches. This entry is for the confirmed 2026 date only.",
+    "sites": [
+      {
+        "name": "Field & Study Park",
+        "address": "11 Louise Avenue, Parkmore",
+        "city": "Johannesburg",
+        "country": "ZA",
+        "lat": -26.087046,
+        "lon": 28.029305,
+        "coords_exact": true,
+        "_coords": "Organizer's published day-market venue coordinates and address at https://fieldmarket.co.za/location/",
+        "start": "09:00",
+        "end": "15:00"
+      }
+    ]
   }
 ]
