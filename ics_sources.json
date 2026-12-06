@@ -80698,5 +80698,51 @@
       }
     ],
     "_note": "2026-12-06: robots.txt returned 404 and the advertised iCal returned HTTP 200. A live adapter replay kept four of 30 VEVENTs at Werksalon across Dec 17, Jan 20, Feb 17 and Mar 17 with zero geocodes. All four event detail links returned HTTP 200. Four full-day public Nearby checks found five unrelated listings and zero duplicates. The exact LOCATION pin uses the venue's own GeoCoordinates and geo.position. The co-organizer's series page at https://werksalon.at/repair-cafe-fuer-elektrogeraete/ confirms the dates and free attendance, optional donations, drop-in access and arrival at least 30 minutes before close. The ICS has blank descriptions and no structured admission. Use only one intake source for these dates."
+  },
+  {
+    "name": "BK Historic House and Gardens",
+    "category": "arts",
+    "_found": "osm:museum -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/7bvv8bjpt8mvq99l593m8sr6v4%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", New Orleans, United States",
+    "limit": 300,
+    "_metro": "New Orleans, United States"
+  },
+  {
+    "name": "LGBT Center of Raleigh",
+    "category": "community",
+    "_found": "osm:community_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c_vtvh7m2dboea308penr1fs41nk%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Raleigh, NC",
+    "limit": 300,
+    "venue": {
+      "name": "LGBT Center of Raleigh",
+      "city": "Raleigh",
+      "region": "NC",
+      "postal_code": "27601",
+      "lat": 35.7781753,
+      "lon": -78.639904,
+      "street_hint": "19 West Hargett Street",
+      "pin_unnamed": false
+    },
+    "_metro": "Raleigh, United States"
+  },
+  {
+    "name": "The Bookstore at Southern",
+    "category": "learning",
+    "_found": "osm:books -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/33dsmih8p0cbomu5vkagi19sjk%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Louisville, United States",
+    "limit": 300,
+    "_metro": "Louisville, United States"
+  },
+  {
+    "name": "Sprak Skatepark",
+    "category": "fitness",
+    "_found": "osm:sports_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c_365f349cd6156b6a56d17c9c92e19037f54c4d799e0e9279fdd1a2655a7d9e3c%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Louisville, United States",
+    "limit": 300,
+    "_metro": "Louisville, United States"
   }
 ]

@@ -248,8 +248,8 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 205,
-  "metro_key": "US:Kansas City",
+  "metro": 220,
+  "metro_key": "US:Oklahoma City",
   "stuck": {}
  },
  "osm|community_centre,library": {

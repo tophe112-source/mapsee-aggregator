@@ -50919,6 +50919,24 @@
         ]
       },
       "_metro": "Minneapolis, United States"
+    },
+    {
+      "name": "Crosstown Arts",
+      "category": "arts",
+      "_found": "osm:gallery -> tribe+jsonld-event+ics",
+      "base_url": "https://crosstownarts.org",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Crosstown Arts",
+        "address": "1350 Concourse Avenue",
+        "city": "Memphis",
+        "region": "TN",
+        "postal_code": "38104",
+        "lat": 35.1526388,
+        "lon": -90.0130329
+      },
+      "_metro": "Memphis, United States"
     }
   ],
   "_not_included": {
