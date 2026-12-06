@@ -80631,5 +80631,49 @@
     "geocode_suffix": ", Somerville, MA",
     "limit": 300,
     "_metro": "Boston, United States"
+  },
+  {
+    "name": "IJA Miami",
+    "category": "community",
+    "_found": "osm:place_of_worship -> ics",
+    "url": "https://www.ijamiami.org/assets/ija-events.ics",
+    "geocode_suffix": ", Hialeah Gardens, FL",
+    "limit": 300,
+    "_metro": "Miami, United States"
+  },
+  {
+    "name": "GFWC Tampa Woman's Club",
+    "category": "community",
+    "_found": "osm:community_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/info%40gfwctampawomansclub.org/public/basic.ics",
+    "geocode_suffix": ", Tampa ",
+    "limit": 300,
+    "venue": {
+      "name": "GFWC Tampa Woman's Club",
+      "city": "Tampa ",
+      "lat": 27.9199595,
+      "lon": -82.4907551,
+      "street_hint": "2901 Bayshore Boulevard",
+      "pin_unnamed": false
+    },
+    "_metro": "Tampa, United States"
+  },
+  {
+    "name": "Datura",
+    "category": "fitness",
+    "_found": "osm:dance -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c871417a45831648cf20c68509e0829c46ee549b6707387b67fdd290eeaaf759%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Portland",
+    "limit": 300,
+    "_metro": "Portland OR, United States"
+  },
+  {
+    "name": "Las Vegas Buddhist Sangha",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/info%40lvbs.org/public/basic.ics",
+    "geocode_suffix": ", North Las Vegas, NV",
+    "limit": 300,
+    "_metro": "Las Vegas, United States"
   }
 ]

@@ -73,6 +73,27 @@
       "times_seen": 1,
       "venue": null
     },
+    "arizona sci-tech festival": {
+      "dates": [],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "name": "Arizona Sci-Tech Festival",
+      "ref_keys": [
+        "f1df5a5c7581"
+      ],
+      "referrers": [
+        {
+          "source": "bibliocommons",
+          "start": "2027-02-20",
+          "title": "Hamilton Family STEAM Day",
+          "url": "https://chandler.bibliocommons.com/events/6b132bb6ad4af600f89a1806"
+        }
+      ],
+      "sample": "February is the month to explore all things STEAM, as part of the Arizona Sci-Tech Festival. Hamilton Library is partnering with STEM Clubs at Hamilton High School for a great afternoon of discovery! Families are invited to stop by the Hamilton library between 2 to 3 pm to explore different stations",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
     "ashland festival of lights parade": {
       "dates": [],
       "first_seen": "2026-11-08",
@@ -237,7 +258,7 @@
     "brisasia festival": {
       "dates": [],
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "name": "BrisAsia Festival",
       "ref_keys": [
         "0281b6700883",
@@ -258,6 +279,7 @@
         "88f7183722c0",
         "96fc8d3b1ac3",
         "9cfe592769b9",
+        "9e4e855d7bb1",
         "adab3aca01b0",
         "b36fe16fd9b2",
         "b4af08290a4d",
@@ -268,6 +290,7 @@
         "da491e39054a",
         "da8684b8ae8f",
         "de886b95795d",
+        "f201bc5871cb",
         "f74b98a0e47c",
         "fc7329b96805",
         "fd3bed4bd29f"
@@ -306,7 +329,7 @@
       ],
       "sample": "Bookings required: Yes BrisAsia Comedy Gala is presented as part of BrisAsia Festival . Stories, surprises and seriously opinionated Aunties are taking over the stage for one unforgettable night! Discover multicultural and multilingual improv comedy inspired by real stories from Asian-Australian",
       "state": "pending",
-      "times_seen": 31,
+      "times_seen": 33,
       "venue": null
     },
     "cascadia nw arts and music festival": {
@@ -424,11 +447,12 @@
     "copenhagen jazz festival": {
       "dates": [],
       "first_seen": "2026-11-08",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-06",
       "name": "Copenhagen Jazz Festival",
       "ref_keys": [
         "0255d511df19",
         "0a6b63126c7f",
+        "32aebbc9c5ff",
         "405eb11cd6d7",
         "47df42a26d55",
         "656150b0129f",
@@ -484,7 +508,7 @@
       ],
       "sample": "Our Sunday services are also an integral part of the annual Copenhagen Jazz Festival. We welcome everyone equally, regardless of nationality, denomination, gender or sexuality. Pastor: Maria Fihl Music Morten Kjær – vokal Claus Waidtløw – tenorsax Olivier Antunes – piano 8 November 2026 1 pm – 2 pm ",
       "state": "pending",
-      "times_seen": 22,
+      "times_seen": 23,
       "venue": null
     },
     "coventry village's winter wonder holiday fest": {
@@ -1811,6 +1835,27 @@
       "times_seen": 18,
       "venue": null
     },
+    "ni science festival": {
+      "dates": [],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "name": "NI Science Festival",
+      "ref_keys": [
+        "1c2e6adf4e8b"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-02-19",
+          "title": "Northern Ireland’s Linguistic Time Machine",
+          "url": "https://linenhall.com/event/northern-irelands-linguistic-time-machine/"
+        }
+      ],
+      "sample": "This event is part of the NI Science Festival 2027.",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
     "north country festival of trees": {
       "dates": [],
       "first_seen": "2026-11-13",
@@ -2138,6 +2183,27 @@
       "sample": "vendita solo posti a sedere) e il 6 luglio 2027 alla Cavea Auditorium Parco della Musica Ennio Morricone nell’ambito di Roma Summer Fest. Biglietti in vendita secondo le seguenti modalità: in prevendita il 16 settembre 2026 tramite il sito dell'artista dalle ore 10:00 vendita generale su Mc2 Live, V",
       "state": "pending",
       "times_seen": 3,
+      "venue": null
+    },
+    "saint augustine film festival": {
+      "dates": [],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "name": "Saint Augustine Film Festival",
+      "ref_keys": [
+        "c3d4975c6e3a"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-01-08",
+          "title": "World Premier: Sacred Ground at St. Augustine Film Festival",
+          "url": "https://dosafl.com/event/world-premier-sacred-gound-at-st-augustine-film-festival/"
+        }
+      ],
+      "sample": "Joseph at a special screening of the documentary Sacred Ground during the Saint Augustine Film Festival. The film tells the story of eight Sisters who arrived in Florida in 1866 to educate newly freed Black Americans and the lasting impact of their faith, courage and service. The screening will be",
+      "state": "pending",
+      "times_seen": 1,
       "venue": null
     },
     "salem film festival": {
@@ -2511,6 +2577,29 @@
       "sample": "This event is part of the Spirit & Place Festival (Nov. 5–15). Learn more at spiritandplace.org. The Indianapolis Common Read Conversation is a Spirit & Place event.",
       "state": "pending",
       "times_seen": 2,
+      "venue": null
+    },
+    "squirrel fest": {
+      "dates": [
+        "2026-12-05/2026-12-13"
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "name": "Squirrel Fest",
+      "ref_keys": [
+        "5a91f8c9db2a"
+      ],
+      "referrers": [
+        {
+          "source": "ics:university-of-utah-events-(salt-lake-city)",
+          "start": "2026-12-09",
+          "title": "Ask a Mammalogist: Squirrel Edition",
+          "url": "https://nhmu.utah.edu/events/ask-mammalogist-squirrel-edition"
+        }
+      ],
+      "sample": "about squirrels! Come chat with mammalogist and NHMU Vertebrate Collections Manager Destiny Gonzalez as we celebrate Squirrel Fest 2026, which runs from December 5-13! You'll be able to examine museum specimens and ask Gonzalez your questions about the squirrel species here in Utah. This event is",
+      "state": "covered",
+      "times_seen": 1,
       "venue": null
     },
     "stemz fest": {

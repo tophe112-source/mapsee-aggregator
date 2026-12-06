@@ -50879,6 +50879,46 @@
         "lon": -111.9269048
       },
       "_metro": "Phoenix, United States"
+    },
+    {
+      "name": "Big Brothers Big Sisters",
+      "category": "community",
+      "_found": "osm:social_facility -> tribe+jsonld-event+ics",
+      "base_url": "https://www.bigstwincities.org",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Big Brothers Big Sisters",
+        "address": "3110 North Washington Avenue",
+        "city": "Minneapolis",
+        "region": "MN",
+        "postal_code": "55411",
+        "lat": 45.0123571,
+        "lon": -93.281527
+      },
+      "_metro": "Minneapolis, United States"
+    },
+    {
+      "name": "Como Community Center",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe+gcal-embed",
+      "base_url": "https://cscc.umn.edu",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Como Community Center",
+        "city": "Minneapolis",
+        "region": "MN",
+        "postal_code": "55414",
+        "country": "US",
+        "lat": 44.9889591,
+        "lon": -93.2147978,
+        "street_hint": "1024 27th Avenue Southeast",
+        "aliases": [
+          "CSCC"
+        ]
+      },
+      "_metro": "Minneapolis, United States"
     }
   ],
   "_not_included": {

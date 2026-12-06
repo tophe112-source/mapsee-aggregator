@@ -41873,6 +41873,86 @@
         "lon": -87.6168966
       },
       "_metro": "Chicago, United States"
+    },
+    {
+      "name": "Level 1",
+      "category": "music",
+      "_found": "osm:music_venue -> jsonld-event",
+      "listing": [
+        "https://level1seattle.com/events"
+      ],
+      "link_pattern": "https://level1seattle\\.com/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Level 1",
+        "address": "1930 3rd Avenue",
+        "city": "Seattle",
+        "postal_code": "98101",
+        "lat": 47.6127009,
+        "lon": -122.3402518
+      },
+      "_metro": "Seattle, United States"
+    },
+    {
+      "name": "Bloom Nightclub",
+      "category": "music",
+      "_found": "osm:nightclub -> jsonld-event",
+      "listing": [
+        "https://novasd.com/event/noizu-nova-sd-san-diego-2027-1-16/"
+      ],
+      "link_pattern": "https://novasd\\.com/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Bloom Nightclub",
+        "address": "919 4th Avenue",
+        "city": "San Diego",
+        "region": "CA",
+        "postal_code": "92101",
+        "lat": 32.7148146,
+        "lon": -117.160628
+      },
+      "_metro": "San Diego, United States"
+    },
+    {
+      "name": "Music Box",
+      "category": "music",
+      "_found": "osm:nightclub -> jsonld-event",
+      "listing": [
+        "https://musicboxsd.com/shows/"
+      ],
+      "link_pattern": "https://musicboxsd\\.com/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Music Box",
+        "address": "1337 India Street",
+        "city": "San Diego",
+        "region": "CA",
+        "postal_code": "92101",
+        "lat": 32.7194277,
+        "lon": -117.1680307
+      },
+      "_metro": "San Diego, United States"
+    },
+    {
+      "name": "Queen of Peace Catholic Church",
+      "category": "community",
+      "_found": "osm:place_of_worship -> wix",
+      "listing": [
+        "https://www.queenofpeace.net/parish-events"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Queen of Peace Catholic Church",
+        "address": "13120 East Kentucky Avenue",
+        "city": "Aurora",
+        "region": "CO",
+        "postal_code": "80012",
+        "lat": 39.6988369,
+        "lon": -104.8364205
+      },
+      "_metro": "Denver, United States"
     }
   ],
   "_not_included": {
