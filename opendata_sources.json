@@ -160,6 +160,7 @@
   {
     "name": "My CHI. My Future. Youth Programs (Chicago)",
     "url": "https://data.cityofchicago.org/resource/w22p-bfyb.json",
+    "select_mapped_columns": true,
     "app_token": null,
     "category": "kids",
     "where": "start_date_and_time > '{now}' AND start_date_and_time < '{now+21d}' AND org_name != 'Chicago Public Library'",

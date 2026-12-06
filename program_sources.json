@@ -3019,5 +3019,71 @@
         "end": "15:00"
       }
     ]
+  },
+  {
+    "name": "Winter Bonsai Solstice (Federal Way, December 2026)",
+    "title_prefix": "Winter Bonsai Solstice",
+    "category": "outdoors",
+    "categories": [
+      "arts",
+      "community"
+    ],
+    "url": "https://pacificbonsaimuseum.org/events/a-bonsai-solstice-2026-2/?occurrence=2026-12-12",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-12",
+    "season_end": "2026-12-12",
+    "days": "Saturday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Stroll through the museum’s outdoor bonsai collection after dark and see the candlelit Winter Silhouettes exhibit. Hot chocolate is free. Food and gifts are available for purchase, and donations are optional. Bring a flashlight.",
+    "_measured": "Organizer’s event page, press release and independently inspected dated flyer agree on December 12, 4–7 PM PST, and free admission. Public Mapsee readback found no match in five broad area rows.",
+    "sites": [
+      {
+        "name": "Pacific Bonsai Museum",
+        "address": "2515 S 336th St",
+        "city": "Federal Way",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98001",
+        "lat": 47.2938338,
+        "lon": -122.3020013,
+        "coords_exact": true,
+        "_coords": "Museum's public directions link resolves to these destination coordinates, on the outdoor exhibit grounds; its official visitor address and flyer agree on 2515 S 336th Street.",
+        "start": "16:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "name": "Rooted in Reciprocity: Tend Together (Seattle, December 17, 2026)",
+    "title_prefix": "Rooted in Reciprocity: Tend Together",
+    "category": "volunteer",
+    "url": "https://seattle.greencitypartnerships.org/event/45431/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-17",
+    "season_end": "2026-12-17",
+    "days": "Thursday",
+    "horizon_days": 30,
+    "blurb": "Help Seward Park Audubon Center restore habitat by removing introduced plants or planting native species. Meet at the restroom building beside Picnic Shelter 3 in upper Seward Park. Tools and materials are provided. All ages are welcome. Register through the organizer.",
+    "_measured": "The Green Seattle Partnership detail confirms December 17, 11 AM–1 PM PST, with 15 volunteer places and the exact restroom meeting point. No match in 12 nearby Dec 17 public Mapsee rows. December 5 was a separate occurrence.",
+    "sites": [
+      {
+        "name": "Seward Park, upper loop restrooms",
+        "address": "5900 Lake Washington Blvd S",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98118",
+        "lat": 47.5512602,
+        "lon": -122.2548617,
+        "coords_exact": true,
+        "_coords": "Publisher names the upper-loop restroom next to Shelter 3; OSM restroom way 1361607938 and City of Seattle Seward Park picnic map.",
+        "start": "11:00",
+        "end": "13:00"
+      }
+    ]
   }
 ]

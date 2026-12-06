@@ -80675,5 +80675,28 @@
     "geocode_suffix": ", North Las Vegas, NV",
     "limit": 300,
     "_metro": "Las Vegas, United States"
+  },
+  {
+    "name": "Repair Team Wien at Werksalon (Vienna, Austria)",
+    "url": "https://www.repairteam-wien.at/?post_type=tribe_events&ical=1",
+    "category": "community",
+    "within_days": 120,
+    "skip_title": "^(?!Repair Café Werksalon$)",
+    "attendance_note": "Die Teilnahme ist kostenlos. Freiwillige Spenden sind willkommen. Ohne Anmeldung. Bitte komm spätestens 30 Minuten vor Schluss.",
+    "location_overrides": [
+      {
+        "location": "Werksalon, Stadlauer Str. 41A/Hof 4, 1220 Wien",
+        "venue": {
+          "name": "Werksalon Co-Making Space",
+          "address": "Stadlauer Straße 41A, Hof 4",
+          "city": "Wien",
+          "country": "AT",
+          "lat": 48.2330431,
+          "lon": 16.4561006,
+          "coords_exact": true
+        }
+      }
+    ],
+    "_note": "2026-12-06: robots.txt returned 404 and the advertised iCal returned HTTP 200. A live adapter replay kept four of 30 VEVENTs at Werksalon across Dec 17, Jan 20, Feb 17 and Mar 17 with zero geocodes. All four event detail links returned HTTP 200. Four full-day public Nearby checks found five unrelated listings and zero duplicates. The exact LOCATION pin uses the venue's own GeoCoordinates and geo.position. The co-organizer's series page at https://werksalon.at/repair-cafe-fuer-elektrogeraete/ confirms the dates and free attendance, optional donations, drop-in access and arrival at least 30 minutes before close. The ICS has blank descriptions and no structured admission. Use only one intake source for these dates."
   }
 ]

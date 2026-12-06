@@ -21,6 +21,8 @@ Config per source (JSON):
                  (community / outdoors / arts / music / sports / market / kids / learning / party)
     where        optional SoQL $where filter; "{now}" is replaced with the current UTC time
     limit        max rows to pull (default 1000)
+    select_mapped_columns  request only the named map columns from Socrata
+                 when every mapping names a top-level column in the dataset
     map          which columns hold each field:
                  id, title, description, start, end, venue, address, url,
                  fee        (a price column: 0 -> "Admission: free.", 8 ->
@@ -377,6 +379,8 @@ def _src_timeout(src: Dict[str, Any]) -> float:
 
 def ingest_socrata(store: EventStore, session, src: Dict[str, Any]) -> int:
     params: Dict[str, Any] = {"$limit": src.get("limit", 1000), "$order": src.get("order", ":id")}
+    if src.get("select_mapped_columns"):
+        params["$select"] = ",".join(dict.fromkeys(src["map"].values()))
     where = src.get("where")
     if where:
         # Floating timestamp columns are compared in the configured local zone.

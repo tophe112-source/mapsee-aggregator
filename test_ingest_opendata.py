@@ -10,6 +10,19 @@ import catalog_curate as curator
 
 
 class OpenDataTests(TestCase):
+    def test_chicago_requests_only_the_columns_it_imports(self):
+        sources = json.loads(Path('opendata_sources.json').read_text(encoding='utf-8'))
+        chicago = next(src for src in sources if 'w22p-bfyb' in src['url'])
+        session = Mock()
+        session.get.return_value = Mock(status_code=200)
+        session.get.return_value.json.return_value = []
+        ingest.ingest_socrata(Mock(), session, chicago)
+        params = session.get.call_args.kwargs['params']
+        self.assertEqual(set(params['$select'].split(',')), set(chicago['map'].values()))
+        self.assertEqual(params['$limit'], chicago['limit'])
+        ingest.ingest_socrata(Mock(), session, self.src)
+        self.assertNotIn('$select', session.get.call_args.kwargs['params'])
+
     def setUp(self):
         self.src=next(s for s in json.loads(Path('opendata_sources.json').read_text())
                       if s['name']=='NYC Parks Events')
