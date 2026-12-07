@@ -50950,6 +50950,22 @@
       "default_country": "US",
       "_metro": "Guntersville, Alabama",
       "crawl_delay": 30.0
+    },
+    {
+      "name": "Progression Brewing Company",
+      "category": "food",
+      "_found": "osm:brewery -> tribe+modern-events",
+      "base_url": "https://progressionbrewing.com",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Progression Brewing Company",
+        "address": "300 West Main Street",
+        "postal_code": "06001",
+        "lat": 41.8141034,
+        "lon": -72.8565029
+      },
+      "_metro": "Hartford, United States"
     }
   ],
   "_not_included": {

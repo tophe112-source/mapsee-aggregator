@@ -248,10 +248,10 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 220,
-  "metro_key": "US:Oklahoma City",
+  "metro": 225,
+  "metro_key": "US:Albuquerque",
   "stuck": {
-   "US:Oklahoma City": {
+   "US:Albuquerque": {
     "day": 20261207,
     "n": 1
    }

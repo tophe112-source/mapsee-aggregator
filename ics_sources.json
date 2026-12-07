@@ -80814,5 +80814,24 @@
     "_found": "civic:city -> civicplus[* Special Events *]",
     "_metro": "Kennedale, Texas",
     "crawl_delay": 10.0
+  },
+  {
+    "name": "JASMYN",
+    "category": "community",
+    "_found": "osm:community_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c_bea123fb772848ad86c7f4f8c90b5f4dc8f4280729b084fa86d059c2a4a4f4b2%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Jacksonville, FL",
+    "limit": 300,
+    "venue": {
+      "name": "JASMYN",
+      "city": "Jacksonville",
+      "region": "FL",
+      "postal_code": "32204",
+      "lat": 30.3187776,
+      "lon": -81.6798291,
+      "street_hint": "929 Peninsular Place",
+      "pin_unnamed": false
+    },
+    "_metro": "Jacksonville, United States"
   }
 ]

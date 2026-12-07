@@ -1869,7 +1869,7 @@
   },
   "1uc.org": {
     "cal_key": "1uc.org/news/events/?ical=1",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "First Unitarian Church of Oklahoma City",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -9617,7 +9617,7 @@
   },
   "acac.com/location/midlothian": {
     "cal_key": "acac.com",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "acac Fitness & Wellness Center Midlothian",
     "probe": 2,
     "reason": "osm probe: found tribe",
@@ -20334,7 +20334,7 @@
   },
   "ahcc.org": {
     "cal_key": "ahcc.org/calendar",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Asylum Hill Congregational Church",
     "probe": 2,
     "reason": "osm probe: found jsonld",
@@ -27023,7 +27023,7 @@
     "type": "osm-venue"
   },
   "alexandertemplecc.com/home": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Alexander Temple Community Church",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -34124,6 +34124,15 @@
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
     "status": "unreachable",
+    "type": "osm-venue"
+  },
+  "alvariumbeer.com": {
+    "cal_url": "https://alvariumbeer.com/events/",
+    "checked": 20261207,
+    "name": "Alvarium Beer Co.",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
     "type": "osm-venue"
   },
   "alvdal.kommune.no": {
@@ -42347,7 +42356,7 @@
     "type": "osm-venue"
   },
   "annunciationjax.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Annunciation Orthodox Church",
     "probe": 2,
     "reason": "osm probe: robots.txt Crawl-delay: 60 (https://annunciationjax.org/robots.txt)",
@@ -49391,7 +49400,7 @@
     "type": "osm-venue"
   },
   "archdioceseofhartford.org/parish-search-results/?wpv-parish-name=saints-cyril-and-methodius-parish&wpv-church-name=0&wpv-location-city=hartford&wpv_filter_submit=Submit": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Cyril and Saint Methodius Church",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -50159,8 +50168,10 @@
     "type": "osm-venue"
   },
   "architectureva.org": {
-    "checked": 20260927,
+    "cal_url": "https://www.aiava.org/events/",
+    "checked": 20261207,
     "name": "Virginia Center for Architecture",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -55522,7 +55533,7 @@
     "type": "ics"
   },
   "art180.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "ART 180",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -57060,7 +57071,7 @@
   },
   "artistscreatingtogether.org": {
     "cal_key": "artistscreatingtogether.org/community",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Artists Creating Together",
     "probe": 2,
     "reason": "osm probe: found jsonld",
@@ -58315,7 +58326,7 @@
     "type": "osm-venue"
   },
   "artspacect.com/hartford": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Artspace Hartford",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -60830,8 +60841,9 @@
     "type": "osm-venue"
   },
   "ashcreek.org": {
-    "checked": 20260927,
+    "checked": 20261207,
     "name": "Ashcreek Clubhouse",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -61135,7 +61147,7 @@
     "type": "osm-venue"
   },
   "ashlandtheatreva.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Ashland Theatre",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -77508,6 +77520,15 @@
     "status": "ok",
     "type": "gancio"
   },
+  "backeastbrewing.com": {
+    "cal_url": "https://www.backeastbrewing.com/private-events",
+    "checked": 20261207,
+    "name": "Back East Brewing Company",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "backend.prikbord.page": {
     "checked": 20261206,
     "name": "backend.prikbord.page",
@@ -79396,7 +79417,7 @@
     "type": "osm-venue"
   },
   "bahaicommcenterjax.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Bah\u00e1\u2019\u00ed Community Center",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -86070,7 +86091,7 @@
   },
   "basiccitybeer.com": {
     "cal_key": "basiccitybeer.com/event-list",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Basic City Beer Co.",
     "probe": 2,
     "reason": "osm probe: found jsonld",
@@ -92056,8 +92077,8 @@
     "type": "tribe"
   },
   "beaverdamcrc.com": {
-    "cal_key": "beaverdamcrc.com/master-calendar/4zl9edthnrye3hy-b84wy",
-    "checked": 20261125,
+    "cal_key": "beaverdamcrc.com/master-calendar/4zl9edthnrye3hy-b84wy-sp7f2",
+    "checked": 20261207,
     "name": "Beaverdam Christian Reformed Church",
     "probe": 2,
     "reason": "osm probe: found squarespace",
@@ -92073,6 +92094,13 @@
   },
   "beaverdamcrc.com/master-calendar/4zl9edthnrye3hy-b84wy": {
     "checked": 20261125,
+    "name": "Beaverdam Christian Reformed Church",
+    "reason": "no event articles on the collection page",
+    "status": "fail",
+    "type": "squarespace"
+  },
+  "beaverdamcrc.com/master-calendar/4zl9edthnrye3hy-b84wy-sp7f2": {
+    "checked": 20261207,
     "name": "Beaverdam Christian Reformed Church",
     "reason": "no event articles on the collection page",
     "status": "fail",
@@ -94439,7 +94467,7 @@
     "type": "osm-venue"
   },
   "bellavistachurch.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Bella Vista Church",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -99473,7 +99501,7 @@
   },
   "berlincongregationalchurch.org": {
     "cal_key": "held:ba42d4e9f3b9d398",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Berlin Congregational Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -99481,7 +99509,7 @@
     "type": "osm-venue"
   },
   "berlinct.gov/department/?structureid=23": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Berlin Senior Center",
     "probe": 2,
     "reason": "osm probe: robots.txt Crawl-delay: 300 (https://www.berlinct.gov/robots.txt)",
@@ -106200,8 +106228,10 @@
     "type": "osm-venue"
   },
   "bgcmr.org": {
-    "checked": 20260927,
-    "name": "Boys & Girls Club of Metro Richmond",
+    "cal_url": "https://www.bgcmr.org/clubs",
+    "checked": 20261207,
+    "name": "Boys and Girls Club of Metro Richmond",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -122716,7 +122746,7 @@
     "type": "osm-venue"
   },
   "blackcreek.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Black Creek Baptist Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -122976,8 +123006,10 @@
     "type": "osm-venue"
   },
   "blackhistorymuseum.org": {
-    "checked": 20260927,
+    "cal_url": "https://blackhistorymuseum.org/museum-events/",
+    "checked": 20261207,
     "name": "Black History Museum and Cultural Center of Virginia",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -130135,7 +130167,7 @@
   },
   "bogeyssportspark.com": {
     "cal_key": "held:652a9ad96154ad7f",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Bogeys Sports Park",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -130832,7 +130864,7 @@
   },
   "boldcitysoccer.com": {
     "cal_key": "boldcitysoccer.com/competitive-program",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Bold City Soccer Academy",
     "probe": 2,
     "reason": "osm probe: found jsonld",
@@ -131437,7 +131469,7 @@
     "type": "osm-venue"
   },
   "bonairumc.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Bon Air United Methodist Church",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -134402,6 +134434,15 @@
     "reason": "http 410",
     "status": "fail",
     "type": "jsonld"
+  },
+  "boomboxokc.com": {
+    "cal_url": "https://boomboxokc.com/calendar/",
+    "checked": 20261207,
+    "name": "Boombox Beach Club",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
   },
   "boomchicago.nl": {
     "cal_url": "https://boomchicago.nl/shows/",
@@ -139322,7 +139363,7 @@
     "type": "osm-venue"
   },
   "bowtiecinemas.com/locations/criterion-cinemas-at-movieland": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Criterion Cinemas",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -139330,7 +139371,7 @@
     "type": "osm-venue"
   },
   "bowtiecinemas.com/locations/movieland-at-boulevard-square": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Movieland",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -139338,7 +139379,7 @@
     "type": "osm-venue"
   },
   "bowtiecinemas.com/locations/palace-17-odyssey": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Palace 17 & Odyssey Theater",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -148337,7 +148378,7 @@
     "type": "osm-venue"
   },
   "broke.beer": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Broke Brewery",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -149202,7 +149243,7 @@
     "type": "osm-venue"
   },
   "brooklandumcrva.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Brookland United Methodist Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -155941,7 +155982,7 @@
   },
   "buckinghamchurch.org": {
     "cal_key": "held:5140d5add7a142c1",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Buckingham Congregational Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -159915,7 +159956,7 @@
   },
   "bumcct.org": {
     "cal_key": "held:6b2e881ab913b35d",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Bloomfield United Methodist Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -163795,7 +163836,7 @@
   },
   "bwbc.org": {
     "cal_key": "bwbc.org/events-calendar",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Brookwood Baptist Church",
     "probe": 2,
     "reason": "osm probe: found jsonld",
@@ -164332,7 +164373,7 @@
     "type": "osm-venue"
   },
   "byzcath.org/HolyTrinity": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Holy Trinity Byzantine Catholic Church",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -164528,7 +164569,7 @@
     "type": "osm-venue"
   },
   "c-mor.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Children's Museum of Richmond",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -173813,6 +173854,13 @@
     "checked": 20261206,
     "name": "Unity Church of Austin",
     "reason": "139 vevents / 138 future",
+    "status": "ok",
+    "type": "ics"
+  },
+  "calendar.google.com/calendar/ical/c_bea123fb772848ad86c7f4f8c90b5f4dc8f4280729b084fa86d059c2a4a4f4b2%40group.calendar.google.com/public/basic.ics": {
+    "checked": 20261207,
+    "name": "JASMYN",
+    "reason": "157 vevents / 157 future",
     "status": "ok",
     "type": "ics"
   },
@@ -184400,7 +184448,7 @@
   },
   "calvarybaptistwindsorlocks.org": {
     "cal_key": "calvarybaptistwindsorlocks.org/events",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Calvary Baptist Church",
     "probe": 2,
     "reason": "osm probe: found jsonld",
@@ -188336,7 +188384,7 @@
   },
   "cantonmuseum.org": {
     "cal_key": "cantonmuseum.org/events/?ical=1",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Canton Historical Museum",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -190925,7 +190973,7 @@
   },
   "careywheatonlodge307.org": {
     "cal_key": "held:83f720ac9c6149f5",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Carey Wheaton Lodge #307",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -199968,7 +200016,7 @@
     "type": "osm-venue"
   },
   "cbcgh.org/em/home": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "?",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -200069,7 +200117,7 @@
     "type": "ics"
   },
   "cbcmanchester.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Community Baptist Church",
     "probe": 2,
     "reason": "osm probe: robots.txt Crawl-delay: 60 (https://www.cbcmanchester.org/robots.txt)",
@@ -201955,7 +202003,7 @@
   },
   "ccerva.org": {
     "cal_key": "held:57fd508617349f47",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Christ Church Episcopal",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -202119,7 +202167,7 @@
   },
   "ccgberlin.com": {
     "cal_key": "ccgberlin.com/upcoming-events",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Crossroads Church of God",
     "probe": 2,
     "reason": "osm probe: found squarespace",
@@ -202522,7 +202570,7 @@
     "type": "osm-venue"
   },
   "cciva.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Cultural Center of India",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -203384,7 +203432,7 @@
     "type": "osm-venue"
   },
   "ccrcclub.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Central Connecticut Radio Control Club (CCRCC)",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -205339,7 +205387,7 @@
     "type": "osm-venue"
   },
   "celebrationchurchrva.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Celebration Church and Outreach Ministry",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -210916,7 +210964,7 @@
     "type": "osm-venue"
   },
   "cfa-jax.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Central Florida Athletics-Jax",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -211378,7 +211426,7 @@
     "type": "osm-venue"
   },
   "cga.ct.gov/osh": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Old State House",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -213622,7 +213670,7 @@
     "type": "osm-venue"
   },
   "chapelatnoel.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "The Chapel at Noel",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -217397,6 +217445,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "cheshirecraftbrewing.com": {
+    "checked": 20261207,
+    "name": "Cheshire Craft Brewing",
+    "probe": 2,
+    "reason": "osm probe: unreachable (RobotsUnreachable)",
+    "status": "unreachable",
+    "type": "osm-venue"
+  },
   "cheshiremilitarymuseum.org.uk": {
     "checked": 20261123,
     "name": "Cheshire Military Museum",
@@ -217599,6 +217655,51 @@
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
+    "type": "osm-venue"
+  },
+  "chesterfield.gov/Facilities/Facility/Details/Central-Library-307": {
+    "cal_key": "chesterfield.gov/common/modules/iCalendar/iCalendar.aspx?catID=112&feed=calendar",
+    "checked": 20261207,
+    "name": "Central Library",
+    "probe": 2,
+    "reason": "osm probe: found ics",
+    "status": "found",
+    "type": "osm-venue"
+  },
+  "chesterfield.gov/Facilities/Facility/Details/Chester-Library-308": {
+    "cal_key": "chesterfield.gov/common/modules/iCalendar/iCalendar.aspx?catID=112&feed=calendar",
+    "checked": 20261207,
+    "name": "Chester Public Library",
+    "probe": 2,
+    "reason": "osm probe: found ics",
+    "status": "found",
+    "type": "osm-venue"
+  },
+  "chesterfield.gov/Facilities/Facility/Details/Clover-Hill-Library-309": {
+    "cal_key": "chesterfield.gov/common/modules/iCalendar/iCalendar.aspx?catID=112&feed=calendar",
+    "checked": 20261207,
+    "name": "Clover Hill Library",
+    "probe": 2,
+    "reason": "osm probe: found ics",
+    "status": "found",
+    "type": "osm-venue"
+  },
+  "chesterfield.gov/Facilities/Facility/Details/Enon-Library-310": {
+    "cal_key": "chesterfield.gov/common/modules/iCalendar/iCalendar.aspx?catID=112&feed=calendar",
+    "checked": 20261207,
+    "name": "Enon Library",
+    "probe": 2,
+    "reason": "osm probe: found ics",
+    "status": "found",
+    "type": "osm-venue"
+  },
+  "chesterfield.gov/Facilities/Facility/Details/Midlothian-Library-314": {
+    "cal_key": "chesterfield.gov/common/modules/iCalendar/iCalendar.aspx?catID=112&feed=calendar",
+    "checked": 20261207,
+    "name": "Midlothian Branch Library",
+    "probe": 2,
+    "reason": "osm probe: found ics",
+    "status": "found",
     "type": "osm-venue"
   },
   "chesterfield.gov/common/modules/iCalendar/iCalendar.aspx?catID=112&feed=calendar": {
@@ -224338,7 +224439,7 @@
     "type": "osm-venue"
   },
   "christiansciencect.org/hartford": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "First Church of Christ Scientist",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -225263,11 +225364,11 @@
     "type": "osm-venue"
   },
   "christthekingparishct.org/sac": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Sacred Heart Church of Wetherfield",
     "probe": 2,
-    "reason": "osm probe: unreachable (RobotsUnreachable)",
-    "status": "unreachable",
+    "reason": "osm probe: http404",
+    "status": "probed",
     "type": "osm-venue"
   },
   "christthekingpca.org": {
@@ -226144,7 +226245,7 @@
     "type": "osm-venue"
   },
   "chuahaian.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Ch\u00f9a H\u1ea3i \u1ea4n Pagoda",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -226176,7 +226277,7 @@
     "type": "osm-venue"
   },
   "chuaphaphoact.net": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Phap Hoa Buddist Temple",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -226711,7 +226812,7 @@
   },
   "churchcorners.org": {
     "cal_key": "held:c24273078c7becb0",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "First Congregational Church of East Hartford",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -228211,7 +228312,7 @@
   },
   "churchoftheservantcrc.org": {
     "cal_key": "held:98618a3a4be2615c",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Church of the Servant Christian Reformed Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -230576,11 +230677,11 @@
     "type": "osm-venue"
   },
   "cinebistro.com/stony": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "CineBistro at Stony Point",
     "probe": 2,
-    "reason": "osm probe: unreachable (ConnectionError)",
-    "status": "unreachable",
+    "reason": "osm probe: http404",
+    "status": "probed",
     "type": "osm-venue"
   },
   "cinebistro.com/waverly": {
@@ -258246,7 +258347,7 @@
     "type": "osm-venue"
   },
   "cobplainville-org.webs.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Church of the Bible",
     "probe": 2,
     "reason": "osm probe: http403",
@@ -259537,7 +259638,7 @@
     "type": "osm-venue"
   },
   "coj.net/departments/parks-and-recreation/recreation-and-community-programming/parks/103rd-street-sports-complex": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "103rd Street Sports Complex",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -259689,7 +259790,7 @@
   },
   "coldharborroadcoc.org": {
     "cal_key": "held:3e69280167bafe60",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Cold Harbor Road Church of Christ",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -262190,8 +262291,10 @@
     "type": "osm-venue"
   },
   "comfortkeepers.com/offices/florida/jacksonville": {
-    "checked": 20260927,
+    "cal_url": "https://www.comfortkeepers.com/offices/florida/jacksonville/contact/contact-us/",
+    "checked": 20261207,
     "name": "Comfort Keepers Home Care",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -265314,6 +265417,22 @@
     "reason": "osm probe: offsite:amilia.com",
     "status": "fail",
     "type": "osm-venue"
+  },
+  "concentricbrewing.com": {
+    "cal_key": "concentricbrewing.com/events",
+    "checked": 20261207,
+    "name": "Concentric Brewing Company",
+    "probe": 2,
+    "reason": "osm probe: found squarespace",
+    "status": "found",
+    "type": "osm-venue"
+  },
+  "concentricbrewing.com/events": {
+    "checked": 20261207,
+    "name": "Concentric Brewing Company",
+    "reason": "8/38 upcoming",
+    "status": "ok",
+    "type": "squarespace"
   },
   "conceptlabroma.it": {
     "checked": 20261129,
@@ -269449,7 +269568,7 @@
     "type": "osm-venue"
   },
   "cornerstonechurch-ct.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Cornerstone Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -274691,8 +274810,10 @@
     "type": "osm-venue"
   },
   "creativeveins.com": {
-    "checked": 20260927,
+    "cal_url": "https://creativeveins.com/classes-workshops/",
+    "checked": 20261207,
     "name": "Creative Veins Performing Arts",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -278236,7 +278357,7 @@
     "type": "tribe"
   },
   "crtct.org/en/need-help/housing-a-shelters/grandparentgrandchildren": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Generations Grandfamily Housing",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -280360,7 +280481,7 @@
   },
   "ct-trolley.org": {
     "cal_key": "ct-trolley.org/special-events",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Connecticut Trolley Museum",
     "probe": 2,
     "reason": "osm probe: found jsonld",
@@ -280872,7 +280993,7 @@
     "type": "osm-venue"
   },
   "ctri.salvationarmy.org/SNE/GHAS": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Salvation Army",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -281066,7 +281187,7 @@
     "type": "tribe"
   },
   "ctvisit.com/listings/day-lewis-museum": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Day-Lewis Museum",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -294153,6 +294274,14 @@
     "cal_url": "https://deadendgallery.com/news/art-the-hague-2026",
     "checked": 20261118,
     "name": "Dead End AI Gallery",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "deadlanguage.beer": {
+    "checked": 20261207,
+    "name": "Dead Language Brewing Company",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -315865,7 +315994,7 @@
     "type": "squarespace"
   },
   "dmservingcenter.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Daily Manna Serving Center",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -318186,8 +318315,10 @@
     "type": "osm-venue"
   },
   "dominionenergycenter.com": {
-    "checked": 20260927,
+    "cal_url": "https://www.dominionenergycenter.com/events",
+    "checked": 20261207,
     "name": "Dominion Energy Center",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -323193,7 +323324,7 @@
     "type": "civic-city"
   },
   "draperparkokc.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Draper Park Christian Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -333883,7 +334014,7 @@
     "type": "osm-venue"
   },
   "eastwindsorhistory.wpcomstaging.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "East Windsor Historical Society Museum",
     "probe": 2,
     "reason": "osm probe: http403",
@@ -342109,7 +342240,7 @@
     "type": "osm-venue"
   },
   "egpl.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "East Granby Public Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -347657,7 +347788,7 @@
     "type": "osm-venue"
   },
   "elmwoodchurch.net": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Elmwood Community Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -349111,7 +349242,7 @@
     "type": "osm-venue"
   },
   "embracehopegr.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Hope Reformed Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -370400,7 +370531,7 @@
     "type": "osm-venue"
   },
   "ewc.libguides.com/home": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Centennial Library",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -378735,13 +378866,20 @@
     "type": "jsonld"
   },
   "factoryobscura.com": {
-    "cal_key": "factoryobscura.com/events/foss-november2026",
-    "checked": 20261125,
+    "cal_key": "factoryobscura.com/events/2026-decemberyoga",
+    "checked": 20261207,
     "name": "Factory Obscura OKC",
     "probe": 2,
     "reason": "osm probe: found squarespace",
     "status": "found",
     "type": "osm-venue"
+  },
+  "factoryobscura.com/events/2026-decemberyoga": {
+    "checked": 20261207,
+    "name": "Factory Obscura OKC",
+    "reason": "no event articles on the collection page",
+    "status": "fail",
+    "type": "squarespace"
   },
   "factoryobscura.com/events/2026-novemberyoga": {
     "checked": 20261110,
@@ -380822,7 +380960,7 @@
     "type": "osm-venue"
   },
   "faithumcjax.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Faith United Methodist Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -384631,7 +384769,7 @@
   },
   "fbcwesthartford.org": {
     "cal_key": "fbcwesthartford.org/gencal.cfm?event_category=All&target=apple",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "First Baptist Church of West Hartford",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -384782,7 +384920,7 @@
     "type": "osm-venue"
   },
   "fbhchurch.org/newbethel_ct.html": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "New Bethel Fire Baptized Holiness Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -393739,7 +393877,7 @@
     "type": "osm-venue"
   },
   "firstchurchgranby.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "First Congregational Church of Granby",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -393949,7 +394087,7 @@
   },
   "firstcongregationalchurchofvernon.org": {
     "cal_key": "firstcongregationalchurchofvernon.org/events",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "First Congregational Church of Vernon",
     "probe": 2,
     "reason": "osm probe: found squarespace",
@@ -394083,8 +394221,9 @@
     "type": "osm-venue"
   },
   "firstfreedom.org": {
-    "checked": 20260927,
+    "checked": 20261207,
     "name": "First Freedom Center",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -400874,7 +401013,7 @@
     "type": "osm-venue"
   },
   "followersofchristbaptistchurch.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Followers of Christ Baptist Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -402237,7 +402376,7 @@
     "type": "osm-venue"
   },
   "fonticellofoodforest.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Fonticello Food Forest",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -402937,7 +403076,7 @@
     "type": "osm-venue"
   },
   "footworksdanceok.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "FootWorks Performance Arts Studio",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -412474,7 +412613,7 @@
   },
   "friendshiprva.org": {
     "cal_key": "friendshiprva.org/events",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Friendship Baptist Church",
     "probe": 2,
     "reason": "osm probe: found squarespace",
@@ -413713,7 +413852,7 @@
     "type": "osm-venue"
   },
   "fsasports.com/Default.asp?org=fsasports.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Farmington Sports Arena",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -413803,7 +413942,7 @@
     "type": "osm-venue"
   },
   "fscj.edu": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "FSCJ South Library and Learning Commons",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(trumba)",
@@ -417864,7 +418003,7 @@
   },
   "fvamc.org": {
     "cal_key": "held:07fbf5dff910a72f",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Farmington Valley American Muslim Center",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -417898,7 +418037,7 @@
   },
   "fvjc.org": {
     "cal_key": "held:25266b703828970a",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Farmington Valley Jewish Congregation",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -434291,7 +434430,7 @@
     "type": "osm-venue"
   },
   "gfcmeriden.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Grace Fellowship Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -434920,7 +435059,7 @@
     "type": "osm-venue"
   },
   "ghostprintgallery.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Ghostprint Gallery",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -438832,7 +438971,7 @@
     "type": "osm-venue"
   },
   "glastonbury-ct.gov/Home/Components/FacilityDirectory/FacilityDirectory/78/180": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "?",
     "probe": 2,
     "reason": "osm probe: http403",
@@ -438840,7 +438979,7 @@
     "type": "osm-venue"
   },
   "glastonbury-ct.gov/departments/department-directory-l-z/libraries/east-glastonbury-public-library": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "East Glastonbury Public Library",
     "probe": 2,
     "reason": "osm probe: http403",
@@ -438848,7 +438987,7 @@
     "type": "osm-venue"
   },
   "glastonbury-ct.gov/departments/department-directory-l-z/youth-and-family-services": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Glastonbury Youth and Family Services",
     "probe": 2,
     "reason": "osm probe: http403",
@@ -446328,7 +446467,7 @@
     "type": "osm-venue"
   },
   "gospellightbaptistofwalker.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Gospel Light Baptist Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -447735,7 +447874,7 @@
     "type": "osm-venue"
   },
   "gqtmovies.com/michigan/ada-lowell-5": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Ada-Lowell 5 Theatres",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -449979,7 +450118,7 @@
     "type": "tribe"
   },
   "granby-ct.gov/granby-public-library-system": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Granby Public Library",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -450345,8 +450484,10 @@
     "type": "osm-venue"
   },
   "grandlodgeofvirginia.org/library": {
-    "checked": 20260927,
+    "cal_url": "https://grandlodgeofvirginia.org/calendar-2/",
+    "checked": 20261207,
     "name": "Grand Lodge of Virginia Library and Museum",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -455642,7 +455783,7 @@
   },
   "grmrhs.org": {
     "cal_key": "calendar.google.com/calendar/ical/7cad81c68ef649f744dab43d553ef726d46c33fbcec0a16524e55b7b41d3d9b9%40group.calendar.google.com/public/basic.ics",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Grand Rapids Model Railroad Historical Society",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -456096,7 +456237,7 @@
     "type": "ics"
   },
   "groovysclub.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Groovys",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -457247,7 +457388,7 @@
     "type": "osm-venue"
   },
   "grpl.org/about/hours-and-locations/seymour-branch": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Seymour Library",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -457255,7 +457396,7 @@
     "type": "osm-venue"
   },
   "grpl.org/about/hours-and-locations/van-belkum-branch": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Van Belkum Branch",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -457263,7 +457404,7 @@
     "type": "osm-venue"
   },
   "grpl.org/about/hours-and-locations/west-side-branch": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "West Side Library",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -468263,8 +468404,9 @@
     "type": "ics"
   },
   "handsonchildrensmuseum.org/index.html": {
-    "checked": 20260927,
+    "checked": 20261207,
     "name": "Hands on Childrens Museum",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -469895,7 +470037,7 @@
     "type": "osm-venue"
   },
   "harbingerfellowship.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Harbinger Fellowship Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -470624,7 +470766,7 @@
     "type": "osm-venue"
   },
   "harkinstheatres.com/theatreDetails.aspx?theatreId=9147": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Harkins Bricktown Cinemas Theater",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -471289,7 +471431,7 @@
     "type": "osm-venue"
   },
   "hartford.edu/academics/library": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Walter Harrison Libraries",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(trumba)",
@@ -471297,7 +471439,7 @@
     "type": "osm-venue"
   },
   "hartford.edu/academics/library/mortensen-library": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "William H. Mortensen Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(trumba)",
@@ -471305,7 +471447,7 @@
     "type": "osm-venue"
   },
   "hartford.edu/academics/schools-colleges/hartt/performances/performance-spaces-and-facilities.aspx": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Mort and Irma Handel Performing Arts Center",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(trumba)",
@@ -471314,7 +471456,7 @@
   },
   "hartfordcathedral.org": {
     "cal_key": "held:0a57c77af9194e63",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Cathedral of Saint Joseph",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -471378,7 +471520,7 @@
   },
   "hartfordquakers.org": {
     "cal_key": "held:778bbac0802096c9",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Hartford Monthly Meeting",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -471409,7 +471551,7 @@
     "type": "jsonld"
   },
   "harthosp.org/Locations/Newington/CedarMountainCommons/default.aspx": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Cedar Mountain Commons",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -471417,7 +471559,7 @@
     "type": "osm-venue"
   },
   "harthosp.org/Locations/Newington/JeffersonHouse/default.aspx": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Jefferson House",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -471784,7 +471926,7 @@
     "type": "tribe"
   },
   "harvestok.com/locations/oklahoma-city": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Church of the Harvest",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -477122,7 +477264,7 @@
   },
   "hdbcjax.com": {
     "cal_key": "hdbcjax.com/church-events",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Heckscher Drive Baptist Church",
     "probe": 2,
     "reason": "osm probe: found jsonld",
@@ -485848,6 +485990,16 @@
     "status": "held",
     "type": "ics"
   },
+  "held:66182363070273e7": {
+    "checked": 20261207,
+    "found": "osm:community_centre -> gcal-embed",
+    "home": "https://www.rva.gov/parks-recreation/hickory-hill-community-center",
+    "metro": "Richmond, United States",
+    "name": "Hickory Hill Community Center",
+    "reason": "47 vevents / 45 future; its calendar id is a personal address; the owner decides",
+    "status": "held",
+    "type": "ics"
+  },
   "held:662241d144f770e6": {
     "checked": 20261020,
     "found": "osm:ngo -> gcal-embed",
@@ -488605,6 +488757,16 @@
     "status": "held",
     "type": "ics"
   },
+  "held:aeda2fd1866bfabc": {
+    "checked": 20261207,
+    "found": "osm:garden -> gcal-embed",
+    "home": "https://www.hjwa.org/news/hjwa-community-garden/",
+    "metro": "Richmond, United States",
+    "name": "HJWA Community Garden",
+    "reason": "49 vevents / 49 future; its calendar id is a personal address; the owner decides",
+    "status": "held",
+    "type": "ics"
+  },
   "held:af11b9ecae934ee2": {
     "checked": 20261018,
     "found": "osm:community_centre -> gcal-embed",
@@ -489162,6 +489324,16 @@
     "metro": "Hartford, United States",
     "name": "Berlin Congregational Church",
     "reason": "131 vevents / 131 future; its calendar id is a personal address; the owner decides",
+    "status": "held",
+    "type": "ics"
+  },
+  "held:ba9a3f88a5e8da12": {
+    "checked": 20261207,
+    "found": "osm:place_of_worship -> gcal-embed",
+    "home": "https://stgeorgecathedral.org/",
+    "metro": "Hartford, United States",
+    "name": "Saint George Greek Orthodox Cathedral",
+    "reason": "187 vevents / 187 future; its calendar id is a personal address; the owner decides",
     "status": "held",
     "type": "ics"
   },
@@ -490832,6 +491004,26 @@
     "metro": "Yokohama, Japan",
     "name": "\u767d\u65d7\u795e\u793e",
     "reason": "360 vevents / 360 future; its calendar id is a personal address; the owner decides",
+    "status": "held",
+    "type": "ics"
+  },
+  "held:e6281ad24f83175c": {
+    "checked": 20261207,
+    "found": "osm:place_of_worship -> gcal-embed",
+    "home": "https://stpaulkensington.org",
+    "metro": "Hartford, United States",
+    "name": "Saint Paul Roman Catholic Church",
+    "reason": "823 vevents / 822 future; its calendar id is a personal address; the owner decides",
+    "status": "held",
+    "type": "ics"
+  },
+  "held:e62d50db998a7874": {
+    "checked": 20261207,
+    "found": "osm:place_of_worship -> gcal-embed",
+    "home": "https://thechurchoftheincarnation.com",
+    "metro": "Hartford, United States",
+    "name": "Church of the Incarnation",
+    "reason": "557 vevents / 556 future; its calendar id is a personal address; the owner decides",
     "status": "held",
     "type": "ics"
   },
@@ -494625,7 +494817,7 @@
     "type": "ics"
   },
   "henricolibrary.org/fairfield": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Fairfield Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -494633,7 +494825,7 @@
     "type": "osm-venue"
   },
   "henricolibrary.org/gayton": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Gayton Branch Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -494641,7 +494833,7 @@
     "type": "osm-venue"
   },
   "henricolibrary.org/glen-allen": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Glen Allen Branch Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -494649,7 +494841,7 @@
     "type": "osm-venue"
   },
   "henricolibrary.org/libbie-mill": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Libbie Mill Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -494657,7 +494849,7 @@
     "type": "osm-venue"
   },
   "henricolibrary.org/locations/varina": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Varina Area Library",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -494665,7 +494857,7 @@
     "type": "osm-venue"
   },
   "henricolibrary.org/north-park": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "North Park Branch Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -494673,7 +494865,7 @@
     "type": "osm-venue"
   },
   "henricolibrary.org/sandston": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Sandston Branch Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -494681,7 +494873,7 @@
     "type": "osm-venue"
   },
   "henricolibrary.org/tuckahoe": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Tuckahoe Area Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -494689,7 +494881,7 @@
     "type": "osm-venue"
   },
   "henricolibrary.org/twin-hickory": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Twin Hickory Area Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -494697,10 +494889,11 @@
     "type": "osm-venue"
   },
   "henricoschools.us/o/oakavenue": {
-    "checked": 20260927,
+    "checked": 20261207,
     "name": "Oak Avenue Complex",
-    "reason": "osm probe: no-calendar",
-    "status": "fail",
+    "probe": 2,
+    "reason": "osm probe: http404",
+    "status": "probed",
     "type": "osm-venue"
   },
   "henricosea.com": {
@@ -502533,7 +502726,7 @@
     "type": "osm-venue"
   },
   "hilltopcovenant.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Hilltop Covenant Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -505159,10 +505352,12 @@
     "type": "osm-venue"
   },
   "hjwa.org/news/hjwa-community-garden": {
-    "checked": 20260927,
+    "cal_key": "held:aeda2fd1866bfabc",
+    "checked": 20261207,
     "name": "HJWA Community Garden",
-    "reason": "osm probe: no-calendar",
-    "status": "fail",
+    "probe": 2,
+    "reason": "osm probe: found ics",
+    "status": "found",
     "type": "osm-venue"
   },
   "hk-cinemas.com/new-york/brooklyn/williamsburg-cinemas": {
@@ -509906,7 +510101,7 @@
     "type": "osm-venue"
   },
   "holyangelsokc.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Holy Angels Catholic Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -510152,7 +510347,7 @@
   },
   "holycross-aoc.org": {
     "cal_key": "held:75fc485eb5cbc346",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Holy Cross Antiochian Orthodox Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -510272,7 +510467,7 @@
     "type": "osm-venue"
   },
   "holycrossec.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "The Church of the Holy Cross",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -511056,7 +511251,7 @@
   },
   "holyredeemerparish.org": {
     "cal_key": "held:0eaa93a939d49223",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Holy Redeemer Catholic Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -511427,11 +511622,11 @@
     "type": "osm-venue"
   },
   "holytemplecogic.us": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Holy Temple Church of God in Christ",
     "probe": 2,
-    "reason": "osm probe: unreachable (RobotsUnreachable)",
-    "status": "unreachable",
+    "reason": "osm probe: http403",
+    "status": "probed",
     "type": "osm-venue"
   },
   "holytransfiguration-oca.org": {
@@ -511840,7 +512035,7 @@
     "type": "osm-venue"
   },
   "holytrinityhartford.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Holy Trinity Roman Catholic Church",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -514760,7 +514955,7 @@
     "type": "osm-venue"
   },
   "hopelutherangrandrapids.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Hope Lutheran Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -520083,7 +520278,7 @@
     "type": "osm-venue"
   },
   "hseh.org/BrewerHouse.htm": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Selden Brewer House",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -520141,7 +520336,7 @@
     "type": "tribe"
   },
   "hsgct.org/visit-us-1": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Museum on the Green",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -520926,7 +521121,7 @@
     "type": "osm-venue"
   },
   "htocnb.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Holy Trinity Orthodox Church",
     "probe": 2,
     "reason": "osm probe: robots.txt Crawl-delay: 60 (https://www.htocnb.org/robots.txt)",
@@ -525602,7 +525797,7 @@
     "type": "osm-venue"
   },
   "iacofjacksonville.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Italian American Club",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -526789,8 +526984,10 @@
     "type": "osm-venue"
   },
   "icavcu.org": {
-    "checked": 20260927,
+    "cal_url": "https://icavcu.org/calendar/",
+    "checked": 20261207,
     "name": "Institute for Contemporary Art at Virginia Commonwealth University",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -527938,7 +528135,7 @@
     "type": "osm-venue"
   },
   "iconcinemas.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Icon Cinema",
     "probe": 2,
     "reason": "osm probe: http403",
@@ -530067,7 +530264,7 @@
     "type": "osm-venue"
   },
   "iglesiacristianapentecostesmovimientomisionero.business.site": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Iglesia Cristiana Pentecostes",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -532179,7 +532376,7 @@
   },
   "ilcs.org": {
     "cal_key": "held:8abe562b620e7472",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Immanuel Lutheran Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -533288,7 +533485,7 @@
   },
   "imaginenation.org": {
     "cal_key": "held:5e9e6ac54d567ec1",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Imagine Nation Children's Museum",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -537508,7 +537705,7 @@
     "type": "civic-city"
   },
   "ingrahamhouse.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Ingraham House",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -538099,10 +538296,11 @@
     "type": "osm-venue"
   },
   "innovatefulton.org": {
-    "checked": 20260927,
+    "checked": 20261207,
     "name": "Innovate Fulton",
-    "reason": "osm probe: no-calendar",
-    "status": "fail",
+    "probe": 2,
+    "reason": "osm probe: robots.txt Disallow: / (https://innovatefulton.org/robots.txt)",
+    "status": "refused",
     "type": "osm-venue"
   },
   "innovatingjustice.org/programs/midtown-community-justice-center": {
@@ -543867,7 +544065,7 @@
     "type": "ics"
   },
   "ironbridgesportspark.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Iron Bridge Sports Park",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -549394,7 +549592,7 @@
   },
   "jaoct.org": {
     "cal_key": "jaoct.org/service-agreement-program-reddit/?ical=1",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Jafaria Association of Connecticut",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -550315,10 +550513,12 @@
     "type": "osm-venue"
   },
   "jasmyn.org": {
-    "checked": 20260927,
+    "cal_key": "calendar.google.com/calendar/ical/c_bea123fb772848ad86c7f4f8c90b5f4dc8f4280729b084fa86d059c2a4a4f4b2%40group.calendar.google.com/public/basic.ics",
+    "checked": 20261207,
     "name": "JASMYN",
-    "reason": "osm probe: no-calendar",
-    "status": "fail",
+    "probe": 2,
+    "reason": "osm probe: found ics",
+    "status": "found",
     "type": "osm-venue"
   },
   "jasna1.com": {
@@ -550512,7 +550712,7 @@
     "type": "jsonld"
   },
   "jaxevents.com/venues/prime-f-osborn-iii-convention-center": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Prime F. Osborn III Convention Center",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -550520,8 +550720,10 @@
     "type": "osm-venue"
   },
   "jaxjewishcenter.com": {
-    "checked": 20260927,
+    "cal_url": "https://jaxjewishcenter.com/category/volunteer-program",
+    "checked": 20261207,
     "name": "Jacksonville Jewish Center",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -550578,7 +550780,7 @@
   },
   "jaxsportscarmuseum.com": {
     "cal_key": "jaxsportscarmuseum.com/events",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Jacksonville Sports Car Museum",
     "probe": 2,
     "reason": "osm probe: found squarespace",
@@ -550593,8 +550795,10 @@
     "type": "squarespace"
   },
   "jaxtpa.org": {
-    "checked": 20260927,
+    "cal_url": "https://jaxtpa.org/upcoming-events/",
+    "checked": 20261207,
     "name": "The Performers Academy (TPA)",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -550616,7 +550820,7 @@
     "type": "osm-venue"
   },
   "jaxzensangha.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Zen Sangha",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -554920,7 +555124,7 @@
     "type": "osm-venue"
   },
   "jhcog.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Jacksonville Hispanic Church of God",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -569102,8 +569306,9 @@
     "type": "osm-venue"
   },
   "karpeles.com/museums/jax.php": {
-    "checked": 20260927,
+    "checked": 20261207,
     "name": "Karpeles Manuscript Library",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -575958,7 +576163,7 @@
     "type": "osm-venue"
   },
   "kensington-umc.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Kensington United Methodist Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -582564,7 +582769,7 @@
     "type": "squarespace"
   },
   "kingscrossingapartments.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Kings Crossing",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -595306,7 +595511,7 @@
   },
   "knoxhartford.org/programs/community-gardens": {
     "cal_key": "knoxhartford.org",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Huntington Community Garden",
     "probe": 2,
     "reason": "osm probe: found tribe",
@@ -597572,7 +597777,7 @@
   },
   "kolhaverim.org": {
     "cal_key": "kolhaverim.org/calendar/?ical=1",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Congregation Kol Havarim",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -618586,7 +618791,7 @@
     "type": "osm-venue"
   },
   "lakehoma.church": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Lakehoma Church of Christ",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -629252,8 +629457,10 @@
     "type": "osm-venue"
   },
   "lcca.com/locations/fl/orange-park": {
-    "checked": 20260927,
+    "cal_url": "https://lcca.com/locations/fl/orange-park/schedule-tour",
+    "checked": 20261207,
     "name": "Life Care Center of Orange Park",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -629519,7 +629726,7 @@
     "type": "osm-venue"
   },
   "lcs-ct.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Latino Community Services",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -649089,11 +649296,11 @@
     "type": "osm-venue"
   },
   "library.ccsu.edu": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Elihu Burritt Library",
     "probe": 2,
-    "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
-    "status": "probed",
+    "reason": "osm probe: unreachable (RobotsUnreachable)",
+    "status": "unreachable",
     "type": "osm-venue"
   },
   "library.cedarmill.org": {
@@ -649308,7 +649515,7 @@
     "type": "osm-venue"
   },
   "library.cornerstone.edu/home": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Miller Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -649346,7 +649553,7 @@
     "type": "osm-venue"
   },
   "library.ctstate.edu/tunxis": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Tunxis Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -650149,8 +650356,9 @@
     "type": "osm-venue"
   },
   "library.richmond.edu": {
-    "checked": 20260927,
+    "checked": 20261207,
     "name": "Boatwright Memorial Library",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -650164,7 +650372,7 @@
     "type": "osm-venue"
   },
   "library.rmc.edu/library": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "McGraw-Page Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -650549,7 +650757,7 @@
     "type": "osm-venue"
   },
   "library.upsem.edu/about-the-library/richmond-campus": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "William Smith Morton Library",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -650614,7 +650822,7 @@
     "type": "osm-venue"
   },
   "library.vcu.edu/about/libraries/cabell": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "James Branch Cabell Library",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -650622,7 +650830,7 @@
     "type": "osm-venue"
   },
   "library.vcu.edu/about/libraries/tompkins-mccaw": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Tompkins-McCaw Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -653893,6 +654101,15 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "life.church/edmond": {
+    "cal_url": "https://www.life.church/liveevents/",
+    "checked": 20261207,
+    "name": "Life.Church Edmond",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "life.church/riorancho": {
     "checked": 20261110,
     "name": "Life.Church Rio Rancho",
@@ -655171,7 +655388,7 @@
     "type": "osm-venue"
   },
   "lighthousefamilyworship.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Lighthouse Family Worship Center",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -659324,7 +659541,7 @@
   },
   "littlesistersofthepoorconnecticut.org": {
     "cal_key": "calendar.google.com/calendar/ical/k8a26ujcr82oi4o162v8suepsc%40group.calendar.google.com/public/basic.ics",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Joseph's Residence",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -668541,7 +668758,7 @@
     "type": "osm-venue"
   },
   "loverkbc.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Korean Baptist Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -673231,7 +673448,7 @@
     "type": "ics"
   },
   "lva.virginia.gov": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Library of Virginia",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -675341,7 +675558,7 @@
     "type": "osm-venue"
   },
   "maamwest.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Ministerio Apostolico Avance Misionero West Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -685001,7 +685218,7 @@
     "type": "osm-venue"
   },
   "manchesterhistory.org/MHS3_Cheney_Homestead.html": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Cheney Homestead Museum",
     "probe": 2,
     "reason": "osm probe: http403",
@@ -685181,8 +685398,10 @@
     "type": "osm-venue"
   },
   "mandarinmuseum.net": {
-    "checked": 20260927,
+    "cal_url": "https://www.mandarinmuseum.org/events",
+    "checked": 20261207,
     "name": "Mandarin Museum",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -685887,7 +686106,7 @@
     "type": "osm-venue"
   },
   "mannaword.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Manna Word Ministries",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -690383,7 +690602,7 @@
     "type": "osm-venue"
   },
   "marktwainhouse.org/museum/current_exhibits_main.php": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Mark Twain House Museum",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -690571,7 +690790,7 @@
     "type": "osm-venue"
   },
   "marlboroughct.net/index.php/senior-center": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Marlborough Senior Center",
     "probe": 2,
     "reason": "osm probe: http403",
@@ -690588,7 +690807,7 @@
   },
   "marlcongchurch.org": {
     "cal_key": "mcc.marlcongchurch.org/events/?ical=1",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Congregational Church of Marlborough",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -693302,7 +693521,7 @@
     "type": "osm-venue"
   },
   "masjid-umar-ibn-al-khattab.business.site": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Masjid Umar Ibn Al Khattab",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -698094,7 +698313,7 @@
   },
   "mchsctorg.wordpress.com": {
     "cal_key": "mchsct.org",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Middlesex County Historical Society",
     "probe": 2,
     "reason": "osm probe: found tribe",
@@ -708815,7 +709034,7 @@
   },
   "messiahmech.com": {
     "cal_key": "held:cedec3296d1717ca",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Messiah Lutheran Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -714753,7 +714972,7 @@
     "type": "osm-venue"
   },
   "midwestunitedfcusl.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Midwest United Football Club Soccer Complex",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -724845,9 +725064,11 @@
     "type": "tribe"
   },
   "mocajacksonville.unf.edu": {
-    "checked": 20260927,
+    "cal_url": "https://mocajacksonville.unf.edu/education/index.html",
+    "checked": 20261207,
     "name": "Museum of Contemporary Art Jacksonville",
     "offsite_url": "https://www.eventbrite.com/o/moca-jacksonville-2715586970",
+    "probe": 2,
     "reason": "osm probe: offsite:eventbrite",
     "status": "fail",
     "type": "osm-venue"
@@ -741530,7 +741751,7 @@
     "type": "osm-venue"
   },
   "mtzioncolgic.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Mount Zion Church of the Living God in Christ",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -753230,7 +753451,7 @@
     "type": "osm-venue"
   },
   "museumoffirehistory.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Museum of Fire History",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -757674,7 +757895,7 @@
     "type": "osm-venue"
   },
   "mvpsportsclubs.com/michigan-grand-rapids-mvp-fieldhouse": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "MVP Fieldhouse",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -758269,7 +758490,7 @@
   },
   "myaeschurch.org": {
     "cal_key": "myaeschurch.org/events",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Assembly of El Shaddai Haitian Church",
     "probe": 2,
     "reason": "osm probe: found jsonld",
@@ -764904,7 +765125,7 @@
     "type": "osm-venue"
   },
   "nationalchurchresidences.org/communities/fl/jacksonville/psi-mandarin-center": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "PSI Mandarin Centre",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -767213,8 +767434,10 @@
     "type": "osm-venue"
   },
   "navymwrjacksonville.com/programs/c8daacd0-9750-4b00-90f4-b6444cc629f0": {
-    "checked": 20260927,
+    "cal_url": "https://www.navymwrjacksonville.com/events",
+    "checked": 20261207,
     "name": "MWR Liberty Center",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -767932,7 +768155,7 @@
     "type": "tribe"
   },
   "nbstgeorge.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Hellenic Cultural Center",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -768635,7 +768858,7 @@
   },
   "ndec.net": {
     "cal_key": "calendar.google.com/calendar/ical/2ph7lpon3k8gs25cg43q3a053c%40group.calendar.google.com/public/basic.ics",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "New Deliverance Evangelistic Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -774120,7 +774343,7 @@
     "type": "osm-venue"
   },
   "newingtonct.gov/content/78/118/136/618/default.aspx": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Lucy Robbins Welles Library",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -774137,7 +774360,7 @@
     "type": "osm-venue"
   },
   "newingtonumc.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Newington United Methodist Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -774922,7 +775145,7 @@
     "type": "osm-venue"
   },
   "newmountmoriahbaptistchurch.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "New Mount Moriah Baptist Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -775609,7 +775832,7 @@
     "type": "osm-venue"
   },
   "newseasonsct.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "New Seasons Inc.",
     "probe": 2,
     "reason": "osm probe: http403",
@@ -785444,7 +785667,7 @@
     "type": "osm-venue"
   },
   "northendchurchofchrist.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Northend Chrurch of Christ",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -785763,8 +785986,9 @@
     "type": "osm-venue"
   },
   "northflorida.bkstr.com": {
-    "checked": 20260927,
+    "checked": 20261207,
     "name": "UNF Bookstore",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -785939,7 +786163,7 @@
   },
   "northkentpresbyterianchurch.com": {
     "cal_key": "held:1204fcce5d92784b",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "North Kent Presbyterian Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -789571,7 +789795,7 @@
     "type": "osm-venue"
   },
   "nppchurch.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "North Park Presbyterian Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -789841,8 +790065,10 @@
     "type": "osm-venue"
   },
   "nps.gov/mawa/index.htm": {
-    "checked": 20260927,
+    "cal_url": "https://www.nps.gov/mawa/planyourvisit/calendar.htm",
+    "checked": 20261207,
     "name": "Maggie L. Walker National Historic Site",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -797402,7 +797628,7 @@
   },
   "obc.church": {
     "cal_key": "obc.church/new-events",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Oakfield Baptist Church",
     "probe": 2,
     "reason": "osm probe: found squarespace",
@@ -802773,7 +802999,7 @@
     "type": "osm-venue"
   },
   "okc.gov/Home/Components/FacilityDirectory/FacilityDirectory/34/2846": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Stars & Stripes Park Bob Hope Pavilion",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -802789,7 +803015,7 @@
     "type": "osm-venue"
   },
   "okcgurdwara.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Sikh Gurdwara of Oklahoma",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -802798,7 +803024,7 @@
   },
   "okciderco.com": {
     "cal_key": "held:d3310b96907aa465",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "OK Cider Co.",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -802814,7 +803040,7 @@
     "type": "osm-venue"
   },
   "okcmoa.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Oklahoma City Museum of Art",
     "probe": 2,
     "reason": "osm probe: robots.txt Crawl-delay: 300 (https://www.okcmoa.com/robots.txt)",
@@ -802897,7 +803123,7 @@
   },
   "okhistory.org/historycenter": {
     "cal_key": "okhistory.org",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Oklahoma History Center",
     "probe": 2,
     "reason": "osm probe: found tribe",
@@ -802905,7 +803131,7 @@
     "type": "osm-venue"
   },
   "okhistory.org/historycenter/oilfield": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Devon Energy Oil and Gas Park",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -815666,7 +815892,7 @@
     "type": "civic-city"
   },
   "ortegaumc.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Ortega United Methodist Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -820131,7 +820357,7 @@
     "type": "osm-venue"
   },
   "ourladyofcalvary.net": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Our Lady of Calvary Retreat Center",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -827203,7 +827429,7 @@
     "type": "ics"
   },
   "pamunkeylibrary.org/client/en_US/default/?rm=ASHLAND0%7C%7C%7C1%7C%7C%7C0%7C%7C%7Ctrue&dt=list": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Ashland Branch Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -827211,7 +827437,7 @@
     "type": "osm-venue"
   },
   "pamunkeylibrary.org/client/en_US/default/?rm=ATLEE0%7C%7C%7C1%7C%7C%7C0%7C%7C%7Ctrue&ic=true&dt=list": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Atlee Branch Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -827219,7 +827445,7 @@
     "type": "osm-venue"
   },
   "pamunkeylibrary.org/client/en_US/default/?rm=HANOVER0%7C%7C%7C1%7C%7C%7C0%7C%7C%7Ctrue&dt=list": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Hanover Branch Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -827227,7 +827453,7 @@
     "type": "osm-venue"
   },
   "pamunkeylibrary.org/client/en_US/default/?rm=MECHANICSVILLE0%7C%7C%7C1%7C%7C%7C0%7C%7C%7Ctrue&dt=list": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Mechanicsville Branch Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -827235,7 +827461,7 @@
     "type": "osm-venue"
   },
   "pamunkeylibrary.org/client/en_US/default/?rm=ROCKVILLE0%7C%7C%7C1%7C%7C%7C0%7C%7C%7Ctrue&dt=list": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Cochrane Rockville Branch Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -828419,7 +828645,7 @@
     "type": "osm-venue"
   },
   "papisrva.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Papi's",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -838215,7 +838441,7 @@
     "type": "osm-venue"
   },
   "partnersokc.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Partners 4 Club",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -859014,8 +859240,10 @@
     "type": "osm-venue"
   },
   "pineridgeplantationcdd.com": {
-    "checked": 20260927,
+    "cal_url": "https://pineridgeplantationcdd.com/wp-content/uploads/2023/07/07.18.23-agenda.doc",
+    "checked": 20261207,
     "name": "Pine Ridge Plantation Community Center",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -859502,7 +859730,7 @@
     "type": "osm-venue"
   },
   "pioneer.lib.ok.us/home/sokc": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Southwest Oklahoma City Public Library",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -862020,7 +862248,7 @@
     "type": "osm-venue"
   },
   "plainfieldmi.org/information_about/parks_and_recreation/hyser_rivers_museum.php": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Hyser Rivers Museum",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -862057,7 +862285,7 @@
     "type": "osm-venue"
   },
   "plainvillelibrary.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Plainville Public Library",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -867843,7 +868071,7 @@
     "type": "osm-venue"
   },
   "ponte-vedra-umc.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Ponte Vedra United Methodist Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -869191,7 +869419,7 @@
   },
   "portal.ct.gov/csl/departments/ct-lab": {
     "cal_key": "portal.ct.gov",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Connecticut Library for Accessible Books",
     "probe": 2,
     "reason": "osm probe: found tribe",
@@ -869200,7 +869428,7 @@
   },
   "portal.ct.gov/csl/departments/public-records/state-program/state-records-center": {
     "cal_key": "portal.ct.gov",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Connecticut State Records Center",
     "probe": 2,
     "reason": "osm probe: found tribe",
@@ -870179,7 +870407,7 @@
     "type": "osm-venue"
   },
   "portlandlibraryct.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Portland Public Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(wix+libcal)",
@@ -877288,6 +877516,13 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "progressionbrewing.com": {
+    "checked": 20261207,
+    "name": "Progression Brewing Company",
+    "reason": "4 events, 4/4 on page 1 future",
+    "status": "ok",
+    "type": "tribe"
+  },
   "progressive-uk.co.uk": {
     "cal_url": "https://progressive-uk.co.uk/schools/enrichment/",
     "checked": 20261031,
@@ -880360,7 +880595,7 @@
   },
   "ptachurch.org": {
     "cal_key": "calendar.google.com/calendar/ical/ptachurch.org_1sind95ein8srh5l41rto9aif0%40group.calendar.google.com/public/basic.ics",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Pentecostal Tabernacle Apostolic",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -884290,8 +884525,9 @@
     "type": "osm-venue"
   },
   "quarryrva.com": {
-    "checked": 20260927,
+    "checked": 20261207,
     "name": "The Quarry",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -886086,7 +886322,7 @@
     "type": "jsonld"
   },
   "quioccasin.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Quioccasin Baptist Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -886111,7 +886347,7 @@
     "type": "osm-venue"
   },
   "quirkgallery.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Quirk Gallery",
     "probe": 2,
     "reason": "osm probe: http403",
@@ -890650,7 +890886,7 @@
   },
   "rbccsda.com": {
     "cal_key": "held:5ea3b13de9485d9b",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Richmond Brazilian Community Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -894359,7 +894595,7 @@
     "type": "osm-venue"
   },
   "recreation.townofmanchester.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Mahoney Recreation Center",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -894367,7 +894603,7 @@
     "type": "osm-venue"
   },
   "recreation1.townofmanchester.org/index.cfm/aquatic-facilities": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Marcy MacDonald Pool",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -896167,8 +896403,10 @@
     "type": "osm-venue"
   },
   "reedgumenicklibrary.org": {
-    "checked": 20260927,
+    "cal_url": "https://reedgumenicklibrary.org/2021-22-activities/",
+    "checked": 20261207,
     "name": "Middle School Library",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -906369,7 +906607,7 @@
   },
   "richmondcenter.com": {
     "cal_key": "richmond-center.com/calendar-of-events",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Greater Richmond Convention Center",
     "probe": 2,
     "reason": "osm probe: found squarespace",
@@ -906403,7 +906641,7 @@
   },
   "richmondfencing.com": {
     "cal_key": "held:fabd921671cb3ab5",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Richmond Fencing Club",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -906429,7 +906667,7 @@
   },
   "richmondgrowsgardens.org": {
     "cal_key": "richmondgrowsgardens.org/events",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Planet Rock Community Garden",
     "probe": 2,
     "reason": "osm probe: found squarespace",
@@ -906612,7 +906850,7 @@
     "type": "osm-venue"
   },
   "richmondstrikers.com/fields/capital_park": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Capital Park",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -906620,7 +906858,7 @@
     "type": "osm-venue"
   },
   "richmondstrikers.com/fields/west_creek": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Richmond Strikers West Creek Complex",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -906655,8 +906893,9 @@
     "type": "osm-venue"
   },
   "richmondyoungwriters.com": {
-    "checked": 20260927,
+    "checked": 20261207,
     "name": "The Writing Room",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -915384,7 +915623,7 @@
     "type": "osm-venue"
   },
   "rolumc.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "River of Life United Methodist Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -922364,7 +922603,7 @@
     "type": "osm-venue"
   },
   "rui.net/the-westmont-short-pump": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "The Westmont at Short Pump",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -922467,6 +922706,15 @@
     "cal_url": "https://www.rukaprozivot.cz/aktivity/",
     "checked": 20261114,
     "name": "Denn\u00ed stacion\u00e1\u0159 Bo\u017eet\u011bchova",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "ruleof3brewing.com": {
+    "cal_url": "https://www.ruleof3brewing.com/events",
+    "checked": 20261207,
+    "name": "Rule of 3 Brewing",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -923414,7 +923662,7 @@
     "type": "osm-venue"
   },
   "russelllibrary.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Russell Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -923997,17 +924245,21 @@
     "type": "tribe"
   },
   "rva.gov/parks-recreation/about-department": {
-    "checked": 20260927,
+    "cal_key": "held:66182363070273e7",
+    "checked": 20261207,
     "name": "Southside Community Center",
-    "reason": "osm probe: no-calendar",
-    "status": "fail",
+    "probe": 2,
+    "reason": "osm probe: found ics",
+    "status": "found",
     "type": "osm-venue"
   },
   "rva.gov/parks-recreation/hickory-hill-community-center": {
-    "checked": 20260927,
+    "cal_key": "held:66182363070273e7",
+    "checked": 20261207,
     "name": "Hickory Hill Community Center",
-    "reason": "osm probe: no-calendar",
-    "status": "fail",
+    "probe": 2,
+    "reason": "osm probe: found ics",
+    "status": "found",
     "type": "osm-venue"
   },
   "rvacomedy.com": {
@@ -924017,6 +924269,15 @@
     "status": "ok",
     "type": "tribe"
   },
+  "rvajaincenter.org": {
+    "cal_url": "https://rvajaincenter.org/calendar/",
+    "checked": 20261207,
+    "name": "Jain Society of Central Virginia",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "rvalibrary.libcal.com/ical_subscribe.php?cid=7469": {
     "checked": 20261206,
     "name": "Richmond Public Library (Richmond, VA)",
@@ -924025,15 +924286,15 @@
     "type": "ics"
   },
   "rvalibrary.org/about/locations/belmont": {
-    "checked": 20261125,
-    "name": "Richmond Public Library - Belmont Branch",
+    "checked": 20261207,
+    "name": "Belmont Branch Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
     "status": "probed",
     "type": "osm-venue"
   },
   "rvalibrary.org/about/locations/broad-rock": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Broad Rock Branch Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -924041,7 +924302,7 @@
     "type": "osm-venue"
   },
   "rvalibrary.org/about/locations/east-end": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "East End Branch Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -924049,7 +924310,7 @@
     "type": "osm-venue"
   },
   "rvalibrary.org/about/locations/ginter-park": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Ginter Park Branch Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -924057,7 +924318,7 @@
     "type": "osm-venue"
   },
   "rvalibrary.org/about/locations/hull-street": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Hull Street Branch Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -924065,7 +924326,7 @@
     "type": "osm-venue"
   },
   "rvalibrary.org/about/locations/main-library": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Richmond Public Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -924073,7 +924334,7 @@
     "type": "osm-venue"
   },
   "rvalibrary.org/about/locations/north-avenue": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "North Avenue Branch Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -924081,16 +924342,16 @@
     "type": "osm-venue"
   },
   "rvalibrary.org/about/locations/west-end": {
-    "checked": 20261125,
-    "name": "Richmond Public Library - West End Branch",
+    "checked": 20261207,
+    "name": "West End Branch Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
     "status": "probed",
     "type": "osm-venue"
   },
   "rvalibrary.org/about/locations/westover-hills": {
-    "checked": 20261125,
-    "name": "Richmond Public Library - Westover Hills Branch",
+    "checked": 20261207,
+    "name": "Westover Hills Branch Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
     "status": "probed",
@@ -928343,7 +928604,7 @@
     "type": "osm-venue"
   },
   "saint-augustine-church.business.site": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Augustine Church",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -929917,7 +930178,7 @@
   },
   "saintdemetriosbristol.org": {
     "cal_key": "held:b8bb092bd463b853",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Demetrios Greek Orthodox Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -930294,7 +930555,7 @@
   },
   "saintgeorgeokc.org": {
     "cal_key": "held:ded37bda146d72e5",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint George Greek Orthodox Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -944507,7 +944768,7 @@
     "type": "osm-venue"
   },
   "sarbaptistchurch.net": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Bartram Baptist Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -963084,8 +963345,9 @@
     "type": "osm-venue"
   },
   "seniorcarejax.com": {
-    "checked": 20260927,
+    "checked": 20261207,
     "name": "Seniors Helping Seniors",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -988749,7 +989011,7 @@
     "type": "osm-venue"
   },
   "smnb.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Mary Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -989100,7 +989362,7 @@
     "type": "osm-venue"
   },
   "smuoc.com/INDEX.HTML": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Mary's Ukrainian Orthodox Church",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -989141,8 +989403,10 @@
     "type": "osm-venue"
   },
   "smv.org": {
-    "checked": 20260927,
+    "cal_url": "https://smv.org/visit/specialevents/",
+    "checked": 20261207,
     "name": "Science Museum of Virginia",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -993420,7 +993684,7 @@
     "type": "osm-venue"
   },
   "somerspubliclibrary.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Somers Public Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -996116,11 +996380,11 @@
     "type": "ics"
   },
   "southchurchgranby.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Granby Congregational Church UCC South Campus",
     "probe": 2,
-    "reason": "osm probe: unreachable (RobotsUnreachable)",
-    "status": "unreachable",
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
     "type": "osm-venue"
   },
   "southchurchofmiddletown.org": {
@@ -997709,7 +997973,7 @@
     "type": "osm-venue"
   },
   "southwindsor-ct.gov/housing-authority/pages/housing-properties": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Wapping Mews",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -997717,7 +997981,7 @@
     "type": "osm-venue"
   },
   "southwindsorlibrary.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "South Windsor Public Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -997823,7 +998087,7 @@
     "type": "tribe"
   },
   "sovereigngracefamilychurch.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Sovereign Grace Family Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -999166,8 +999430,9 @@
     "type": "tribe"
   },
   "spancenter.org": {
-    "checked": 20260927,
+    "checked": 20261207,
     "name": "SPAN Center",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -1000139,7 +1000404,7 @@
     "type": "osm-venue"
   },
   "spectrumcare.com/index.php?option=com_content&view=article&id=50": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Crestfield Rehabilitation Center & Fenwood Manor",
     "probe": 2,
     "reason": "osm probe: http403",
@@ -1006471,7 +1006736,7 @@
     "type": "osm-venue"
   },
   "spotlighttheatres.com/movies/index_frontstreet.php": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Spotlight Theatre",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -1009762,7 +1010027,7 @@
     "type": "osm-venue"
   },
   "sspeterpaul.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saints Peter and Paul Orthodox Church",
     "probe": 2,
     "reason": "osm probe: robots.txt Crawl-delay: 60 (https://www.sspeterpaul.org/robots.txt)",
@@ -1011821,7 +1012086,7 @@
     "type": "osm-venue"
   },
   "st-justin-martyr.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Justin Martyr Orthodox Church",
     "probe": 2,
     "reason": "osm probe: robots.txt Crawl-delay: 60 (https://st-justin-martyr.org/robots.txt)",
@@ -1019466,7 +1019731,7 @@
   },
   "stalphonsarva.org": {
     "cal_key": "held:ad95bcbb8aaa60eb",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Alphonsa Syro-Malabar Catholic Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -1020594,7 +1020859,7 @@
     "type": "osm-venue"
   },
   "standrewct.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Andrew Evangelical Lutheran Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1023609,7 +1023874,7 @@
     "type": "osm-venue"
   },
   "staugustine.episcopaloklahoma.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Augustine of Canterbury Episcopal Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1025988,7 +1026253,7 @@
   },
   "stcyprianoca.org": {
     "cal_key": "held:a89aab65d4376ffd",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Cyprian of Carthage Orthodox Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -1026393,7 +1026658,7 @@
     "type": "osm-venue"
   },
   "stdunstanchurch.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Dunstan Roman Catholic Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1026648,7 +1026913,7 @@
     "type": "osm-venue"
   },
   "stedfastbaptistokc.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Stedfast Baptist Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1029014,7 +1029279,7 @@
     "type": "osm-venue"
   },
   "stfrancisct.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Francis of Assisi Catholic Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1029429,11 +1029694,12 @@
     "type": "osm-venue"
   },
   "stgeorgecathedral.org": {
-    "checked": 20261125,
+    "cal_key": "held:ba9a3f88a5e8da12",
+    "checked": 20261207,
     "name": "Saint George Greek Orthodox Cathedral",
     "probe": 2,
-    "reason": "osm probe: unreachable (RobotsUnreachable)",
-    "status": "unreachable",
+    "reason": "osm probe: found ics",
+    "status": "found",
     "type": "osm-venue"
   },
   "stgeorgechi.org": {
@@ -1029540,7 +1029806,7 @@
   },
   "stgeorgegr.com": {
     "cal_key": "stgeorgegr.org",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint George Orthodox Church",
     "probe": 2,
     "reason": "osm probe: found tribe",
@@ -1030357,7 +1030623,7 @@
     "type": "osm-venue"
   },
   "stgregorybristol.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Gregory the Great Roman Catholic Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1032406,7 +1032672,7 @@
     "type": "osm-venue"
   },
   "stjames-catholic.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint James the Greater Catholic Church",
     "probe": 2,
     "reason": "osm probe: robots.txt Crawl-delay: 60 (https://www.stjames-catholic.org/robots.txt)",
@@ -1032734,7 +1033000,7 @@
     "type": "squarespace"
   },
   "stjamesglastonbury.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint James Episcopal Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1032785,7 +1033051,7 @@
     "type": "osm-venue"
   },
   "stjamesmanchester.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint James Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1035010,7 +1035276,7 @@
   },
   "stjohnthedivine.com": {
     "cal_key": "held:0ec3de9501c6db66",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint John the Divine Greek Orthodox Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -1035018,7 +1035284,7 @@
     "type": "osm-venue"
   },
   "stjohnthedivinejax.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint John the Divine Greek Orthodox Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1035764,7 +1036030,7 @@
   },
   "stjp2.net": {
     "cal_key": "nocateecatholic.com",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint John Paul II Catholic Church",
     "probe": 2,
     "reason": "osm probe: found tribe",
@@ -1036099,7 +1036365,7 @@
     "type": "osm-venue"
   },
   "stkdrexelct.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Jerome Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1036107,7 +1036373,7 @@
     "type": "osm-venue"
   },
   "stkdrexelct.org/about-st-maurice": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Maurice Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1037858,7 +1038124,7 @@
     "type": "osm-venue"
   },
   "stmarkglastonbury.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Lutheran Church of Saint Mark",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1039855,7 +1040121,7 @@
     "type": "osm-venue"
   },
   "stmarysct.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Mary's Episcopal Church",
     "probe": 2,
     "reason": "osm probe: http403",
@@ -1042332,7 +1042598,7 @@
   },
   "stnicholasgr.com": {
     "cal_key": "outlook.office365.com/owa/calendar/c55660a74402441d9e2d1c089ae73b74@legacy.stnicholasgr.com/39e6ab6f452841aeb19a5c34fe53c690790102100021740189/calendar.ics",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Nicholas Antiochian Orthodox Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -1043053,7 +1043319,7 @@
     "type": "osm-venue"
   },
   "stocktonmemorialbaptist.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Stockton Memorial Baptist Church",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -1046189,11 +1046455,12 @@
     "type": "osm-venue"
   },
   "stpaulkensington.org": {
-    "checked": 20261125,
+    "cal_key": "held:e6281ad24f83175c",
+    "checked": 20261207,
     "name": "Saint Paul Roman Catholic Church",
     "probe": 2,
-    "reason": "osm probe: unreachable (RobotsUnreachable)",
-    "status": "unreachable",
+    "reason": "osm probe: found ics",
+    "status": "found",
     "type": "osm-venue"
   },
   "stpaulluth.org": {
@@ -1046742,11 +1047009,11 @@
     "type": "osm-venue"
   },
   "stpaulsjaxbeach.org/2014/12/08/st-peters-mission-church": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Peter's Mission Church",
     "probe": 2,
-    "reason": "osm probe: http404",
-    "status": "probed",
+    "reason": "osm probe: unreachable (RobotsUnreachable)",
+    "status": "unreachable",
     "type": "osm-venue"
   },
   "stpaulsk.org": {
@@ -1047536,7 +1047803,7 @@
   },
   "stpeterclaverparish.org": {
     "cal_key": "held:266a53033539df59",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Church of Saint Peter Claver",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -1052068,7 +1052335,7 @@
     "type": "osm-venue"
   },
   "stthomaschurchct.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Thomas Indian Orthodox Church",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -1053892,10 +1054159,11 @@
     "type": "osm-venue"
   },
   "studiotwothree.org": {
-    "checked": 20260927,
+    "cal_url": "https://www.studiotwothree.org/community-events",
+    "checked": 20261207,
     "name": "Studio Two Three",
-    "offsite_url": "https://www.eventbrite.com/e/studio-two-three-presents-an-evening-with-john-waters-tickets-1990807798717",
-    "reason": "osm probe: offsite:eventbrite",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
   },
@@ -1055942,7 +1056210,7 @@
     "type": "osm-venue"
   },
   "suffield-library.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Kent Memorial Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -1055950,7 +1056218,7 @@
     "type": "osm-venue"
   },
   "suffieldhistoricalsociety.org/museum": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "King House Museum",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -1085368,7 +1085636,7 @@
   },
   "ten25.org": {
     "cal_key": "ten25.org/?feed=my-calendar-ics",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "ten25 Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -1091506,7 +1091774,7 @@
     "type": "osm-venue"
   },
   "theabundantlifechurch.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "River of Life Pentecostal Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1097024,7 +1097292,7 @@
   },
   "thebarnforequinelearning.org": {
     "cal_key": "thebarnforequinelearning.org/events",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "The Barn for Equine Learning",
     "probe": 2,
     "reason": "osm probe: found squarespace",
@@ -1098467,8 +1098735,9 @@
     "type": "osm-venue"
   },
   "thebrumoscollection.com": {
-    "checked": 20260927,
+    "checked": 20261207,
     "name": "The Brumos Collection",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -1099403,7 +1099672,7 @@
     "type": "osm-venue"
   },
   "thechurchof2819.business.site": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "The Church of 28:19",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -1099471,11 +1099740,12 @@
     "type": "osm-venue"
   },
   "thechurchoftheincarnation.com": {
-    "checked": 20261125,
+    "cal_key": "held:e62d50db998a7874",
+    "checked": 20261207,
     "name": "Church of the Incarnation",
     "probe": 2,
-    "reason": "osm probe: unreachable (RobotsUnreachable)",
-    "status": "unreachable",
+    "reason": "osm probe: found ics",
+    "status": "found",
     "type": "osm-venue"
   },
   "thechurchondelmar.org": {
@@ -1101211,8 +1101481,9 @@
     "type": "osm-venue"
   },
   "theedgerockgym.com": {
-    "checked": 20260927,
+    "checked": 20261207,
     "name": "The Edge Rock Gym",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -1104463,7 +1104734,7 @@
     "type": "osm-venue"
   },
   "thejungleroomrva.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "The Jungle Room",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1105149,7 +1105420,7 @@
     "type": "osm-venue"
   },
   "thelincolnstudio.com/Anne_Visual_Art_Studio.html": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Visual Art Studio",
     "probe": 2,
     "reason": "osm probe: http403",
@@ -1106254,8 +1106525,9 @@
     "type": "osm-venue"
   },
   "themosh.org": {
-    "checked": 20260927,
+    "checked": 20261207,
     "name": "Museum of Science & History",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -1107993,7 +1108265,7 @@
   },
   "thepaseo.org": {
     "cal_key": "thepaseo.org/district-calendar",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Paseo Arts and Creativity Center",
     "probe": 2,
     "reason": "osm probe: found squarespace",
@@ -1108626,6 +1108898,15 @@
     "cal_url": "https://theplbc.org/calendar",
     "checked": 20261104,
     "name": "Promised Land Baptist Church",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "theplourdbrewery.com": {
+    "cal_url": "https://www.theplourdbrewery.com/events",
+    "checked": 20261207,
+    "name": "The Plourd Brewery",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -1109265,6 +1109546,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "theredbrewster.com": {
+    "checked": 20261207,
+    "name": "Red Brewster Brewery",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "theredeemedassembliesuk.com": {
     "checked": 20261031,
     "name": "The Redeemed Assemblies",
@@ -1109281,7 +1109570,7 @@
     "type": "tribe"
   },
   "theredeemers.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Redeemer African Methodist Episcopal Zion Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1111952,7 +1112241,7 @@
     "type": "osm-venue"
   },
   "thetuckahoe.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Tuckahoe Woman's Club",
     "probe": 2,
     "reason": "osm probe: http403",
@@ -1112337,7 +1112626,7 @@
     "type": "osm-venue"
   },
   "theveilbrewing.com/rva-fh": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "The Veil - Forest Hill",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -1112587,7 +1112876,7 @@
   },
   "thevillage.org/contact": {
     "cal_key": "thevillage.org",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "The Village South",
     "probe": 2,
     "reason": "osm probe: found tribe",
@@ -1118756,7 +1119045,7 @@
     "type": "osm-venue"
   },
   "tinlanhjax.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Vietnamese Christian Church;H\u1ed9i Th\u00e1nh Tin L\u00e0nh Jacksonville",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1123116,8 +1123405,10 @@
     "type": "osm-venue"
   },
   "topgolf.com/us/orlando": {
-    "checked": 20260927,
+    "cal_url": "https://topgolf.com/us/orlando/plan-an-event/",
+    "checked": 20261207,
     "name": "Topgolf",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -1127093,7 +1127384,7 @@
     "type": "osm-venue"
   },
   "townofwindsorct.com/recreation/locations/lp-wilson-community-center": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "?",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1129132,6 +1129423,15 @@
     "cal_url": "https://www.transbordeur.fr/agenda/",
     "checked": 20261027,
     "name": "Le Transbordeur",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "transcendbeer.com": {
+    "cal_url": "https://www.transcendbeer.com/calendar",
+    "checked": 20261207,
+    "name": "Transcend Beer Crafters",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -1137537,8 +1137837,10 @@
     "type": "osm-venue"
   },
   "tuckahoelodge347.org": {
-    "checked": 20260927,
+    "cal_url": "https://tuckahoelodge347.org/category/lodge-news/lodge-events/",
+    "checked": 20261207,
     "name": "Tuckahoe Masonic Lodge 347",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -1145162,7 +1145464,7 @@
     "type": "osm-venue"
   },
   "ucomjax.org/home.html": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "UCOM Emergency Service Center",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -1148848,7 +1149150,7 @@
     "type": "osm-venue"
   },
   "umcofhartford.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "United Methodist Church of Hartford",
     "probe": 2,
     "reason": "osm probe: robots.txt Crawl-delay: 60 (https://umcofhartford.org/robots.txt)",
@@ -1149829,7 +1150131,7 @@
     "type": "osm-venue"
   },
   "unf.edu/library": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Thomas G Carpenter Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -1152121,7 +1152423,7 @@
     "type": "tribe"
   },
   "unityhomecarect.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Unity Home Care",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1153610,7 +1153912,7 @@
     "type": "osm-venue"
   },
   "uocofusa.org/jones": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Saint Mary Ukrainian Orthodox Christian Church",
     "probe": 2,
     "reason": "osm probe: robots.txt Crawl-delay: 60 (https://www.uocofusa.org/robots.txt)",
@@ -1160386,7 +1160688,7 @@
     "type": "osm-venue"
   },
   "vallabhdham.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Vallabhdham Temple",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1163594,7 +1163896,7 @@
   },
   "vaultofmidnight.com": {
     "cal_key": "vaultofmidnight.com/events",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Vault of Midnight",
     "probe": 2,
     "reason": "osm probe: found squarespace",
@@ -1163915,8 +1164217,9 @@
     "type": "jsonld"
   },
   "vbhs.libraryhost.com": {
-    "checked": 20260927,
+    "checked": 20261207,
     "name": "Virginia Baptist Historical Library",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -1165532,6 +1165835,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "velocitycomicsrva.blogspot.com": {
+    "checked": 20261207,
+    "name": "Velocity Comics",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "velocityladies.nl": {
     "cal_url": "https://www.velocityladies.nl/velocity-venlo/wielerkalender-venlo/",
     "checked": 20261016,
@@ -1166120,7 +1166431,7 @@
   },
   "venuebellagiornata.com": {
     "cal_key": "held:a5ab39820640ea5f",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Venue Bella Giornata",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -1166685,8 +1166996,9 @@
     "type": "osm-venue"
   },
   "verdantrichmond.org/jefferson-avenue-community-garden": {
-    "checked": 20260927,
+    "checked": 20261207,
     "name": "Jefferson Avenue Community Garden",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -1170339,7 +1170651,7 @@
     "type": "osm-venue"
   },
   "victory.church/campus/edmond": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Victory Church",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -1177638,8 +1177950,10 @@
     "type": "osm-venue"
   },
   "virginia.org/listing/chimborazo-medical-museum/6127": {
-    "checked": 20260927,
+    "cal_url": "https://www.virginia.org/events/",
+    "checked": 20261207,
     "name": "Chimborazo Medical Museum",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -1177843,9 +1178157,12 @@
     "type": "osm-venue"
   },
   "visarts.org": {
-    "checked": 20260927,
+    "cal_url": "https://www.visarts.org/events/",
+    "checked": 20261207,
     "name": "Visual Arts Center of Richmond",
-    "reason": "osm probe: no-calendar",
+    "offsite_url": "https://app.amilia.com/store/en/visual-arts-richmond/shop/giftcards",
+    "probe": 2,
+    "reason": "osm probe: offsite:amilia.com",
     "status": "fail",
     "type": "osm-venue"
   },
@@ -1179838,8 +1180155,10 @@
     "type": "osm-venue"
   },
   "visitingangels.com/northjax/home": {
-    "checked": 20260927,
-    "name": "Visiting Angels Senior Home Care Neptune Beach",
+    "cal_url": "https://www.visitingangels.com/northjax/fall-prevention-program",
+    "checked": 20261207,
+    "name": "Visiting Angels",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -1180222,8 +1180541,10 @@
     "type": "osm-venue"
   },
   "visitingangels.com/southjax/home": {
-    "checked": 20260927,
-    "name": "Visiting Angels Senior Home Care South Jacksonville",
+    "cal_url": "https://www.visitingangels.com/southjax/fall-prevention-program",
+    "checked": 20261207,
+    "name": "Visiting Angels",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -1183438,15 +1183759,17 @@
     "type": "osm-venue"
   },
   "vmfa.museum": {
-    "checked": 20260927,
+    "checked": 20261207,
     "name": "Virginia Museum of Fine Arts",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
   },
   "vmfa.museum/library": {
-    "checked": 20260927,
+    "checked": 20261207,
     "name": "Margaret R. and Robert M. Freeman Library",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -1187185,6 +1187508,15 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "vuebrewing.com": {
+    "cal_url": "https://www.vuebrewing.com/about-5",
+    "checked": 20261207,
+    "name": "Vue Brewing Company",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "vuecinemas.nl/cinema/alphen-aan-den-rijn/nu-in-de-bioscoop": {
     "checked": 20261017,
     "name": "Vue",
@@ -1187444,8 +1187776,10 @@
     "type": "osm-venue"
   },
   "vuu.edu/library": {
-    "checked": 20260927,
+    "cal_url": "https://www.vuu.edu/about-union/virtual-tour",
+    "checked": 20261207,
     "name": "L Douglas Wilder Library",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -1189098,7 +1189432,7 @@
     "type": "osm-venue"
   },
   "wadsworthatheneum.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Wadsworth Atheneum",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1196208,6 +1196542,14 @@
     "status": "probed",
     "type": "osm-venue"
   },
+  "wayfamilychurch.com": {
+    "checked": 20261207,
+    "name": "Way Family Church",
+    "probe": 2,
+    "reason": "osm probe: found-but-unusable: ics-without-feed(event-organiser)",
+    "status": "probed",
+    "type": "osm-venue"
+  },
   "wayforwardresources.org": {
     "cal_url": "https://www.wayforwardresources.org/events/",
     "checked": 20261111,
@@ -1198895,7 +1199237,7 @@
     "type": "osm-venue"
   },
   "webtrac.normanok.gov/wbwsc/webtrac.wsc/splash.html?_csrf_token=2e005c38854c18dd801dca8dffb025bed81e62d705663c6041d660a86976c429": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Young Family Athletic Center",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1199908,9 +1200250,12 @@
     "type": "osm-venue"
   },
   "weinsteinjcc.org": {
-    "checked": 20260927,
+    "cal_url": "https://weinsteinjcc.org/programs/",
+    "checked": 20261207,
     "name": "Weinstein JCC",
-    "reason": "osm probe: no-calendar",
+    "offsite_url": "https://app.amilia.com/en/Login",
+    "probe": 2,
+    "reason": "osm probe: offsite:amilia.com",
     "status": "fail",
     "type": "osm-venue"
   },
@@ -1202925,7 +1203270,7 @@
   },
   "westchestercongchurch.org": {
     "cal_key": "held:b5007702ac176052",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Westchester Congregational Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -1203428,7 +1203773,7 @@
     "type": "osm-venue"
   },
   "westernhillschurch.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Western Hills Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1203987,7 +1204332,7 @@
     "type": "osm-venue"
   },
   "westjaxfrabranch126.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "West Jax Fleet Reserve Hall Fleet Reserve Association Branch 126",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1204297,7 +1204642,7 @@
   },
   "westmichiganelite.com/home.html": {
     "cal_key": "held:5a128f047f722ffd",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "West Michigan Elite Pom & Dance",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -1204494,7 +1204839,7 @@
   },
   "westminstercommunitiesfl.org/westminster-woods": {
     "cal_key": "westminstercommunitiesfl.org",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Westminster Woods on Julington Creek",
     "probe": 2,
     "reason": "osm probe: found tribe",
@@ -1205759,7 +1206104,7 @@
     "type": "osm-venue"
   },
   "wethefc.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Wethersfield Evangelical Free Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1205791,7 +1206136,7 @@
     "type": "tribe"
   },
   "wethersfieldct.com/ebwnaturecenter": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Eleanor Buck Wolf Nature Center",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(civicplus)",
@@ -1205799,7 +1206144,7 @@
     "type": "osm-venue"
   },
   "wethersfieldct.gov/content/398/422/647.aspx": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Solomon Welles House",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -1205815,7 +1206160,7 @@
     "type": "osm-venue"
   },
   "wethersfieldlibrary.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Wethersfield Public Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -1206828,7 +1207173,7 @@
     "type": "osm-venue"
   },
   "whcovenant.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Covenant Congregational Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -1212444,8 +1212789,10 @@
     "type": "osm-venue"
   },
   "wiltonhousemuseum.org": {
-    "checked": 20260927,
+    "cal_url": "https://www.wiltonhousemuseum.org/events",
+    "checked": 20261207,
     "name": "Wilton House Museum",
+    "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
@@ -1212502,7 +1212849,7 @@
     "type": "ics"
   },
   "wiltonps.org/340352_2": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Wilton Middle School Library",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -1213001,7 +1213348,7 @@
     "type": "osm-venue"
   },
   "windsorlibrary.com": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Windsor Public Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(civicplus)",
@@ -1213016,7 +1213363,7 @@
     "type": "ics"
   },
   "windsorlibrary.com/wilson-branch": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Wilson Branch Windsor Public Library",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -1215195,7 +1215542,7 @@
   },
   "wlcrc.org": {
     "cal_key": "held:e369f4fd937caf75",
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "West Leonard CRC",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -1234671,7 +1235018,7 @@
     "type": "osm-venue"
   },
   "zionchurchct.org": {
-    "checked": 20261125,
+    "checked": 20261207,
     "name": "Zion Lutheran Church",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",

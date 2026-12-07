@@ -11349,6 +11349,21 @@
         "lon": -121.4977331
       },
       "_metro": "Sacramento, United States"
+    },
+    {
+      "name": "Concentric Brewing Company",
+      "category": "food",
+      "_found": "osm:brewery -> squarespace",
+      "collection": "https://concentricbrewing.com/events",
+      "max_events": 200,
+      "venue": {
+        "name": "Concentric Brewing Company",
+        "address": "91 Main Street",
+        "postal_code": "06480",
+        "lat": 41.5700193,
+        "lon": -72.6418925
+      },
+      "_metro": "Hartford, United States"
     }
   ],
   "_not_included": {
