@@ -294,6 +294,20 @@ class WaterfrontTests(unittest.TestCase):
                 self.assertEqual([], short.calls)
         self.assertLessEqual(660, waterfront.MAX_RUN_SECONDS)
 
+    def test_listing_timeout_uses_the_budget_left_after_crawl_delay(self):
+        robots = {"allowed": True, "status": "ok", "crawl_delay": 600}
+        for deadline, expected in [(660, (5.0, 30.0)), (612, (4.0, 8.0))]:
+            with self.subTest(deadline=deadline), tempfile.TemporaryDirectory() as temp:
+                session = FakeSession()
+                with patch.object(FakeRobots, "check", return_value=robots), \
+                        patch.object(waterfront.time, "monotonic", return_value=0.0) as clock, \
+                        patch.object(waterfront.time, "sleep",
+                                     side_effect=lambda seconds: setattr(clock, "return_value", seconds)):
+                    waterfront.ingest_site(EventStore(str(Path(temp) / "events.json")),
+                                           session, FakeRobots(), SITE, deadline, TODAY)
+                self.assertEqual(1, len(session.calls))
+                self.assertEqual(expected, session.calls[0][1]["timeout"])
+
     def test_page_size_and_empty_usable_markup_fail_visibly(self):
         with tempfile.TemporaryDirectory() as temp:
             with self.assertRaisesRegex(RuntimeError, "2 MiB"):

@@ -142,6 +142,11 @@
   them the wait); the adapter prints the wait, and when the budget cannot hold
   the delay names both numbers and the flag. `test_ingest_waterfront.py` sleeps
   a patched 600 and asks once; the 60 s budget asks nothing.
+  On 2026-12-06 the one listing GET timed out after **15 s** of inactivity.
+  The read timeout now allows up to **30 s**, capped at two thirds of the
+  remaining budget. In a simulated **20 s** response after the full delay the
+  adapter recovered all **33** fixture rows. With only **12 s** left it sets
+  a **4 s** connect and **8 s** read timeout.
 
 - **A CONCERT SERIES IS FIVE PERFORMANCES, NOT A PARISH CALENDAR.** Measured
   2026-10-17: Epiphany Seattle's official 2026-2027 concert page yields **5**

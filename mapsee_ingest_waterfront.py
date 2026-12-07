@@ -372,7 +372,9 @@ def ingest_site(store: EventStore, session, robots: robots_txt.Robots,
     remaining = deadline - time.monotonic()
     if remaining <= 0:
         raise RuntimeError("run deadline reached before listing request")
-    timeout = (max(0.1, min(5.0, remaining / 3)), max(0.1, min(15.0, remaining * 2 / 3)))
+    connect_timeout = max(0.1, min(5.0, remaining / 3))
+    read_timeout = max(0.1, min(30.0, remaining * 2 / 3))
+    timeout = (connect_timeout, read_timeout)
     response = session.get(url, timeout=timeout, allow_redirects=False, stream=True)
     try:
         declared = response.headers.get("Content-Length")

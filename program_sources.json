@@ -3085,5 +3085,90 @@
         "end": "13:00"
       }
     ]
+  },
+  {
+    "name": "Lake Hills Greenbelt Ranger Walk (Bellevue, December 2026)",
+    "title_prefix": "Ranger Walk",
+    "category": "outdoors",
+    "url": "https://register.bellevuewa.gov/WA/bellevue-wa/catalog/index/09c2af60c990eb4d9955069f7868bc89?filter=c2VhcmNoPVJhbmdlciUyMFdhbGslMjBhdCUyMHRoZSUyMExha2UlMjBIaWxscyUyMEdyZWVuYmVsdA==",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-12",
+    "season_end": "2026-12-26",
+    "days": "Saturday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Join a Bellevue park ranger for an easy, one-mile walk on mostly level gravel trails to look for seasonal plants and wildlife. Meet at the Lake Hills Greenbelt Ranger Station. All ages are welcome. Everyone must register in advance through Bellevue Parks.",
+    "_measured": "Bellevue's live CivicRec catalog confirmed Dec 12 (#16014, 4/15 enrolled), Dec 19 (#16015, 2/15) and Dec 26 (#16016, 7/15), all 2–3 p.m. PST and free. Fresh Mapsee checks returned 16, 5 and 1 area rows respectively, with no overlapping listings.",
+    "sites": [
+      {
+        "name": "Lake Hills Greenbelt Ranger Station",
+        "address": "15416 SE 16th St",
+        "city": "Bellevue",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98007",
+        "lat": 47.596801997197,
+        "lon": -122.13414080156,
+        "coords_exact": true,
+        "_coords": "The booking detail explicitly identifies the Ranger Station as the meeting point. Bellevue's facility page supplies its pin and distinguishes its address from the public parking at 15500 SE 16th St.",
+        "start": "14:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "name": "Kaipātiki Project Papa Ki Awataha Regeneration (Auckland, New Zealand)",
+    "category": "volunteer",
+    "categories": [
+      "outdoors"
+    ],
+    "url": "https://kaipatiki.org.nz/whats-on/httpskaipatiki-org-nzwhats-onpapa-ki-awataha-regeneration",
+    "timezone": "Pacific/Auckland",
+    "season_start": "2026-12-12",
+    "season_end": "2027-02-20",
+    "days": "Saturday",
+    "horizon_days": 90,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "NZD"
+    },
+    "title_prefix": "Papa Ki Awataha Regeneration Working Bee",
+    "blurb": "Help restore native bush beside the Awataha Stream in Northcote. Register with Kaipātiki Project before you go, and bring water, closed-toe shoes and gloves if you have them. Koha is optional.",
+    "_measured": "2026-12-07: organizer's programme and both booking pages returned HTTP 200 under robots permission and agree on December 12 and February 20, 10:00–12:30 NZDT. The programme says free and each booking offers optional koha. Public Nearby showed six unrelated December listings and zero February listings in the same area. The WordPress RSS carried 10 posts with publication dates and neither structured event times nor venue fields. The REST record exposed no ACF event data. Only the two published dates are included.",
+    "sites": [
+      {
+        "name": "Papa Ki Awataha | Jessie Tonar Scout Reserve",
+        "address": "21 Kākā Street, Northcote",
+        "city": "Auckland",
+        "country": "NZ",
+        "lat": -36.80025,
+        "lon": 174.73936,
+        "coords_exact": true,
+        "_coords": "Named reserve at the end of Kākā Street confirmed by https://www.audo.co.nz/projects/papa-ki-awataha-jessie-tonar-scout-reserve-upgrade/ and represented by https://www.openstreetmap.org/way/117803830. Point is the named park.",
+        "url": "https://kaipatiki.nz/event/papa-ki-awataha-regeneration-12-december-2026",
+        "season_start": "2026-12-12",
+        "season_end": "2026-12-12",
+        "start": "10:00",
+        "end": "12:30"
+      },
+      {
+        "name": "Papa Ki Awataha | Jessie Tonar Scout Reserve",
+        "address": "21 Kākā Street, Northcote",
+        "city": "Auckland",
+        "country": "NZ",
+        "lat": -36.80025,
+        "lon": 174.73936,
+        "coords_exact": true,
+        "_coords": "Named reserve at the end of Kākā Street confirmed by https://www.audo.co.nz/projects/papa-ki-awataha-jessie-tonar-scout-reserve-upgrade/ and represented by https://www.openstreetmap.org/way/117803830. Point is the named park.",
+        "url": "https://kaipatiki.nz/event/papa-ki-awataha-regeneration-20-february-2027",
+        "season_start": "2027-02-20",
+        "season_end": "2027-02-20",
+        "start": "10:00",
+        "end": "12:30"
+      }
+    ]
   }
 ]
