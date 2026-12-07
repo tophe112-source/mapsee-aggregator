@@ -1678,6 +1678,56 @@
       "times_seen": 1,
       "venue": null
     },
+    "national cherry blossom festival": {
+      "dates": [],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "name": "National Cherry Blossom Festival",
+      "ref_keys": [
+        "304d7d7ff65e",
+        "497d8db8c44e",
+        "78302425bc79",
+        "c89e4cc7bbef",
+        "e565b7130ed5",
+        "fba6297305a8"
+      ],
+      "referrers": [
+        {
+          "source": "ics:provo-city-library-(provo)",
+          "start": "2027-03-22",
+          "title": "Sakura Blossom Origami",
+          "url": "https://provolibrary.libnet.info/events"
+        },
+        {
+          "source": "ics:provo-city-library-(provo)",
+          "start": "2027-03-23",
+          "title": "Sakura Blossom Origami",
+          "url": "https://provolibrary.libnet.info/events"
+        },
+        {
+          "source": "ics:provo-city-library-(provo)",
+          "start": "2027-03-24",
+          "title": "Sakura Blossom Origami",
+          "url": "https://provolibrary.libnet.info/events"
+        },
+        {
+          "source": "ics:provo-city-library-(provo)",
+          "start": "2027-03-25",
+          "title": "Sakura Blossom Origami",
+          "url": "https://provolibrary.libnet.info/events"
+        },
+        {
+          "source": "ics:provo-city-library-(provo)",
+          "start": "2027-03-26",
+          "title": "Sakura Blossom Origami",
+          "url": "https://provolibrary.libnet.info/events"
+        }
+      ],
+      "sample": "Come celebrate the National Cherry Blossom Festival by folding your own Sakura blossom.",
+      "state": "pending",
+      "times_seen": 6,
+      "venue": null
+    },
     "ncaa division ii fall festival": {
       "dates": [],
       "first_seen": "2026-11-10",
@@ -2584,7 +2634,7 @@
         "2026-12-05/2026-12-13"
       ],
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "name": "Squirrel Fest",
       "ref_keys": [
         "5a91f8c9db2a"
@@ -2598,7 +2648,7 @@
         }
       ],
       "sample": "about squirrels! Come chat with mammalogist and NHMU Vertebrate Collections Manager Destiny Gonzalez as we celebrate Squirrel Fest 2026, which runs from December 5-13! You'll be able to examine museum specimens and ask Gonzalez your questions about the squirrel species here in Utah. This event is",
-      "state": "covered",
+      "state": "pending",
       "times_seen": 1,
       "venue": null
     },

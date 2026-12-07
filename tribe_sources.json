@@ -50937,6 +50937,19 @@
         "lon": -90.0130329
       },
       "_metro": "Memphis, United States"
+    },
+    {
+      "name": "Guntersville",
+      "category": "community",
+      "_found": "civic:city -> tribe+jsonld-event+ics",
+      "base_url": "https://guntersvilleal.org",
+      "within_days": 365,
+      "max_pages": 15,
+      "default_city": "Guntersville",
+      "default_region": "Alabama",
+      "default_country": "US",
+      "_metro": "Guntersville, Alabama",
+      "crawl_delay": 30.0
     }
   ],
   "_not_included": {

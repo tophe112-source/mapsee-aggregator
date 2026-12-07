@@ -206005,6 +206005,13 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "centerline.gov/common/modules/iCalendar/iCalendar.aspx?catID=22&feed=calendar": {
+    "checked": 20261207,
+    "name": "Center Line \u2014 Events Calendar",
+    "reason": "1 vevents / 1 future",
+    "status": "ok",
+    "type": "ics"
+  },
   "centermusicalarts.com": {
     "checked": 20261206,
     "name": "The Center for the Musical Arts",
@@ -244149,6 +244156,27 @@
     "status": "empty",
     "type": "ics"
   },
+  "cityofkennedale.com/common/modules/iCalendar/iCalendar.aspx?catID=28&feed=calendar": {
+    "checked": 20261207,
+    "name": "Kennedale \u2014 * Special Events *",
+    "reason": "23 vevents / 22 future",
+    "status": "ok",
+    "type": "ics"
+  },
+  "cityofkennedale.com/common/modules/iCalendar/iCalendar.aspx?catID=53&feed=calendar": {
+    "checked": 20261207,
+    "name": "Kennedale \u2014 Library Programs & Events",
+    "reason": "74 vevents / 74 future",
+    "status": "ok",
+    "type": "ics"
+  },
+  "cityofkennedale.com/common/modules/iCalendar/iCalendar.aspx?catID=54&feed=calendar": {
+    "checked": 20261207,
+    "name": "Kennedale \u2014 Other Community Events (Not City-Sponsored)",
+    "reason": "32 vevents / 32 future",
+    "status": "ok",
+    "type": "ics"
+  },
   "cityofkeokuk.org": {
     "checked": 20261121,
     "name": "Keokuk",
@@ -245023,6 +245051,13 @@
     "reason": "195 vevents / 195 future",
     "status": "ok",
     "type": "ics"
+  },
+  "cityofoberlin.com": {
+    "checked": 20261207,
+    "name": "Oberlin",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
   },
   "cityofolean.org": {
     "checked": 20260914,
@@ -246671,6 +246706,13 @@
     "reason": "osm probe: http404",
     "status": "probed",
     "type": "osm-venue"
+  },
+  "cityofwestwego.com": {
+    "checked": 20261207,
+    "name": "Westwego",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
   },
   "cityofwharton.com": {
     "checked": 20261205,
@@ -250893,6 +250935,13 @@
   },
   "clintonms.org": {
     "checked": 20260913,
+    "name": "Clinton",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
+  "clintonokla.org": {
+    "checked": 20261207,
     "name": "Clinton",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -432814,6 +432863,13 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "gering.org": {
+    "checked": 20261207,
+    "name": "Gering",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
   "geripptes-museum.de": {
     "checked": 20261025,
     "name": "Geripptes Museum",
@@ -460402,6 +460458,13 @@
     "reason": "osm probe: unreachable (RobotsUnreachable)",
     "status": "unreachable",
     "type": "osm-venue"
+  },
+  "guntersvilleal.org": {
+    "checked": 20261207,
+    "name": "Guntersville",
+    "reason": "3 events, 3/3 on page 1 future",
+    "status": "ok",
+    "type": "tribe"
   },
   "guntramsdorf.at": {
     "checked": 20261023,
@@ -535740,6 +535803,13 @@
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
+  },
+  "independenceks.gov/common/modules/iCalendar/iCalendar.aspx?catID=34&feed=calendar": {
+    "checked": 20261207,
+    "name": "Independence \u2014 Holidays- City Closing",
+    "reason": "92 vevents / 92 future",
+    "status": "ok",
+    "type": "ics"
   },
   "independentbaptistbiblechurch.org": {
     "checked": 20261125,
@@ -805210,6 +805280,13 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "olmstedfalls.org": {
+    "checked": 20261207,
+    "name": "Olmsted Falls",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
   "olmstedhistoricalsociety.org": {
     "checked": 20261109,
     "name": "Frostville Museum",
@@ -818701,6 +818778,13 @@
     "reason": "osm probe: unreachable (RobotsUnreachable)",
     "status": "unreachable",
     "type": "osm-venue"
+  },
+  "othellowa.gov": {
+    "checked": 20261207,
+    "name": "Othello",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
   },
   "otherguise.ca": {
     "cal_url": "https://www.otherguise.ca/the-scene-the-venue/upcoming-events",
@@ -834032,6 +834116,13 @@
     "reason": "osm probe: unreachable (RobotsUnreachable)",
     "status": "unreachable",
     "type": "osm-venue"
+  },
+  "parkhillsmo.net": {
+    "checked": 20261207,
+    "name": "Park Hills",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
   },
   "parkhillstanleypark.ca": {
     "cal_url": "https://parkhillstanleypark.ca/events/",
@@ -906032,6 +906123,20 @@
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
+  },
+  "richlandhills.com/common/modules/iCalendar/iCalendar.aspx?catID=25&feed=calendar": {
+    "checked": 20261207,
+    "name": "Richland Hills \u2014 Programs & Events",
+    "reason": "27 vevents / 27 future",
+    "status": "ok",
+    "type": "ics"
+  },
+  "richlandhills.com/common/modules/iCalendar/iCalendar.aspx?catID=26&feed=calendar": {
+    "checked": 20261207,
+    "name": "Richland Hills \u2014 Library",
+    "reason": "17 vevents / 17 future",
+    "status": "ok",
+    "type": "ics"
   },
   "richmix.org.uk": {
     "cal_key": "richmix.org.uk/music-and-events",

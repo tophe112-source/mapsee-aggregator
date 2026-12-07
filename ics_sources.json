@@ -80744,5 +80744,75 @@
     "geocode_suffix": ", Louisville, United States",
     "limit": 300,
     "_metro": "Louisville, United States"
+  },
+  {
+    "name": "Richland Hills — Programs & Events",
+    "category": "community",
+    "url": "https://www.richlandhills.com/common/modules/iCalendar/iCalendar.aspx?catID=25&feed=calendar",
+    "geocode_suffix": ", Richland Hills, Texas",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Programs & Events]",
+    "_metro": "Richland Hills, Texas",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Richland Hills — Library",
+    "category": "learning",
+    "url": "https://www.richlandhills.com/common/modules/iCalendar/iCalendar.aspx?catID=26&feed=calendar",
+    "geocode_suffix": ", Richland Hills, Texas",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Library]",
+    "_metro": "Richland Hills, Texas",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Center Line — Events Calendar",
+    "category": "community",
+    "url": "https://www.centerline.gov/common/modules/iCalendar/iCalendar.aspx?catID=22&feed=calendar",
+    "geocode_suffix": ", Center Line, Michigan",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Events Calendar]",
+    "_metro": "Center Line, Michigan",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Independence — Holidays- City Closing",
+    "category": "community",
+    "url": "https://www.independenceks.gov/common/modules/iCalendar/iCalendar.aspx?catID=34&feed=calendar",
+    "geocode_suffix": ", Independence, Kansas",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Holidays- City Closing]",
+    "_metro": "Independence, Kansas",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Kennedale — Library Programs & Events",
+    "category": "learning",
+    "url": "https://www.cityofkennedale.com/common/modules/iCalendar/iCalendar.aspx?catID=53&feed=calendar",
+    "geocode_suffix": ", Kennedale, Texas",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Library Programs & Events]",
+    "_metro": "Kennedale, Texas",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Kennedale — Other Community Events (Not City-Sponsored)",
+    "category": "community",
+    "url": "https://www.cityofkennedale.com/common/modules/iCalendar/iCalendar.aspx?catID=54&feed=calendar",
+    "geocode_suffix": ", Kennedale, Texas",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Other Community Events (Not City-Sponsored)]",
+    "_metro": "Kennedale, Texas",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Kennedale — * Special Events *",
+    "category": "community",
+    "url": "https://www.cityofkennedale.com/common/modules/iCalendar/iCalendar.aspx?catID=28&feed=calendar",
+    "geocode_suffix": ", Kennedale, Texas",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[* Special Events *]",
+    "_metro": "Kennedale, Texas",
+    "crawl_delay": 10.0
   }
 ]
