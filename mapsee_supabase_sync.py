@@ -50,6 +50,7 @@ from typing import Any, Dict, Iterable, List, Optional, Tuple
 
 from mapsee_music_links import spotify_search_url, youtube_search_url, bandcamp_search_url, SpotifyResolver
 from mapsee_ingest import clean_postal_code, normalize_agenda, LOCALIST_FINGERPRINT_PREFIX
+from mapsee_organizer_exclusions import excluded_record
 
 try:                                  # resolved against the REAL requests, once
     from requests.exceptions import RequestException as _TransportError
@@ -2997,6 +2998,8 @@ def build_rows(store_path: str, host_id: str, geo_session=None, keep=None,
     recs = []
     virtual = 0
     for rec in data.get("events", []):
+        if excluded_record(rec):
+            continue  # also protect against stale cached import snapshots
         if not rec.get("fingerprint") or not (rec.get("start_utc") or rec.get("start_local")):
             continue
         # Before the coordinate check below, and before any geocoding: an online
