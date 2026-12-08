@@ -80852,5 +80852,14 @@
     "geocode_suffix": ", Miles City, Montana",
     "limit": 300,
     "_metro": "Miles City, Montana"
+  },
+  {
+    "name": "The West Hill Refugee Welcome Center",
+    "category": "community",
+    "_found": "osm:social_facility -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/ef80a8ee621cbaea87ee170d1787b05227ebea68815ac7575199ee684a6951fa%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Albany, NY",
+    "limit": 300,
+    "_metro": "Albany NY, United States"
   }
 ]

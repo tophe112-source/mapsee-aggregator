@@ -248,14 +248,9 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 235,
-  "metro_key": "US:Birmingham AL",
-  "stuck": {
-   "US:Birmingham AL": {
-    "day": 20261208,
-    "n": 1
-   }
-  }
+  "metro": 255,
+  "metro_key": "US:Boulder",
+  "stuck": {}
  },
  "osm|community_centre,library": {
   "metro": 225,

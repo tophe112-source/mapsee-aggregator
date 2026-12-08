@@ -41953,6 +41953,26 @@
         "lon": -104.8364205
       },
       "_metro": "Denver, United States"
+    },
+    {
+      "name": "Broken Loop Brewing",
+      "category": "community",
+      "_found": "osm:pub -> jsonld-event",
+      "listing": [
+        "https://brokenloopbrewing.com/events"
+      ],
+      "link_pattern": "https://brokenloopbrewing\\.com/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Broken Loop Brewing",
+        "address": "4302 Albany Street",
+        "city": "Albany",
+        "region": "NY",
+        "postal_code": "12205",
+        "lat": 42.7280609,
+        "lon": -73.8578024
+      },
+      "_metro": "Albany NY, United States"
     }
   ],
   "_not_included": {
