@@ -91,6 +91,21 @@ check("status ACTIVE and real coordinates are NOT enough on their own — this i
       "the row as it passed every previous check", to_event(node()) is None, False)
 
 print()
+print("Meetup organizer opt-outs use exact group identifiers")
+from mapsee_organizer_exclusions import MEETUP_EXCLUSIONS, excluded_record, excluded_stored_row
+for slug in MEETUP_EXCLUSIONS:
+    link = f"https://www.meetup.com/{slug}/events/123456789/"
+    check(f"excluded native group {slug}",
+          to_event(node(group={"name": "Any name", "urlname": slug.upper()})), None)
+    check(f"excluded native event link {slug}",
+          to_event(node(eventUrl=link)), None)
+    check(f"excluded cached record {slug}", excluded_record({"ticket_url": link}), True)
+    check(f"excluded serialized primary source {slug}", excluded_record({"sources": [{"source": "meetup", "url": link}]}), True)
+    check(f"excluded legacy row {slug}",
+          excluded_stored_row({"description": "An event\n\nTickets / info: " + link}), True)
+    check(f"unrelated similar slug {slug}", to_event(node(group={"name": "Similar", "urlname": slug + "-other"})) is None, False)
+    check(f"unrelated mention {slug}", excluded_stored_row({"description": "See " + link}), False)
+    check(f"spoofed domain {slug}", excluded_record({"ticket_url": link.replace("www.meetup.com", "meetup.com.example.org")}), False)
 print("Meetup groups are organizations with a validated public group URL")
 GROUP_EVENT = node(group={"name": "Seattle Makers", "urlname": "Seattle-Makers"})
 GROUP_NORMALIZED = to_event(GROUP_EVENT)
