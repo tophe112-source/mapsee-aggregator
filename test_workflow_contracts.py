@@ -916,6 +916,21 @@ class WorkflowContracts(unittest.TestCase):
         calls = [line.split()[1:] for line in out.stdout.splitlines() if line.startswith('CALL')]
         return out.returncode, calls
 
+    def test_scheduled_pruner_imports_from_its_sparse_checkout(self):
+        workflow = yaml.safe_load((ROOT / '.github/workflows/prune-cancelled.yml').read_text(encoding='utf-8'))
+        steps = workflow['jobs']['prune']['steps']
+        sparse, full = [s for s in steps if s.get('uses', '').startswith('actions/checkout@')]
+        self.assertEqual(sparse['if'], '${{ inputs.retire_online_events != true }}')
+        self.assertEqual(full['if'], '${{ inputs.retire_online_events == true }}')
+        self.assertNotIn('sparse-checkout', full.get('with', {}))
+        with tempfile.TemporaryDirectory() as directory:
+            for pattern in sparse['with']['sparse-checkout'].splitlines():
+                name = pattern.removeprefix('/')
+                shutil.copy2(ROOT / name, Path(directory) / name)
+            result = subprocess.run([sys.executable, '-E', '-S', 'mapsee_prune_cancelled.py', '--help'],
+                                    cwd=directory, capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
+
     @unittest.skipUnless(shutil.which('bash'), 'needs bash')
     def test_prune_cancelled_mornings_are_near_and_only_sunday_or_a_blank_dispatch_is_full(self):
         # 7 of 7 morning full sweeps 2026-10-20..10-26 capped "through" their

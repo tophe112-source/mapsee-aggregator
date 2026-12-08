@@ -137,7 +137,18 @@ jobs:
       SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
       SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
     steps:
-      - uses: actions/checkout@v4
+      - name: Check out the cancellation sweep
+        if: ${{ inputs.retire_online_events != true }}
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /mapsee_prune_cancelled.py
+            /mapsee_standing.py
+            /robots_txt.py
+          sparse-checkout-cone-mode: false
+      - name: Check out the ingest modules for the optional online-event backfill
+        if: ${{ inputs.retire_online_events == true }}
+        uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

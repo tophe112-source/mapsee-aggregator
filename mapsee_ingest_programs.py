@@ -57,6 +57,7 @@ decide), and a site carrying "lat"/"lon" is not geocoded by this adapter. Set
 `"coords_exact": true` when those coordinates are authoritative to prevent the
 sync's later Census refresh from replacing them. "city", "region", "country",
 "url" and "notes" pass through, and "categories" adds secondaries.
+A site's "poster_image_url" supplies the organizer's artwork for its occurrences.
 
 Standing site example:
   { "name": "Year-round museum hours", "standing": true,
@@ -349,6 +350,7 @@ def _standing_events(prog: Dict[str, Any], session) -> List[NormalizedEvent]:
             city=site.get("city"), region=site.get("region"), country=site.get("country"),
             category=category, categories=list(extra_cats),
             ticket_url=site.get("url") or url, recurring_days=weekly,
+            poster_image_url=site.get("poster_image_url"),
             coords_exact=True, source_details=admission,
         )
         ev.fingerprint = fp
@@ -422,6 +424,7 @@ def program_events(prog: Dict[str, Any], session) -> List[NormalizedEvent]:
                 city=site.get("city"), region=site.get("region"), country=site.get("country"),
                 category=category, categories=list(extra_cats),
                 ticket_url=site.get("url") or url,
+                poster_image_url=site.get("poster_image_url"),
                 coords_exact=site.get("coords_exact") is True,
                 source_details=admission,
             )

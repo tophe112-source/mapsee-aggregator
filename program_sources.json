@@ -3170,5 +3170,103 @@
         "end": "12:30"
       }
     ]
+  },
+  {
+    "name": "Holiday Ice Skating Rink (Occidental Square, December 2026)",
+    "title_prefix": "Holiday Ice Skating Rink",
+    "category": "outdoors",
+    "categories": [
+      "sports"
+    ],
+    "url": "https://downtownseattle.org/event/holiday-ice-skating-rink-in-occidental-square/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-12",
+    "season_end": "2026-12-20",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Skate at the free holiday pop-up rink in Occidental Square. All ages and ability levels are welcome, and skates are available to borrow for free. Drop in during the published rink hours.",
+    "_measured": "DSA event detail and press release and the Pioneer Square neighborhood partner agree on nine days at Occidental Square, noon–6 p.m. PST, with free admission and loaner skates. Seattle Parks' separate Westlake row points to the same DSA Occidental event. Public readback across all nine days found no canonical rink. The opening-day bazaar is a separate event.",
+    "sites": [
+      {
+        "name": "Occidental Square",
+        "address": "117 S Washington St",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98104",
+        "lat": 47.60046,
+        "lon": -122.33315,
+        "coords_exact": true,
+        "_coords": "DSA's official venue and Seattle Parks' official address both identify Occidental Square at 117 S Washington St. The pin is inside the park polygon, OpenStreetMap way 174692555; the 2026 organizer has not published a sub-venue rink layout.",
+        "start": "12:00",
+        "end": "18:00",
+        "poster_image_url": "https://downtownseattle.org/app/uploads/2024/11/events-holidays-ice-skating-occ-2023-scaled.jpg"
+      }
+    ]
+  },
+  {
+    "name": "BlrBirders First Sunday Bird Walk at Saul Kere (Bengaluru, India)",
+    "title_prefix": "Saul Kere Bird Walk",
+    "category": "outdoors",
+    "url": "https://blrbirders.com/event-type/birdwatching/",
+    "timezone": "Asia/Kolkata",
+    "season_start": "2027-01-03",
+    "season_end": "2027-02-07",
+    "days": "Sunday",
+    "horizon_days": 90,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "INR"
+    },
+    "blurb": "Walk around Saul Kere with BlrBirders. Meet at 6:45 a.m. by the East Entrance near the Ecospace back gate for a 7 a.m. start. All ages are welcome and registration is unnecessary. The calendar ends at 9:30 a.m. and the organisers say the walk may run until about 9:45 a.m.",
+    "_measured": "2026-12-08: two individually dated organizer pages returned HTTP 200 with robots permission. Both say free and open to all, show 07:00–09:30 IST in the agenda and calendar-button metadata, and give the same East Entrance map pin. Public Nearby full-day queries returned zero matches on both dates. The birdwatching RSS returned an empty feed and the January iCal export contained one occurrence. Dates are individually fixed to the two validated occurrences.",
+    "sites": [
+      {
+        "name": "Saul Kere East Entrance",
+        "address": "Kids Kingdom Road, Kaikondrahalli",
+        "city": "Bengaluru",
+        "region": "Karnataka",
+        "country": "IN",
+        "postal_code": "560103",
+        "lat": 12.919584,
+        "lon": 77.682765,
+        "coords_exact": true,
+        "_coords": "Organizer's dated page EventON location data-latlng, with organizer map link https://maps.app.goo.gl/SYHcAPJydmpFaX9fA resolving to Saul Kere East Entrance.",
+        "url": "https://blrbirders.com/events/first-sunday-bird-walk/var/ri-27.l-L1/",
+        "season_start": "2027-01-03",
+        "season_end": "2027-01-03",
+        "start": "07:00",
+        "end": "09:30"
+      },
+      {
+        "name": "Saul Kere East Entrance",
+        "address": "Kids Kingdom Road, Kaikondrahalli",
+        "city": "Bengaluru",
+        "region": "Karnataka",
+        "country": "IN",
+        "postal_code": "560103",
+        "lat": 12.919584,
+        "lon": 77.682765,
+        "coords_exact": true,
+        "_coords": "Organizer's dated page EventON location data-latlng, with organizer map link https://maps.app.goo.gl/SYHcAPJydmpFaX9fA resolving to Saul Kere East Entrance.",
+        "url": "https://blrbirders.com/events/first-sunday-bird-walk/var/ri-28.l-L1/",
+        "season_start": "2027-02-07",
+        "season_end": "2027-02-07",
+        "start": "07:00",
+        "end": "09:30"
+      }
+    ]
   }
 ]

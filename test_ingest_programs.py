@@ -83,6 +83,14 @@ except AssertionError as exc:
     evs = []
     check(False, str(exc))
 check(len(evs) == 2, f"one event per free Sunday in the horizon (got {len(evs)})")
+poster = "https://example.org/pantheon-program.jpg"
+with_poster = dict(prog["sites"][0], poster_image_url=poster)
+other_site = dict(prog["sites"][0], name="Second venue")
+poster_events = P.program_events(dict(prog, sites=[with_poster, other_site]), NoNetwork())
+check([(e.fingerprint, e.poster_image_url) for e in poster_events[:2]] ==
+      [(e.fingerprint, poster) for e in evs], "both dates keep their identity and get the site's artwork")
+check(len(poster_events) == 4 and all(e.poster_image_url is None for e in poster_events[2:]),
+      "artwork from one venue stays off the other venue's dates")
 if evs:
     e = evs[0]
     check(e.start_local == "2026-10-04" and e.end_local == "2026-10-04",

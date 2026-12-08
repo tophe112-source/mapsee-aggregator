@@ -261,6 +261,10 @@
   untouched: meetup.com and eventbrite.com event pages are allowed.
   `test_cancelled_events.py` pins it, and three mutations fail it: no check,
   a challenge read as allowed, and the shim dropping an error's body.
+  On 2026-12-08 the scheduled checkout shrank from **441 files (55,208,959
+  bytes)** to the sweep and its two local imports (**78,180 bytes**). All
+  **71** collect and URL index checks passed in both checkouts. A manual run
+  that requests the online-only backfill checks out its full ingest dependencies.
 
 - **A CANCELLATION NOW REACHES THE ROW WE ALREADY WROTE (2026-10-05/06, owner: "we don't want users to go to an event or center that is closed").** An adapter that sees a cancellation calls `EventStore.cancel(ev)` instead of refusing the record: a TOMBSTONE under the fingerprint, source and source_id the live row has. `mapsee_supabase_sync` then sets `cancelled_at` and `hidden_at` on that row in every run, ONE stamp in ONE conditional PATCH (`claimed_at=is.null`, `external_source=eq.mapsee`, both columns null), so people who RSVP'd see "Cancelled" in My events (../mapsee 0143) and the row leaves the map and every feed. A "CANCELLED - X" title tombstones X when the store can reproduce the adapter's fingerprint recipe (3 of 3 ics fixtures; 16 of 16 titles in the 2026-09-27 corpus recover). A community-centre source read WHOLE (`mark_complete`) that stops listing a session has it cancelled under `--retire-absent`, against the last complete read's manifest kept in the Actions cache: never within 2 h of now or on a window's last day, and not at all when a source loses more than max(3, 10%) of its in-window sessions, or a whole unit of 2+, at once. A session the source still lists but we could not place is `mark_seen`, never absent (a Toronto point-table glitch replayed live: 1,236 cancelled before, 0 of 23,085 after). `mapsee_uncancel.py --since` is the undo. `test_cancellations.py` pins it.
 
