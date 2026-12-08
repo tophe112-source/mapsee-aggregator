@@ -51,8 +51,14 @@ def excluded_record(rec):
     url = organizer.get("url") if isinstance(organizer, dict) else None
     if meetup_slug(url) in MEETUP_EXCLUSIONS:
         return True
-    return any(meetup_slug(rec.get(k), event_only=True) in MEETUP_EXCLUSIONS
-               for k in ("ticket_url", "source_url", "url"))
+    if any(meetup_slug(rec.get(k), event_only=True) in MEETUP_EXCLUSIONS
+           for k in ("ticket_url", "source_url", "url")):
+        return True
+    # EventStore serializes the actual primary URL in sources, not ticket_url.
+    for source in rec.get("sources") or []:
+        if isinstance(source, dict) and source.get("url"):
+            return meetup_slug(source["url"], event_only=True) in MEETUP_EXCLUSIONS
+    return False
 
 def excluded_stored_row(row):
     if excluded_record(row):
