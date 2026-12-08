@@ -100,6 +100,7 @@ for slug in MEETUP_EXCLUSIONS:
     check(f"excluded native event link {slug}",
           to_event(node(eventUrl=link)), None)
     check(f"excluded cached record {slug}", excluded_record({"ticket_url": link}), True)
+    check(f"excluded serialized primary source {slug}", excluded_record({"sources": [{"source": "meetup", "url": link}]}), True)
     check(f"excluded legacy row {slug}",
           excluded_stored_row({"description": "An event\n\nTickets / info: " + link}), True)
     check(f"unrelated similar slug {slug}", to_event(node(group={"name": "Similar", "urlname": slug + "-other"})) is None, False)
