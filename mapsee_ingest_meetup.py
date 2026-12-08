@@ -46,6 +46,7 @@ from mapsee_ingest import (NormalizedEvent, EventStore, make_fingerprint,
                            looks_online_only, venue_is_only_a_plus_code,
                            venue_is_only_a_city, notice_reason, strip_notice)
 from mapsee_admission import normalize_admission_facts, admission_description
+from mapsee_organizer_exclusions import excluded_meetup
 
 GQL = "https://api.meetup.com/gql-ext"
 
@@ -259,6 +260,8 @@ def to_record(ev: Dict[str, Any], category: str = "community",
     if lat is None or lon is None:
         return None, None                                  # online / no venue -> can't map it
     group_data = ev.get("group") or {}
+    if excluded_meetup(group_data.get("urlname"), ev.get("eventUrl")):
+        return None, None  # organizer opt-out, not a cancellation
     group = group_data.get("name")
     desc = (ev.get("description") or "").strip() or None
     if desc:
