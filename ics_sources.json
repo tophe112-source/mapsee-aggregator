@@ -80833,5 +80833,24 @@
       "pin_unnamed": false
     },
     "_metro": "Jacksonville, United States"
+  },
+  {
+    "name": "Clinton — Special Events Calendar",
+    "category": "community",
+    "url": "https://www.cityofclintonnc.com/common/modules/iCalendar/iCalendar.aspx?catID=24&feed=calendar",
+    "geocode_suffix": ", Clinton, North Carolina",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Special Events Calendar]",
+    "_metro": "Clinton, North Carolina",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Miles City",
+    "category": "community",
+    "_found": "civic:city -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/1lhr90vhrd9creaomhi74e9mco%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Miles City, Montana",
+    "limit": 300,
+    "_metro": "Miles City, Montana"
   }
 ]

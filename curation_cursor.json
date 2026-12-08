@@ -1,6 +1,6 @@
 {
  "civic": {
-  "country": "LT",
+  "country": "MY",
   "offset": 2140,
   "offsets": {
    "AE": 13,
@@ -22,14 +22,14 @@
    "KR": 240,
    "LT": 0,
    "MX": 240,
-   "MY": 0,
+   "MY": 47,
    "NL": 360,
    "NO": 360,
    "NZ": 0,
    "PT": 360,
    "SE": 120,
    "SI": 240,
-   "US": 2579,
+   "US": 2617,
    "ZA": 200
   },
   "visited": [
@@ -248,11 +248,11 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 225,
-  "metro_key": "US:Albuquerque",
+  "metro": 235,
+  "metro_key": "US:Birmingham AL",
   "stuck": {
-   "US:Albuquerque": {
-    "day": 20261207,
+   "US:Birmingham AL": {
+    "day": 20261208,
     "n": 1
    }
   }
@@ -269,21 +269,21 @@
  },
  "socrata": {
   "art events": 0,
-  "community events": 0,
-  "events": 1300,
+  "community events": 100,
+  "events": 0,
   "farmers markets": 0,
   "festivals": 0,
   "fitness classes": 0,
   "library events": 0,
-  "library programs": 200,
-  "parks events": 0,
+  "library programs": 0,
+  "parks events": 100,
   "races permits": 0,
   "recreation classes": 0,
-  "recreation programs": 100,
+  "recreation programs": 200,
   "road races": 0,
-  "special events": 200,
-  "volunteer": 100,
-  "wellness programs": 500,
-  "youth programs": 200
+  "special events": 0,
+  "volunteer": 200,
+  "wellness programs": 0,
+  "youth programs": 0
  }
 }
