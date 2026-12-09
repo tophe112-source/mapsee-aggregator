@@ -926,6 +926,217 @@
       "within_days": 180,
       "max": 500,
       "_found": "discover gancio:fedidb 2026-11-25"
+    },
+    {
+      "name": "A random set of Events",
+      "base_url": "https://events.1ry.uk",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "United Kingdom",
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "Agenda Combativa de Castelló",
+      "base_url": "https://castello.convoca.la",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "Techwerkers",
+      "base_url": "https://events.techwerkers.nl",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "Netherlands",
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "Acontece na Coruña",
+      "base_url": "https://corunha.acontece.gal",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "Agenda Radwende Rhein-Sieg",
+      "base_url": "https://agenda.radwende-rheinsieg.de",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "Germany",
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "d12Takvim",
+      "base_url": "https://takvim.d12macera.com",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "KiKT!K",
+      "base_url": "https://kiktik.de",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "Germany",
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "Ville Morte",
+      "base_url": "https://agenda.villemorte.fr",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "France",
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "Kultur in Kaarst",
+      "base_url": "https://calendar.kufoka.de",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "Germany",
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "flyPost",
+      "base_url": "https://flypost.ie",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "Ireland",
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "Lezoko Agenda",
+      "base_url": "https://agenda.zeorri.eus",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "dodenver.diy",
+      "base_url": "https://dodenver.diy",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "eventos.coletivos.org",
+      "base_url": "https://eventos.coletivos.org",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "LaPunta",
+      "base_url": "https://lapunta.org",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "CHICAGO ASK A PUNK",
+      "base_url": "https://chicago.askapunk.net",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "Veranstaltungen in Jennelt",
+      "base_url": "https://veranstaltungen.jennelt.de",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "Germany",
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "LaSitua",
+      "base_url": "https://lasitua.org",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "ASK A PUNK TORONTO",
+      "base_url": "https://toronto.askapunk.net",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "The Trans Agenda™",
+      "base_url": "https://transagenda.be",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "Belgium",
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "ASK A PUNK MELBOURNE",
+      "base_url": "https://melbourne.askapunk.net",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "Florida Punk and DIY calendar",
+      "base_url": "https://floridapunks.net",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "OTTAWA Ask A Punk",
+      "base_url": "https://ottawa.askapunk.net",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "Rheinland (NRW) — askapunk.de",
+      "base_url": "https://rhine.askapunk.de",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "Germany",
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "REBALTÈLA",
+      "base_url": "https://rebaltela.org",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "Agenda Rete Appenninica",
+      "base_url": "https://agenda.reteappenninica.it",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "Italy",
+      "_found": "discover gancio:fedidb 2026-12-09"
     }
   ],
   "_tried_and_dead": {

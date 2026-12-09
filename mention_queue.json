@@ -115,6 +115,27 @@
       "times_seen": 1,
       "venue": null
     },
+    "atlanta science festival": {
+      "dates": [],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "name": "Atlanta Science Festival",
+      "ref_keys": [
+        "70ffc3797312"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-03-09",
+          "title": "Sprouting Scientists",
+          "url": "https://atlantabg.org/calendar/sprouting-scientists_/"
+        }
+      ],
+      "sample": "Presented in partnership with the Atlanta Science Festival . Schedule: Tuesday, March 9. Time: 10 a.m. – noon Ages: 6 months – 5 years More details coming soon We may cancel or move indoors if rain, cold temperatures or inclement weather make outdoor programming impractical. To check the status,",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
     "atom jazz festival": {
       "dates": [],
       "first_seen": "2026-11-26",
@@ -447,7 +468,7 @@
     "copenhagen jazz festival": {
       "dates": [],
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-09",
       "name": "Copenhagen Jazz Festival",
       "ref_keys": [
         "0255d511df19",
@@ -458,6 +479,7 @@
         "656150b0129f",
         "6fe5910184ee",
         "850b17aa6623",
+        "8b9c2a528370",
         "91ecf2703f29",
         "add9645c80f8",
         "af03f8373100",
@@ -508,7 +530,7 @@
       ],
       "sample": "Our Sunday services are also an integral part of the annual Copenhagen Jazz Festival. We welcome everyone equally, regardless of nationality, denomination, gender or sexuality. Pastor: Maria Fihl Music Morten Kjær – vokal Claus Waidtløw – tenorsax Olivier Antunes – piano 8 November 2026 1 pm – 2 pm ",
       "state": "pending",
-      "times_seen": 23,
+      "times_seen": 24,
       "venue": null
     },
     "coventry village's winter wonder holiday fest": {
@@ -1139,10 +1161,12 @@
     "jaipur literature festival": {
       "dates": [],
       "first_seen": "2026-11-08",
-      "last_seen": "2026-11-08",
+      "last_seen": "2026-12-09",
       "name": "Jaipur Literature Festival",
       "ref_keys": [
+        "2de40c2c4edc",
         "46240d507a96",
+        "5c2b3215ddcf",
         "727903a7da98",
         "82e5828cc1cf",
         "8a6405e4987a",
@@ -1150,6 +1174,7 @@
         "a75d6f42585c",
         "b1d895ec575e",
         "baee9127bb20",
+        "c07e8482c7ce",
         "d5f08e0f3876",
         "e93a9b07f9e1"
       ],
@@ -1187,7 +1212,7 @@
       ],
       "sample": "Some of the authors we read visit Boulder during the Jaipur Literature Festival at the library. For more information or to join online please contact:",
       "state": "pending",
-      "times_seen": 10,
+      "times_seen": 13,
       "venue": null
     },
     "jazz clubs du festival": {
@@ -1406,7 +1431,7 @@
     "melbourne women's international jazz festival": {
       "dates": [],
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-09",
       "name": "Melbourne Women's International Jazz Festival",
       "ref_keys": [
         "0ee3b10ee6da",
@@ -1418,6 +1443,7 @@
         "417078755836",
         "45fa3cbe39f7",
         "53f3d138558c",
+        "5b4d5853d0e0",
         "5f9e3039ac8a",
         "65b459ee18ec",
         "6c8336ca03cb",
@@ -1473,7 +1499,7 @@
       ],
       "sample": "The workshop series culminates in a live performance at the Jazzlab, as part of the Melbourne Women's International Jazz Festival in December. Registration The program is designed as a series of five workshops culminating in a live concert - please note that bookings for individual workshops are not",
       "state": "pending",
-      "times_seen": 29,
+      "times_seen": 30,
       "venue": null
     },
     "melt festival": {
@@ -2182,12 +2208,19 @@
     "richmond poetry fest": {
       "dates": [],
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-09",
       "name": "Richmond Poetry Fest",
       "ref_keys": [
-        "2f353ab99a03"
+        "2f353ab99a03",
+        "d65da308db59"
       ],
       "referrers": [
+        {
+          "source": "ics:richmond-public-library-(richmond,-va)",
+          "start": "2027-03-25",
+          "title": "Poetry in Motion: A Screening of Poetic Short Films",
+          "url": "https://rvalibrary.libcal.com/event/17945043"
+        },
         {
           "source": "ics:richmond-public-library-(richmond,-va)",
           "start": "2027-03-26",
@@ -2197,7 +2230,7 @@
       ],
       "sample": "audience members will vote on the winner in this first-ever Richmond Poetry Festival poetic short film contest! Part of Richmond Poetry Fest: Richmond Poetry Fest hosted by the Visual Arts Center of Richmond is an event co-created by VisArts staff and a group of former and current",
       "state": "covered",
-      "times_seen": 1,
+      "times_seen": 2,
       "venue": null
     },
     "roma summer fest": {
@@ -2739,6 +2772,27 @@
         }
       ],
       "sample": "In partnership with the Sun Valley Music Festival. More information coming soon!",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
+    "sunscreen film festival": {
+      "dates": [],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "name": "Sunscreen Film Festival",
+      "ref_keys": [
+        "cd05ec32f933"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-01-25",
+          "title": "Canvas to Career",
+          "url": "https://sunscreenfilmfestival.com/canvas-to-career.html"
+        }
+      ],
+      "sample": "Presented by the Sunscreen Film Festival with the City of St. Petersburg, it puts students on teams to make an original short film from concept to completion, learning screenwriting, directing, acting, cinematography, production and editing along the way. Students work alongside industry",
       "state": "pending",
       "times_seen": 1,
       "venue": null

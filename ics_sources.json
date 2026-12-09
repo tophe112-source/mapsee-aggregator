@@ -80861,5 +80861,61 @@
     "geocode_suffix": ", Albany, NY",
     "limit": 300,
     "_metro": "Albany NY, United States"
+  },
+  {
+    "name": "Park City — Senior Center",
+    "category": "community",
+    "url": "https://www.parkcityks.gov/common/modules/iCalendar/iCalendar.aspx?catID=16&feed=calendar",
+    "geocode_suffix": ", Park City, Kansas",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Senior Center]",
+    "_metro": "Park City, Kansas",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Bel Aire — Community Events",
+    "category": "community",
+    "url": "https://www.belaireks.gov/common/modules/iCalendar/iCalendar.aspx?catID=24&feed=calendar",
+    "geocode_suffix": ", Bel Aire, Kansas",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Community Events]",
+    "_metro": "Bel Aire, Kansas",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Gomde",
+    "category": "community",
+    "_found": "osm:place_of_worship -> ics",
+    "url": "https://calendar.google.com/calendar/ical/c_2f82e3c355abebf5fc5379663d27b8c8e69f0242ca3317310e3363b9d56aac1e%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Aarhus, Denmark",
+    "limit": 300,
+    "_metro": "Aarhus, Denmark"
+  },
+  {
+    "name": "Městská knihovna Neratovice",
+    "category": "learning",
+    "_found": "osm:library -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/1bd50ca4f74c4f863e19fd13a63680bef40f5b20c68937c4572d50a73da7fb57%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Prague, Czechia",
+    "limit": 300,
+    "venue": {
+      "name": "Městská knihovna Neratovice",
+      "lat": 50.2589386,
+      "lon": 14.515352,
+      "aliases": [
+        "Městská knihovna Neratovice, příspěvková organizace"
+      ],
+      "pin_unnamed": false
+    },
+    "_metro": "Prague, Czechia"
+  },
+  {
+    "name": "Kostel sv. Martina",
+    "category": "community",
+    "_found": "osm:place_of_worship -> events-manager",
+    "url": "https://rosice.farnost.cz/events/adventni-koncert-2/?ical=1",
+    "geocode_suffix": ", Brno, Czechia",
+    "limit": 300,
+    "_metro": "Brno, Czechia"
   }
 ]

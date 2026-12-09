@@ -50966,6 +50966,118 @@
         "lon": -72.8565029
       },
       "_metro": "Hartford, United States"
+    },
+    {
+      "name": "Paris",
+      "category": "community",
+      "_found": "civic:city -> tribe+jsonld-event+ics",
+      "base_url": "https://www.parisillinois.org",
+      "within_days": 365,
+      "max_pages": 15,
+      "default_city": "Paris",
+      "default_region": "Illinois",
+      "default_country": "US",
+      "_metro": "Paris, Illinois"
+    },
+    {
+      "name": "Catherine McElvain Library",
+      "category": "learning",
+      "_found": "osm:library -> tribe+jsonld-event+ics",
+      "base_url": "https://sarweb.org",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Catherine McElvain Library",
+        "city": "Santa Fe",
+        "region": "NM",
+        "lat": 35.674849,
+        "lon": -105.9307556,
+        "street_hint": "660 East Garcia Street"
+      },
+      "_metro": "Santa Fe, United States"
+    },
+    {
+      "name": "Chapitô Colectividade Cultural e Recreativa",
+      "category": "theater",
+      "_found": "osm:theatre -> tribe+jsonld-event+ics",
+      "base_url": "https://chapito.org",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Chapitô Colectividade Cultural e Recreativa",
+        "address": "7 Costa do Castelo",
+        "lat": 38.7114769,
+        "lon": -9.1337966
+      },
+      "_metro": "Lisbon, Portugal"
+    },
+    {
+      "name": "Igreja Nossa Senhora da Conceição",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe",
+      "base_url": "https://paroquiaolivaissul.pt",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Igreja Nossa Senhora da Conceição",
+        "address": "Rua Cidade de João Belo",
+        "city": "Lisboa",
+        "postal_code": "1800-087",
+        "country": "PT",
+        "lat": 38.764637,
+        "lon": -9.1212605
+      },
+      "_metro": "Lisbon, Portugal"
+    },
+    {
+      "name": "Kangasalan pirtti",
+      "category": "community",
+      "_found": "osm:events_venue -> tribe+jsonld-event",
+      "base_url": "https://www.kangasalannuorisoseura.fi",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Kangasalan pirtti",
+        "address": "6 Tapulintie",
+        "city": "Kangasala",
+        "postal_code": "36200",
+        "lat": 61.4644101,
+        "lon": 24.0681758
+      },
+      "_metro": "Tampere, Finland"
+    },
+    {
+      "name": "Husův sbor Vinohrady",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe+jsonld-event",
+      "base_url": "https://www.hs-vinohrady.cz",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Husův sbor Vinohrady",
+        "lat": 50.07442,
+        "lon": 14.4488248
+      },
+      "_metro": "Prague, Czechia"
+    },
+    {
+      "name": "Stuvstakyrkan",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe+jsonld-event+ics",
+      "base_url": "https://stuvstakyrkan.se",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Stuvstakyrkan",
+        "address": "1 Mellanskogsvägen",
+        "city": "Huddinge",
+        "postal_code": "141 40",
+        "country": "SE",
+        "lat": 59.2503075,
+        "lon": 17.997373
+      },
+      "_metro": "Stockholm, Sweden",
+      "crawl_delay": 10.0
     }
   ],
   "_not_included": {

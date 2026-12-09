@@ -11364,6 +11364,35 @@
         "lon": -72.6418925
       },
       "_metro": "Hartford, United States"
+    },
+    {
+      "name": "Aveny-T",
+      "category": "theater",
+      "_found": "osm:theatre -> squarespace",
+      "collection": "https://www.aveny-t.dk/forestillinger",
+      "max_events": 200,
+      "venue": {
+        "name": "Aveny-T",
+        "lat": 55.6750055,
+        "lon": 12.5331973
+      },
+      "_metro": "Copenhagen, Denmark"
+    },
+    {
+      "name": "Unicepe",
+      "category": "learning",
+      "_found": "osm:books -> squarespace",
+      "collection": "https://www.unicepe.pt/acao-cultural",
+      "max_events": 200,
+      "venue": {
+        "name": "Unicepe",
+        "address": "128 Praça de Carlos Alberto",
+        "city": "Porto",
+        "postal_code": "4050-159",
+        "lat": 41.1474893,
+        "lon": -8.6159223
+      },
+      "_metro": "Porto, Portugal"
     }
   ],
   "_not_included": {

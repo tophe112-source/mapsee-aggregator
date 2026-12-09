@@ -41973,6 +41973,225 @@
         "lon": -73.8578024
       },
       "_metro": "Albany NY, United States"
+    },
+    {
+      "name": "Knock Knock Comedy Club",
+      "category": "theater",
+      "_found": "osm:theatre -> wix",
+      "listing": [
+        "https://www.knockknockcomedyclub.com/shows"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/events/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Knock Knock Comedy Club",
+        "lat": 55.6781868,
+        "lon": 12.575613
+      },
+      "_metro": "Copenhagen, Denmark"
+    },
+    {
+      "name": "Marmorkirken",
+      "category": "community",
+      "_found": "osm:place_of_worship -> wix",
+      "listing": [
+        "https://www.marmorkirken.dk/arrangementer"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/events-1/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Marmorkirken",
+        "lat": 55.6849756,
+        "lon": 12.5895749
+      },
+      "_metro": "Copenhagen, Denmark"
+    },
+    {
+      "name": "Greve Frikirke",
+      "category": "community",
+      "_found": "osm:place_of_worship -> wix",
+      "listing": [
+        "https://www.grevefrikirke.dk/kalender"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/events-1/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Greve Frikirke",
+        "lat": 55.5801815,
+        "lon": 12.2680093
+      },
+      "_metro": "Copenhagen, Denmark"
+    },
+    {
+      "name": "Aarhus Valgmenighed",
+      "category": "community",
+      "_found": "osm:place_of_worship -> wix",
+      "listing": [
+        "https://www.aarhusvalgmenighed.dk/kalender"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Aarhus Valgmenighed",
+        "lat": 56.151487,
+        "lon": 10.1679088
+      },
+      "_metro": "Aarhus, Denmark"
+    },
+    {
+      "name": "The Junction",
+      "category": "theater",
+      "_found": "osm:theatre -> wix",
+      "listing": [
+        "https://www.thejunctiondubai.com/box-office"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "The Junction",
+        "address": "Unit H72, Alserkal Avenue 17 St. Corner 8 St - 1 17th St",
+        "city": "دبي",
+        "lat": 25.1423954,
+        "lon": 55.2243542
+      },
+      "_metro": "Dubai, United Arab Emirates"
+    },
+    {
+      "name": "El Atico",
+      "category": "fitness",
+      "_found": "osm:dance -> wix",
+      "listing": [
+        "https://www.tango.fi/tapahtumat"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "El Atico",
+        "address": "1 Kumpulantie",
+        "city": "Helsinki",
+        "postal_code": "00520",
+        "lat": 60.1963134,
+        "lon": 24.9410803
+      },
+      "_metro": "Helsinki, Finland"
+    },
+    {
+      "name": "Kulttuuritalo Lilla Villan",
+      "category": "arts",
+      "_found": "osm:arts_centre -> wix",
+      "listing": [
+        "https://www.lillavillan.fi/tapahtumat"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/events/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Kulttuuritalo Lilla Villan",
+        "address": "16 Jussaksentie",
+        "city": "Sipoo",
+        "postal_code": "04130",
+        "lat": 60.3783251,
+        "lon": 25.2656334
+      },
+      "_metro": "Helsinki, Finland"
+    },
+    {
+      "name": "Sbor Bratrské jednoty baptistů Praha 3",
+      "category": "community",
+      "_found": "osm:place_of_worship -> wix+jsonld-event",
+      "listing": [
+        "https://www.baptistepraha3.cz/"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Sbor Bratrské jednoty baptistů Praha 3",
+        "lat": 50.077126,
+        "lon": 14.4509359
+      },
+      "_metro": "Prague, Czechia"
+    },
+    {
+      "name": "Fuchs 2 / Bike Jesus",
+      "category": "music",
+      "_found": "osm:nightclub -> wix",
+      "listing": [
+        "https://www.fuchs2.cz/shows"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/events/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Fuchs 2 / Bike Jesus",
+        "address": "1125 Ostrov Štvanice",
+        "city": "Praha 7",
+        "postal_code": "17000",
+        "lat": 50.0952222,
+        "lon": 14.4363506
+      },
+      "_metro": "Prague, Czechia"
+    },
+    {
+      "name": "sv. Jakub Starší",
+      "category": "community",
+      "_found": "osm:place_of_worship -> modern-events+jsonld-event",
+      "listing": [
+        "https://www.svatyjakub.cz/kalendar/"
+      ],
+      "link_pattern": "https://www\\.svatyjakub\\.cz/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "sv. Jakub Starší",
+        "address": "Jakubské náměstí",
+        "postal_code": "602 00",
+        "lat": 49.1966047,
+        "lon": 16.6083805
+      },
+      "_metro": "Brno, Czechia"
+    },
+    {
+      "name": "Obecní knihovna",
+      "category": "learning",
+      "_found": "osm:library -> wix",
+      "listing": [
+        "https://www.knihovnaostopovice.cz/program"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/podrobnosti-o-ud-losti-a-registrace/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Obecní knihovna",
+        "city": "Ostopovice",
+        "postal_code": "66449",
+        "lat": 49.1627922,
+        "lon": 16.5413102,
+        "street_hint": "67 Lípová"
+      },
+      "_metro": "Brno, Czechia"
+    },
+    {
+      "name": "Aliasteatern",
+      "category": "theater",
+      "_found": "osm:theatre -> wix+jsonld-event",
+      "listing": [
+        "https://www.aliasteatern.com/event-details/orquesta-de-senoritas-2"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Aliasteatern",
+        "lat": 59.3414595,
+        "lon": 18.0435136
+      },
+      "_metro": "Stockholm, Sweden"
     }
   ],
   "_not_included": {
