@@ -516,6 +516,7 @@ jobs:
       # whole catalog. Keep its completed-value hashes separately: changing
       # the state-cache path list would invalidate that cache's version.
       - name: Restore unfinished ICS refresh progress
+        id: restore_ics_progress
         if: matrix.group == 'ics'
         uses: actions/cache/restore@v4
         with:
@@ -523,6 +524,12 @@ jobs:
           key: refresh-progress-ics-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             refresh-progress-ics-
+      - name: Remember restored ICS refresh progress
+        id: restored_ics_progress
+        if: matrix.group == 'ics' && steps.restore_ics_progress.outputs.cache-matched-key != ''
+        env:
+          RESTORED_PROGRESS_HASH: ${{ hashFiles('refresh_progress_ics.json') }}
+        run: printf 'hash=%s\n' "$RESTORED_PROGRESS_HASH" >> "$GITHUB_OUTPUT"
       - name: Restore the import-state cache
         uses: actions/cache/restore@v4
         with:
@@ -1590,8 +1597,14 @@ jobs:
             kct_cursor.json
             repaircafe_ch_cursor.json
           key: sync-answers-feeds-${{ matrix.group }}-${{ github.run_id }}-${{ github.run_attempt }}
+      # The 2026-11-29 and 11-30 only-new runs re-uploaded 34.16 MB of the same
+      # pending checkpoint. Keep restoring it so the cache stays in use.
+      # A completed refresh can reset to the same bytes as an older entry.
+      # A fresh run key lets that reset supersede the latest pending state.
       - name: Save unfinished ICS refresh progress
-        if: always() && matrix.group == 'ics'
+        if: >-
+          ${{ always() && matrix.group == 'ics' && hashFiles('refresh_progress_ics.json') != ''
+              && hashFiles('refresh_progress_ics.json') != steps.restored_ics_progress.outputs.hash }}
         uses: actions/cache/save@v4
         with:
           path: refresh_progress_ics.json

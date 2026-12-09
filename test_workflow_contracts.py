@@ -551,16 +551,58 @@ class WorkflowContracts(unittest.TestCase):
         checkpoint = next(s for s in steps if s.get('id') == 'checkpoint')
         self.assertLess(ics_minutes + checkpoint['timeout-minutes'] + 35,
                         workflow['jobs']['feeds']['timeout-minutes'])
-        restore = next(s for s in steps if s.get('name') == 'Restore unfinished ICS refresh progress')
-        save = next(s for s in steps if s.get('name') == 'Save unfinished ICS refresh progress')
-        self.assertEqual(restore['with']['path'], save['with']['path'])
-        self.assertEqual(save['if'], "always() && matrix.group == 'ics'")
-        upload = next(s for s in steps if s.get('name') == 'Upload recovery data')
-        self.assertIn('refresh_progress_ics.json', upload['with']['path'].split())
         # The existing daily import cache must remain addressable after rollout.
         for step in steps:
             if step.get('name') in ('Restore the import-state cache', 'Save the import-state cache'):
                 self.assertEqual(step['with']['path'], 'sync_state_${{ matrix.group }}.json')
+
+    def test_ics_progress_cache_saves_changes_under_fresh_run_keys(self):
+        workflow = yaml.safe_load((ROOT / '.github/workflows/aggregate-events.yml').read_text(encoding='utf-8'))
+        steps = workflow['jobs']['feeds']['steps']
+        restore = next(s for s in steps if s.get('name') == 'Restore unfinished ICS refresh progress')
+        remember = next(s for s in steps if s.get('name') == 'Remember restored ICS refresh progress')
+        save = next(s for s in steps if s.get('name') == 'Save unfinished ICS refresh progress')
+        upload = next(s for s in steps if s.get('name') == 'Upload recovery data')
+        path = 'refresh_progress_ics.json'
+        key = 'refresh-progress-ics-${{ github.run_id }}-${{ github.run_attempt }}'
+        self.assertEqual(restore['if'], "matrix.group == 'ics'")
+        self.assertEqual(restore['uses'], 'actions/cache/restore@v4')
+        self.assertEqual(save['uses'], 'actions/cache/save@v4')
+        self.assertEqual(restore['with'], {'path': path, 'key': key, 'restore-keys': 'refresh-progress-ics-\n'})
+        self.assertEqual(save['with'], {'path': path, 'key': key})
+        self.assertEqual(steps.index(remember), steps.index(restore) + 1)
+        for sync_id in ('checkpoint', 'sync'):
+            sync = next(s for s in steps if s.get('id') == sync_id)
+            self.assertLess(steps.index(remember), steps.index(sync))
+            self.assertLess(steps.index(sync), steps.index(save))
+        self.assertEqual(remember['env']['RESTORED_PROGRESS_HASH'], "${{ hashFiles('refresh_progress_ics.json') }}")
+        self.assertEqual(remember['run'], r'''printf 'hash=%s\n' "$RESTORED_PROGRESS_HASH" >> "$GITHUB_OUTPUT"''')
+        self.assertIn('always()', save['if'])
+        self.assertEqual(upload['if'], 'always()')
+        self.assertIn(path, upload['with']['path'].split())
+
+        # Substitute the workspace hash; evaluate the workflow's own guards.
+        # An old completed cache may have the same bytes as the new reset.
+        save_if = save['if'].replace(f"hashFiles('{path}')", 'progress_hash')
+        restored_key = f"steps.{restore['id']}.outputs.cache-matched-key"
+        restored_hash = f"steps.{remember['id']}.outputs.hash"
+        for case, group, hit, before, after, expected in (
+                ('no-op pending refresh', 'ics', True, 'pending', 'pending', False),
+                ('no-op after completion', 'ics', True, 'empty', 'empty', False),
+                ('new progress', 'ics', True, 'pending', 'advanced', True),
+                ('reset supersedes pending', 'ics', True, 'pending', 'empty', True),
+                ('cache miss with tracked seed', 'ics', False, 'seed', 'seed', True),
+                ('cache miss without checkpoint', 'ics', False, '', '', False),
+                ('removed checkpoint', 'ics', True, 'pending', '', False),
+                ('different feed group', 'rec', True, 'pending', 'advanced', False),
+        ):
+            with self.subTest(case=case):
+                context = {'matrix.group': group, 'progress_hash': after}
+                if hit:
+                    context[restored_key] = 'refresh-progress-ics-47902292622-1'
+                if self._gh_if(remember['if'], context):
+                    context[restored_hash] = before
+                self.assertEqual(self._gh_if(save_if, context), expected)
 
     def test_feed_logs_are_unbuffered(self):
         # Block-buffered, the ics step printed its first line ~33 minutes in

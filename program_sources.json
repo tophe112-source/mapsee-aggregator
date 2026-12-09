@@ -3268,5 +3268,209 @@
         "end": "09:30"
       }
     ]
+  },
+  {
+    "name": "Saltwater First Day Hike (Des Moines, January 2027)",
+    "title_prefix": "First Day Hike",
+    "category": "outdoors",
+    "url": "https://parks.wa.gov/find-activity/event-calendar/2027/jan/saltwater-first-day-hike",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-01",
+    "season_end": "2027-01-01",
+    "days": "Friday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Start the year on the 1.5-mile McSorley Creek Loop. Park rangers will be present and hikers can go at their own pace. Meet beside the restroom at the day-use parking lot. Ages 5 and up, with leashed dogs welcome. The trail starts with a steep stretch and may be muddy. Registration and a Discover Pass are unnecessary on January 1.",
+    "_measured": "State Parks event, park page, 2027 event series and Dec. 7 press release corroborate the January 1 event. Public Mapsee returned zero results for the date in the park's 12-by-16 km area.",
+    "sites": [
+      {
+        "name": "Saltwater State Park",
+        "address": "25205 8th Place S",
+        "city": "Des Moines",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98198",
+        "lat": 47.372607,
+        "lon": -122.322651,
+        "coords_exact": true,
+        "_coords": "Organizer confirms the day-use parking lot near the restroom and trailhead. The state park map marks the lower parking area beside the mapped restroom, OSM way 40136211. WTA's marked trailhead is nearby at 47.3730,-122.3224.",
+        "start": "10:00",
+        "end": "11:30"
+      }
+    ]
+  },
+  {
+    "name": "MAM December 2026 – Puerto Montt (Montevideo, Uruguay)",
+    "title_prefix": "Puerto Montt",
+    "category": "music",
+    "categories": [],
+    "url": "https://www.mam.com.uy/event-details/puerto-montt-2",
+    "timezone": "America/Montevideo",
+    "season_start": "2026-12-10",
+    "season_end": "2026-12-10",
+    "days": "Thursday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "UYU"
+    },
+    "blurb": "Escuchá a Puerto Montt en el Mercado Agrícola de Montevideo, como parte de su programación de diciembre.",
+    "_source": "https://montevideo.gub.uy/noticias/el-mam-tendra-una-variada-agenda-de-actividades-en-diciembre",
+    "_measured": "2026-12-09: venue detail and official city schedule allow and returned HTTP 200. Venue schema supplies local hours and homepage says Entrada libre. Market-wide Nearby check for December 10–20 returned one unrelated listing.",
+    "sites": [
+      {
+        "name": "Mercado Agrícola de Montevideo",
+        "address": "José L. Terra 2220",
+        "city": "Montevideo",
+        "country": "UY",
+        "lat": -34.8869474,
+        "lon": -56.1834235,
+        "coords_exact": true,
+        "_coords": "Market organizer homepage/details, Wix event location coordinates. Official address https://montevideo.gub.uy/institucional/dependencias/mercado-agricola-de-montevideo-mam.",
+        "start": "20:00",
+        "end": "21:00",
+        "poster_image_url": "https://static.wixstatic.com/media/e59bb6_c6e4318f2cd1406d92cfc96cff196b6e~mv2.jpg"
+      }
+    ]
+  },
+  {
+    "name": "MAM December 2026 – El Grinch en el Mercado Agrícola (Montevideo, Uruguay)",
+    "title_prefix": "El Grinch en el Mercado Agrícola",
+    "category": "community",
+    "categories": [
+      "kids"
+    ],
+    "url": "https://www.mam.com.uy/event-details/grinch",
+    "timezone": "America/Montevideo",
+    "season_start": "2026-12-17",
+    "season_end": "2026-12-17",
+    "days": "Thursday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "UYU"
+    },
+    "blurb": "El Grinch recorre el Mercado Agrícola de Montevideo en una intervención artística de las fiestas.",
+    "_source": "https://montevideo.gub.uy/noticias/el-mam-tendra-una-variada-agenda-de-actividades-en-diciembre",
+    "_measured": "2026-12-09: venue detail and official city schedule allow and returned HTTP 200. Venue schema supplies local hours and homepage says Entrada libre. Market-wide Nearby check for December 10–20 returned one unrelated listing.",
+    "sites": [
+      {
+        "name": "Mercado Agrícola de Montevideo",
+        "address": "José L. Terra 2220",
+        "city": "Montevideo",
+        "country": "UY",
+        "lat": -34.8869474,
+        "lon": -56.1834235,
+        "coords_exact": true,
+        "_coords": "Market organizer homepage/details, Wix event location coordinates. Official address https://montevideo.gub.uy/institucional/dependencias/mercado-agricola-de-montevideo-mam.",
+        "start": "18:00",
+        "end": "20:00"
+      }
+    ]
+  },
+  {
+    "name": "MAM December 2026 – Sonora Palacio (Montevideo, Uruguay)",
+    "title_prefix": "Sonora Palacio",
+    "category": "music",
+    "categories": [],
+    "url": "https://www.mam.com.uy/event-details/sonora-palacio",
+    "timezone": "America/Montevideo",
+    "season_start": "2026-12-17",
+    "season_end": "2026-12-17",
+    "days": "Thursday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "UYU"
+    },
+    "blurb": "Sonora Palacio se presenta en el Mercado Agrícola de Montevideo en el ciclo de espectáculos de diciembre.",
+    "_source": "https://montevideo.gub.uy/noticias/el-mam-tendra-una-variada-agenda-de-actividades-en-diciembre",
+    "_measured": "2026-12-09: venue detail and official city schedule allow and returned HTTP 200. Venue schema supplies local hours and homepage says Entrada libre. Market-wide Nearby check for December 10–20 returned one unrelated listing.",
+    "sites": [
+      {
+        "name": "Mercado Agrícola de Montevideo",
+        "address": "José L. Terra 2220",
+        "city": "Montevideo",
+        "country": "UY",
+        "lat": -34.8869474,
+        "lon": -56.1834235,
+        "coords_exact": true,
+        "_coords": "Market organizer homepage/details, Wix event location coordinates. Official address https://montevideo.gub.uy/institucional/dependencias/mercado-agricola-de-montevideo-mam.",
+        "start": "20:00",
+        "end": "21:00",
+        "poster_image_url": "https://static.wixstatic.com/media/e59bb6_dab6eee4466b480b91540381a32a7105~mv2.png"
+      }
+    ]
+  },
+  {
+    "name": "MAM December 2026 – Avalancha Tanguera (Montevideo, Uruguay)",
+    "title_prefix": "Avalancha Tanguera",
+    "category": "music",
+    "categories": [],
+    "url": "https://www.mam.com.uy/event-details/avalancha-tanguera-2026-12-18-19-00",
+    "timezone": "America/Montevideo",
+    "season_start": "2026-12-18",
+    "season_end": "2026-12-18",
+    "days": "Friday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "UYU"
+    },
+    "blurb": "Encontrate con Avalancha Tanguera en el Mercado Agrícola de Montevideo. La Intendencia confirma que la actividad es presencial.",
+    "_source": "https://montevideo.gub.uy/noticias/el-mam-tendra-una-variada-agenda-de-actividades-en-diciembre",
+    "_measured": "2026-12-09: venue detail and official city schedule allow and returned HTTP 200. Venue schema supplies local hours and homepage says Entrada libre. Market-wide Nearby check for December 10–20 returned one unrelated listing. Venue schema incorrectly labels this VirtualLocation. Venue public card says MAM and the city explicitly places its event at the market.",
+    "sites": [
+      {
+        "name": "Mercado Agrícola de Montevideo",
+        "address": "José L. Terra 2220",
+        "city": "Montevideo",
+        "country": "UY",
+        "lat": -34.8869474,
+        "lon": -56.1834235,
+        "coords_exact": true,
+        "_coords": "Market organizer homepage/details, Wix event location coordinates. Official address https://montevideo.gub.uy/institucional/dependencias/mercado-agricola-de-montevideo-mam.",
+        "start": "19:00",
+        "end": "22:00"
+      }
+    ]
+  },
+  {
+    "name": "MAM December 2026 – Navidad en el MAM (Montevideo, Uruguay)",
+    "title_prefix": "Navidad en el MAM",
+    "category": "theater",
+    "categories": [
+      "kids"
+    ],
+    "url": "https://www.mam.com.uy/event-details/navidad-en-el-mam",
+    "timezone": "America/Montevideo",
+    "season_start": "2026-12-20",
+    "season_end": "2026-12-20",
+    "days": "Sunday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "UYU"
+    },
+    "blurb": "Disfrutá de la obra navideña en el escenario del Mercado Agrícola de Montevideo.",
+    "_source": "https://montevideo.gub.uy/noticias/el-mam-tendra-una-variada-agenda-de-actividades-en-diciembre",
+    "_measured": "2026-12-09: venue detail and official city schedule allow and returned HTTP 200. Venue schema supplies local hours and homepage says Entrada libre. Market-wide Nearby check for December 10–20 returned one unrelated listing.",
+    "sites": [
+      {
+        "name": "Mercado Agrícola de Montevideo",
+        "address": "José L. Terra 2220",
+        "city": "Montevideo",
+        "country": "UY",
+        "lat": -34.8869474,
+        "lon": -56.1834235,
+        "coords_exact": true,
+        "_coords": "Market organizer homepage/details, Wix event location coordinates. Official address https://montevideo.gub.uy/institucional/dependencias/mercado-agricola-de-montevideo-mam.",
+        "start": "14:00",
+        "end": "16:00"
+      }
+    ]
   }
 ]

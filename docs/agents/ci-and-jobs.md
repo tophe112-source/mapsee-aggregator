@@ -16,6 +16,11 @@
     versus **2,825** for the whole snapshot. Settled normalized-value hashes
     persist in their own restore/save cache pair and recovery artifact. Adding
     that path to the import-state pair would invalidate its cache version.
+    The November 29 and 30 daily jobs uploaded the same pending progress for
+    **264,211 events** twice (**34.16 MB** combined). Compare the file hash
+    after a successful restore and before save. A cache miss, changed progress
+    or a reset still saves under the current run key so the next restore gets
+    the latest state. The December 8 upload after a reset was **319 bytes**.
   - Every unfinished or changed row gets fresh ownership checks. Progress is
     scoped by database, host and store; malformed/missing progress adds reads,
     never write permission. Completed cycles reset. Partial cycles can continue
