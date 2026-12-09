@@ -54,13 +54,67 @@ class OpenDataTests(TestCase):
         with patch.object(ingest.time,'sleep') as sleep:
             ingest.ingest_socrata(Mock(),session,self.src)
         self.assertEqual(session.get.call_count,2)
-        sleep.assert_called_once_with(2)
+        self.assertEqual(sleep.call_count,1)
+        self.assertTrue(5 <= sleep.call_args.args[0] <= 7)
         for status in (400,403):
             response=Mock(status_code=status)
             response.raise_for_status.side_effect=requests.HTTPError(str(status))
             session=Mock();session.get.return_value=response
             with self.assertRaises(requests.HTTPError):ingest.ingest_socrata(Mock(),session,self.src)
             self.assertEqual(session.get.call_count,1)
+
+    def test_chicago_recovers_after_three_503s_without_changing_query(self):
+        bad = Mock(status_code=503, headers={})
+        ok = Mock(status_code=200)
+        ok.json.return_value = [{'title':'Valid event','starttime':'2030-09-10',
+                                 'coordinates':'40.6,-74.1'}]
+        session = Mock()
+        session.get.side_effect = [bad, bad, bad, ok]
+        store = Mock()
+        with patch.object(ingest.time, 'sleep'), patch.object(ingest.random, 'uniform', return_value=0):
+            self.assertEqual(ingest.ingest_socrata(store, session, {**self.src, 'retry_slow_source':True}), 1)
+        self.assertEqual(session.get.call_count, 4)
+        self.assertEqual(bad.close.call_count, 3)
+        store.upsert.assert_called_once()
+        self.assertTrue(all(call.kwargs == session.get.call_args.kwargs for call in session.get.call_args_list))
+
+    def test_persistent_503_stays_failed_and_does_not_write(self):
+        bad = Mock(status_code=503, headers={})
+        bad.raise_for_status.side_effect = requests.HTTPError('503')
+        session = Mock()
+        session.get.return_value = bad
+        store = Mock()
+        with patch.object(ingest.time, 'sleep') as sleep:
+            with self.assertRaises(requests.HTTPError):
+                ingest.ingest_socrata(store, session, {**self.src, 'retry_slow_source':True})
+        self.assertEqual(session.get.call_count, 4)
+        self.assertEqual(sleep.call_count, 3)
+        store.upsert.assert_not_called()
+
+    def test_retry_after_and_invalid_payload(self):
+        bad = Mock(status_code=429, headers={'Retry-After':'30'})
+        ok = Mock(status_code=200)
+        ok.json.return_value = []
+        session = Mock()
+        session.get.side_effect = [bad, ok]
+        with patch.object(ingest.time, 'sleep') as sleep:
+            self.assertEqual(ingest.ingest_socrata(Mock(), session, self.src), 0)
+        sleep.assert_called_once_with(30)
+        bad.headers = {'Retry-After':'120'}
+        bad.raise_for_status.side_effect = requests.HTTPError('429')
+        session = Mock()
+        session.get.return_value = bad
+        with patch.object(ingest.time, 'sleep') as sleep:
+            with self.assertRaises(requests.HTTPError):
+                ingest.ingest_socrata(Mock(), session, self.src)
+        self.assertEqual(session.get.call_count, 1)
+        sleep.assert_not_called()
+        session = Mock()
+        ok.json.return_value = {'error':'unavailable'}
+        session.get.return_value = ok
+        with self.assertRaises(ValueError):
+            ingest.ingest_socrata(Mock(), session, self.src)
+        self.assertEqual(session.get.call_count, 1)
 
     def test_a_slow_dataset_names_its_own_timeout(self):
         # Chicago's w22p-bfyb read timed out at 25 s, three tries, 2026-11-07..09.
