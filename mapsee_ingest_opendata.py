@@ -38,6 +38,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import random
+from email.utils import parsedate_to_datetime
 import re
 import sys
 import time
@@ -377,6 +379,26 @@ def _src_timeout(src: Dict[str, Any]) -> float:
     return min(max(value, 1.0), MAX_TIMEOUT_S) if value == value else DEFAULT_TIMEOUT_S
 
 
+def _retry_delay(resp, attempt):
+    # Exponential backoff with jitter; honor server hints up to one minute.
+    delay = min(60, 5 * 2 ** attempt + random.uniform(0, 2))
+    if resp is not None:
+        hint = resp.headers.get("Retry-After")
+        if hint:
+            try:
+                seconds = int(hint)
+            except (ValueError, TypeError):
+                try:
+                    seconds = (parsedate_to_datetime(hint) - datetime.now(timezone.utc)).total_seconds()
+                except (ValueError, TypeError, OverflowError):
+                    seconds = 0
+            # Do not retry earlier than a long server-requested delay.
+            if seconds > 60:
+                return None
+            delay = max(delay, seconds)
+    return delay
+
+
 def ingest_socrata(store: EventStore, session, src: Dict[str, Any]) -> int:
     params: Dict[str, Any] = {"$limit": src.get("limit", 1000), "$order": src.get("order", ":id")}
     if src.get("select_mapped_columns"):
@@ -389,20 +411,33 @@ def ingest_socrata(store: EventStore, session, src: Dict[str, Any]) -> int:
     headers = {}
     if src.get("app_token"):
         headers["X-App-Token"] = src["app_token"]
-    # Retry transient transport/service failures, never schema errors or refusals.
-    for attempt in range(3):
+    # Keep the query fixed across retries, including the date window and limit.
+    # Four attempts only for the historically slow Chicago dataset; other
+    # sources retain their three-attempt budget.
+    attempts = 4 if src.get("retry_slow_source") else 3
+    for attempt in range(attempts):
+        resp = None
         try:
             resp = session.get(src["url"], params=params, headers=headers, timeout=_src_timeout(src))
-            if resp.status_code not in (429, 500, 502, 503, 504) or attempt == 2:
-                break
-            resp.close()
-        except (requests.Timeout, requests.ConnectionError):
-            if attempt == 2:
+        except (requests.Timeout, requests.ConnectionError) as exc:
+            if attempt == attempts - 1:
                 raise
-        time.sleep(2 * (attempt + 1))
+            reason = type(exc).__name__
+        else:
+            if resp.status_code not in (429, 500, 502, 503, 504) or attempt == attempts - 1:
+                break
+            reason = f"HTTP {resp.status_code}"
+        delay = _retry_delay(resp, attempt)
+        if delay is None:
+            break  # server asked for more time than our retry budget allows
+        if resp is not None:
+            resp.close()
+        print(f"[opendata] {src.get('name', '?')}: {reason}; retry {attempt + 2}/{attempts} in {delay:.1f}s")
+        time.sleep(delay)
     resp.raise_for_status()
     rows = resp.json()
-    rows = rows if isinstance(rows, list) else []
+    if not isinstance(rows, list):
+        raise ValueError("Socrata response must be a JSON list of rows")
     geocoder = make_venue_geocoder(session, src)
     n = 0
     for row in rows:
