@@ -2231,10 +2231,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-          cache: pip
-          cache-dependency-path: requirements.txt
-      - name: Install deps
-        run: pip install -r requirements.txt
+      # IndexNow and the optional series linker need only requests. On
+      # 2026-12-10 the full ingest cache restored 78,354,700 bytes and its
+      # install took 7.4 s, including a 52.9 MB timezonefinder wheel.
+      - name: Install HTTP dependency
+        run: python -m pip install --constraint requirements.txt requests
       # A weekly market publishes each Saturday as its own listing and nothing tied
       # them together, so the map drew forty rows as forty separate things and Nearby
       # listed the same market forty times. Runs AFTER the dedupe job (this job needs

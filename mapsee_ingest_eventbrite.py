@@ -208,6 +208,7 @@ def to_record(ev: Dict[str, Any], category_override: Optional[str] = None
         # Retitled "CANCELLED - X" as well: the stored row carries X's title.
         name = strip_notice(name) or ""                # a closure names no event
     start = ev.get("start") or {}
+    end = {} if ev.get("hide_end_date") else (ev.get("end") or {})
     start_utc, start_local = start.get("utc"), start.get("local")
     if not name or not (start_utc or start_local):
         return None, None
@@ -238,6 +239,8 @@ def to_record(ev: Dict[str, Any], category_override: Optional[str] = None
         description=desc,
         start_local=start_local,
         start_utc=start_utc,
+        end_local=end.get("local"),
+        end_utc=end.get("utc"),
         timezone=start.get("timezone"),
         venue_name=venue.get("name") or addr.get("localized_area_display"),
         latitude=lat, longitude=lon,

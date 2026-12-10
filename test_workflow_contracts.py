@@ -809,6 +809,11 @@ class WorkflowContracts(unittest.TestCase):
         job = workflow['jobs']['indexnow']
         self.assertEqual(job['if'], 'always()')
         self.assertIn('extra_sources', job['needs'])
+        setup = next(s for s in job['steps'] if s.get('uses') == 'actions/setup-python@v5')
+        self.assertNotIn('cache', setup['with'])
+        install = next(s for s in job['steps'] if 'pip install' in s.get('run', ''))
+        self.assertEqual(install['run'].split(),
+                         ['python', '-m', 'pip', 'install', '--constraint', 'requirements.txt', 'requests'])
         submit = [s for s in job['steps'] if 'mapsee_indexnow.py' in (s.get('run') or '')]
         self.assertEqual(len(submit), 1)
         self.assertNotIn('if', submit[0])

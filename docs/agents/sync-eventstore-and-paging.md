@@ -146,6 +146,9 @@
   ownership read. Stored corrections, ongoing events, recurring rows, pins
   and source cancellations retain their usual paths. CI reads the token's
   organizations and the residential job handles metro discovery.
+  On December 10, 2026, the API gave Seattle's Deli Fest a **one-hour** slot.
+  The adapter dropped its finish, so the public listing showed **three hours**.
+  Eventbrite's published UTC and local ends now reach the store and sync.
 
 - **ONE SYNC RUN READS ONE ADAPTER SNAPSHOT.** Measured 2026-10-17 with
   production `main()` and a metadata-bearing fixture: the live path opened

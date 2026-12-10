@@ -3472,5 +3472,133 @@
         "end": "16:00"
       }
     ]
+  },
+  {
+    "name": "Winter Solstice Stroll (Kruckeberg Botanic Garden, December 2026)",
+    "title_prefix": "Winter Solstice Stroll",
+    "category": "outdoors",
+    "categories": [
+      "community",
+      "music"
+    ],
+    "url": "https://www.kruckeberg.org/event/winter-solstice-stroll/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-19",
+    "season_end": "2026-12-19",
+    "days": "Saturday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "The garden opens at 10 a.m. Festivities start at 2 p.m., with live acoustic music from 3 p.m., fire pits and lantern crafts. After dusk, explore the illuminated boardwalk, woodland paths and Solstice Spiral. Admission is free for all ages. Donations and purchases are optional. Driveway parking is reserved for visitors who need accessible parking. Free overflow parking is available at Richmond Beach Congregational Church, 1512 NW 195th St.",
+    "_measured": "The organizer lists December 19, 2026, 10 a.m.–8 p.m. PST, with programming starting at 2 p.m. Fresh Mapsee returned seven rows in the broad Shoreline/Edmonds area with no event match.",
+    "sites": [
+      {
+        "name": "Kruckeberg Botanic Garden",
+        "address": "20312 15th Ave NW",
+        "city": "Shoreline",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98177",
+        "lat": 47.7761937,
+        "lon": -122.3767839,
+        "coords_exact": true,
+        "_coords": "The organizer's visitor-location map link resolves to this exact garden destination, distinct from separate offsite overflow parking.",
+        "start": "10:00",
+        "end": "20:00",
+        "poster_image_url": "https://www.kruckeberg.org/wp-content/uploads/2026/06/Winter-Solstice-in-the-Garden.png"
+      }
+    ]
+  },
+  {
+    "name": "San Juan Donde Vive la Navidad 2026 (San Juan, Puerto Rico)",
+    "title_prefix": "San Juan Donde Vive la Navidad",
+    "url": "https://sanjuan.pr/sjdondevivelanavidad",
+    "category": "community",
+    "categories": [
+      "kids"
+    ],
+    "timezone": "America/Puerto_Rico",
+    "season_start": "2026-12-10",
+    "season_end": "2026-12-18",
+    "days": "Thursday, Friday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Celebra la Navidad en el parque con luces, música y actividades para la familia. El estacionamiento del parque cuesta $3 y tiene cupos limitados. La ciudad ofrece transporte gratuito desde la estación San Francisco del Tren Urbano. Foto del encendido del 21 de noviembre por el Municipio de San Juan.",
+    "_measured": "2026-12-10: the city programme and on-site event map returned HTTP 200 under robots permission. The city publishes free admission, 17:00–22:00 hours for Thursday and Friday, and explicit calendar entries for these four dates. These hours are for the festival day. Individual act times are starts only. Saturday and Sunday closing times are unconfirmed and excluded. Full-day Nearby query for Dec 10–18 within the park area returned zero events.",
+    "sites": [
+      {
+        "name": "Parque Luis Muñoz Marín",
+        "address": "Avenida Jesús T. Piñero, Hato Rey",
+        "city": "San Juan",
+        "country": "PR",
+        "lat": 18.40978,
+        "lon": -66.07275,
+        "coords_exact": true,
+        "_coords": "Named park at OSM way 204984436. The city’s own festival map marks the stage and other activities within the park.",
+        "url": "https://sanjuan.pr/sjdondevivelanavidad#cal-10-dic",
+        "season_start": "2026-12-10",
+        "season_end": "2026-12-10",
+        "start": "17:00",
+        "end": "22:00",
+        "notes": "A las 7:00 p. m. se presenta el Taller de Bellas Artes de San Juan con su recital navideño.",
+        "poster_image_url": "https://cdn.indiario.com/media/5565b7f9-e8d6-4303-aa40-decac5caa74f-1200x800.webp"
+      },
+      {
+        "name": "Parque Luis Muñoz Marín",
+        "address": "Avenida Jesús T. Piñero, Hato Rey",
+        "city": "San Juan",
+        "country": "PR",
+        "lat": 18.40978,
+        "lon": -66.07275,
+        "coords_exact": true,
+        "_coords": "Named park at OSM way 204984436. The city’s own festival map marks the stage and other activities within the park.",
+        "url": "https://sanjuan.pr/sjdondevivelanavidad#cal-11-dic",
+        "season_start": "2026-12-11",
+        "season_end": "2026-12-11",
+        "start": "17:00",
+        "end": "22:00",
+        "notes": "La Banda de la Policía Municipal toca a las 6:30 p. m. y Jíbara Banda a las 8:00 p. m.",
+        "poster_image_url": "https://cdn.indiario.com/media/5565b7f9-e8d6-4303-aa40-decac5caa74f-1200x800.webp"
+      },
+      {
+        "name": "Parque Luis Muñoz Marín",
+        "address": "Avenida Jesús T. Piñero, Hato Rey",
+        "city": "San Juan",
+        "country": "PR",
+        "lat": 18.40978,
+        "lon": -66.07275,
+        "coords_exact": true,
+        "_coords": "Named park at OSM way 204984436. The city’s own festival map marks the stage and other activities within the park.",
+        "url": "https://sanjuan.pr/sjdondevivelanavidad#cal-17-dic",
+        "season_start": "2026-12-17",
+        "season_end": "2026-12-17",
+        "start": "17:00",
+        "end": "22:00",
+        "notes": "El mercado artesanal abre a las 5:00 p. m. Hay música navideña, carrusel y fotos con Santa.",
+        "poster_image_url": "https://cdn.indiario.com/media/5565b7f9-e8d6-4303-aa40-decac5caa74f-1200x800.webp"
+      },
+      {
+        "name": "Parque Luis Muñoz Marín",
+        "address": "Avenida Jesús T. Piñero, Hato Rey",
+        "city": "San Juan",
+        "country": "PR",
+        "lat": 18.40978,
+        "lon": -66.07275,
+        "coords_exact": true,
+        "_coords": "Named park at OSM way 204984436. The city’s own festival map marks the stage and other activities within the park.",
+        "url": "https://sanjuan.pr/sjdondevivelanavidad#cal-17-dic",
+        "season_start": "2026-12-18",
+        "season_end": "2026-12-18",
+        "start": "17:00",
+        "end": "22:00",
+        "notes": "El mercado artesanal abre a las 5:00 p. m. Hay música navideña, carrusel y fotos con Santa.",
+        "poster_image_url": "https://cdn.indiario.com/media/5565b7f9-e8d6-4303-aa40-decac5caa74f-1200x800.webp"
+      }
+    ]
   }
 ]

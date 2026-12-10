@@ -179,6 +179,14 @@ def eb_run(store, ev):
 
 
 print("Eventbrite")
+end_time = {"utc": SOON_D + "T20:00:00Z", "local": SOON_D + "T13:00:00"}
+for label, fields, expected_end in (
+    ("published finish", {"end": end_time}, (end_time["utc"], end_time["local"])),
+    ("hidden finish", {"end": end_time, "hide_end_date": True}, (None, None)),
+    ("absent finish", {}, (None, None)),
+):
+    event = EB.to_event(dict(EBEV, **fields))
+    check("  " + label, (event.end_utc, event.end_local), expected_end)
 with tempfile.TemporaryDirectory() as folder:
     config, store_path = os.path.join(folder, "config.json"), os.path.join(folder, "store.json")
     with open(config, "w", encoding="utf-8") as config_file:

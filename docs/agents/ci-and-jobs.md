@@ -112,6 +112,11 @@
   attempted source until 2026-10-24); explicit cache/save
   runs even after failures. IndexNow and database-wide maintenance wait for all
   groups, including the formerly omitted OpenActive job.
+  The December 10 IndexNow job restored **78,354,700 bytes** of Python wheels
+  and spent **7.4 seconds** installing the full ingest requirements. Both
+  IndexNow and its optional series linker passed with just `requests` and its
+  four dependencies. The job now installs that package with the ingest version
+  constraints. The five Windows wheels in the isolated replay totaled **620,760 bytes**.
 
 - **A SWEEP THAT SAVES ONCE, AT THE END, SAVES NOTHING THE DAY THE CAP ENDS
   IT — and `markets_osm` was ended on 8 of its 9 sweep days.** From 2026-08-21
