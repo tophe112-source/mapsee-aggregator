@@ -80969,5 +80969,60 @@
       "pin_unnamed": false
     },
     "_metro": "Barcelona, Spain"
+  },
+  {
+    "name": "Pfadiheim Chluppi",
+    "category": "community",
+    "_found": "osm:community_centre -> ics",
+    "url": "https://pfadizollikon.ch/wp-content/uploads/2026/12/Jahresprogramm-2027-Pfadi-Zollikon.ics",
+    "geocode_suffix": ", Zollikon",
+    "limit": 300,
+    "venue": {
+      "name": "Pfadiheim Chluppi",
+      "city": "Zollikon",
+      "postal_code": "8702",
+      "country": "CH",
+      "lat": 47.3416215,
+      "lon": 8.572911,
+      "pin_unnamed": false
+    },
+    "_metro": "Zurich, Switzerland"
+  },
+  {
+    "name": "Mudec",
+    "category": "arts",
+    "_found": "osm:museum -> events-manager+ics",
+    "url": "https://www.mudec.it/events/matisse-una-stanza-aperta-abitare-i-confini-del-mondo-5/ical/",
+    "geocode_suffix": ", Milano",
+    "limit": 300,
+    "_metro": "Milan, Italy",
+    "crawl_delay": 20.0
+  },
+  {
+    "name": "L'Affratellamento",
+    "category": "theater",
+    "_found": "osm:theatre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/affratellamento.it_7sal7pmg0asosn64dk6rr64ll4%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Firenze",
+    "limit": 300,
+    "_metro": "Florence, Italy"
+  },
+  {
+    "name": "キーストンクラブ東京",
+    "category": "music",
+    "_found": "osm:nightclub -> events-manager",
+    "url": "https://keystoneclubtokyo.com/html/schedule/mario-t-10th-anniversary-concert/?ical=1",
+    "geocode_suffix": ", Tokyo, Japan",
+    "limit": 300,
+    "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "神奈川県立歴史博物館",
+    "category": "arts",
+    "_found": "osm:museum -> event-organiser",
+    "url": "http://ch.kanagawa-museum.jp/?feed=eo-events",
+    "geocode_suffix": ", 横浜市, 神奈川県",
+    "limit": 300,
+    "_metro": "Yokohama, Japan"
   }
 ]

@@ -51223,6 +51223,24 @@
         "lon": 4.3570697
       },
       "_metro": "Brussels, Belgium"
+    },
+    {
+      "name": "POLARIS tokyo",
+      "category": "music",
+      "_found": "osm:music_venue -> tribe+jsonld-event",
+      "base_url": "https://polaristokyo.com",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "POLARIS tokyo",
+        "address": "10",
+        "city": "港区",
+        "region": "東京都",
+        "postal_code": "107-0062",
+        "lat": 35.6608682,
+        "lon": 139.7154503
+      },
+      "_metro": "Tokyo, Japan"
     }
   ],
   "_not_included": {

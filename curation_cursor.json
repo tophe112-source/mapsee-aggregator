@@ -1,6 +1,6 @@
 {
  "civic": {
-  "country": "SI",
+  "country": "ZA",
   "offset": 2140,
   "offsets": {
    "AE": 13,
@@ -30,7 +30,7 @@
    "SE": 120,
    "SI": 292,
    "US": 2635,
-   "ZA": 200
+   "ZA": 400
   },
   "visited": [
    "IS",
@@ -248,8 +248,8 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 36,
-  "metro_key": "CH:Zurich",
+  "metro": 51,
+  "metro_key": "JP:Nagoya",
   "stuck": {}
  },
  "osm|community_centre,library": {
@@ -264,21 +264,21 @@
  },
  "socrata": {
   "art events": 0,
-  "community events": 200,
-  "events": 100,
+  "community events": 300,
+  "events": 200,
   "farmers markets": 0,
   "festivals": 0,
   "fitness classes": 0,
   "library events": 0,
-  "library programs": 100,
-  "parks events": 0,
+  "library programs": 200,
+  "parks events": 100,
   "races permits": 0,
   "recreation classes": 0,
-  "recreation programs": 300,
+  "recreation programs": 400,
   "road races": 0,
-  "special events": 100,
-  "volunteer": 0,
-  "wellness programs": 100,
-  "youth programs": 200
+  "special events": 200,
+  "volunteer": 100,
+  "wellness programs": 200,
+  "youth programs": 0
  }
 }

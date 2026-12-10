@@ -42499,6 +42499,41 @@
         "lon": 4.3496537
       },
       "_metro": "Brussels, Belgium"
+    },
+    {
+      "name": "Amboss Garage",
+      "category": "community",
+      "_found": "osm:events_venue -> modern-events+jsonld-event",
+      "listing": [
+        "https://ambossrampe.ch/programm/"
+      ],
+      "link_pattern": "https://ambossrampe\\.ch/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Amboss Garage",
+        "lat": 47.3814332,
+        "lon": 8.5314257
+      },
+      "_metro": "Zurich, Switzerland"
+    },
+    {
+      "name": "Pôle Sud",
+      "category": "community",
+      "_found": "osm:community_centre -> wp-event-manager+jsonld-event",
+      "listing": [
+        "https://polesud.ch/evenement/6-eclat/"
+      ],
+      "link_pattern": "https://polesud\\.ch/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Pôle Sud",
+        "lat": 46.5204447,
+        "lon": 6.6292639,
+        "aliases": [
+          "Pôle Sud – USV – FASL"
+        ]
+      },
+      "_metro": "Lausanne, Switzerland"
     }
   ],
   "_not_included": {

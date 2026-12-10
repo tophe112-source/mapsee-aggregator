@@ -578,12 +578,19 @@
     "data privacy week": {
       "dates": [],
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-10",
       "name": "Data Privacy Week",
       "ref_keys": [
+        "54efda21ed8e",
         "85cd75ccb3d9"
       ],
       "referrers": [
+        {
+          "source": "ics:the-seattle-public-library---events-(seattle)",
+          "start": "2027-01-26",
+          "title": "Data & Ethics",
+          "url": "https://www.spl.org/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D214829236"
+        },
         {
           "source": "ics:the-seattle-public-library---events-(seattle)",
           "start": "2027-01-26",
@@ -593,7 +600,7 @@
       ],
       "sample": "Join Seattle IT to learn more during Data Privacy Week.",
       "state": "pending",
-      "times_seen": 1,
+      "times_seen": 2,
       "venue": null
     },
     "day one film festival": {
@@ -1070,13 +1077,14 @@
     "indian fair": {
       "dates": [],
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-10",
       "name": "Indian Fair",
       "ref_keys": [
         "0bcd47d76c3d",
         "124c46e39552",
         "131908d93219",
         "76077f75e018",
+        "906aa06e75ce",
         "c78cfc43c213"
       ],
       "referrers": [
@@ -1113,7 +1121,7 @@
       ],
       "sample": "Their award-winning rugs—full size and miniature—have been recognized at the Heard Museum’s annual Indian Fair + Market and the Santa Fe Indian Market, the largest and most prestigious art market for Native works in the world. Barbara Teller Ornelas has shared her work internationally through a",
       "state": "pending",
-      "times_seen": 5,
+      "times_seen": 6,
       "venue": null
     },
     "international fly fishing film festival": {
@@ -1314,6 +1322,27 @@
       "sample": "Nature isn’t either.” Prepare for an unforgettable, high-energy celebration when horsegiirL returns to Laneway Festival and performs two headline shows in Sydney and Melbourne.",
       "state": "pending",
       "times_seen": 2,
+      "venue": null
+    },
+    "llano earth arts fest": {
+      "dates": [],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "name": "Llano Earth Arts Fest",
+      "ref_keys": [
+        "4d6f2c2c9955"
+      ],
+      "referrers": [
+        {
+          "source": "ava",
+          "start": "2027-03-20",
+          "title": "LEAF Walk 2027",
+          "url": "https://my.ava.org/event-view.php?sn=134270"
+        }
+      ],
+      "sample": "If you wish, you can visit the annual Llano Earth Arts Fest and... Listed by the American Volkssport Association (my.ava.org); no membership needed.",
+      "state": "pending",
+      "times_seen": 1,
       "venue": null
     },
     "lucidity festival": {
@@ -1660,6 +1689,27 @@
       "sample": "Presented by the Miami Beach Classical Music Festival and produced by Artistic Director Michael Rossi, the performances use projection-mapping technology to synchronize light and imagery with the music. Holiday food and beverages and Ocean Drive’s 20-foot Christmas tree add to the surrounding",
       "state": "pending",
       "times_seen": 4,
+      "venue": null
+    },
+    "midland's neighboring week": {
+      "dates": [],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "name": "Midland's Neighboring Week",
+      "ref_keys": [
+        "9700f47667a3"
+      ],
+      "referrers": [
+        {
+          "source": "ics:midland-—-parks-and-recreation",
+          "start": "2027-09-20",
+          "title": "Neighborhood Parks Scavenger Hunt Begins",
+          "url": "https://cityofmidlandmi.gov/calendar.aspx?EID=7239"
+        }
+      ],
+      "sample": "The \"Neighbor Chase\" is designed to bring our community together and explore local parks during Midland's Neighboring Week. This event will invite participants of all ages to explore our local parks, solve riddles, (re)discover familiar favorites and hidden treasures. Our goal is to foster community",
+      "state": "pending",
+      "times_seen": 1,
       "venue": null
     },
     "midsumma festival": {
@@ -2737,9 +2787,10 @@
     "stratford festival": {
       "dates": [],
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-10",
       "name": "Stratford Festival",
       "ref_keys": [
+        "c0d93509075f",
         "d16d7adbc782"
       ],
       "referrers": [
@@ -2748,11 +2799,17 @@
           "start": "2027-03-02",
           "title": "Shakespeare Lectures: Prof. Misha Teramura on Hamlet",
           "url": "https://tpl.bibliocommons.com/events/6afdbb25d7e98e002c53ac29"
+        },
+        {
+          "source": "bibliocommons",
+          "start": "2027-03-09",
+          "title": "Shakespeare Lectures: Prof. Deanne Williams on The Taming of the Shrew",
+          "url": "https://tpl.bibliocommons.com/events/6afdbb12e2267c00335d426d"
         }
       ],
       "sample": "Misha Teramura will examine Shakespeare’s Hamlet as part of this year’s Shakespeare Lectures in collaboration with the Stratford Festival. No registration is required.",
       "state": "pending",
-      "times_seen": 1,
+      "times_seen": 2,
       "venue": null
     },
     "sun valley music festival": {
@@ -3137,6 +3194,27 @@
       "times_seen": 1,
       "venue": null
     },
+    "winter light festival": {
+      "dates": [],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "name": "Winter Light Festival",
+      "ref_keys": [
+        "fe4dd750c3f4"
+      ],
+      "referrers": [
+        {
+          "source": "ics:shift2bikes-community-calendar-(portland,-or)",
+          "start": "2026-12-17",
+          "title": "Christmas Ships and After-Dark ART",
+          "url": "https://shift2bikes.org/calendar/event-25269"
+        }
+      ],
+      "sample": "At 7:15, we'll ride to into downtown to view 13 \"CREATIVE STOREFRONTS\", a prelude to the annual Winter Light Festival and uses otherwise empty storefront windows to display illuminated works of art by Portland artists. Presented by Nightlab, and in partnership with the Portland Office of Arts and",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
     "winter wonder week": {
       "dates": [],
       "first_seen": "2026-11-20",
@@ -3177,6 +3255,27 @@
       "sample": "Discover how simple shapes and small details can bring your imagination to life during Winter Wonder Week!",
       "state": "covered",
       "times_seen": 4,
+      "venue": null
+    },
+    "yeti fest": {
+      "dates": [],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "name": "Yeti Fest",
+      "ref_keys": [
+        "1df3a21342a1"
+      ],
+      "referrers": [
+        {
+          "source": "ics:capital-area-district-libraries---dansville,-downtown-lansing,-foster,-holt-delhi,-mason,-south-lansing-(lansing,-mi)",
+          "start": "2027-01-30",
+          "title": "Flurry Fest",
+          "url": "https://cadl.libcal.com/event/18187837"
+        }
+      ],
+      "sample": "(Ages 0-6) Stop by the CADL Mason Library during Yeti Fest for our themed Storytimes and enter to win a plush Yeti and book!",
+      "state": "pending",
+      "times_seen": 1,
       "venue": null
     }
   }
