@@ -80917,5 +80917,57 @@
     "geocode_suffix": ", Brno, Czechia",
     "limit": 300,
     "_metro": "Brno, Czechia"
+  },
+  {
+    "name": "ÖJAB-Haus Greifenstein",
+    "category": "community",
+    "_found": "osm:social_facility -> ics",
+    "url": "https://www.oejab.at/ueber-die-oejab/newsundevents/events/heimat-kenn-ich-nicht-benefizkonzert-im-oejab-haus-johannesgasse.ics",
+    "geocode_suffix": ", Greifenstein",
+    "limit": 300,
+    "_metro": "Vienna, Austria"
+  },
+  {
+    "name": "Lokal 293",
+    "category": "community",
+    "_found": "osm:community_centre -> ics",
+    "url": "https://kjoe.at/events/berlinfahrt-2027/termin.ics",
+    "geocode_suffix": ", Graz",
+    "limit": 300,
+    "venue": {
+      "name": "Lokal 293",
+      "city": "Graz",
+      "postal_code": "8020",
+      "lat": 47.0585266,
+      "lon": 15.4329928,
+      "street_hint": "98a Lagergasse",
+      "pin_unnamed": false
+    },
+    "_metro": "Graz, Austria"
+  },
+  {
+    "name": "Chiromeisjes Elckerlyc",
+    "category": "community",
+    "_found": "osm:club -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/b9lrvoqmc9qhnc7ls1l1n4d6gk%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Brussels, Belgium",
+    "limit": 300,
+    "_metro": "Brussels, Belgium"
+  },
+  {
+    "name": "Penya Barcelonista Mollet del Vallès",
+    "category": "community",
+    "_found": "osm:social_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/lhp7tvdd3b467f6a6hdcbea9ag%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Barcelona, Spain",
+    "limit": 300,
+    "venue": {
+      "name": "Penya Barcelonista Mollet del Vallès",
+      "lat": 41.5367705,
+      "lon": 2.2135196,
+      "street_hint": "20 Carrer del Doctor Lluís Duran",
+      "pin_unnamed": false
+    },
+    "_metro": "Barcelona, Spain"
   }
 ]

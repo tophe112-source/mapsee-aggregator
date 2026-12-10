@@ -42192,6 +42192,313 @@
         "lon": 18.0435136
       },
       "_metro": "Stockholm, Sweden"
+    },
+    {
+      "name": "Tanzschule Stanek",
+      "category": "fitness",
+      "_found": "osm:dance -> wix",
+      "listing": [
+        "https://www.tanzschulestanek.at/event-list"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Tanzschule Stanek",
+        "address": "1a Grashofgasse",
+        "city": "Wien",
+        "postal_code": "1010",
+        "country": "AT",
+        "lat": 48.2102311,
+        "lon": 16.3764868
+      },
+      "_metro": "Vienna, Austria"
+    },
+    {
+      "name": "Tanzschule Dobner",
+      "category": "fitness",
+      "_found": "osm:dance -> wix",
+      "listing": [
+        "https://www.tanzschule-dobner.at/event"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Tanzschule Dobner",
+        "address": "30 Josef Bauer-Straße",
+        "city": "Biedermannsdorf",
+        "postal_code": "2362",
+        "country": "AT",
+        "lat": 48.0850562,
+        "lon": 16.3440649
+      },
+      "_metro": "Vienna, Austria"
+    },
+    {
+      "name": "echoLOT",
+      "category": "arts",
+      "_found": "osm:arts_centre -> wix",
+      "listing": [
+        "https://www.lot.wien/programm"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "echoLOT",
+        "address": "31 Absberggasse",
+        "city": "Wien",
+        "postal_code": "1100",
+        "lat": 48.1715547,
+        "lon": 16.3891751
+      },
+      "_metro": "Vienna, Austria"
+    },
+    {
+      "name": "Agape Gemeinde Freilassing",
+      "category": "community",
+      "_found": "osm:place_of_worship -> wix",
+      "listing": [
+        "https://www.agape-freilassing.de/kalender"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Agape Gemeinde Freilassing",
+        "lat": 47.8528413,
+        "lon": 12.9642619
+      },
+      "_metro": "Salzburg, Austria"
+    },
+    {
+      "name": "DKF UG Miłość Blondynki",
+      "category": "theater",
+      "_found": "osm:cinema -> modern-events+jsonld-event",
+      "listing": [
+        "https://ack.ug.edu.pl/events/"
+      ],
+      "link_pattern": "https://ack\\.ug\\.edu\\.pl/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "DKF UG Miłość Blondynki",
+        "address": "55 Wita Stwosza",
+        "city": "Gdańsk",
+        "postal_code": "80-308",
+        "lat": 54.3974829,
+        "lon": 18.572011
+      },
+      "_metro": "Gdansk, Poland"
+    },
+    {
+      "name": "Beyond",
+      "category": "music",
+      "_found": "osm:nightclub -> wix+jsonld-event",
+      "listing": [
+        "https://www.beyondmusicclub.pl/events"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Beyond",
+        "lat": 51.108241,
+        "lon": 17.034929
+      },
+      "_metro": "Wroclaw, Poland"
+    },
+    {
+      "name": "Pertapis Centre For Women and Girls",
+      "category": "community",
+      "_found": "osm:social_facility -> wix",
+      "listing": [
+        "https://www.pertapis.org.sg/eventswithpertapis"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Pertapis Centre For Women and Girls",
+        "address": "42 Surin Avenue",
+        "city": "Singapore",
+        "postal_code": "535638",
+        "country": "SG",
+        "lat": 1.3554235,
+        "lon": 103.8829678
+      },
+      "_metro": "Singapore, Singapore"
+    },
+    {
+      "name": "Stalstudio",
+      "category": "theater",
+      "_found": "osm:theatre -> wix",
+      "listing": [
+        "https://www.stalstudio.be/"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/details-en-registratie/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Stalstudio",
+        "lat": 50.9154633,
+        "lon": 4.4095646
+      },
+      "_metro": "Brussels, Belgium"
+    },
+    {
+      "name": "La Roseraie",
+      "category": "arts",
+      "_found": "osm:arts_centre -> wix",
+      "listing": [
+        "https://www.roseraie.org/quartier-agenda"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/d-tails-et-inscription/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "La Roseraie",
+        "lat": 50.7835839,
+        "lon": 4.3274157
+      },
+      "_metro": "Brussels, Belgium"
+    },
+    {
+      "name": "Hoofdstedelijke Kunstacademie",
+      "category": "arts",
+      "_found": "osm:arts_centre -> wix",
+      "listing": [
+        "https://www.hoofdstedelijkeacademie.be/kalender"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Hoofdstedelijke Kunstacademie",
+        "lat": 50.8385531,
+        "lon": 4.3424257
+      },
+      "_metro": "Brussels, Belgium"
+    },
+    {
+      "name": "Brussels Engineering Alumni vzw",
+      "category": "community",
+      "_found": "osm:club -> wix",
+      "listing": [
+        "https://www.brea.be/event"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Brussels Engineering Alumni vzw",
+        "lat": 50.8240703,
+        "lon": 4.3988218
+      },
+      "_metro": "Brussels, Belgium"
+    },
+    {
+      "name": "Molleke",
+      "category": "community",
+      "_found": "osm:community_centre -> wix",
+      "listing": [
+        "https://www.molleke.com/workshops"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/events-1/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Molleke",
+        "lat": 50.848469,
+        "lon": 4.3387361
+      },
+      "_metro": "Brussels, Belgium"
+    },
+    {
+      "name": "Lifelong Learning Platform",
+      "category": "community",
+      "_found": "osm:ngo -> wix",
+      "listing": [
+        "https://www.lllplatform.eu/eventspage"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Lifelong Learning Platform",
+        "lat": 50.8417108,
+        "lon": 4.369321
+      },
+      "_metro": "Brussels, Belgium"
+    },
+    {
+      "name": "Jardin Musical",
+      "category": "theater",
+      "_found": "osm:theatre -> wix",
+      "listing": [
+        "https://www.jardinmusical.org/concerts-a-latelier"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/infos-evenement/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Jardin Musical",
+        "lat": 50.8525485,
+        "lon": 4.3468994
+      },
+      "_metro": "Brussels, Belgium"
+    },
+    {
+      "name": "Schaerbook",
+      "category": "learning",
+      "_found": "osm:books -> wix",
+      "listing": [
+        "https://www.schaerbook.be/"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/d-tails-et-inscription/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Schaerbook",
+        "lat": 50.8517127,
+        "lon": 4.3936353
+      },
+      "_metro": "Brussels, Belgium"
+    },
+    {
+      "name": "Deutschsprachige Evangelische Gemeinde",
+      "category": "community",
+      "_found": "osm:place_of_worship -> wix",
+      "listing": [
+        "https://www.degb.be/termine"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/events-1/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Deutschsprachige Evangelische Gemeinde",
+        "address": "7 Avenue Salomé - Salomélaan",
+        "lat": 50.8317843,
+        "lon": 4.4550457
+      },
+      "_metro": "Brussels, Belgium"
+    },
+    {
+      "name": "Les Grands Carmes",
+      "category": "community",
+      "_found": "osm:community_centre -> wix",
+      "listing": [
+        "https://www.grandscarmes.org/news"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details-registration/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Les Grands Carmes",
+        "lat": 50.8452685,
+        "lon": 4.3496537
+      },
+      "_metro": "Brussels, Belgium"
     }
   ],
   "_not_included": {

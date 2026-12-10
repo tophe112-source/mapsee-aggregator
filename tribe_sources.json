@@ -51078,6 +51078,151 @@
       },
       "_metro": "Stockholm, Sweden",
       "crawl_delay": 10.0
+    },
+    {
+      "name": "Pfadfinder Kuchl",
+      "category": "community",
+      "_found": "osm:club -> tribe+jsonld-event+ics",
+      "base_url": "https://pfadfinder-tennengau.at",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Pfadfinder Kuchl",
+        "address": "126b Markt",
+        "city": "Kuchl",
+        "postal_code": "5431",
+        "lat": 47.626068,
+        "lon": 13.1397898
+      },
+      "_metro": "Salzburg, Austria"
+    },
+    {
+      "name": "ADA Puławska",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe+jsonld-event+ics",
+      "base_url": "https://adapulawska.org",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "ADA Puławska",
+        "city": "Warszawa",
+        "postal_code": "02-508",
+        "lat": 52.2076804,
+        "lon": 21.0227835,
+        "street_hint": "37 Puławska",
+        "aliases": [
+          "Aktywny Dom Alternatywny"
+        ]
+      },
+      "_metro": "Warsaw, Poland"
+    },
+    {
+      "name": "Młodzieżowy Dom Kultury",
+      "category": "arts",
+      "_found": "osm:arts_centre -> tribe",
+      "base_url": "https://mdkpruszkow.pl",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Młodzieżowy Dom Kultury",
+        "lat": 52.1660228,
+        "lon": 20.801768
+      },
+      "_metro": "Warsaw, Poland"
+    },
+    {
+      "name": "Kościół pw. Świętej Anny",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe",
+      "base_url": "https://swanna.waw.pl",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Kościół pw. Świętej Anny",
+        "address": "68 Krakowskie Przedmieście",
+        "city": "Warszawa",
+        "postal_code": "00-322",
+        "lat": 52.246206,
+        "lon": 21.0143912
+      },
+      "_metro": "Warsaw, Poland"
+    },
+    {
+      "name": "Jazz Club U Muniaka",
+      "category": "music",
+      "_found": "osm:nightclub -> tribe+jsonld-event",
+      "base_url": "https://jazzumuniaka.club",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Jazz Club U Muniaka",
+        "address": "3 Floriańska",
+        "city": "Kraków",
+        "postal_code": "31-019",
+        "lat": 50.0621882,
+        "lon": 19.9395855
+      },
+      "_metro": "Krakow, Poland"
+    },
+    {
+      "name": "Strzelnica COLT",
+      "category": "fitness",
+      "_found": "osm:sports_centre -> tribe",
+      "base_url": "https://strzelnicacolt.pl",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Strzelnica COLT",
+        "address": "4 Kwidzyńska",
+        "city": "Wrocław",
+        "postal_code": "51-416",
+        "lat": 51.1296652,
+        "lon": 17.0879445
+      },
+      "_metro": "Wroclaw, Poland"
+    },
+    {
+      "name": "Kościół pw. Świętego Macieja",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe",
+      "base_url": "https://www.maciejowka.org",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Kościół pw. Świętego Macieja",
+        "lat": 51.1131297,
+        "lon": 17.0363062
+      },
+      "_metro": "Wroclaw, Poland"
+    },
+    {
+      "name": "Chiro Doeritsan Bertem",
+      "category": "community",
+      "_found": "osm:club -> tribe+jsonld-event+ics",
+      "base_url": "https://chirodoeritsan.be",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Chiro Doeritsan Bertem",
+        "address": "5A Sint-Franciscusberg",
+        "lat": 50.8641867,
+        "lon": 4.6322796
+      },
+      "_metro": "Brussels, Belgium"
+    },
+    {
+      "name": "Église du Sacré-Cœur",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe",
+      "base_url": "https://www.psacrecoeur-ermite.be",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Église du Sacré-Cœur",
+        "lat": 50.7065684,
+        "lon": 4.3570697
+      },
+      "_metro": "Brussels, Belgium"
     }
   ],
   "_not_included": {

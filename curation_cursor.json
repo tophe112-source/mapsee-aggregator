@@ -248,8 +248,8 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 16,
-  "metro_key": "NO:Oslo",
+  "metro": 36,
+  "metro_key": "CH:Zurich",
   "stuck": {}
  },
  "osm|community_centre,library": {

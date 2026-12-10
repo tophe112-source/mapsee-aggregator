@@ -11393,6 +11393,33 @@
         "lon": -8.6159223
       },
       "_metro": "Porto, Portugal"
+    },
+    {
+      "name": "Kulturhuset Stabekk Kino",
+      "category": "theater",
+      "_found": "osm:cinema -> squarespace",
+      "collection": "https://www.stabekkino.no/program",
+      "max_events": 200,
+      "venue": {
+        "name": "Kulturhuset Stabekk Kino",
+        "lat": 59.9090208,
+        "lon": 10.6018185
+      },
+      "_metro": "Oslo, Norway"
+    },
+    {
+      "name": "Hafi",
+      "category": "learning",
+      "_found": "osm:books -> squarespace",
+      "collection": "https://www.hafibooks.com/events",
+      "max_events": 200,
+      "venue": {
+        "name": "Hafi",
+        "address": "45 Rechte Wienzeile",
+        "lat": 48.1962788,
+        "lon": 16.3582443
+      },
+      "_metro": "Vienna, Austria"
     }
   ],
   "_not_included": {
