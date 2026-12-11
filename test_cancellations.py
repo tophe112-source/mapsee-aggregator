@@ -133,6 +133,39 @@ check("an interrupted save preserves the last complete store", plain.path.read_b
 check("a failed replacement leaves no temporary files", set(Path(TMP.name).iterdir()), files_before)
 plain.save()
 check("a retry writes both events", len(EventStore(str(plain.path)).records), 2)
+
+snap = EventStore(store_path("snapshot.json"))
+snap.save()
+check("an empty checkpoint still writes an empty events list",
+      json.loads(snap.path.read_text(encoding="utf-8"))["events"], [])
+record = ev('Fête, "été" ☀', "unicode")
+snap.upsert(record)
+snap.upsert(ev("Chess Club", "second"))
+snap.cancel(ev("Rain plan", "cancelled"), "ANNULÉ")
+snap.complete_reads["ics:test"] = {"absence": False}
+snap.seen = {record.fingerprint, "another"}
+with patch("mapsee_ingest.iso_now", return_value="2026-11-15T12:00:00+00:00"):
+    snap.save()
+expected = {
+    "_meta": {"version": 1, "updated": "2026-11-15T12:00:00+00:00", "count": 2},
+    "events": list(snap.records.values()),
+    "tombstones": [dict(fingerprint=fp, **tomb) for fp, tomb in snap.tombstones.items()],
+    "complete_reads": snap.complete_reads,
+    "seen": sorted(snap.seen),
+}
+snapshot = snap.path.read_bytes()
+check("the streamed checkpoint preserves the compact JSON schema, Unicode and field order",
+      snapshot, json.dumps(expected, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+snap.records["bad"] = {"not_json": object()}
+try:
+    snap.save()
+except TypeError:
+    encoding_failed = True
+else:
+    encoding_failed = False
+check("an encoding error after writing earlier rows keeps the preceding snapshot",
+      (encoding_failed, snap.path.read_bytes() == snapshot), (True, True))
+
 check("no fingerprint, no tombstone", EventStore(store_path("n.json")).cancel(
       NormalizedEvent(source="ics:t", source_id="1", name="Y"), "c"), "unkeyed")
 

@@ -137,6 +137,15 @@
   `test_cancellations.py` interrupts the final replacement, reads the
   previous snapshot, then retries and reloads both events.
 
+- **EventStore encodes one row at a time before the atomic replacement.**
+  A Python 3.12 replay alternated the old and new writers on 131,065
+  synthetic rows. Both wrote the same 159,415,618 bytes, including the
+  Unicode event descriptions, tombstones, complete reads and seen
+  fingerprints. Across five timed saves after warm-up, median CPU time went
+  from 5.55 to 2.53 seconds and elapsed time from 5.78 to 2.76 seconds.
+  The cancellation test also interrupts encoding after valid rows have
+  reached the temporary file and checks the previous snapshot byte for byte.
+
 - **Persistent Eventbrite imports respect the seven-day cleanup window.** On
   2026-11-12 the residential sync wrote 10,632 rows. After scheduled cleanup,
   a second live sync of the same store found 10,373 candidates. Of these,
