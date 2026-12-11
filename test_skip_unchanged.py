@@ -521,6 +521,10 @@ def weekly(d, **kw):
 
 
 body = "Yoga for all.\n\n" + TICKETS
+check("the matching legacy ticket marker does not force a source identity rewrite",
+      quiet_same(dated(body), dict(dated(body), catalog_source_url=TICKETS.split(": ", 1)[1])))
+check("a changed canonical source URL is written even if display text is unchanged",
+      not quiet_same(dated(body), dict(dated(body), catalog_source_url="https://example.org/other-event")))
 check("a dated row stored with the 🔎 line, ours without: not a change",
       quiet_same(dated(body + SHOW + "2026-10-29"), dated(body)))
 check("...nor with the line between two others (Tickets above, 🎵 Listen below)",

@@ -100,11 +100,15 @@ for slug in MEETUP_EXCLUSIONS:
     check(f"excluded native event link {slug}",
           to_event(node(eventUrl=link)), None)
     check(f"excluded cached record {slug}", excluded_record({"ticket_url": link}), True)
+    check(f"excluded localized event link {slug}",
+          excluded_record({"ticket_url": link.replace(".com/", ".com/es-es/") + "?eventOrigin=upcoming"}), True)
     check(f"excluded serialized primary source {slug}", excluded_record({"sources": [{"source": "meetup", "url": link}]}), True)
     check(f"excluded legacy row {slug}",
           excluded_stored_row({"description": "An event\n\nTickets / info: " + link}), True)
     check(f"unrelated similar slug {slug}", to_event(node(group={"name": "Similar", "urlname": slug + "-other"})) is None, False)
     check(f"unrelated mention {slug}", excluded_stored_row({"description": "See " + link}), False)
+    check(f"excluded stored source identity {slug}",
+          excluded_stored_row({"catalog_source_url": link, "description": "Edited description"}), True)
     check(f"spoofed domain {slug}", excluded_record({"ticket_url": link.replace("www.meetup.com", "meetup.com.example.org")}), False)
 print("Meetup groups are organizations with a validated public group URL")
 GROUP_EVENT = node(group={"name": "Seattle Makers", "urlname": "Seattle-Makers"})

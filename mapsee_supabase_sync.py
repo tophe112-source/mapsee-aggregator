@@ -2497,6 +2497,11 @@ def to_row(rec: Dict[str, Any], host_id: str) -> Dict[str, Any]:
         # only ever written when true could only ever be turned on.
         "pin_only": bool(rec.get("pin_only")),
     }
+    # Keep the importer's original primary link even when catalog maintenance
+    # changes the public ticket link or description. Omit unknown links so a
+    # partial refresh does not erase the identity used by persistent exclusions.
+    if isinstance(url, str) and len(url) <= 1000 and re.fullmatch(r"https?://[^\s]+", url, re.I):
+        row["catalog_source_url"] = url
     # Optional agenda columns are presence-sensitive. Omitting them lets a
     # source that does not publish a programme preserve one already in DB;
     # [] is retained and intentionally clears it.
@@ -5055,6 +5060,13 @@ def unchanged_ids(session, url: str, key: str, rows: List[Dict[str, Any]]):
             carry_also_on(want, row)
             compared += 1
             ours, theirs = _norm_rh(want, row)
+            if ours.get("catalog_source_url") and not theirs.get("catalog_source_url"):
+                # Read the same legacy ticket marker as the database. An
+                # identical source link alone does not require a row rewrite.
+                legacy = re.search(r"^Tickets / info: (https?://\S+)[ \t\r]*$",
+                                   theirs.get("description") or "", re.M)
+                if legacy and legacy[1] == ours["catalog_source_url"]:
+                    theirs = dict(theirs, catalog_source_url=legacy[1])
             read_as = _retired_lines(ours, theirs)
             diff = [c for c in ours if c not in skip_cols(ours, read_as)
                     and (c not in read_as or _norm_cmp(c, ours[c]) != _norm_cmp(c, read_as[c]))]
