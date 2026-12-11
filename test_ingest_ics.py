@@ -1,4 +1,5 @@
 """Focused regression checks for the ICS importer's durable checkpoints."""
+import json
 import os
 import sys
 import tempfile
@@ -657,6 +658,36 @@ with patch.dict(ICS._FEED_CACHE, {OA: {"etag": '"v1"', "ts": 9e12, "body": mis(F
     body2, how2, enc2 = ICS._fetch_ics(_Feed(304), OA)
     check("a 304 hands back the same text and the same old reading",
           how2 == "304" and body2 == body and enc2 == enc, (how2, enc2))
+
+
+with tempfile.TemporaryDirectory() as cache_dir, migration_clock("2026-12-01"):
+    cache_path = os.path.join(cache_dir, "ics_feed_cache.json")
+    now = ICS.datetime.now(ICS.timezone.utc).timestamp()
+    fresh = {"etag": '"v1"', "lm": None, "ts": now, "body": FR_ICS,
+             "v": ICS.FEED_CACHE_VERSION, "legacy_enc": "ISO-8859-1"}
+    warm = {OA: fresh, "https://example.test/é.ics": dict(fresh, body="Großes Fest\r\n")}
+    expired = dict(fresh, ts=now - ICS.FEED_KEEP_DAYS * 86400)
+    with patch.object(ICS, "FEED_CACHE_PATH", cache_path), \
+         patch.object(ICS._os, "replace", wraps=ICS._os.replace) as replaced:
+        ICS._save_feed_cache({**warm, "https://example.test/expired.ics": expired})
+        with open(cache_path, "rb") as saved:
+            cache_bytes = saved.read()
+        check("the streamed cache keeps exactly the old JSON bytes and expiry boundary",
+              cache_bytes == json.dumps(warm).encode("utf-8") and replaced.call_count == 1)
+        with patch.dict(ICS._FEED_CACHE, ICS._load_feed_cache(), clear=True):
+            feed = _Feed(304)
+            cached = ICS._fetch_ics(feed, OA)
+            offline = Mock()
+            offline.get.side_effect = OSError("network unavailable")
+            reused = ICS._fetch_ics(offline, OA)
+            check("the saved cache still revalidates and reuses the same response when offline",
+                  cached == (FR_ICS, "304", "ISO-8859-1") and feed.sent == [{"If-None-Match": '"v1"'}]
+                  and reused == (FR_ICS, "reuse", "ISO-8859-1"))
+        with patch.object(ICS._os, "replace", side_effect=OSError("could not publish cache")):
+            ICS._save_feed_cache({OA: dict(fresh, body="new body")})
+        with open(cache_path, "rb") as saved:
+            check("a failed atomic cache replacement preserves the old file and clears its staging directory",
+                  saved.read() == cache_bytes and os.listdir(cache_dir) == ["ics_feed_cache.json"])
 
 
 # --- a source can exclude known non-events before date/geocode/store work -----
@@ -1382,7 +1413,6 @@ check("the published Trumba event page reaches the final Tickets/info line",
 # The November GSC samples already had a publisher LOCATION and GEO, but no
 # structured address. The exact source rules must enrich them without rekeying
 # their rows or replacing a different room's location.
-import json  # noqa: E402
 from mapsee_supabase_sync import to_row  # noqa: E402
 
 with open(os.path.join(os.path.dirname(__file__), "ics_sources.json"), encoding="utf-8") as f:

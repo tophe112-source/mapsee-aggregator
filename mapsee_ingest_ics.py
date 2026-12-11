@@ -71,10 +71,12 @@ import json
 import math
 import re
 import sys
+import tempfile
 import time
 import unicodedata
 from mapsee_geo_budget import geocode_allowed
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 from urllib.parse import parse_qs, urljoin, urlparse
 
@@ -168,9 +170,21 @@ def _save_feed_cache(cache):
     try:
         cutoff = (datetime.now(timezone.utc).timestamp() - FEED_KEEP_DAYS * 86400)
         cache = {u: e for u, e in cache.items() if e.get("ts", 0) > cutoff}
-        tmp = FEED_CACHE_PATH + ".tmp"
-        open(tmp, "w", encoding="utf-8").write(json.dumps(cache))
-        _os.replace(tmp, FEED_CACHE_PATH)             # atomic: a killed run can't corrupt it
+        target = Path(FEED_CACHE_PATH)
+        encode = json.JSONEncoder().encode
+        with tempfile.TemporaryDirectory(prefix=".ics-feed-cache-", dir=target.parent) as scratch:
+            staged = Path(scratch) / target.name
+            with staged.open("w", encoding="utf-8") as stream:
+                stream.write("{")
+                # Keep the existing JSON bytes with memory bounded by one feed body.
+                for index, (url, entry) in enumerate(cache.items()):
+                    if index:
+                        stream.write(", ")
+                    stream.write(encode(url))
+                    stream.write(": ")
+                    stream.write(encode(entry))
+                stream.write("}")
+            _os.replace(staged, target)              # publish only a complete checkpoint
     except Exception:
         pass
 

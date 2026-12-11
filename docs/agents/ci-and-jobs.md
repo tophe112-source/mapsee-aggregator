@@ -112,6 +112,11 @@
   attempted source until 2026-10-24); explicit cache/save
   runs even after failures. IndexNow and database-wide maintenance wait for all
   groups, including the formerly omitted OpenActive job.
+  On December 11, writing one feed at a time produced byte-identical ICS cache
+  checkpoints on a 159 MB fixture built from nine public feeds. Median wall
+  time fell from 977 to 820 ms and peak traced allocation from 318 to 9 MB.
+  The latest hosted ICS job took 3h34m before this change. Its compressed
+  bundle was 14 MB. The fixture measures one save, not the full job.
   The December 10 IndexNow job restored **78,354,700 bytes** of Python wheels
   and spent **7.4 seconds** installing the full ingest requirements. Both
   IndexNow and its optional series linker passed with just `requests` and its

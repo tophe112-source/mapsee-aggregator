@@ -2583,7 +2583,8 @@
         "season_start": "2026-12-12",
         "season_end": "2026-12-12",
         "start": "10:30",
-        "end": "14:30"
+        "end": "14:30",
+        "poster_image_url": "https://images.squarespace-cdn.com/content/v1/69001cc4c986e74871920a87/1794517546000-F4BF1XCBULXDXBGZ9P8F/VPC-Santa-Dec13-3700.jpg"
       }
     ]
   },
@@ -2619,7 +2620,8 @@
         "season_start": "2026-12-13",
         "season_end": "2026-12-13",
         "start": "13:00",
-        "end": "14:00"
+        "end": "14:00",
+        "poster_image_url": "https://images.squarespace-cdn.com/content/v1/69001cc4c986e74871920a87/1794517857076-6TVZI8F41HOT72P7V2S4/20221210_143117.jpg"
       },
       {
         "name": "Volunteer Park Conservatory",
@@ -2635,7 +2637,8 @@
         "season_start": "2026-12-20",
         "season_end": "2026-12-20",
         "start": "13:00",
-        "end": "14:00"
+        "end": "14:00",
+        "poster_image_url": "https://images.squarespace-cdn.com/content/v1/69001cc4c986e74871920a87/1794517857076-6TVZI8F41HOT72P7V2S4/20221210_143117.jpg"
       },
       {
         "name": "Volunteer Park Conservatory",
@@ -2651,7 +2654,8 @@
         "season_start": "2026-12-27",
         "season_end": "2026-12-27",
         "start": "13:00",
-        "end": "14:00"
+        "end": "14:00",
+        "poster_image_url": "https://images.squarespace-cdn.com/content/v1/69001cc4c986e74871920a87/1794517857076-6TVZI8F41HOT72P7V2S4/20221210_143117.jpg"
       }
     ]
   },
@@ -2684,7 +2688,8 @@
         "coords_exact": true,
         "_coords": "https://www.openstreetmap.org/way/40790435",
         "start": "13:00",
-        "end": "14:00"
+        "end": "14:00",
+        "poster_image_url": "https://images.squarespace-cdn.com/content/v1/69001cc4c986e74871920a87/1794948089905-OZRWBNDULM3IUU2M3DYS/20250419_120612.jpg"
       }
     ]
   },
@@ -3598,6 +3603,195 @@
         "end": "22:00",
         "notes": "El mercado artesanal abre a las 5:00 p. m. Hay música navideña, carrusel y fotos con Santa.",
         "poster_image_url": "https://cdn.indiario.com/media/5565b7f9-e8d6-4303-aa40-decac5caa74f-1200x800.webp"
+      }
+    ]
+  },
+  {
+    "name": "Clam Lights (Renton, December 2026–January 2027)",
+    "title_prefix": "Clam Lights",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "url": "https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Parks-and-Recreation-Events/Events-Calendar/Clam-Lights",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-11",
+    "season_end": "2027-01-02",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Take a free evening stroll along illuminated waterfront paths at Gene Coulon Memorial Beach Park. The holiday display lights up the walkways and trees along Lake Washington.",
+    "_measured": "The City of Renton's event page and dated 2026 poster agree on 4–9 p.m. PST nightly. The series ends on January 3, but the separate same-organizer finale detail starts at 5 p.m.; the bounded program omits that date. Fresh public Mapsee checks found no title, venue or sponsor match on any of the 24 remaining dates.",
+    "sites": [
+      {
+        "name": "Gene Coulon Memorial Beach Park",
+        "address": "1201 Lake Washington Blvd N",
+        "city": "Renton",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98056",
+        "lat": 47.5068943,
+        "lon": -122.2020264,
+        "coords_exact": true,
+        "_coords": "The City of Renton's event page publishes this exact park pin for the waterfront-wide display.",
+        "start": "16:00",
+        "end": "21:00",
+        "poster_image_url": "https://www.rentonwa.gov/files/assets/city/v/2/parks-amp-recreation/recreation/images/events/sept-dec-2026/clam-lights-2026_general_1920x1080.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Clam Lights Final Night (Renton, January 2027)",
+    "title_prefix": "Clam Lights Final Night",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "url": "https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Events-calendar/Events-Calendar/Clam-Lights-Final-Day",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-03",
+    "season_end": "2027-01-03",
+    "days": "Sunday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Walk the illuminated waterfront paths on the final night of Clam Lights. The city lists 5–9 p.m. for this evening on its final-night event page.",
+    "_measured": "The dedicated city page gives January 3, 5–9 p.m. twice. The general series poster advertises 4–9 p.m., so it is used only on the earlier dates.",
+    "sites": [
+      {
+        "name": "Gene Coulon Memorial Beach Park",
+        "address": "1201 Lake Washington Blvd N",
+        "city": "Renton",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98056",
+        "lat": 47.5068943,
+        "lon": -122.2020264,
+        "coords_exact": true,
+        "_coords": "The City of Renton's event page publishes this exact park pin for the waterfront-wide display.",
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "name": "Põhja-Tallinna suur jõululaat ja kontsert (Tallinn, Estonia)",
+    "title_prefix": "Põhja-Tallinna suur jõululaat ja kontsert",
+    "category": "market",
+    "categories": [
+      "music",
+      "kids"
+    ],
+    "url": "https://huvi.tallinn.ee/sundmus/pohja-tallinna-suur-joululaat-ja-kontsert?occurrence=306159",
+    "timezone": "Europe/Tallinn",
+    "season_start": "2026-12-13",
+    "season_end": "2026-12-13",
+    "days": "Sunday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "EUR"
+    },
+    "blurb": "Stroomi rannapargis on jõululaat käsitöö ja kohalike toidutoodetega. Kell 12–15 esinevad Anne Kalinen, Laikrete perebänd ja Karavan. Lastele on mängud ja kohtumine jõuluvanaga.",
+    "_measured": "2026-12-11: city event page returned HTTP 200 under robots permission. It names Põhja-Tallinna Valitsus as organizer and confirms free entry, the 10:00–16:00 market, the 12:00–15:00 concert, and its venue map pin. Fresh full-day public Nearby around Stroomi returned zero results.",
+    "sites": [
+      {
+        "name": "Stroomi rannapark",
+        "address": "Pelguranna 58",
+        "city": "Tallinn",
+        "country": "EE",
+        "lat": 59.4420757,
+        "lon": 24.6855277,
+        "coords_exact": true,
+        "_coords": "District organizer's venue map data-lat/data-lng and visible coordinate tags on the municipal event page.",
+        "start": "10:00",
+        "end": "16:00",
+        "poster_image_url": "https://laadakalender.ee/wp-content/uploads/pohja-tallinna-suur-joululaat-2026.jpeg"
+      }
+    ]
+  },
+  {
+    "name": "Pirita Jõulumaad (Tallinn, Estonia, 2026)",
+    "title_prefix": "Pirita Jõulumaad",
+    "category": "community",
+    "categories": [
+      "music",
+      "kids"
+    ],
+    "url": "https://huvi.tallinn.ee/sundmus/pirita-joulumaad?occurrence=303894",
+    "timezone": "Europe/Tallinn",
+    "season_start": "2026-12-13",
+    "season_end": "2026-12-13",
+    "days": "Sunday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "EUR"
+    },
+    "blurb": "Merivälja pargis on jõululaat, laste päkapikupärastlõuna ja ühistegevused. Advendiküünal süüdatakse kell 15.55. Paul Neitsovi jõulukontsert algab kell 16.",
+    "_measured": "2026-12-11: city's dated occurrence returned HTTP 200 under robots permission. It names Pirita Linnaosa Valitsus as organizer, says free, confirms 14:00–17:00, shows the exact park pin, and publishes the street address and programme. The signup on that page is for vendors. Fresh full-day public Nearby around the park returned zero results.",
+    "sites": [
+      {
+        "name": "Merivälja park",
+        "address": "Kesktee 27",
+        "city": "Tallinn",
+        "country": "EE",
+        "lat": 59.493967876953,
+        "lon": 24.83972645,
+        "coords_exact": true,
+        "_coords": "District organizer's venue map data-lat/data-lng and visible coordinate tags on the municipal occurrence page.",
+        "start": "14:00",
+        "end": "17:00",
+        "poster_image_url": "https://laadakalender.ee/wp-content/uploads/pirita-joulumaa-merivalja-park-2026.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Pirita Jõulumaad (Tallinn, Estonia, 2026)",
+    "title_prefix": "Pirita Jõulumaad",
+    "category": "community",
+    "categories": [
+      "music",
+      "kids"
+    ],
+    "url": "https://huvi.tallinn.ee/sundmus/pirita-joulumaad?occurrence=303895",
+    "timezone": "Europe/Tallinn",
+    "season_start": "2026-12-20",
+    "season_end": "2026-12-20",
+    "days": "Sunday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "EUR"
+    },
+    "blurb": "Pirita kloostri varemetes on jõululaat, laste päkapikupärastlõuna ja ühistegevused. Advendiküünal süüdatakse kell 16.55. Tuuli Randi jõulukontsert kestab kell 17–18.",
+    "_measured": "2026-12-11: city Advent calendar links directly to the 303895 occurrence. It returned HTTP 200 under robots permission and confirms free admission, 14:00–18:00, Pirita district as organizer, the program, and the exact city event map pin. Full-day Nearby returned zero rows.",
+    "sites": [
+      {
+        "name": "Pirita kloostri varemed",
+        "address": "Merivälja tee 18",
+        "city": "Tallinn",
+        "country": "EE",
+        "lat": 59.466527,
+        "lon": 24.835999,
+        "coords_exact": true,
+        "_coords": "District organizer's venue map data-lat/data-lng and visible coordinate tags on the municipal occurrence page.",
+        "start": "14:00",
+        "end": "18:00",
+        "poster_image_url": "https://laadakalender.ee/wp-content/uploads/pirita-joulumaa-pirita-klooster-2026.jpg"
       }
     ]
   }
