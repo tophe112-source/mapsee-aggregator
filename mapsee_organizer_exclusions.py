@@ -48,29 +48,39 @@ def meetup_slug(url, *, event_only=False):
     return slug if _SLUG.fullmatch(slug) else None
 
 def excluded_meetup(slug=None, event_url=None):
-    return (isinstance(slug, str) and slug.strip().casefold() in MEETUP_EXCLUSIONS
-            or meetup_slug(event_url, event_only=True) in MEETUP_EXCLUSIONS)
+    field = slug.strip().casefold() if isinstance(slug, str) else None
+    groups = {group for group in (field, meetup_slug(event_url, event_only=True))
+              if group and _SLUG.fullmatch(group)}
+    return len(groups) == 1 and groups <= MEETUP_EXCLUSIONS
+
+def _organizer_urls(rec):
+    details = rec.get("source_details") or {}
+    organizer = details.get("organizer") if isinstance(details, dict) else None
+    if isinstance(organizer, dict):
+        yield meetup_slug(organizer.get("url"))
+    for key in ("catalog_source_url", "ticket_url", "source_url", "url"):
+        yield meetup_slug(rec.get(key), event_only=True)
+    # The first URL is the sync's primary URL. Later links are evidence only
+    # when their stored provider is Meetup, including across cache merges.
+    primary = True
+    for source in rec.get("sources") or []:
+        if not isinstance(source, dict) or not source.get("url"):
+            continue
+        if primary or source.get("source") == "meetup":
+            yield meetup_slug(source["url"], event_only=True)
+        primary = False
+
+
+def _excluded_identity(groups):
+    known = {group for group in groups if group}
+    return len(known) == 1 and known <= MEETUP_EXCLUSIONS
+
 
 def excluded_record(rec):
-    details = rec.get("source_details") or {}
-    organizer = details.get("organizer") or {} if isinstance(details, dict) else {}
-    url = organizer.get("url") if isinstance(organizer, dict) else None
-    if meetup_slug(url) in MEETUP_EXCLUSIONS:
-        return True
-    if any(meetup_slug(rec.get(k), event_only=True) in MEETUP_EXCLUSIONS
-           for k in ("ticket_url", "source_url", "url")):
-        return True
-    # EventStore serializes the actual primary URL in sources, not ticket_url.
-    for source in rec.get("sources") or []:
-        if isinstance(source, dict) and source.get("url"):
-            return meetup_slug(source["url"], event_only=True) in MEETUP_EXCLUSIONS
-    return False
+    return _excluded_identity(_organizer_urls(rec))
 
 def excluded_stored_row(row):
-    if excluded_record(row):
-        return True
-    if meetup_slug(row.get("catalog_source_url"), event_only=True) in MEETUP_EXCLUSIONS:
-        return True
     # Legacy imports may lack source_details; the sync appends this exact marker.
-    links = re.findall(r"^Tickets / info: (https?://\S+)\s*$", row.get("description") or "", re.M)
-    return any(meetup_slug(link, event_only=True) in MEETUP_EXCLUSIONS for link in links)
+    links = [] if row.get("catalog_source_url") else re.findall(
+        r"^Tickets / info: (https?://\S+)[ \t\r]*$", row.get("description") or "", re.M)
+    return _excluded_identity([*_organizer_urls(row), *(meetup_slug(link, event_only=True) for link in links)])
