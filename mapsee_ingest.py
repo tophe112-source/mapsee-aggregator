@@ -1020,24 +1020,34 @@ class EventStore:
         log.info("Loaded %d existing events from %s", len(self.records), self.path)
 
     def save(self) -> None:
-        payload = {
-            "_meta": {"version": 1, "updated": iso_now(), "count": len(self.records)},
-            "events": list(self.records.values()),
-        }
+        meta = {"version": 1, "updated": iso_now(), "count": len(self.records)}
+        extra = {}
         # Preserve the original store shape when no adapter used these fields.
         if self.tombstones:
-            payload["tombstones"] = [dict(fingerprint=fp, **t) for fp, t in self.tombstones.items()]
+            extra["tombstones"] = [dict(fingerprint=fp, **t) for fp, t in self.tombstones.items()]
         if self.complete_reads:
-            payload["complete_reads"] = self.complete_reads
+            extra["complete_reads"] = self.complete_reads
         if self.seen:
-            payload["seen"] = sorted(self.seen)
+            extra["seen"] = sorted(self.seen)
         # Sync can read the last complete batch even if this write runs out of
         # disk or is interrupted. Stage on the same filesystem for atomic replace.
         target = self.path.resolve()
+        encoder = json.JSONEncoder(ensure_ascii=False, separators=(",", ":"))
         with tempfile.TemporaryDirectory(prefix=".event-store-", dir=target.parent) as scratch:
             staged = Path(scratch) / target.name
             with staged.open("w", encoding="utf-8") as stream:
-                json.dump(payload, stream, ensure_ascii=False, separators=(",", ":"))
+                stream.write('{"_meta":' + encoder.encode(meta) + ',"events":[')
+                # Encode a record at a time to use the accelerated JSON encoder
+                # with memory bounded by a record instead of the whole snapshot.
+                for index, record in enumerate(self.records.values()):
+                    if index:
+                        stream.write(",")
+                    stream.write(encoder.encode(record))
+                stream.write("]")
+                for field, value in extra.items():
+                    stream.write(f',"{field}":')
+                    stream.writelines(encoder.iterencode(value))
+                stream.write("}")
             if target.exists():
                 shutil.copymode(target, staged)
             os.replace(staged, target)
