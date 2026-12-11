@@ -81024,5 +81024,103 @@
     "geocode_suffix": ", 横浜市, 神奈川県",
     "limit": 300,
     "_metro": "Yokohama, Japan"
+  },
+  {
+    "name": "Sioux Center — Library Calendar",
+    "category": "learning",
+    "url": "https://www.siouxcenter.org/common/modules/iCalendar/iCalendar.aspx?catID=33&feed=calendar",
+    "geocode_suffix": ", Sioux Center, Iowa",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Library Calendar]",
+    "_metro": "Sioux Center, Iowa",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Sioux Center — City Calendar",
+    "category": "community",
+    "url": "https://www.siouxcenter.org/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+    "geocode_suffix": ", Sioux Center, Iowa",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[City Calendar]",
+    "_metro": "Sioux Center, Iowa",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Sioux Center — Arts Calendar",
+    "category": "community",
+    "url": "https://www.siouxcenter.org/common/modules/iCalendar/iCalendar.aspx?catID=27&feed=calendar",
+    "geocode_suffix": ", Sioux Center, Iowa",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Arts Calendar]",
+    "_metro": "Sioux Center, Iowa",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Sioux Center — Community Events",
+    "category": "community",
+    "url": "https://www.siouxcenter.org/common/modules/iCalendar/iCalendar.aspx?catID=31&feed=calendar",
+    "geocode_suffix": ", Sioux Center, Iowa",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Community Events]",
+    "_metro": "Sioux Center, Iowa",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Sioux Center — Centre Mall Calendar",
+    "category": "community",
+    "url": "https://www.siouxcenter.org/common/modules/iCalendar/iCalendar.aspx?catID=24&feed=calendar",
+    "geocode_suffix": ", Sioux Center, Iowa",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Centre Mall Calendar]",
+    "_metro": "Sioux Center, Iowa",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Rawlins — Rawlins Family Recreation Center",
+    "category": "community",
+    "url": "https://www.rawlinswy.gov/common/modules/iCalendar/iCalendar.aspx?catID=30&feed=calendar",
+    "geocode_suffix": ", Rawlins, Wyoming",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Rawlins Family Recreation Center]",
+    "_metro": "Rawlins, Wyoming",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Rawlins — Shooting Range Calendar",
+    "category": "community",
+    "url": "https://www.rawlinswy.gov/common/modules/iCalendar/iCalendar.aspx?catID=29&feed=calendar",
+    "geocode_suffix": ", Rawlins, Wyoming",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Shooting Range Calendar]",
+    "_metro": "Rawlins, Wyoming",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Rawlins — City Events",
+    "category": "community",
+    "url": "https://www.rawlinswy.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+    "geocode_suffix": ", Rawlins, Wyoming",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[City Events]",
+    "_metro": "Rawlins, Wyoming",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Dadabhagwan Trimandir - Adalaj",
+    "category": "community",
+    "_found": "osm:place_of_worship -> ics",
+    "url": "https://download.dadabhagwan.org/schedule/satsang_schedule.ics",
+    "geocode_suffix": ", Adalaj",
+    "limit": 300,
+    "_metro": "Ahmedabad, India"
+  },
+  {
+    "name": "Swaminarayan Temple Bavla",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c_42750f0f98d65c7099594b07139896e374ce99e471a285942791302272574ebc%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Ahmedabad, India",
+    "limit": 300,
+    "_metro": "Ahmedabad, India"
   }
 ]

@@ -42534,6 +42534,58 @@
         ]
       },
       "_metro": "Lausanne, Switzerland"
+    },
+    {
+      "name": "CLUB Vibe",
+      "category": "music",
+      "_found": "osm:nightclub -> jsonld-event",
+      "listing": [
+        "https://clubvibe.com.br/"
+      ],
+      "link_pattern": "https://clubvibe\\.com\\.br/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "CLUB Vibe",
+        "address": "Rue Desembargador Motta - 2311 - Batel",
+        "lat": -25.4378096,
+        "lon": -49.2872445
+      },
+      "_metro": "Curitiba, Brazil"
+    },
+    {
+      "name": "AMECICLO - Associação Metropolitana de Ciclistas do Recife",
+      "category": "community",
+      "_found": "osm:ngo -> jsonld-event+ics",
+      "listing": [
+        "https://ameciclo.org/agenda"
+      ],
+      "link_pattern": "https://ameciclo\\.org/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "AMECICLO - Associação Metropolitana de Ciclistas do Recife",
+        "address": "529, loja 2 Rua da Aurora",
+        "city": "Recife",
+        "postal_code": "50050-145",
+        "lat": -8.0593504,
+        "lon": -34.8801304
+      },
+      "_metro": "Recife, Brazil"
+    },
+    {
+      "name": "Lamakaan",
+      "category": "arts",
+      "_found": "osm:arts_centre -> jsonld-event+ics",
+      "listing": [
+        "https://www.lamakaan.com/"
+      ],
+      "link_pattern": "https://www\\.lamakaan\\.com/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Lamakaan",
+        "lat": 17.4210695,
+        "lon": 78.4472747
+      },
+      "_metro": "Hyderabad, India"
     }
   ],
   "_not_included": {

@@ -51241,6 +51241,35 @@
         "lon": 139.7154503
       },
       "_metro": "Tokyo, Japan"
+    },
+    {
+      "name": "Centerville",
+      "category": "community",
+      "_found": "civic:city -> tribe+jsonld-event+ics",
+      "base_url": "https://www.centervillega.org",
+      "within_days": 365,
+      "max_pages": 15,
+      "default_city": "Centerville",
+      "default_region": "Georgia",
+      "default_country": "US",
+      "_metro": "Centerville, Georgia"
+    },
+    {
+      "name": "The Audio Foundation",
+      "category": "arts",
+      "_found": "osm:arts_centre -> tribe",
+      "base_url": "https://audiofoundation.org.nz",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "The Audio Foundation",
+        "address": "4 Poynton Terrace",
+        "city": "Auckland",
+        "postal_code": "1021",
+        "lat": -36.8566389,
+        "lon": 174.7599275
+      },
+      "_metro": "Auckland, New Zealand"
     }
   ],
   "_not_included": {

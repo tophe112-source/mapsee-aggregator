@@ -279,7 +279,7 @@
     "brisasia festival": {
       "dates": [],
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-11",
       "name": "BrisAsia Festival",
       "ref_keys": [
         "0281b6700883",
@@ -298,6 +298,7 @@
         "7d0ebd02f1f9",
         "8483e81fd7e1",
         "88f7183722c0",
+        "8b9aebb2d618",
         "96fc8d3b1ac3",
         "9cfe592769b9",
         "9e4e855d7bb1",
@@ -311,6 +312,7 @@
         "da491e39054a",
         "da8684b8ae8f",
         "de886b95795d",
+        "e2df56237d28",
         "f201bc5871cb",
         "f74b98a0e47c",
         "fc7329b96805",
@@ -350,7 +352,7 @@
       ],
       "sample": "Bookings required: Yes BrisAsia Comedy Gala is presented as part of BrisAsia Festival . Stories, surprises and seriously opinionated Aunties are taking over the stage for one unforgettable night! Discover multicultural and multilingual improv comedy inspired by real stories from Asian-Australian",
       "state": "pending",
-      "times_seen": 33,
+      "times_seen": 35,
       "venue": null
     },
     "cascadia nw arts and music festival": {
@@ -988,6 +990,34 @@
       "sample": "Part of The Grand Organ Festival, this concert marks an exciting moment in the life of the Cathedral’s newly restored organ, bringing together musicians from across Bristol for a performance of some of the most inspiring works ever written for the instrument. The evening opens with Widor’s",
       "state": "pending",
       "times_seen": 1,
+      "venue": null
+    },
+    "ha ifax comedy fest": {
+      "dates": [],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "name": "Ha!ifax Comedy Fest",
+      "ref_keys": [
+        "7473b06fe497",
+        "8a368b536244"
+      ],
+      "referrers": [
+        {
+          "source": "squarespace",
+          "start": "2027-05-05",
+          "title": "Halifax is Funny - Opening Gala",
+          "url": "https://www.lighthouseartscentre.ca/events/halifax-is-funny-opening-gala"
+        },
+        {
+          "source": "squarespace",
+          "start": "2027-05-06",
+          "title": "Halifax is Funny - All Star Gala",
+          "url": "https://www.lighthouseartscentre.ca/events/halifax-is-funny-opening-gala-2ebyy"
+        }
+      ],
+      "sample": "INFO Kick off the funniest week of the year at the Halifax is Funny Opening Night Gala, presented by Ha!ifax Comedy Fest. Hosted by Tracy & Martina and featuring Jay Jurden, Hassan Phills, Lachlan Patterson, Kelsey Hamilton, Bria Hiebert, Charlie Demers, Abdullah Usman and more! __ This show is",
+      "state": "pending",
+      "times_seen": 2,
       "venue": null
     },
     "head on photo festival": {
@@ -1750,6 +1780,27 @@
         }
       ],
       "sample": "HOUSE MUSIC & DANCE CULTURE CELEBRATION ELEVATION JOUR & NUIT I DAY & NIGHT ELEVATION : MEET - DISCOVER - CELEBRATE MORE THAN A FESTIVAL : A COMMUNITY from AN HERITAGE to the FUTURE @club.in.europe https://clubineurope.eu/ [FR] ◙ FESTIVAL : Club in Europe, c’est le premier rendez-vous européen",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
+    "nashville mlk day week": {
+      "dates": [],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "name": "Nashville MLK Day Week",
+      "ref_keys": [
+        "958b2cd20876"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-01-18",
+          "title": "MLK Day at NMAAM | Black Southern Testimony: From the Delta to the Dream",
+          "url": "https://www.nmaam.org/event/mlk-day-6th-anniversary-2027-at-nmaam/"
+        }
+      ],
+      "sample": "MLK Day at NMAAM is part of Nashville MLK Day Week 2027. Come from the march and convocation, then spend the afternoon with us on Broadway. Admission is free. Please RSVP so we can plan for you: it helps us staff the galleries, prep youth activities and save you a seat for the afternoon’s programs.",
       "state": "pending",
       "times_seen": 1,
       "venue": null
