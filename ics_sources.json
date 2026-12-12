@@ -81122,5 +81122,56 @@
     "geocode_suffix": ", Ahmedabad, India",
     "limit": 300,
     "_metro": "Ahmedabad, India"
+  },
+  {
+    "name": "VV E.B.O.H.",
+    "category": "community",
+    "_found": "osm:community_centre -> my-calendar+jsonld-event",
+    "url": "https://eboh.nl/?feed=my-calendar-ics",
+    "geocode_suffix": ", Dordrecht",
+    "limit": 300,
+    "venue": {
+      "name": "VV E.B.O.H.",
+      "city": "Dordrecht",
+      "postal_code": "3328LE",
+      "lat": 51.7813247,
+      "lon": 4.6909428,
+      "street_hint": "6 Sportcomplex Schenkeldijk",
+      "pin_unnamed": false
+    },
+    "_metro": "Rotterdam, Netherlands"
+  },
+  {
+    "name": "Barnardos Ireland",
+    "category": "community",
+    "_found": "osm:ngo -> events-manager",
+    "url": "https://barnardos.ie/news/from-custody-to-connection/?ical=1",
+    "geocode_suffix": ", Dublin",
+    "limit": 300,
+    "_metro": "Dublin, Ireland"
+  },
+  {
+    "name": "StuK Studierendenklub der TH Wildau",
+    "category": "community",
+    "_found": "osm:events_venue -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/dc5827b26767c6f4237d23904845b90d349d27ebd2bd85814ff94cb02302b62c%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Wildau",
+    "limit": 300,
+    "_metro": "Berlin, Germany"
+  },
+  {
+    "name": "Bibliothek, Max-Planck-Institut für ausländisches und internationales Privatrecht",
+    "category": "learning",
+    "_found": "osm:library -> ics",
+    "url": "https://www.mpipriv.de/events/47646/2371.ics",
+    "geocode_suffix": ", Hamburg, Germany",
+    "limit": 300,
+    "venue": {
+      "name": "Bibliothek, Max-Planck-Institut für ausländisches und internationales Privatrecht",
+      "lat": 53.5627859,
+      "lon": 9.9947759,
+      "pin_unnamed": false
+    },
+    "_metro": "Hamburg, Germany"
   }
 ]

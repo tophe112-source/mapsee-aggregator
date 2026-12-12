@@ -51270,6 +51270,41 @@
         "lon": 174.7599275
       },
       "_metro": "Auckland, New Zealand"
+    },
+    {
+      "name": "Dordtsche Rugby Club",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe+jsonld-event+ics",
+      "base_url": "https://dordtscherugbyclub.nl",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Dordtsche Rugby Club",
+        "city": "Dordrecht",
+        "postal_code": "3328LE",
+        "lat": 51.7805935,
+        "lon": 4.6941488,
+        "street_hint": "7 Sportcomplex Schenkeldijk"
+      },
+      "_metro": "Rotterdam, Netherlands"
+    },
+    {
+      "name": "Evangelische Kirchengemeinde Martin Luther",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe+jsonld-event+ics",
+      "base_url": "https://lutherhaus-pankow.de",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Evangelische Kirchengemeinde Martin Luther",
+        "city": "Berlin",
+        "postal_code": "13187",
+        "country": "DE",
+        "lat": 52.5645585,
+        "lon": 13.3963359,
+        "street_hint": "11 Pradelstraße"
+      },
+      "_metro": "Berlin, Germany"
     }
   ],
   "_not_included": {

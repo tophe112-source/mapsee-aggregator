@@ -248,8 +248,8 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 97,
-  "metro_key": "NZ:Wellington",
+  "metro": 117,
+  "metro_key": "DE:Hamburg",
   "stuck": {}
  },
  "osm|community_centre,library": {
