@@ -1,5 +1,19 @@
 # The sync, EventStore, upserts, paging, cursors, fingerprints and series
 
+- **Size import requests once per ID and preserve every Meetup match.**
+  On December 12, 2026, two local replays of 5,000 ownership candidates
+  used 1.73–1.83 CPU seconds before and 0.06–0.08 after incremental URL
+  accounting. Both made 50 stub requests and returned identical ownership.
+  The separate read-back uses the same 100-ID, 6,000-byte limits. For
+  19,831 and 19,983 SHA-1 IDs (the previous run's Meetup leg counts),
+  simulated comparisons took 399 GETs instead of 438. Selection is unchanged.
+  In a synthetic 47-keyword, 7,050-hit metro, 6,087 exact repeats reused
+  normalization. Both paths produced the same 772 events, 28 tombstones
+  and store counters. CPU plus modeled waits fell from 17.2–17.4 to 14.1
+  seconds, excluding HTTP. The 300 ms pause starts after body receipt.
+  Linux logs report process peak RSS per metro. Check `test_ingest_meetup.py`,
+  `test_sync_lookup.py` and `test_skip_unchanged.py` before changing either path.
+
 - **ONE TICKET SELLER CAN LIST THE SAME PERFORMANCE UNDER TWO TITLES
   (2026-11-28).** Over the live UTC windows from November 28 through
   December 11, an initial snapshot listed 252,207 public imported rows and

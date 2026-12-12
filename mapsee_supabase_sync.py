@@ -3412,6 +3412,28 @@ class StateColumnMissing(RuntimeError):
     """The server refused a STATE_FIELDS column it has not got (yet)."""
 
 
+def _lookup_chunks(ids, fixed_size):
+    """At most 100 IDs and 6,000 URL bytes, preserving the caller's order.
+
+    Count each escaped value once. Rebuilding the whole candidate URL twice
+    per ID was quadratic inside every batch. The comma encodes as %2C and
+    %20 is an upper bound for spaces even when urlencode emits '+'.
+    """
+    chunk, size = [], fixed_size
+    for eid in ids:
+        value = json.dumps(eid, ensure_ascii=False)
+        cost = len(urllib.parse.quote(value, safe=""))
+        if fixed_size + cost > 6000:
+            raise RuntimeError("Import identity exceeds lookup URL budget; no events were written.")
+        if chunk and (len(chunk) >= 100 or size + 3 + cost > 6000):
+            yield chunk
+            chunk, size = [], fixed_size
+        size += cost + (3 if chunk else 0)
+        chunk.append(eid)
+    if chunk:
+        yield chunk
+
+
 def fetch_import_state(session, url: str, key: str, candidates, fields=(), detail=None):
     """Read existence AND ownership only for the imports this run may write.
 
@@ -3440,16 +3462,9 @@ def fetch_import_state(session, url: str, key: str, candidates, fields=(), detai
                   "limit": str(len(chunk)), "offset": str(offset)}
         return base + "?" + urllib.parse.urlencode(params)
 
-    chunks, chunk = [], []
-    for eid in ids:
-        if chunk and (len(chunk) >= 100 or len(endpoint(chunk + [eid], 99)) > 6000):
-            chunks.append(chunk)
-            chunk = []
-        chunk.append(eid)
-        if len(endpoint(chunk, 99)) > 6000:
-            raise RuntimeError("Import identity exceeds lookup URL budget; no events were written.")
-    if chunk:
-        chunks.append(chunk)
+    # Reserve two more digits for limit=100 versus limit=0. Validate all
+    # identities before the first ownership request, including the final ID.
+    chunks = list(_lookup_chunks(ids, len(endpoint([], 99)) + 2))
     def read_chunk(chunk):
         """One bounded IN query, paged; its rows only once the whole chunk read."""
         got, got_detail = {}, {}
@@ -5028,19 +5043,12 @@ def unchanged_ids(session, url: str, key: str, rows: List[Dict[str, Any]]):
     past15 = 0                               # skipped, but unequal as plain floats
     retired = 0                              # skipped, but for a line to_row retired
     same = set()
-    ids = list(mine)
-    i = 0
-    while i < len(ids):
-        # CHUNKED BY THE LENGTH OF THE URL IT BUILDS, not by a row count. These
-        # are sha1 hexdigests today and something else tomorrow; a fixed 100
-        # would silently start producing a 414 the day an adapter's fingerprint
-        # got longer, and PostgREST answers that with an HTML error page.
-        chunk, size = [], 0
-        while i < len(ids) and size < 4000:
-            chunk.append(ids[i]); size += len(ids[i]) + 4; i += 1
-        q = ",".join('"' + c.replace('"', '""') + '"' for c in chunk)
-        endpoint = (f"{base}?external_source=eq.mapsee&select={urllib.parse.quote(select)}"
-                    f"&external_id=in.({urllib.parse.quote(q)})")
+    # Fit comparisons in the same bounded requests as ownership checks.
+    # Include the actual projection length, which grows with the row schema.
+    prefix = f"{base}?external_source=eq.mapsee&select={urllib.parse.quote(select)}&external_id=in.("
+    for chunk in _lookup_chunks(mine, len(prefix) + 1):
+        q = ",".join(json.dumps(c, ensure_ascii=False) for c in chunk)
+        endpoint = prefix + urllib.parse.quote(q, safe="") + ")"
         try:
             r = session.get(endpoint, headers=hdr, timeout=60)
             if r.status_code not in (200, 206):
@@ -5068,7 +5076,8 @@ def unchanged_ids(session, url: str, key: str, rows: List[Dict[str, Any]]):
                 if legacy and legacy[1] == ours["catalog_source_url"]:
                     theirs = dict(theirs, catalog_source_url=legacy[1])
             read_as = _retired_lines(ours, theirs)
-            diff = [c for c in ours if c not in skip_cols(ours, read_as)
+            skip = skip_cols(ours, read_as)
+            diff = [c for c in ours if c not in skip
                     and (c not in read_as or _norm_cmp(c, ours[c]) != _norm_cmp(c, read_as[c]))]
             if not diff:
                 same.add(eid)
@@ -5315,7 +5324,8 @@ def main() -> None:
     # two extra full-file byte scans (legacy/cancellation probes) and any extra
     # JSON parses when those optional metadata keys are present.
     try:
-        store_data = json.loads(open(a.store, encoding="utf-8").read())
+        with open(a.store, encoding="utf-8") as snapshot:
+            store_data = json.load(snapshot)
     except Exception:
         # Keep the existing phase-specific error behavior: the metadata probes
         # are best-effort, while build_rows remains the point that reports a

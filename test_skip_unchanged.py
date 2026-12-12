@@ -238,9 +238,14 @@ many = [row(external_id=f"{i:040d}", title=f"Fountain {i}") for i in range(500)]
 s = Stub([dict(r) for r in many[:250]])
 got = m.unchanged_ids(s, "https://x", "k", many)
 check("250 of 500 stored and identical are skipped", len(got) == 250, len(got))
-check("...over more than one request", len(s.calls) > 1, len(s.calls))
+check("...in five bounded 100-ID requests", len(s.calls) == 5, len(s.calls))
 check("...none of which builds an over-long URL",
-      all(len(u) < 8000 for u in s.calls), max((len(u) for u in s.calls), default=0))
+      all(len(u) <= 6000 for u in s.calls), max((len(u) for u in s.calls), default=0))
+wide = [row(external_id="résumé/駅 " * 12 + str(i)) for i in range(135)]
+wide_stub = Stub(wide)
+check("long UTF-8 IDs still find every row within the encoded URL budget",
+      len(m.unchanged_ids(wide_stub, "https://x", "k", wide)) == len(wide)
+      and len(wide_stub.calls) > 2 and all(len(u) <= 6000 for u in wide_stub.calls))
 
 # --- 6b. the columns to blame are always named, not only past 99% ----------
 # The 2026-09-09 refresh rewrote 76,946 of 221,000 compared rows and said

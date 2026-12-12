@@ -34,6 +34,7 @@ import os
 import re
 import sys
 import time
+from dataclasses import replace
 from datetime import datetime, timedelta, timezone
 from typing import Any, Dict, Optional, Tuple
 
@@ -327,6 +328,10 @@ def to_record(ev: Dict[str, Any], category: str = "community",
     return nev, cancelled
 
 
+KEYWORD_PAUSE = 0.3
+RECENT_NODES = 512
+
+
 def ingest(store: EventStore, session, token: str, lat: str, lon: str, radius: int,
            first: int, keywords: list, within_days: int) -> int:
     now = datetime.now(timezone.utc)
@@ -339,6 +344,12 @@ def ingest(store: EventStore, session, token: str, lat: str, lon: str, radius: i
     # rows over Seattle on 2026-10-05) and one cancelled event came back 3 times.
     cancelled: set = set()
     unplaced: set = set()                                  # distinct ids, for the same reason
+    # Search terms overlap heavily. Reuse normalization only for identical
+    # responses in this metro, never the decision to upsert or cancel. The
+    # store may mutate an event, and the category belongs to the current hit.
+    recent = {}
+    reused = 0
+    overlapped = 0.0
     for kw, category in keywords:
         r = session.post(
             GQL,
@@ -348,8 +359,12 @@ def ingest(store: EventStore, session, token: str, lat: str, lon: str, radius: i
                 "radius": float(radius), "start": start, "end": end, "first": int(first)}},
             timeout=30,
         )
+        # requests has already read the body. Count local work toward the
+        # quiet period after receipt. There is still only one request at a time.
+        received = time.monotonic()
         if r.status_code != 200:
             print(f"[meetup] {lat},{lon} '{kw}' HTTP {r.status_code}: {r.text[:200]}")
+            time.sleep(KEYWORD_PAUSE)
             continue
         data = r.json()
         if data.get("errors"):
@@ -361,9 +376,20 @@ def ingest(store: EventStore, session, token: str, lat: str, lon: str, radius: i
             if only_a_city(node, centre) and not _called_off(node):
                 unplaced.add(str(node.get("id")))
                 continue
-            nev, why = to_record(node, category, centre)
+            key = node.get("id")
+            previous = recent.get(key) if isinstance(key, str) and key else None
+            if previous and previous[0] == node:
+                _, nev, why = previous
+                reused += 1
+            else:
+                nev, why = to_record(node, category, centre)
+                if isinstance(key, str) and key:
+                    if len(recent) >= RECENT_NODES and key not in recent:
+                        del recent[next(iter(recent))]
+                    recent[key] = (node, nev, why)
             if nev is None:
                 continue
+            nev = replace(nev, category=category)
             if why:
                 # Never upsert AND cancel: the tombstone is the whole answer.
                 if store.cancel(nev, why) == "cancelled":
@@ -371,10 +397,14 @@ def ingest(store: EventStore, session, token: str, lat: str, lon: str, radius: i
             else:
                 store.upsert(nev)
                 kept += 1
-        time.sleep(0.3)                                    # be polite across the keyword sweep
+        work = min(KEYWORD_PAUSE, time.monotonic() - received)
+        overlapped += work
+        if work < KEYWORD_PAUSE:
+            time.sleep(KEYWORD_PAUSE - work)
     print(f"[meetup] {lat},{lon}: kept {kept} of {seen} across {len(keywords)} keywords"
           f"; {len(cancelled)} cancelled by the organiser"
           f"; {len(unplaced)} with only the city for a venue")
+    print(f"[meetup] {reused} exact repeats reused; {overlapped:.3f}s of work inside the keyword pauses")
     return kept
 
 
@@ -414,6 +444,9 @@ def main(argv=None) -> int:
         print(f"[meetup] {a.latlong} FAILED: {exc}")
     store.save()
     print(f"[meetup] store now holds {len(store.records)} unique events.")
+    if sys.platform.startswith("linux"):
+        import resource
+        print(f"[meetup] peak process memory {resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024:.1f} MiB")
     return 0
 
 

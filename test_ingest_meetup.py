@@ -330,6 +330,50 @@ check("a cancelled city-point row is tombstoned by its own city's sweep, not cou
       (_store.rows, _store.tombstones, "; 0 with only the city for a venue" in _out.getvalue()),
       ([], ["ams"], True))
 
+
+class _Overlap:
+    def __init__(self):
+        self.clock, self.sent, self.rows, self.cancellations = 0, [], [], []
+        self.pages = iter([node(), node(), node(featuredEventPhoto={"standardUrl": "new.jpg"}),
+                           node(status="CANCELLED"), node()])
+
+    def post(self, *_a, **kw):
+        self.sent.append((kw["json"]["variables"]["query"], round(self.clock, 2)))
+        self.clock += .1
+        return _Resp({"data": {"eventSearch": {"edges": [{"node": next(self.pages)}]}}})
+
+    def upsert(self, ev):
+        self.rows.append((ev.name, ev.category, ev.poster_image_url))
+        ev.name = "store-local edit"
+        self.clock += .45 if len(self.rows) == 2 else .1
+
+    def cancel(self, ev, why):
+        self.cancellations.append((ev.source_id, why))
+        return "cancelled"
+
+    def sleep(self, seconds):
+        self.clock += seconds
+
+
+_sim = _Overlap()
+_timer = MEETUP.time
+_sim.monotonic = lambda: _sim.clock
+_log = io.StringIO()
+try:
+    MEETUP.time = _sim
+    with redirect_stdout(_log):
+        MEETUP.ingest(_sim, _sim, "", "47.6", "-122.3", 25, 200,
+                      [(k, k) for k in ("community", "music", "food", "kids", "arts")], 90)
+finally:
+    MEETUP.time = _timer
+check("all keywords run in order, waiting at least 300ms after each response even with slow work",
+      _sim.sent, [("community", 0), ("music", .4), ("food", .95), ("kids", 1.35), ("arts", 1.75)])
+check("repeated results preserve each keyword and newer poster, edits stay local to the store",
+      _sim.rows, [("Sunday Social", category, poster) for category, poster in
+                  [("community", None), ("music", None), ("food", "new.jpg"), ("arts", None)]])
+check("a cancellation and reinstatement are both processed, only one response was identical",
+      (_sim.cancellations, "1 exact repeats reused" in _log.getvalue()), ([("1", "status:CANCELLED")], True))
+
 print()
 print("the retire pass and the ingest must never disagree")
 # An upsert cannot delete, so refusing these at the boundary leaves every row
