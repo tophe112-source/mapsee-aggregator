@@ -1,5 +1,23 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Seattle daytime admission and carousel hours, four Tasmanian carol nights (December 12, 2026).**
+  The Conservatory calendar did not yet show January 7. The visit page and FAQ
+  confirm free admission on the first Thursday of every month, 10 a.m. to
+  4 p.m. The December 3 evening celebration is separate. The Westlake Park
+  carousel has 22 remaining dates, including two early closes. Its detail page
+  gives a map point several blocks west of the park. Use the park's Pine
+  Street address. Two Huonville programs are about 325 m apart with different
+  hosts, dates, meeting points and flyers. Campbell Town and Burnie each
+  have a dated council flyer. Replaying the six sources produced the same
+  27 identities with artwork.
+
+  On 90 scheduled programs, clipping the date loop to the inclusive season
+  before checking weekdays cut candidate dates from 3,424 to 800. Six local
+  samples per build, each averaging 120 passes, gave median date generation
+  times of 3.096 and 1.608 ms. This is a small CPU saving. All 1,955 rows in
+  an offline replay and all schedules over 415 daily windows matched. Keep
+  the horizon exclusive and the season's last day inclusive.
+
 - **Two Pasir Ris cleanups and eight George Town markets (December 1, 2026).**
   Ocean Purpose Project published two free December beach cleanups. For the
   December 12 session the organizer's directions identify the hub 65 m from

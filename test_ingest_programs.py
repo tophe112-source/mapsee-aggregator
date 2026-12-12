@@ -37,6 +37,23 @@ def days(weekdays=(6,), horizon=70, **kw):
     return [d.isoformat() for d in P._occurrences(list(weekdays), horizon, None, None, **kw)]
 
 
+def season(first, last, horizon=8, **rules):
+    return [d.isoformat() for d in P._occurrences(
+        list(range(7)), horizon, P._as_date(first), P._as_date(last), **rules)]
+
+
+check(season("2026-10-04", "2026-10-04", nth=1) == ["2026-10-04"],
+      "a one-day season on the final visible day includes its first Sunday")
+check(season("2026-10-04", "2026-10-05", horizon=7) == [],
+      "a future season does not extend the horizon")
+check(season(None, "2026-09-26") == [] and season("2026-10-01", "2026-09-28") == [],
+      "expired and reversed seasons are empty")
+check(season("2026-09-25", "2026-09-27") == ["2026-09-27"],
+      "a season already underway includes today when it is the closing day")
+check(season("2026-10-04", None, rule="first_full_weekend") == ["2026-10-04"],
+      "the Sunday of a first full weekend still sees the Saturday before the season")
+
+
 # ---------------------------------------------------------------- 1. the rules
 check(days(nth=1) == ["2026-10-04", "2026-11-01"],
       "first Sunday: 4 Oct and 1 Nov 2026 (6 Dec is past the 70-day horizon)")

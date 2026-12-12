@@ -195,8 +195,12 @@ def _occurrences(weekdays: List[int], horizon_days: int, s_start, s_end,
     """Every matching weekday from today through the horizon, clamped to the
     program's season window, and narrowed by the monthly rules in the header."""
     today = _today()
+    # The horizon excludes its upper bound. The season includes both dates.
+    # Short and past editions need no scan through the rest of the horizon.
+    first = max(0, (s_start - today).days) if s_start else 0
+    stop = min(horizon_days, (s_end - today).days + 1) if s_end else horizon_days
     out = []
-    for i in range(horizon_days):
+    for i in range(first, stop):
         d = today + timedelta(days=i)
         if rule == "first_full_weekend":
             # The first Saturday is day 1-7 and its Sunday is day 2-8. The Sunday
@@ -211,10 +215,6 @@ def _occurrences(weekdays: List[int], horizon_days: int, s_start, s_end,
         if nth and (d.day - 1) // 7 + 1 != int(nth):
             continue
         if months and d.month not in months:
-            continue
-        if s_start and d < s_start:
-            continue
-        if s_end and d > s_end:
             continue
         out.append(d)
     return out

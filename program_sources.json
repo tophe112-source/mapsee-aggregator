@@ -3794,5 +3794,255 @@
         "poster_image_url": "https://laadakalender.ee/wp-content/uploads/pirita-joulumaa-pirita-klooster-2026.jpg"
       }
     ]
+  },
+  {
+    "name": "Free First Thursdays (Volunteer Park Conservatory, Seattle)",
+    "title_prefix": "Free First Thursdays",
+    "category": "community",
+    "categories": [
+      "learning"
+    ],
+    "url": "https://www.volunteerparkconservatory.org/visitus",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-07",
+    "days": "Thursday",
+    "horizon_days": 32,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Free admission for everyone on the first Thursday of the month. Explore the greenhouses during daytime hours. No tickets or reservations are needed.",
+    "_measured": "2026-12-12. Both Visit Us and the Conservatory FAQ confirm first Thursdays from 10 a.m. to 4 p.m. The January 7 window was missing across the park. The December 3 daytime listing and evening party have their own sources.",
+    "sites": [
+      {
+        "name": "Volunteer Park Conservatory",
+        "address": "1400 E Galer St",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "United States",
+        "lat": 47.6320797,
+        "lon": -122.3157586,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/40790435",
+        "start": "10:00",
+        "end": "16:00",
+        "poster_image_url": "https://images.squarespace-cdn.com/content/v1/69001cc4c986e74871920a87/1761769182056-OMKMC4RUWVHJHR68DX3L/free+first+thursday.jpg"
+      }
+    ],
+    "nth": 1,
+    "free_for": "everyone",
+    "listing_type": "visit_window",
+    "_source": "https://www.volunteerparkconservatory.org/faq"
+  },
+  {
+    "name": "Holiday Carousel (Westlake Park, Seattle, 2026–27)",
+    "title_prefix": "Holiday Carousel",
+    "category": "kids",
+    "categories": [
+      "community",
+      "outdoors"
+    ],
+    "url": "https://downtownseattle.org/event/westlake-park-carousel/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-12",
+    "season_end": "2027-01-03",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 32,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Ride the carousel at Westlake Park. The suggested $4 donation supports downtown parks. To ride for free, tell the attendant. Parents accompanying children under 12 ride free. The carousel closes at 3 p.m. on December 24 and 31 and stays closed on Christmas Day.",
+    "_measured": "2026-12-12. Downtown Seattle Association confirms daily rides through January 3, with two early closings and no rides December 25. Seattle Parks lists the same free event. No carousel in 114 public Nearby results or under alternate park titles. Start with remaining dates.",
+    "sites": [
+      {
+        "name": "Westlake Park",
+        "address": "401 Pine St",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "lat": 47.611099,
+        "lon": -122.33724,
+        "coords_exact": true,
+        "_coords": "Seattle Parks gives 401 Pine St. The Seattle Collection park coordinates agree with the park footprint. The event page's longitude puts its pin several blocks west.",
+        "start": "11:00",
+        "end": "20:00",
+        "poster_image_url": "https://downtownseattle.org/app/uploads/2026/10/events-carousel-2026.jpg",
+        "exclude_dates": [
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-31"
+        ]
+      },
+      {
+        "name": "Westlake Park",
+        "address": "401 Pine St",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "lat": 47.611099,
+        "lon": -122.33724,
+        "coords_exact": true,
+        "_coords": "Seattle Parks gives 401 Pine St. The Seattle Collection park coordinates agree with the park footprint. The event page's longitude puts its pin several blocks west.",
+        "start": "11:00",
+        "end": "15:00",
+        "poster_image_url": "https://downtownseattle.org/app/uploads/2026/10/events-carousel-2026.jpg",
+        "days": "Thursday",
+        "season_start": "2026-12-24",
+        "season_end": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "name": "Christmas Carols in the Park (Campbell Town, Tasmania, 2026)",
+    "title_prefix": "Christmas Carols in the Park",
+    "category": "community",
+    "categories": [
+      "music",
+      "outdoors"
+    ],
+    "url": "https://northernmidlands.tas.gov.au/events/carols-in-the-park-campbell-town",
+    "timezone": "Australia/Hobart",
+    "season_start": "2026-12-20",
+    "season_end": "2026-12-20",
+    "days": "Sunday",
+    "horizon_days": 32,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "AUD"
+    },
+    "blurb": "Join local singers for a free evening of carols. Bring a picnic and a rug. Candles are provided.",
+    "_measured": "2026-12-12. Northern Midlands Council and its full-size flyer agree on December 20 from 6 to 9 p.m. No registration is listed. No events returned around Campbell Town in the next 30 days.",
+    "sites": [
+      {
+        "name": "Valentines Park",
+        "address": "High St",
+        "city": "Campbell Town",
+        "region": "TAS",
+        "country": "AU",
+        "lat": -41.9284,
+        "lon": 147.4944,
+        "coords_exact": true,
+        "_coords": "Northern Midlands Council names the High St park. Pacer's Valentine Park map places it at 87 High St, Campbell Town.",
+        "start": "18:00",
+        "end": "21:00",
+        "poster_image_url": "https://northernmidlands.tas.gov.au/source-assets/images/carols-in-the-park-campblell-town-2026.png"
+      }
+    ]
+  },
+  {
+    "name": "Huonville Christmas Carols (Tasmania, December 19, 2026)",
+    "title_prefix": "Huonville Christmas Carols",
+    "category": "community",
+    "categories": [
+      "music",
+      "kids",
+      "outdoors"
+    ],
+    "url": "https://www.huonvalley.tas.gov.au/event/christmas-carols-in-the-park/",
+    "timezone": "Australia/Hobart",
+    "season_start": "2026-12-19",
+    "season_end": "2026-12-19",
+    "days": "Saturday",
+    "horizon_days": 32,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "AUD"
+    },
+    "blurb": "Sing along with Living Hope Baptist Church beside Huon Village. Everyone is welcome. There’s a free sausage sizzle, gingerbread decorating, colouring competitions and glow sticks for children. No booking required.",
+    "_measured": "2026-12-12. Huon Valley Council lists December 5, 12 and 19 as separate Saturdays, 4.30 to 7.30 p.m. local time. Only December 19 is still ahead in Hobart. Use the detailed venue directions and map pin. Nearby returned no events around Huonville across 30 days.",
+    "sites": [
+      {
+        "name": "Walton Park",
+        "address": "67 Main Street",
+        "city": "Huonville",
+        "region": "TAS",
+        "country": "AU",
+        "lat": -43.0286624,
+        "lon": 147.0494171,
+        "coords_exact": true,
+        "_coords": "Huon Valley Council event map and directions beside Huon Village.",
+        "start": "16:30",
+        "end": "19:30",
+        "poster_image_url": "https://assets.huonvalley.tas.gov.au/uploads/2026/11/christmas-carols-1920x1080-1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Burnie Carols by Candlelight (Tasmania, 2026)",
+    "title_prefix": "Burnie Carols by Candlelight",
+    "category": "community",
+    "categories": [
+      "music",
+      "kids",
+      "outdoors"
+    ],
+    "url": "https://www.burnie.tas.gov.au/Community/Whats-On-Events/2026/Burnie-Carols-By-Candlelight",
+    "timezone": "Australia/Hobart",
+    "season_start": "2026-12-20",
+    "season_end": "2026-12-20",
+    "days": "Sunday",
+    "horizon_days": 32,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "AUD"
+    },
+    "blurb": "Join the Combined Churches of Burnie for a free community singalong at the Sound Shell. Drinks, snacks, battery candles and songbooks are available to buy.",
+    "_measured": "2026-12-12. Burnie City Council and the 2026 flyer give the free event's December 20 start at 6.30 p.m. Sea FM Burnie's event calendar gives the 10 p.m. finish. No booking is listed. No matches in the park that day.",
+    "sites": [
+      {
+        "name": "Burnie Park Sound Shell",
+        "address": "27 West Park Grove",
+        "city": "Parklands",
+        "region": "TAS",
+        "country": "AU",
+        "lat": -41.0475084,
+        "lon": 145.8966458,
+        "coords_exact": true,
+        "_coords": "Burnie City Council event map for Burnie Park, Parklands 7320. Sea FM lists 27 W Park Grove.",
+        "start": "18:30",
+        "end": "22:00",
+        "poster_image_url": "https://www.burnie.tas.gov.au/files/assets/public/v/3/images/events/christmas/carols.jpeg"
+      }
+    ],
+    "_source": "https://burnie.seafmtas.com.au/events/burnie-carols-by-candlelight-2026/"
+  },
+  {
+    "name": "Family Carols (Huonville, Tasmania, December 13, 2026)",
+    "title_prefix": "Family Carols",
+    "category": "community",
+    "categories": [
+      "music",
+      "kids",
+      "outdoors"
+    ],
+    "url": "https://www.huonvalley.tas.gov.au/event/huonville-family-carols/",
+    "timezone": "Australia/Hobart",
+    "season_start": "2026-12-13",
+    "season_end": "2026-12-13",
+    "days": "Sunday",
+    "horizon_days": 32,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "AUD"
+    },
+    "blurb": "Join Redeemer Christian Church at the Cenotaph for a free barbecue from 5 p.m., children’s activities and community singing from 6 p.m. Bring a chair or picnic rug. All ages are welcome and no booking is needed.",
+    "_measured": "2026-12-12. Huon Valley Council confirms a separate carol night on December 13 from 5 to 7.30 p.m. at the Cenotaph. The dated flyer names the venue and host. The Walton Park gathering is a different church on a different day.",
+    "sites": [
+      {
+        "name": "Huonville Cenotaph",
+        "address": "Heron Street",
+        "city": "Huonville",
+        "region": "TAS",
+        "country": "AU",
+        "lat": -43.0257575,
+        "lon": 147.0489633,
+        "coords_exact": true,
+        "_coords": "Huon Valley Council's event map pin for Huonville Cenotaph on Heron Street.",
+        "start": "17:00",
+        "end": "19:30",
+        "poster_image_url": "https://assets.huonvalley.tas.gov.au/uploads/2026/11/Family-Carols-16x9-1.png"
+      }
+    ]
   }
 ]
