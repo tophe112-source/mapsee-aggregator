@@ -51305,6 +51305,63 @@
         "street_hint": "11 Pradelstraße"
       },
       "_metro": "Berlin, Germany"
+    },
+    {
+      "name": "CHTC 1890 e.V.",
+      "category": "fitness",
+      "_found": "osm:sports_centre -> tribe",
+      "base_url": "https://www.crefelder-htc.de",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "CHTC 1890 e.V.",
+        "address": "106 Hüttenallee",
+        "city": "Krefeld",
+        "postal_code": "47800",
+        "country": "DE",
+        "lat": 51.3513127,
+        "lon": 6.5868706
+      },
+      "_metro": "Dusseldorf, Germany"
+    },
+    {
+      "name": "Autonomes Zentrum",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe+jsonld-event+ics",
+      "base_url": "https://www.az-muelheim.de",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Autonomes Zentrum",
+        "city": "Mülheim an der Ruhr",
+        "postal_code": "45468",
+        "country": "DE",
+        "lat": 51.4329682,
+        "lon": 6.8800746,
+        "street_hint": "51 Auerstraße",
+        "aliases": [
+          "AZ Mülheim"
+        ]
+      },
+      "_metro": "Dusseldorf, Germany"
+    },
+    {
+      "name": "Bibliothek Oelsa",
+      "category": "learning",
+      "_found": "osm:library -> tribe+jsonld-event+ics",
+      "base_url": "https://rabenau.net",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Bibliothek Oelsa",
+        "city": "Rabenau",
+        "postal_code": "01734",
+        "country": "DE",
+        "lat": 50.9445607,
+        "lon": 13.6712487,
+        "street_hint": "3 Hauptstraße"
+      },
+      "_metro": "Dresden, Germany"
     }
   ],
   "_not_included": {

@@ -206,6 +206,27 @@
       "times_seen": 2,
       "venue": null
     },
+    "bangalore international short film festival": {
+      "dates": [],
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "name": "Bangalore International Short Film Festival",
+      "ref_keys": [
+        "9844c365ae09"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2026-12-19",
+          "title": "Cityshapers Collective: People, Ideas and Experiences that bring Bengaluru Together",
+          "url": "https://blrdesigncentre.com/event/cityshapers-collective/"
+        }
+      ],
+      "sample": "He is founder of the annual Bangalore International Short Film Festival (An Oscar® Academy accredited festival), CineAH (A cinema platform), Yogamrutha Wellness (A digital health initiative) and EcoForge (A green consulting advisory) and has a background in marketing with Mathematics, Economics, and",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
     "bealtaine festival": {
       "dates": [],
       "first_seen": "2026-11-10",
@@ -1427,10 +1448,11 @@
     "manchester literature festival": {
       "dates": [],
       "first_seen": "2026-11-08",
-      "last_seen": "2026-11-13",
+      "last_seen": "2026-12-12",
       "name": "Manchester Literature Festival",
       "ref_keys": [
         "5de88ce5b4c5",
+        "636fee051251",
         "64dab8065b7a",
         "d50a35eb4beb",
         "def707855b29"
@@ -1459,11 +1481,17 @@
           "start": "2027-01-01",
           "title": "Little Reads at Failsworth Library",
           "url": "https://hla.oldham.gov.uk/event/little-reads-3/2027-01-01/"
+        },
+        {
+          "source": "tribe",
+          "start": "2027-01-29",
+          "title": "Little Reads",
+          "url": "https://hla.oldham.gov.uk/event/little-reads/2027-01-29/"
         }
       ],
       "sample": "Perfect for under 4’s and their families in partnership with Manchester Literature Festival. No need to book, just come along. Oldham Libraries View Organiser Website Add to calendar Google Calendar iCalendar Outlook 365 Outlook Live",
       "state": "pending",
-      "times_seen": 4,
+      "times_seen": 5,
       "venue": null
     },
     "maryland stem fest": {
@@ -1745,9 +1773,11 @@
     "midsumma festival": {
       "dates": [],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-12",
       "name": "Midsumma Festival",
       "ref_keys": [
+        "2a94951e9173",
+        "4b59dc2ba062",
         "a2a394cd7125"
       ],
       "referrers": [
@@ -1756,11 +1786,23 @@
           "start": "2027-01-27",
           "title": "Queer History Walking Tour – St Kilda",
           "url": "https://www.midsumma.org.au/whats-on/events/queer-history-walking-tour-st-kilda/"
+        },
+        {
+          "source": "tribe",
+          "start": "2027-02-06",
+          "title": "How To Keep Safe",
+          "url": "https://www.midsumma.org.au/whats-on/events/how-to-keep-safe/"
+        },
+        {
+          "source": "tribe",
+          "start": "2027-02-07",
+          "title": "How To Keep Safe",
+          "url": "https://www.midsumma.org.au/whats-on/events/how-to-keep-safe/"
         }
       ],
       "sample": "Queer Archives and Thorne Harbour Health for a vibrant journey through St Kilda’s LGBTQIA+ history as part of Midsumma Festival! Guided by a fabulous local queer historian Nick Henderson, this immersive walking tour explores the landmarks, venues, and stories that shaped St Kilda’s queer",
       "state": "covered",
-      "times_seen": 1,
+      "times_seen": 3,
       "venue": null
     },
     "more than a festival": {

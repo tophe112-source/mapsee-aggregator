@@ -42586,6 +42586,62 @@
         "lon": 78.4472747
       },
       "_metro": "Hyderabad, India"
+    },
+    {
+      "name": "Sinstorfer Kirche",
+      "category": "community",
+      "_found": "osm:place_of_worship -> jsonld-event",
+      "listing": [
+        "https://www.kirche-sinstorf.de/termine/sinstorfer-abendmusik-hoert-der-engel-helle-lieder"
+      ],
+      "link_pattern": "https://www\\.kirche\\-sinstorf\\.de/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Sinstorfer Kirche",
+        "address": "20 Sinstorfer Kirchweg",
+        "city": "Hamburg",
+        "postal_code": "21077",
+        "country": "DE",
+        "lat": 53.4244473,
+        "lon": 9.9747498
+      },
+      "_metro": "Hamburg, Germany"
+    },
+    {
+      "name": "Werkstatt im Cassellapark",
+      "category": "community",
+      "_found": "osm:social_facility -> modern-events+jsonld-event",
+      "listing": [
+        "https://fwg-net.de/veranstaltungen/"
+      ],
+      "link_pattern": "https://fwg\\-net\\.de/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Werkstatt im Cassellapark",
+        "address": "30-32 Cassellastraße",
+        "city": "Frankfurt am Main",
+        "postal_code": "60386",
+        "lat": 50.1307968,
+        "lon": 8.7572776
+      },
+      "_metro": "Frankfurt, Germany"
+    },
+    {
+      "name": "Open Ground",
+      "category": "music",
+      "_found": "osm:nightclub -> jsonld-event",
+      "listing": [
+        "https://www.openground.club/en/schedule/2027-02-26"
+      ],
+      "link_pattern": "https://www\\.openground\\.club/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Open Ground",
+        "postal_code": "42103",
+        "lat": 51.2560945,
+        "lon": 7.1496512
+      },
+      "_metro": "Essen, Germany"
     }
   ],
   "_not_included": {

@@ -81173,5 +81173,67 @@
       "pin_unnamed": false
     },
     "_metro": "Hamburg, Germany"
+  },
+  {
+    "name": "Tanzsportclub Leipzig",
+    "category": "community",
+    "_found": "osm:community_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/service%40tanzsportclub.de/public/basic.ics",
+    "geocode_suffix": ", Leipzig",
+    "limit": 300,
+    "venue": {
+      "name": "Tanzsportclub Leipzig",
+      "city": "Leipzig",
+      "postal_code": "04178",
+      "lat": 51.3618534,
+      "lon": 12.2758286,
+      "street_hint": "202 Leipziger Straße",
+      "pin_unnamed": false
+    },
+    "_metro": "Leipzig, Germany"
+  },
+  {
+    "name": "Gablenberger Muse-O",
+    "category": "arts",
+    "_found": "osm:museum -> events-manager",
+    "url": "https://www.muse-o.de/2026/12/schokolade-das-begleitprogramm-startet/?ical=1",
+    "geocode_suffix": ", Stuttgart",
+    "limit": 300,
+    "_metro": "Stuttgart, Germany"
+  },
+  {
+    "name": "Kulturraum Rommelmühle",
+    "category": "community",
+    "_found": "osm:community_centre -> events-manager",
+    "url": "https://rommelmuehle.de/kultur-und-freizeit/veranstaltungen/?ical=1",
+    "geocode_suffix": ", Bietigheim-Bissingen",
+    "limit": 300,
+    "venue": {
+      "name": "Kulturraum Rommelmühle",
+      "city": "Bietigheim-Bissingen",
+      "postal_code": "74321",
+      "lat": 48.9484131,
+      "lon": 9.0982341,
+      "pin_unnamed": false
+    },
+    "_metro": "Stuttgart, Germany"
+  },
+  {
+    "name": "Schrei auf e.V.",
+    "category": "theater",
+    "_found": "osm:theatre -> ics",
+    "url": "https://schreiauf.de/kalender/programm.ics",
+    "geocode_suffix": ", Mönchengladbach",
+    "limit": 300,
+    "_metro": "Dusseldorf, Germany"
+  },
+  {
+    "name": "Christlicher Verein Junger Menschen",
+    "category": "community",
+    "_found": "osm:club -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c655ebca0bc28dc6299d87191abd67cc4246e2768599fd14a70b2821ddc0afaf%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Bremen, Germany",
+    "limit": 300,
+    "_metro": "Bremen, Germany"
   }
 ]
