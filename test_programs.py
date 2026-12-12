@@ -232,8 +232,9 @@ expected_visit_configs = new_visit_configs | established_visit_configs
 live_programs = json.loads(Path("program_sources.json").read_text(encoding="utf-8"))
 actual_visit_configs = {p.get("name") for p in live_programs if p.get("listing_type") == "visit_window"}
 conservatory_name = "Free First Thursdays (Volunteer Park Conservatory, December 2026)"
-check(actual_visit_configs == expected_visit_configs | {conservatory_name},
-      "the fifteen curated visits opt into visit_window")
+monthly_conservatory_name = "Free First Thursdays (Volunteer Park Conservatory, Seattle)"
+check(actual_visit_configs == expected_visit_configs | {conservatory_name, monthly_conservatory_name},
+      "the sixteen curated visits opt into visit_window")
 unmarked_event_configs = {"Seattle Free Summer Meals", "Free Guided Gallery Tour: Tour for Tots",
                           "Tauranga Civic Choir", "Harp over the Harbour"}
 check(all("listing_type" not in p for p in live_programs if p.get("name") in unmarked_event_configs),
@@ -265,6 +266,23 @@ check(len(conservatory_events) == 1
       and conservatory_events[0].source_details.get("listing_type") == "visit_window",
       "the dated Conservatory visit keeps its daytime hours and free admission")
 tagged_events.extend(conservatory_events)
+monthly_conservatory = next(p for p in live_programs if p["name"] == monthly_conservatory_name)
+carousel = next(p for p in live_programs if p["name"] == "Holiday Carousel (Westlake Park, Seattle, 2026–27)")
+with patch.dict(os.environ, {"MAPSEE_TODAY": "20261212"}):
+    january = P.program_events(monthly_conservatory, NoNetwork())
+    rides = P.program_events(carousel, NoNetwork())
+check(len(january) == 1 and january[0].start_utc == "2027-01-07T18:00:00Z"
+      and january[0].end_utc == "2027-01-08T00:00:00Z"
+      and january[0].source_details.get("free") is True and january[0].poster_image_url,
+      "the recurring daytime visit starts with January's first Thursday and carries the series art")
+tagged_events.extend(january)
+closing = {r.start_local[:10]: r.end_local[11:16] for r in rides}
+check(len(rides) == len(closing) == 22 and "2026-12-25" not in closing
+      and all(end == ("15:00" if day in ("2026-12-24", "2026-12-31") else "20:00")
+              for day, end in closing.items())
+      and closing.get("2026-12-24") == closing.get("2026-12-31") == "15:00"
+      and all(r.source_details.get("free") and r.poster_image_url for r in rides),
+      "the carousel skips Christmas Day and closes early only on the two holiday eves")
 with tempfile.TemporaryDirectory(prefix="mapsee-live-visit-windows-") as temp:
     path = Path(temp) / "events.json"
     store = EventStore(str(path))
