@@ -278,6 +278,47 @@ def main():
     ])
     checks.extend(rowchecks)
 
+    # The homepage was already fetched for ordering and reservations.
+    import json
+    from unittest.mock import patch
+    site = "https://example.org/branch"
+    tags = {"name": "Little Cafe", "website": site, "addr:city": "Seattle"}
+    restaurant = {"@type": "Restaurant", "name": tags["name"], "servesCuisine": "Thai",
+                  "telephone": "(206) 555-0199", "address": {"addressLocality": "Seattle"},
+                  "hasMenu": {"@id": "#menu"}}
+    menu = {"@type": "Menu", "@id": "#menu", "hasMenuSection": {"hasMenuItem": [
+        {"@type": "MenuItem", "name": name} for name in
+        ["Pad Thai", "pad thai", "Gift Card", "<script>", "Green curry", "https://bad.test/", "A"*73]
+    ]}}
+    page = '<script type="application/ld+json">' + json.dumps({"@graph": [restaurant, menu]}) + '</script>'
+    with patch.object(m, "fetch_page", return_value=(page, site)) as fetch:
+        order, reserve, url, phone, food = m.links_for(tags, 0)
+    first = m.to_events({**EL, "tags": tags}, AREA, order, daily, 7, site=url, food=food)[0]
+    second = m.to_events({**EL, "tags": tags}, AREA, order, daily, 7, site=url, food=food)[0]
+    from dataclasses import asdict
+    from mapsee_supabase_sync import to_row
+    saved = to_row(asdict(first), "test-host")
+    checks.extend([
+        ("🍲 Dishes: Pad Thai · Green curry" in saved["description"] and "📖 Menu: " + site in saved["description"],
+         "published menu survives sync"),
+        (fetch.call_count == 1 and not order and not reserve and phone == "(206) 555-0199",
+         "one existing fetch for dishes, cuisine and phone, no order or reservation"),
+        (food["items"] == ["Pad Thai", "Green curry"] and "🍴 Cuisine: Thai" in first.description
+         and "🍲 Dishes: Pad Thai · Green curry" in first.description and "📖 Menu: " + site in first.description
+         and not first.ticket_url and "🛒" not in first.description, "menu-only shop is read-only"),
+        (first.fingerprint == second.fingerprint and first.description == second.description, "menu replay is stable"),
+        (not m.published_food([restaurant, restaurant, menu], tags)
+         and not m.published_food([restaurant, menu], {**tags, "addr:city": "Boston"})
+         and not m.published_food([restaurant, menu], {**tags, "name": "Other"}), "skip ambiguous and unrelated branches"),
+        (m.menu_link(site, "/menu") == "https://example.org/menu" and not m.menu_link(site, "javascript:alert(1)")
+         and not m.menu_link(site, "yes") and not m.menu_link(site, "//other.test/menu"), "only same-site HTTPS menu links"),
+        (not m.published_food([{**restaurant, "hasMenu": "/menu"}], tags)["items"],
+         "a cuisine or link never creates a dish"),
+        (m.published_menu_on(site, '<a href="https://outside.test/menu/">Other</a><a href="/menus/">Menu</a>')
+         == "https://example.org/menus/" and not m.published_menu_on(site, '<a href="/menu-options/">Links</a>'),
+         "same-site menu navigation is discovered without requesting the destination"),
+    ])
+
     # ---- the hub's name is not the venue's town ---------------------------
     # Reported live 2026-08-17: Sisters Restaurant, 2804 Grand Avenue, EVERETT,
     # was on the map as a "restaurant in Seattle", pinned twenty-seven miles

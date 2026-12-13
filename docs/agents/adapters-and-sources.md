@@ -337,9 +337,11 @@
   `mapsee_ingest_osm_food.py` takes takeaway places from OpenStreetMap. Every
   other adapter imports something a venue PUBLISHED; a restaurant existing is
   not a listing, which is why venue outreach can honestly say "nobody at your
-  end put them there". So it is deliberately narrow and the narrowness is the
-  design: no order link, no import; no readable `opening_hours`, no import; and
-  it never creates menu items, because we are not the till (which is also what
+  end put them there". Keep readable `opening_hours` mandatory. A venue can
+  qualify with published dishes even without an order or booking link.
+  One fixture fetch yields two distinct dishes, cuisine and phone. Replaying
+  preserves the fingerprint. The 12-dish limit bounds each listing and all
+  names stay in the description, outside the checkout tables (which also
   keeps `has_storefront` false so a claimed restaurant still gets offered 0%
   pickup). Two live lessons are pinned in `test_osm_food.py`: an unreadable
   `off` rule crashed the first real run, and refusing it matters most of all

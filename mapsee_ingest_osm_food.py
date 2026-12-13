@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-mapsee_ingest_osm_food.py — takeaway places that can actually take an order.
+mapsee_ingest_osm_food.py — food places with orders, reservations or published menus.
 
 WHY THIS IS DIFFERENT FROM EVERY OTHER ADAPTER HERE, and read this before
 extending it. The other 32 adapters ingest EVENTS: things a venue published a
@@ -12,15 +12,13 @@ came from your public listings; nobody at your end put them there". A restaurant
 existing is not a listing. So this adapter is deliberately narrow, and the
 narrowness IS the design:
 
-  * ONLY places with a resolvable ORDER link. A restaurant we cannot send an
-    order to is a pin with nothing behind it — it makes the map bigger and no
-    more useful, and it puts a business on our map for our benefit rather than
-    theirs. No order link, no import.
+  * Require an order or booking link, or explicitly named dishes on the
+    venue's own page. A cuisine tag alone never qualifies a new shop.
   * ONLY places whose opening hours parse cleanly. We do not invent hours. A
     "hungry right now" map is worse than useless if the place is shut, and OSM's
     opening_hours grammar is deep enough that a confident half-parse is the most
     likely way to get that wrong.
-  * NO menu items are created. We are not taking the order — the button goes to
+  * NO purchasable items are created. We are not taking the order — the button goes to
     the shop's own ordering page. `has_storefront` (../mapsee 0148) reads
     event_menu_items, so these correctly read as NOT having a storefront, which
     means a claimed restaurant still gets offered "Sell food for pickup here" at
@@ -53,7 +51,7 @@ from mapsee_menu_links import (
     looks_like_ordering, order_link_on,
     looks_like_booking, booking_link_on,
     destination_verdict, refine_storefront,
-    NOT_A_VENUE_SITE, fetch as fetch_page,
+    LINK_RX, NOT_A_VENUE_SITE, fetch as fetch_page,
 )
 
 UA = "mapsee-aggregator/1.0 (+https://mapsee.me; OSM takeaway discovery)"
@@ -602,10 +600,10 @@ def clean_public_phone(value):
     return None
 
 
-def phone_from_official_html(page):
-    """A public phone explicitly published by the venue's official website."""
+def official_nodes(page):
+    """Parse each JSON-LD block once for both telephone and menu facts."""
     if not page:
-        return None
+        return
     for raw in re.findall(
             r"<script[^>]+type=[\"']application/ld\+json[\"'][^>]*>([\s\S]*?)</script>",
             page, re.I):
@@ -614,24 +612,131 @@ def phone_from_official_html(page):
         except Exception:
             continue
         stack = list(blob if isinstance(blob, list) else [blob])
-        while stack:
-            node = stack.pop(0)
+        for node in stack:
             if not isinstance(node, dict):
                 continue
-            raw_type = node.get("@type")
-            types = raw_type if isinstance(raw_type, list) else [raw_type or ""]
-            typ = " ".join(str(x) for x in types).lower()
-            if re.search(r"localbusiness|organization|place|restaurant|cafe|bakery|store", typ):
-                phone = clean_public_phone(node.get("telephone"))
-                if phone:
-                    return phone
-            graph = node.get("@graph")
-            if isinstance(graph, list):
-                stack.extend(graph)
+            yield node
+            if isinstance(node.get("@graph"), list):
+                stack.extend(node["@graph"])
+
+
+def phone_from_official_html(page, nodes=None):
+    """A public phone explicitly published by the venue's official website."""
+    if not page:
+        return None
+    for node in (official_nodes(page) if nodes is None else nodes):
+        raw_type = node.get("@type")
+        types = raw_type if isinstance(raw_type, list) else [raw_type or ""]
+        typ = " ".join(str(x) for x in types).lower()
+        if re.search(r"localbusiness|organization|place|restaurant|cafe|bakery|store", typ):
+            phone = clean_public_phone(node.get("telephone"))
+            if phone:
+                return phone
     for value in re.findall(r"href=[\"']tel:([^\"']+)", page, re.I):
         phone = clean_public_phone(urllib.parse.unquote(html_lib.unescape(value)))
         if phone:
             return phone
+    return None
+
+
+def published_food(nodes, tags):
+    """Return bounded, named food only. Never accumulate across branches."""
+    def many(value):
+        return value if isinstance(value, list) else [value]
+
+    def types(node):
+        return {str(t).rsplit("/", 1)[-1].lower() for t in many(node.get("@type"))}
+
+    def clean(value):
+        if not isinstance(value, str):
+            return ""
+        name = " ".join(value.split())
+        if not 1 < len(name) <= 72 or re.search(r"[<>·]|https?://|\$\d", name, re.I):
+            return ""
+        return name
+
+    food_types = {"restaurant", "foodestablishment", "cafeorcoffeeshop", "bakery",
+                  "fastfoodrestaurant", "icecreamshop", "barorpub"}
+    venues = [v for v in nodes if types(v) & food_types]
+    if len(venues) != 1:
+        return {}
+    venue = venues[0]
+    name = clean(venue.get("name"))
+    if not name or name.casefold() != str(tags.get("name", "")).strip().casefold():
+        return {}
+    address = venue.get("address")
+    if isinstance(address, list):
+        return {}
+    if isinstance(address, dict):
+        for tag, field in (("addr:postcode", "postalCode"), ("addr:city", "addressLocality")):
+            if tags.get(tag) and address.get(field) and str(tags[tag]).casefold() != str(address[field]).casefold():
+                return {}
+        number = str(tags.get("addr:housenumber") or "")
+        street = str(address.get("streetAddress") or "")
+        if number and street and not street.startswith(number + " "):
+            return {}
+    by_id = {n["@id"]: n for n in nodes if isinstance(n.get("@id"), str)}
+    cuisines = [clean(v) for v in many(venue.get("servesCuisine"))]
+    items = {}
+    visited = set()
+    def visit(node, depth=0):
+        if depth > 7 or len(visited) >= 250 or len(items) >= 12:
+            return
+        if isinstance(node, str):
+            node = by_id.get(node)
+        if not isinstance(node, dict):
+            return
+        if isinstance(node.get("@id"), str) and not node.get("@type"):
+            node = by_id.get(node["@id"], node)
+        if id(node) in visited:
+            return
+        visited.add(id(node))
+        if "menuitem" in types(node):
+            item = clean(node.get("name"))
+            if item and item.casefold() not in {"gift card", "gift cards", "gift certificate"}:
+                items.setdefault(item.casefold(), item)
+            return
+        for key in ("hasMenu", "menu", "hasMenuSection", "hasMenuItem"):
+            for child in many(node.get(key)):
+                visit(child, depth + 1)
+    visit(venue)
+    menu = venue.get("hasMenu") or venue.get("menu")
+    if isinstance(menu, dict):
+        menu = menu.get("url")
+    return {"items": list(items.values()), "cuisines": list(filter(None, cuisines))[:5],
+            "url": menu if isinstance(menu, str) else None}
+
+
+def menu_link(site, value):
+    """An explicit same-site menu can be displayed without fetching it."""
+    if not site or not isinstance(value, str) or not value.strip() or len(value) > 500:
+        return None
+    try:
+        value = value.strip()
+        if not any(ch in value for ch in "/.#?") and value.lower() not in ("menu", "menus"):
+            return None
+        link = urllib.parse.urljoin(site, value)
+        parsed = urllib.parse.urlparse(link)
+        if (parsed.scheme == "https" and parsed.hostname and not parsed.username
+                and not parsed.password and not re.search(r'[\s<>"\\]', link)
+                and parsed.hostname.removeprefix("www.") == (urllib.parse.urlparse(site).hostname or "").removeprefix("www.")):
+            return link
+    except ValueError:
+        pass
+    return None
+
+
+def published_menu_on(site, page):
+    """A menu link is useful even if the venue has no structured dishes."""
+    if not site or not page or "menu" not in page.lower():
+        return None
+    for match in LINK_RX.finditer(page):
+        href = html_lib.unescape(match.group(1)).strip()
+        if not re.search(r"(?:^|/)(?:dinner-|food-)?menus?(?:\.html?|\.pdf)?/?(?:[?#]|$)", href, re.I):
+            continue
+        link = menu_link(site, href)
+        if link and not looks_like_ordering(link):
+            return link
     return None
 
 
@@ -667,7 +772,7 @@ def business_detail_lines(tags, website_phone=None):
 
 
 def links_for(tags, session_delay=0.5):
-    """(order_url, booking_url, site, website_phone) from one page fetch.
+    """Order, booking, site, phone and food facts from the existing page fetch.
 
     All three come out of the same request on purpose. The page fetch is the
     expensive and impolite half of this job — we are a guest on somebody's
@@ -686,6 +791,7 @@ def links_for(tags, session_delay=0.5):
     order = None
     booking = None
     website_phone = None
+    food = {}
 
     # OSM sometimes carries either outright. Cheapest possible answer, no fetch.
     for k in ("website:menu", "contact:menu", "menu:url", "order:url"):
@@ -709,7 +815,7 @@ def links_for(tags, session_delay=0.5):
     if site and not site.startswith("http"):
         site = "https://" + site
     if not site:
-        return order, booking, None, None
+        return order, booking, None, None, {}
 
     # A Facebook page is not a domain a restaurant can prove it owns, and
     # emitting it as "Website:" would put facebook.com in front of the claim
@@ -729,7 +835,16 @@ def links_for(tags, session_delay=0.5):
     html, final = fetch_page(site)
     time.sleep(session_delay)
     if own_site:
-        website_phone = phone_from_official_html(html)
+        nodes = list(official_nodes(html))
+        website_phone = phone_from_official_html(html, nodes)
+        if final and final.startswith("https://"):
+            try:
+                if (urllib.parse.urlparse(final).hostname or "").removeprefix("www.") == host.removeprefix("www."):
+                    food = published_food(nodes, tags)
+                    food["source"] = (menu_link(final, food.get("url")) or published_menu_on(final, html)
+                                      or (final if food.get("items") else None))
+            except (TypeError, ValueError):
+                pass
     if not order:
         order = order_link_on(final, html)
     if not booking:
@@ -768,10 +883,18 @@ def links_for(tags, session_delay=0.5):
                 order = refined
     if booking and destination_verdict(booking) == "dead":
         booking = None
-    return order, booking, own_site, website_phone
+    if not food.get("source"):
+        for key in ("website:menu", "contact:menu", "menu:url"):
+            value = tags.get(key)
+            if value and value.startswith(("https://", "/")) and value != order:
+                link = menu_link(own_site, value)
+                if link:
+                    food["source"] = link
+                    break
+    return order, booking, own_site, website_phone, food
 
 
-def to_events(el, area, order_url, hours, days_ahead, booking_url=None, site=None, website_phone=None):
+def to_events(el, area, order_url, hours, days_ahead, booking_url=None, site=None, website_phone=None, food=None):
     """One NormalizedEvent per open-day in the window ahead.
 
     Each is a real, bounded slot rather than a permanent pin, because that is
@@ -811,6 +934,12 @@ def to_events(el, area, order_url, hours, days_ahead, booking_url=None, site=Non
     if site:
         lines.append(f"🌐 Website: {site}")
     lines.extend(business_detail_lines(tags, website_phone))
+    if food and not tags.get("cuisine") and food.get("cuisines"):
+        lines.append("🍴 Cuisine: " + " · ".join(food["cuisines"]))
+    if food and food.get("source"):
+        if food.get("items"):
+            lines.append("🍲 Dishes: " + " · ".join(food["items"]))
+        lines.append("📖 Menu: " + food["source"])
     body = ("\n".join(lines) + "\n\n") if lines else ""
     # THE HUB'S NAME IS NOT THE VENUE'S TOWN — here too. `city=` below stopped
     # inventing one, and this sentence went on doing it: the description is
@@ -915,7 +1044,7 @@ def to_events(el, area, order_url, hours, days_ahead, booking_url=None, site=Non
 
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="Import OSM takeaway places that have a real order link.")
+    ap = argparse.ArgumentParser(description="Import food venues with orders, reservations or published dishes.")
     ap.add_argument("--config", default="osm_food_sources.json")
     ap.add_argument("--store", default="feeds_events.json")
     ap.add_argument("--only", help="one area by name (substring)")
@@ -955,7 +1084,7 @@ def main(argv=None):
     # and moving the cursor would skip places nobody examined.
     store = None if (a.dry_run or a.warm_cache) else EventStore(a.store)
     cursor = load_cursor()
-    tot_seen = tot_hours = tot_order = tot_booking = tot_events = 0
+    tot_seen = tot_hours = tot_order = tot_booking = tot_events = tot_menus = 0
     # One clock for the whole run, not one per area: the budget being spent is
     # the JOB's, and an area that starts late is exactly the one that must not
     # overrun. Set from --max-minutes; 0 means no limit, which is what a local
@@ -1060,23 +1189,19 @@ def main(argv=None):
                 break
             examined += 1
             try:
-                url, booking, site, website_phone = links_for(el.get("tags", {}))
+                url, booking, site, website_phone, food = links_for(el.get("tags", {}))
             except Exception:
-                url, booking, site, website_phone = None, None, None, None
-            # A PUBLISHED WAY TO TRANSACT is still the bar — a restaurant merely
-            # existing is not a listing, which is what lets outreach honestly say
-            # nobody at the venue put this here. Booking a table meets that bar
-            # exactly as ordering does: it is a time, a seat and a commitment,
-            # and it is arguably more of an event than a pickup order. So the
-            # gate widens by one door rather than loosening.
-            if not (url or booking):
+                url, booking, site, website_phone, food = None, None, None, None, {}
+            if not (url or booking or food.get("items")):
                 continue
+            if food.get("items"):
+                tot_menus += 1
             if url:
                 tot_order += 1
             if booking:
                 tot_booking += 1
             for nev in to_events(el, area, url, hrs, a.days_ahead,
-                                 booking_url=booking, site=site, website_phone=website_phone):
+                                 booking_url=booking, site=site, website_phone=website_phone, food=food):
                 # to_events sets the fingerprint from the OSM identity, with no
                 # date in it — that is what makes a re-run UPDATE the venue's
                 # row instead of adding another. Overwriting it with
@@ -1116,7 +1241,7 @@ def main(argv=None):
               f"no websites fetched", flush=True)
         return 0
     print(f"[osm-food] done: {tot_seen} places seen · {tot_hours} readable · "
-          f"{tot_order} with an order link · {tot_booking} bookable · {tot_events} slots"
+          f"{tot_order} with an order link · {tot_booking} bookable · {tot_menus} published menus · {tot_events} slots"
           + (" (dry run, nothing written)" if a.dry_run else ""))
     return 0
 
