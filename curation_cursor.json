@@ -1,6 +1,6 @@
 {
  "civic": {
-  "country": "IN",
+  "country": "PT",
   "offset": 2140,
   "offsets": {
    "AE": 13,
@@ -26,10 +26,10 @@
    "NL": 360,
    "NO": 360,
    "NZ": 0,
-   "PT": 360,
+   "PT": 480,
    "SE": 120,
    "SI": 292,
-   "US": 2661,
+   "US": 2662,
    "ZA": 400
   },
   "visited": [
@@ -248,8 +248,8 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 140,
-  "metro_key": "FR:Grenoble",
+  "metro": 162,
+  "metro_key": "AU:Hobart",
   "stuck": {}
  },
  "osm|community_centre,library": {
@@ -264,21 +264,21 @@
  },
  "socrata": {
   "art events": 0,
-  "community events": 0,
-  "events": 400,
+  "community events": 100,
+  "events": 500,
   "farmers markets": 0,
   "festivals": 0,
   "fitness classes": 0,
   "library events": 0,
-  "library programs": 100,
-  "parks events": 100,
+  "library programs": 200,
+  "parks events": 0,
   "races permits": 0,
   "recreation classes": 0,
-  "recreation programs": 100,
+  "recreation programs": 200,
   "road races": 0,
-  "special events": 100,
-  "volunteer": 300,
-  "wellness programs": 400,
-  "youth programs": 200
+  "special events": 200,
+  "volunteer": 0,
+  "wellness programs": 500,
+  "youth programs": 0
  }
 }

@@ -42692,6 +42692,63 @@
         "lon": 2.7874212
       },
       "_metro": "Lille, France"
+    },
+    {
+      "name": "Rumor's Comedy Club",
+      "category": "theater",
+      "_found": "osm:theatre -> jsonld-event",
+      "listing": [
+        "https://rumorscomedyclub.com/events/1781563376302"
+      ],
+      "link_pattern": "https://rumorscomedyclub\\.com/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Rumor's Comedy Club",
+        "address": "2025 Corydon Avenue",
+        "city": "Winnipeg",
+        "region": "MB",
+        "postal_code": "R3P 0N5",
+        "lat": 49.8677034,
+        "lon": -97.2138986
+      },
+      "_metro": "Winnipeg, Canada"
+    },
+    {
+      "name": "Health Sciences Library",
+      "category": "learning",
+      "_found": "osm:library -> jsonld-event",
+      "listing": [
+        "https://hsl.mcmaster.ca/events/"
+      ],
+      "link_pattern": "https://hsl\\.mcmaster\\.ca/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Health Sciences Library",
+        "postal_code": "L8S 4K1",
+        "lat": 43.2600733,
+        "lon": -79.9184856,
+        "street_hint": "1280 Main Street West",
+        "aliases": [
+          "HSL"
+        ]
+      },
+      "_metro": "Hamilton, Canada"
+    },
+    {
+      "name": "Chinese Garden of Friendship",
+      "category": "outdoors",
+      "_found": "osm:garden -> jsonld-event",
+      "listing": [
+        "https://www.darlingharbour.com/whats-on/events/kids-scavenger-hunt"
+      ],
+      "link_pattern": "https://www\\.darlingharbour\\.com/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Chinese Garden of Friendship",
+        "lat": -33.876483,
+        "lon": 151.2026126
+      },
+      "_metro": "Sydney, Australia"
     }
   ],
   "_not_included": {

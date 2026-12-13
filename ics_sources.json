@@ -81261,5 +81261,32 @@
       "pin_unnamed": false
     },
     "_metro": "Lille, France"
+  },
+  {
+    "name": "Bucelas",
+    "category": "community",
+    "_found": "civic:city -> my-calendar",
+    "url": "https://jf-bucelas.pt/?feed=my-calendar-ics",
+    "geocode_suffix": ", Bucelas, Portugal",
+    "limit": 300,
+    "_metro": "Bucelas, Portugal"
+  },
+  {
+    "name": "Bibliothèque de Brossard Georgette-Lepage",
+    "category": "learning",
+    "_found": "osm:library -> events-manager",
+    "url": "https://biblio.brossard.ca/programme-biblio-famille/?ical=1",
+    "geocode_suffix": ", Brossard",
+    "limit": 300,
+    "venue": {
+      "name": "Bibliothèque de Brossard Georgette-Lepage",
+      "city": "Brossard",
+      "postal_code": "J4X 2A4",
+      "lat": 45.4551469,
+      "lon": -73.4682277,
+      "street_hint": "7855 Avenue San-Francisco",
+      "pin_unnamed": false
+    },
+    "_metro": "Montreal, Canada"
   }
 ]
