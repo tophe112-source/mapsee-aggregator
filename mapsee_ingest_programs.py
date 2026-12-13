@@ -220,8 +220,13 @@ def _occurrences(weekdays: List[int], horizon_days: int, s_start, s_end,
     return out
 
 
+_SITE_DATE_KEYS = frozenset(("days", "months", "season_start", "season_end", "exclude_dates"))
+
+
 def _site_dates(site: Dict[str, Any], dates: List) -> List:
     """The programme's dates this one site keeps (its narrowing rules, header)."""
+    if not dates or _SITE_DATE_KEYS.isdisjoint(site):
+        return dates.copy()
     only_days = _weekdays(site["days"]) if site.get("days") else None
     only_months = site.get("months")
     first, last = _as_date(site.get("season_start")), _as_date(site.get("season_end"))
@@ -230,11 +235,10 @@ def _site_dates(site: Dict[str, Any], dates: List) -> List:
             if (only_days is None or d.weekday() in only_days)
             and (not only_months or d.month in only_months)
             and (not first or d >= first) and (not last or d <= last)
-            and d.isoformat() not in closed]
+            and (not closed or d.isoformat() not in closed)]
 
 
-_STANDING_SCHEDULE_KEYS = frozenset(("season_start", "season_end", "nth", "months", "rule", "days", "exclude_dates"))
-_STANDING_SITE_DATE_KEYS = _STANDING_SCHEDULE_KEYS | {"exclude_dates"}
+_STANDING_SCHEDULE_KEYS = _SITE_DATE_KEYS | {"nth", "rule"}
 _HHMM = re.compile(r"^(?:[01]\d|2[0-3]):[0-5]\d$")
 
 
@@ -289,7 +293,7 @@ def _standing_events(prog: Dict[str, Any], session) -> List[NormalizedEvent]:
     label = "program:" + str(prog.get("name", "program")).lower().replace(" ", "-")
     out: List[NormalizedEvent] = []
     for site in sites:
-        if _STANDING_SITE_DATE_KEYS.intersection(site):
+        if _STANDING_SCHEDULE_KEYS.intersection(site):
             raise ValueError(f"standing site {site.get('name')!r} cannot use seasonal/monthly/date rules")
         weekly = _standing_weekly_hours(site.get("recurring_days"))
         sname = (site.get("name") or "").strip()

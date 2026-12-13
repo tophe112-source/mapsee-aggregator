@@ -1,5 +1,18 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Seattle shore concerts and museum days, Cape Town Waterfront (December 13, 2026).**
+  Seattle Parks lists six remaining free bonfires. Argosy gives the choir
+  and 20-minute set at each park. In Volunteer Park the December 19 meetup
+  at 3 p.m. occupies one hour of a seven-hour free museum day. Keep both.
+  The Waterfront's Mini Explorers calendar narrows Santa's hours to ten
+  dates and gives two Zip Zap shows on each of eight days. Give the shows
+  distinct titles because the fingerprint omits the hour. Six programs
+  replayed as the same 36 rows with images.
+  Across 97 programs on December 13, skipping unused date filters and
+  formatting dates only for closures cut median local filtering time for
+  810 sites from 2.325 to 1.229 ms. All 1,975 rows matched with geocoding
+  disabled, as did each site's dates over a 365-day test window.
+
 - **Seattle daytime admission and carousel hours, four Tasmanian carol nights (December 12, 2026).**
   The Conservatory calendar did not yet show January 7. The visit page and FAQ
   confirm free admission on the first Thursday of every month, 10 a.m. to

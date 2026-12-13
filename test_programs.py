@@ -233,8 +233,9 @@ live_programs = json.loads(Path("program_sources.json").read_text(encoding="utf-
 actual_visit_configs = {p.get("name") for p in live_programs if p.get("listing_type") == "visit_window"}
 conservatory_name = "Free First Thursdays (Volunteer Park Conservatory, December 2026)"
 monthly_conservatory_name = "Free First Thursdays (Volunteer Park Conservatory, Seattle)"
-check(actual_visit_configs == expected_visit_configs | {conservatory_name, monthly_conservatory_name},
-      "the sixteen curated visits opt into visit_window")
+museum_name = "Free Third Saturdays (Seattle Asian Art Museum, Volunteer Park)"
+check(actual_visit_configs == expected_visit_configs | {conservatory_name, monthly_conservatory_name, museum_name},
+      "the seventeen curated visits opt into visit_window")
 unmarked_event_configs = {"Seattle Free Summer Meals", "Free Guided Gallery Tour: Tour for Tots",
                           "Tauranga Civic Choir", "Harp over the Harbour"}
 check(all("listing_type" not in p for p in live_programs if p.get("name") in unmarked_event_configs),
@@ -276,6 +277,31 @@ check(len(january) == 1 and january[0].start_utc == "2027-01-07T18:00:00Z"
       and january[0].source_details.get("free") is True and january[0].poster_image_url,
       "the recurring daytime visit starts with January's first Thursday and carries the series art")
 tagged_events.extend(january)
+with patch.dict(os.environ, {"MAPSEE_TODAY": "20261213"}):
+    museum = P.program_events(next(p for p in live_programs if p["name"] == museum_name), NoNetwork())
+    circus = [e for p in live_programs if p["name"].startswith("Cape Town Zip Zap Circus ")
+              for e in P.program_events(p, NoNetwork())]
+    bonfires = P.program_events(next(p for p in live_programs if p["name"] == "Seattle Parks Christmas Ship Bonfires 2026"),
+                                NoNetwork())
+    santa = P.program_events(next(p for p in live_programs if p["name"] == "V&A Waterfront Santa and Elves 2026"),
+                             NoNetwork())
+check([r.start_local[:10] for r in museum] == ["2026-12-19", "2027-01-16", "2027-02-20"]
+      and all(r.start_local[11:16] == "10:00" and r.end_local[11:16] == "17:00" for r in museum),
+      "the museum has three third-Saturday windows in Volunteer Park")
+tagged_events.extend(museum)
+show_days = [f"2026-12-{d}" for d in range(21, 25)] + [f"2027-01-{d:02}" for d in range(3, 7)]
+check(len(circus) == len({e.fingerprint for e in circus}) == 16
+      and {e.start_utc for e in circus} == {f"{d}T{h}:00:00Z" for d in show_days for h in (13, 16)},
+      "both Cape Town shows survive on eight dates with no shows during the holiday break")
+check(len(bonfires) == 6 and bonfires[0].start_utc == "2026-12-14T03:45:00Z"
+      and bonfires[-1].end_utc == "2026-12-24T05:30:00Z",
+      "six Seattle shoreline performances keep their own evening and afternoon times")
+check(len(santa) == 10 and santa[0].start_local[:16] == "2026-12-15T14:00"
+      and all(e.start_local[11:16] == "10:00" for e in santa[1:])
+      and all(e.end_local[11:16] == "17:00" for e in santa),
+      "Santa arrives on the 15th and photo hours end before the elves program closes")
+check(all(e.source_details.get("free") and e.poster_image_url for e in museum + circus + bonfires + santa),
+      "the Seattle and Cape Town programs keep their free entry and artwork")
 closing = {r.start_local[:10]: r.end_local[11:16] for r in rides}
 check(len(rides) == len(closing) == 22 and "2026-12-25" not in closing
       and all(end == ("15:00" if day in ("2026-12-24", "2026-12-31") else "20:00")

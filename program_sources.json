@@ -4044,5 +4044,379 @@
         "poster_image_url": "https://assets.huonvalley.tas.gov.au/uploads/2026/11/Family-Carols-16x9-1.png"
       }
     ]
+  },
+  {
+    "name": "Seattle Parks Christmas Ship Bonfires 2026",
+    "title_prefix": "Christmas Ship Choir & Bonfire",
+    "category": "music",
+    "categories": [
+      "community",
+      "kids"
+    ],
+    "url": "https://parkways.seattle.gov/2026/11/10/2026-christmas-ships-and-free-bonfires-at-seattle-parks/",
+    "_source": "https://www.argosycruises.com/christmas-ship-festival-schedule/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-13",
+    "season_end": "2026-12-23",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 35,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Sing along from shore at a free Seattle Parks bonfire. The times shown are for the choir performance from the Christmas Ship. No boat ticket is needed.",
+    "_measured": "2026-12-13. Seattle Parks names six remaining shore stops. Argosy confirms each 20-minute set and choir. The 2026 city graphic covers the whole series.",
+    "sites": [
+      {
+        "name": "Stan Sayres Memorial Park",
+        "address": "3808 Lake Washington Blvd S",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "United States",
+        "lat": 47.57117,
+        "lon": -122.27714,
+        "coords_exact": true,
+        "_coords": "https://response-jtti.s3.us-west-2.amazonaws.com/wp-content/uploads/sites/5/2024/03/30131947/Response-Strategies-Priorities_optimizedPDF.pdf#page=141",
+        "start": "19:45",
+        "end": "20:05",
+        "poster_image_url": "https://parkways.seattle.gov/wp-content/uploads/sites/25/2026/11/Christmas-Ship-Bonfires_Graphic-2026.png",
+        "season_start": "2026-12-13",
+        "season_end": "2026-12-13",
+        "notes": "Featuring Pacific Sound Chorus."
+      },
+      {
+        "name": "Madison Park",
+        "address": "4201 E Madison St",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "United States",
+        "lat": 47.6356,
+        "lon": -122.27646,
+        "coords_exact": true,
+        "_coords": "https://mapcarta.com/W42729416",
+        "start": "14:35",
+        "end": "14:55",
+        "poster_image_url": "https://parkways.seattle.gov/wp-content/uploads/sites/25/2026/11/Christmas-Ship-Bonfires_Graphic-2026.png",
+        "season_start": "2026-12-19",
+        "season_end": "2026-12-19",
+        "notes": "Featuring Emerald City Voices."
+      },
+      {
+        "name": "Warren G. Magnuson Park",
+        "address": "7400 Sand Point Way NE",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "United States",
+        "lat": 47.67961,
+        "lon": -122.25736,
+        "coords_exact": true,
+        "_coords": "https://response-jtti.s3.us-west-2.amazonaws.com/wp-content/uploads/sites/5/2024/03/30121906/Economic-Resources-at-Risk.pdf#page=8",
+        "start": "17:35",
+        "end": "17:55",
+        "poster_image_url": "https://parkways.seattle.gov/wp-content/uploads/sites/25/2026/11/Christmas-Ship-Bonfires_Graphic-2026.png",
+        "season_start": "2026-12-19",
+        "season_end": "2026-12-19",
+        "notes": "Featuring Emerald City Voices."
+      },
+      {
+        "name": "Matthews Beach Park",
+        "address": "5100 NE 93rd St",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "United States",
+        "lat": 47.69631,
+        "lon": -122.27405,
+        "coords_exact": true,
+        "_coords": "https://response-jtti.s3.us-west-2.amazonaws.com/wp-content/uploads/sites/5/2024/03/30121906/Economic-Resources-at-Risk.pdf#page=8",
+        "start": "14:35",
+        "end": "14:55",
+        "poster_image_url": "https://parkways.seattle.gov/wp-content/uploads/sites/25/2026/11/Christmas-Ship-Bonfires_Graphic-2026.png",
+        "season_start": "2026-12-21",
+        "season_end": "2026-12-21",
+        "notes": "Featuring Choir of the Sound."
+      },
+      {
+        "name": "Madrona Beach Park",
+        "address": "853 Lake Washington Blvd",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "United States",
+        "lat": 47.61023,
+        "lon": -122.28562,
+        "coords_exact": true,
+        "_coords": "https://response-jtti.s3.us-west-2.amazonaws.com/wp-content/uploads/sites/5/2024/03/30121906/Economic-Resources-at-Risk.pdf#page=8",
+        "start": "20:40",
+        "end": "21:00",
+        "poster_image_url": "https://parkways.seattle.gov/wp-content/uploads/sites/25/2026/11/Christmas-Ship-Bonfires_Graphic-2026.png",
+        "season_start": "2026-12-22",
+        "season_end": "2026-12-22",
+        "notes": "Featuring Jet Cities Chorus."
+      },
+      {
+        "name": "Gas Works Park",
+        "address": "2101 N Northlake Way",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "United States",
+        "lat": 47.6463,
+        "lon": -122.336,
+        "coords_exact": true,
+        "_coords": "https://www.wta.org/go-hiking/hikes/gas-works-park",
+        "start": "21:10",
+        "end": "21:30",
+        "poster_image_url": "https://parkways.seattle.gov/wp-content/uploads/sites/25/2026/11/Christmas-Ship-Bonfires_Graphic-2026.png",
+        "season_start": "2026-12-23",
+        "season_end": "2026-12-23",
+        "notes": "Featuring The Dickens Carolers."
+      }
+    ]
+  },
+  {
+    "name": "Free Third Saturdays (Seattle Asian Art Museum, Volunteer Park)",
+    "title_prefix": "Free Third Saturday",
+    "category": "arts",
+    "categories": [
+      "community",
+      "learning"
+    ],
+    "url": "https://seattleartmuseum.org/visit/seattle-asian-art-museum",
+    "_source": "https://www.parentmap.com/calendar/free-third-saturday-at-seattle-asian-art-museum/2026-12-19/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-19",
+    "season_end": "2027-02-20",
+    "days": "Saturday",
+    "horizon_days": 78,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Free admission for everyone on the third Saturday. Explore the galleries in Volunteer Park. Get a ticket online or at the museum.",
+    "_measured": "2026-12-13. Three advertised Saturdays from 10 a.m. to 5 p.m. The December 19 meetup at 3 p.m. is a separate activity. ParentMap supplies the program photo.",
+    "sites": [
+      {
+        "name": "Seattle Asian Art Museum",
+        "address": "1400 E Prospect St",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "United States",
+        "lat": 47.62847190136,
+        "lon": -122.314485424315,
+        "coords_exact": true,
+        "_coords": "https://mapsee.me/e/009ca78d-98d8-4036-b6e5-e84a6152c469",
+        "start": "10:00",
+        "end": "17:00",
+        "poster_image_url": "https://www.parentmap.com/wp-content/uploads/2026/09/8c4e65da7180457abf84b3d9a04b81c0.800.jpg"
+      }
+    ],
+    "nth": 3,
+    "free_for": "everyone",
+    "listing_type": "visit_window"
+  },
+  {
+    "name": "Cape Town Zip Zap Circus Matinee 2026–27",
+    "title_prefix": "Zip Zap Circus Matinee",
+    "category": "kids",
+    "categories": [
+      "community",
+      "arts"
+    ],
+    "url": "https://explore.waterfront.co.za/kids/events/",
+    "_source": "https://www.waterfront.co.za/articles/neighbourhood-newsroom-11-december-2026",
+    "timezone": "Africa/Johannesburg",
+    "season_start": "2026-12-21",
+    "season_end": "2027-01-06",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 35,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "ZAR"
+    },
+    "blurb": "Watch jugglers and acrobats perform at the open-air V&A Waterfront Amphitheatre. This family circus show is free.",
+    "_measured": "2026-12-13. Two 45-minute shows each day over two four-day runs. Distinct titles keep both performances at the same venue. The Mini Explorers calendar supplies the circus photo.",
+    "sites": [
+      {
+        "name": "V&A Waterfront Amphitheatre",
+        "address": "Amphitheatre, V&A Waterfront",
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "lat": -33.90488,
+        "lon": 18.420094,
+        "coords_exact": true,
+        "_coords": "https://www.cape-town-heritage.co.za/landmark/v-a-waterfront-amphitheatre.html",
+        "start": "15:00",
+        "end": "15:45",
+        "poster_image_url": "https://explore.waterfront.co.za/kids/wp-content/uploads/sites/3/2026/12/ZipZag-18-scaled.jpg",
+        "season_start": "2026-12-21",
+        "season_end": "2026-12-24"
+      },
+      {
+        "name": "V&A Waterfront Amphitheatre",
+        "address": "Amphitheatre, V&A Waterfront",
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "lat": -33.90488,
+        "lon": 18.420094,
+        "coords_exact": true,
+        "_coords": "https://www.cape-town-heritage.co.za/landmark/v-a-waterfront-amphitheatre.html",
+        "start": "15:00",
+        "end": "15:45",
+        "poster_image_url": "https://explore.waterfront.co.za/kids/wp-content/uploads/sites/3/2026/12/ZipZag-18-scaled.jpg",
+        "season_start": "2027-01-03",
+        "season_end": "2027-01-06"
+      }
+    ]
+  },
+  {
+    "name": "Cape Town Zip Zap Circus Evening Show 2026–27",
+    "title_prefix": "Zip Zap Circus Evening Show",
+    "category": "kids",
+    "categories": [
+      "community",
+      "arts"
+    ],
+    "url": "https://explore.waterfront.co.za/kids/events/",
+    "_source": "https://www.waterfront.co.za/articles/neighbourhood-newsroom-11-december-2026",
+    "timezone": "Africa/Johannesburg",
+    "season_start": "2026-12-21",
+    "season_end": "2027-01-06",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 35,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "ZAR"
+    },
+    "blurb": "Watch jugglers and acrobats perform at the open-air V&A Waterfront Amphitheatre. This family circus show is free.",
+    "_measured": "2026-12-13. Two 45-minute shows each day over two four-day runs. Distinct titles keep both performances at the same venue. The Mini Explorers calendar supplies the circus photo.",
+    "sites": [
+      {
+        "name": "V&A Waterfront Amphitheatre",
+        "address": "Amphitheatre, V&A Waterfront",
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "lat": -33.90488,
+        "lon": 18.420094,
+        "coords_exact": true,
+        "_coords": "https://www.cape-town-heritage.co.za/landmark/v-a-waterfront-amphitheatre.html",
+        "start": "18:00",
+        "end": "18:45",
+        "poster_image_url": "https://explore.waterfront.co.za/kids/wp-content/uploads/sites/3/2026/12/ZipZag-18-scaled.jpg",
+        "season_start": "2026-12-21",
+        "season_end": "2026-12-24"
+      },
+      {
+        "name": "V&A Waterfront Amphitheatre",
+        "address": "Amphitheatre, V&A Waterfront",
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "lat": -33.90488,
+        "lon": 18.420094,
+        "coords_exact": true,
+        "_coords": "https://www.cape-town-heritage.co.za/landmark/v-a-waterfront-amphitheatre.html",
+        "start": "18:00",
+        "end": "18:45",
+        "poster_image_url": "https://explore.waterfront.co.za/kids/wp-content/uploads/sites/3/2026/12/ZipZag-18-scaled.jpg",
+        "season_start": "2027-01-03",
+        "season_end": "2027-01-06"
+      }
+    ]
+  },
+  {
+    "name": "V&A Waterfront Santa and Elves 2026",
+    "title_prefix": "Meet Santa and the Elves",
+    "category": "kids",
+    "categories": [
+      "community"
+    ],
+    "url": "https://explore.waterfront.co.za/kids/events/",
+    "_source": "https://www.waterfront.co.za/articles/neighbourhood-newsroom-11-december-2026",
+    "timezone": "Africa/Johannesburg",
+    "season_start": "2026-12-15",
+    "season_end": "2026-12-24",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 35,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "ZAR"
+    },
+    "blurb": "Meet Santa and his elves at Centre Court inside Victoria Wharf. The family visit is free.",
+    "_measured": "2026-12-13. The organizer specifies ten Santa dates within the longer elves program. The arrival and photos form one visit on December 15. Photos finish at 17:00 each day.",
+    "sites": [
+      {
+        "name": "Victoria Wharf Shopping Centre",
+        "address": "Centre Court, Victoria Wharf Shopping Centre, V&A Waterfront",
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "lat": -33.90349,
+        "lon": 18.42048,
+        "coords_exact": true,
+        "_coords": "https://mapcarta.com/W8035431",
+        "start": "14:00",
+        "end": "17:00",
+        "poster_image_url": "https://explore.waterfront.co.za/kids/wp-content/uploads/sites/3/2026/12/e575798fef2313e06bb42b41330bfbb5bb54ad88-6000x4000-1.avif",
+        "season_start": "2026-12-15",
+        "season_end": "2026-12-15",
+        "notes": "Join the welcome between the Amphitheatre and the Kids Play Area at 14:00. Follow Santa to Centre Court for photos until 17:00."
+      },
+      {
+        "name": "Victoria Wharf Shopping Centre",
+        "address": "Centre Court, Victoria Wharf Shopping Centre, V&A Waterfront",
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "lat": -33.90349,
+        "lon": 18.42048,
+        "coords_exact": true,
+        "_coords": "https://mapcarta.com/W8035431",
+        "start": "10:00",
+        "end": "17:00",
+        "poster_image_url": "https://explore.waterfront.co.za/kids/wp-content/uploads/sites/3/2026/12/e575798fef2313e06bb42b41330bfbb5bb54ad88-6000x4000-1.avif",
+        "season_start": "2026-12-16",
+        "season_end": "2026-12-24",
+        "notes": "Santa is available for photos from 10:00 to 17:00."
+      }
+    ]
+  },
+  {
+    "name": "V&A Waterfront Music and Record Fair December 2026",
+    "title_prefix": "V&A Music & Record Fair",
+    "category": "market",
+    "categories": [
+      "music",
+      "community"
+    ],
+    "url": "https://www.waterfront.co.za/articles/neighbourhood-newsroom-11-december-2026",
+    "_source": "https://www.capetownisawesome.com/events/waterfront-record-fair-2026-12-19/",
+    "timezone": "Africa/Johannesburg",
+    "season_start": "2026-12-19",
+    "season_end": "2026-12-19",
+    "days": "Saturday",
+    "horizon_days": 35,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "ZAR"
+    },
+    "blurb": "Meet vinyl collectors and browse record stalls on the upper level of The Watershed. Admission is free. Records are sold separately.",
+    "_measured": "2026-12-13. The December 11 Waterfront bulletin confirms four hours of free entry on December 19 and supplies the record fair photo. The local calendar specifies the upper level.",
+    "sites": [
+      {
+        "name": "The Watershed",
+        "address": "Upper Level, The Watershed, Dock Rd, V&A Waterfront",
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "lat": -33.90703,
+        "lon": 18.41848,
+        "coords_exact": true,
+        "_coords": "https://mapcarta.com/W39086350",
+        "start": "10:00",
+        "end": "14:00",
+        "poster_image_url": "https://cdn.sanity.io/images/wrpjy8u8/production/4b97e26e8b7e602d2fc3c895afff9e0691db1670-6720x4480.jpg?auto=format&fit=clip&q=85&w=2048"
+      }
+    ]
   }
 ]
