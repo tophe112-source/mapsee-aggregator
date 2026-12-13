@@ -42642,6 +42642,56 @@
         "lon": 7.1496512
       },
       "_metro": "Essen, Germany"
+    },
+    {
+      "name": "Centre Social et Culturel des Blagis (CSCB)",
+      "category": "community",
+      "_found": "osm:community_centre -> wix",
+      "listing": [
+        "https://www.cscbsceaux.com/agenda"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Centre Social et Culturel des Blagis (CSCB)",
+        "lat": 48.7848484,
+        "lon": 2.3009045
+      },
+      "_metro": "Paris, France"
+    },
+    {
+      "name": "Théâtre du Châtelet",
+      "category": "theater",
+      "_found": "osm:theatre -> jsonld-event",
+      "listing": [
+        "https://www.chatelet.com/programmation/26-27/le-grand-show/"
+      ],
+      "link_pattern": "https://www\\.chatelet\\.com/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Théâtre du Châtelet",
+        "address": "1 Place du Châtelet",
+        "lat": 48.8577971,
+        "lon": 2.3462634
+      },
+      "_metro": "Paris, France"
+    },
+    {
+      "name": "Centre Ressource du Développement Durable",
+      "category": "community",
+      "_found": "osm:ngo -> jsonld-event",
+      "listing": [
+        "https://cerdd.org/actualites/agenda/rencontre-regionale-du-reseau-compost-citoyen-hauts-de-france/57f1260c-f3e7-4eaa-8cf3-aec1a5643769"
+      ],
+      "link_pattern": "https://cerdd\\.org/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Centre Ressource du Développement Durable",
+        "lat": 50.4423335,
+        "lon": 2.7874212
+      },
+      "_metro": "Lille, France"
     }
   ],
   "_not_included": {

@@ -81235,5 +81235,31 @@
     "geocode_suffix": ", Bremen, Germany",
     "limit": 300,
     "_metro": "Bremen, Germany"
+  },
+  {
+    "name": "Théâtre Thénardier",
+    "category": "theater",
+    "_found": "osm:theatre -> events-manager",
+    "url": "https://theatre-thenardier.com/agenda/?ical=1",
+    "geocode_suffix": ", Paris, France",
+    "limit": 300,
+    "_metro": "Paris, France"
+  },
+  {
+    "name": "Quai des Transitions",
+    "category": "community",
+    "_found": "osm:social_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c_c913922e4dfab3bad23fc0e5ed4754900c5a5aa09c8360b2e1900b10e91576a0%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Lomme",
+    "limit": 300,
+    "venue": {
+      "name": "Quai des Transitions",
+      "city": "Lomme",
+      "postal_code": "59160",
+      "lat": 50.6436674,
+      "lon": 3.0115301,
+      "pin_unnamed": false
+    },
+    "_metro": "Lille, France"
   }
 ]

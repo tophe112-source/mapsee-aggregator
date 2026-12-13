@@ -248,8 +248,8 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 127,
-  "metro_key": "DE:Hannover",
+  "metro": 140,
+  "metro_key": "FR:Grenoble",
   "stuck": {}
  },
  "osm|community_centre,library": {
