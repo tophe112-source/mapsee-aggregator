@@ -81394,5 +81394,50 @@
       "pin_unnamed": false
     },
     "_metro": "Cardiff, United Kingdom"
+  },
+  {
+    "name": "Alliance — Alliance Senior Center",
+    "category": "community",
+    "url": "https://www.cityofalliance.net/common/modules/iCalendar/iCalendar.aspx?catID=26&feed=calendar",
+    "geocode_suffix": ", Alliance, Nebraska",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Alliance Senior Center]",
+    "_metro": "Alliance, Nebraska",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Cuero — Main Calendar",
+    "category": "community",
+    "url": "https://www.cityofcuero.com/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+    "geocode_suffix": ", Cuero, Texas",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Main Calendar]",
+    "_metro": "Cuero, Texas",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "American Indian Community House",
+    "category": "community",
+    "_found": "osm:community_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/aichcalendar%40aich.org/public/basic.ics",
+    "geocode_suffix": ", New York, United States",
+    "limit": 300,
+    "venue": {
+      "name": "American Indian Community House",
+      "lat": 40.7156911,
+      "lon": -73.9934147,
+      "street_hint": "39 Eldridge Street",
+      "pin_unnamed": false
+    },
+    "_metro": "New York, United States"
+  },
+  {
+    "name": "Far Roackaway Community Church",
+    "category": "community",
+    "_found": "osm:place_of_worship -> ics",
+    "url": "https://www.frcc.church/events.ics",
+    "geocode_suffix": ", New York, United States",
+    "limit": 300,
+    "_metro": "New York, United States"
   }
 ]

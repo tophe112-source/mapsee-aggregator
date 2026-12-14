@@ -11420,6 +11420,21 @@
         "lon": 16.3582443
       },
       "_metro": "Vienna, Austria"
+    },
+    {
+      "name": "Riverhead Neighborhood House",
+      "category": "community",
+      "_found": "osm:community_centre -> squarespace",
+      "collection": "https://www.riverdaleonline.org/rnhcalendar",
+      "max_events": 200,
+      "venue": {
+        "name": "Riverhead Neighborhood House",
+        "postal_code": "10471",
+        "lat": 40.9033649,
+        "lon": -73.903868,
+        "street_hint": "5521 Mosholu Avenue"
+      },
+      "_metro": "New York, United States"
     }
   ],
   "_not_included": {

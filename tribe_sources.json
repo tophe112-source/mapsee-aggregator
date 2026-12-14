@@ -51362,6 +51362,19 @@
         "street_hint": "3 Hauptstraße"
       },
       "_metro": "Dresden, Germany"
+    },
+    {
+      "name": "Kirby",
+      "category": "community",
+      "_found": "civic:city -> tribe+civicplus+jsonld-event+ics",
+      "base_url": "https://www.kirbytx.org",
+      "within_days": 365,
+      "max_pages": 15,
+      "default_city": "Kirby",
+      "default_region": "Texas",
+      "default_country": "US",
+      "_metro": "Kirby, Texas",
+      "crawl_delay": 10.0
     }
   ],
   "_not_included": {
