@@ -420,7 +420,9 @@ def program_events(prog: Dict[str, Any], session) -> List[NormalizedEvent]:
             ds = d.isoformat()
             fp = make_fingerprint(title, ds, addr or sname)
             sl, su = _localize(ds, start_t, tz)
-            el, eu = _localize(ds, end_t, tz)
+            # A date-only end means closing at midnight in sync. For a timed
+            # start without a finish, leave it unknown for the duration estimate.
+            el, eu = (None, None) if start_t and not end_t else _localize(ds, end_t, tz)
             ev = NormalizedEvent(
                 source=label, source_id=fp, name=title, description=desc,
                 start_local=sl, start_utc=su, end_local=el, end_utc=eu,

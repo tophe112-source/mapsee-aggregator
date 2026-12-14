@@ -4418,5 +4418,471 @@
         "poster_image_url": "https://cdn.sanity.io/images/wrpjy8u8/production/4b97e26e8b7e602d2fc3c895afff9e0691db1670-6720x4480.jpg?auto=format&fit=clip&q=85&w=2048"
       }
     ]
+  },
+  {
+    "name": "The Dickens Carolers at Pioneer Park 2026",
+    "title_prefix": "The Dickens Carolers",
+    "category": "music",
+    "categories": [
+      "community",
+      "outdoors"
+    ],
+    "url": "https://loveyourseattle.com/event/the-dickens-carolers-at-pioneer-park/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-17",
+    "season_end": "2026-12-17",
+    "days": "Thursday",
+    "horizon_days": 35,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Hear a free outdoor performance at Pioneer Park. The singers roam Pioneer Square between 3 and 5 p.m.",
+    "_measured": "2026-12-14. Seattle Parks and the Downtown Seattle Association confirm the final Thursday. The calendar file labels the entire three-week series at midnight. The neighborhood partner publishes this season’s photo.",
+    "sites": [
+      {
+        "name": "Pioneer Park",
+        "address": "100 Yesler Way",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "United States",
+        "lat": 47.601861,
+        "lon": -122.333917,
+        "coords_exact": true,
+        "_coords": "https://en.wikipedia.org/wiki/Pioneer_Square_pergola",
+        "start": "15:00",
+        "end": "17:00",
+        "poster_image_url": "https://pioneersquare.org/wp-content/uploads/2026/11/events-parks-pioneer-park-carolers-1-1.png"
+      }
+    ],
+    "_source": "https://pioneersquare.org/our-events/the-dickens-carolers-at-pioneer-park/"
+  },
+  {
+    "name": "New Year’s Day Polar Bear Plunge at Matthews Beach 2027",
+    "title_prefix": "Polar Bear Plunge 2027",
+    "category": "outdoors",
+    "categories": [
+      "community",
+      "sports"
+    ],
+    "url": "https://parkways.seattle.gov/2026/11/17/2026-holiday-events-with-seattle-parks-and-recreation/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-01",
+    "season_end": "2027-01-01",
+    "days": "Friday",
+    "horizon_days": 35,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Join Seattle Parks at Matthews Beach for a free New Year’s Day plunge. The kids start at 11:45 a.m. and the main plunge is at noon. Only those start times are confirmed. The displayed finish is an estimate.",
+    "_measured": "2026-12-14. The city lists two start times for one gathering. Leave the end unset for the usual sync estimate. The 2026 flyer has the wrong year and a third-party image host refused the robots check.",
+    "sites": [
+      {
+        "name": "Matthews Beach Park",
+        "address": "5100 NE 93rd St",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "United States",
+        "lat": 47.69631,
+        "lon": -122.27405,
+        "coords_exact": true,
+        "_coords": "https://response-jtti.s3.us-west-2.amazonaws.com/wp-content/uploads/sites/5/2024/03/30121906/Economic-Resources-at-Risk.pdf#page=8",
+        "start": "11:45"
+      }
+    ]
+  },
+  {
+    "name": "Concierto de Navidad en la Floralis 2026",
+    "title_prefix": "Concierto de Navidad",
+    "category": "music",
+    "categories": [
+      "community",
+      "outdoors"
+    ],
+    "url": "https://linda.buenosaires.gob.ar/eventos/concierto-de-navidad",
+    "timezone": "America/Argentina/Buenos_Aires",
+    "season_start": "2026-12-18",
+    "season_end": "2026-12-19",
+    "days": "Friday Saturday",
+    "horizon_days": 35,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "ARS"
+    },
+    "blurb": "Música y danza al aire libre junto a la Floralis Genérica. Ambas noches el ballet presenta Un sueño navideño a las 21. Entrada libre y gratuita.",
+    "_measured": "2026-12-14. The Buenos Aires city agenda gives two 18:00–23:00 gatherings. Its performer photo and map pin accompany the full schedule.",
+    "sites": [
+      {
+        "name": "Plaza de las Naciones Unidas",
+        "address": "Av. Pres. Figueroa Alcorta 2301",
+        "city": "Buenos Aires",
+        "region": "Buenos Aires",
+        "country": "Argentina",
+        "lat": -34.58286171,
+        "lon": -58.39309652,
+        "coords_exact": true,
+        "url": "https://linda.buenosaires.gob.ar/eventos/concierto-de-navidad",
+        "start": "18:00",
+        "end": "23:00",
+        "poster_image_url": "https://buenosaires.gob.ar/sites/default/files/2026-12/Concierto%20de%20Navidad%20%282%29.jpeg"
+      }
+    ],
+    "_source": "https://turismo.buenosaires.gob.ar/es/article/navidad-en-la-ciudad-0"
+  },
+  {
+    "name": "Feria Nuevos Sabores de Navidad 2026 en Caballito",
+    "title_prefix": "Feria Nuevos Sabores de Navidad",
+    "category": "market",
+    "categories": [
+      "food",
+      "community"
+    ],
+    "url": "https://linda.buenosaires.gob.ar/eventos/feria-nuevos-sabores-en-el-parque-rivadavia-edicion-especial-navidad",
+    "timezone": "America/Argentina/Buenos_Aires",
+    "season_start": "2026-12-19",
+    "season_end": "2026-12-20",
+    "days": "Saturday Sunday",
+    "horizon_days": 35,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "ARS"
+    },
+    "blurb": "Recorré puestos de diseño, artesanías y comidas de distintos países en Caballito. La entrada es libre y gratuita. Las compras son aparte. Se suspende por lluvia.",
+    "_measured": "2026-12-14. The municipal listing specifies both afternoons, 14:00–22:00. Its photo shows the market stalls.",
+    "sites": [
+      {
+        "name": "Parque Rivadavia",
+        "address": "Av. Rivadavia 4950",
+        "city": "Buenos Aires",
+        "region": "Buenos Aires",
+        "country": "Argentina",
+        "lat": -34.61795629,
+        "lon": -58.43533713,
+        "coords_exact": true,
+        "url": "https://linda.buenosaires.gob.ar/eventos/feria-nuevos-sabores-en-el-parque-rivadavia-edicion-especial-navidad",
+        "start": "14:00",
+        "end": "22:00",
+        "poster_image_url": "https://buenosaires.gob.ar/sites/default/files/2026-03/Feria%20Nuevos%20Sabores.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Rosario – Vagón-biblioteca y vías, diciembre 2026",
+    "title_prefix": "Vagón-biblioteca y juegos en las vías",
+    "category": "kids",
+    "categories": [
+      "learning",
+      "community"
+    ],
+    "url": "https://www.rosario.gob.ar/inicio/vagon-biblioteca-y-vias-de-la-isla-de-los-inventos",
+    "timezone": "America/Argentina/Cordoba",
+    "season_start": "2026-12-15",
+    "season_end": "2026-12-31",
+    "days": "Tuesday Wednesday Thursday Sunday",
+    "horizon_days": 35,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "ARS"
+    },
+    "blurb": "Leé en un vagón de tren, tocá el piano o jugá en los andenes de la antigua estación. Entrada libre y gratuita.",
+    "_measured": "2026-12-14. The city lists nine weekday openings and two shorter Sunday mornings. These sessions end before the evening film. The listing provides the venue pin and railcar photo.",
+    "sites": [
+      {
+        "name": "La Isla de los Inventos",
+        "address": "Av. Wheelwright 1402",
+        "city": "Rosario",
+        "region": "Santa Fe",
+        "country": "Argentina",
+        "lat": -32.937234376,
+        "lon": -60.640313908,
+        "coords_exact": true,
+        "url": "https://www.rosario.gob.ar/inicio/vagon-biblioteca-y-vias-de-la-isla-de-los-inventos",
+        "start": "10:00",
+        "end": "18:00",
+        "poster_image_url": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/a_vias-isla.jpg.webp?itok=x6VI1pAN",
+        "days": "Tuesday Wednesday Thursday"
+      },
+      {
+        "name": "La Isla de los Inventos",
+        "address": "Av. Wheelwright 1402",
+        "city": "Rosario",
+        "region": "Santa Fe",
+        "country": "Argentina",
+        "lat": -32.937234376,
+        "lon": -60.640313908,
+        "coords_exact": true,
+        "url": "https://www.rosario.gob.ar/inicio/vagon-biblioteca-y-vias-de-la-isla-de-los-inventos",
+        "start": "10:00",
+        "end": "13:00",
+        "poster_image_url": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/a_vias-isla.jpg.webp?itok=x6VI1pAN",
+        "days": "Sunday"
+      }
+    ]
+  },
+  {
+    "name": "Rosario – Veladas de juegos de mesa 2026–27",
+    "title_prefix": "Velada de juegos de mesa",
+    "category": "community",
+    "categories": [
+      "kids"
+    ],
+    "url": "https://www.rosario.gob.ar/inicio/verano-en-la-isla-de-los-inventos-0",
+    "timezone": "America/Argentina/Cordoba",
+    "season_start": "2026-12-18",
+    "season_end": "2027-02-26",
+    "days": "Friday",
+    "horizon_days": 78,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "ARS"
+    },
+    "blurb": "Formá un equipo con amigos o en familia para jugar con el Club de Juegos Rosario. Entrada gratuita. La actividad se suspende si llueve.",
+    "_measured": "2026-12-14. The monthly pages give Friday hours. The seasonal calendar closes December 25 and January 1. Use each month’s photo and detail link.",
+    "sites": [
+      {
+        "name": "La Isla de los Inventos",
+        "address": "Av. Wheelwright 1402",
+        "city": "Rosario",
+        "region": "Santa Fe",
+        "country": "Argentina",
+        "lat": -32.937234376,
+        "lon": -60.640313908,
+        "coords_exact": true,
+        "url": "https://www.rosario.gob.ar/inicio/veladas-de-juegos-de-mesa-en-diciembre",
+        "start": "20:30",
+        "end": "23:30",
+        "poster_image_url": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-juegos.jpg.webp?itok=z9WSs21P",
+        "season_start": "2026-12-18",
+        "season_end": "2026-12-18"
+      },
+      {
+        "name": "La Isla de los Inventos",
+        "address": "Av. Wheelwright 1402",
+        "city": "Rosario",
+        "region": "Santa Fe",
+        "country": "Argentina",
+        "lat": -32.937234376,
+        "lon": -60.640313908,
+        "coords_exact": true,
+        "url": "https://www.rosario.gob.ar/inicio/veladas-de-juegos-de-mesa-en-enero",
+        "start": "20:30",
+        "end": "23:30",
+        "poster_image_url": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-juegos.jpg.webp?itok=z9WSs21P",
+        "season_start": "2027-01-08",
+        "season_end": "2027-01-29"
+      },
+      {
+        "name": "La Isla de los Inventos",
+        "address": "Av. Wheelwright 1402",
+        "city": "Rosario",
+        "region": "Santa Fe",
+        "country": "Argentina",
+        "lat": -32.937234376,
+        "lon": -60.640313908,
+        "coords_exact": true,
+        "url": "https://www.rosario.gob.ar/inicio/veladas-de-juegos-de-mesa-en-febrero",
+        "start": "20:30",
+        "end": "23:30",
+        "poster_image_url": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-juegos.jpg.webp?itok=kYGJPpq6",
+        "season_start": "2027-02-05",
+        "season_end": "2027-02-26"
+      }
+    ]
+  },
+  {
+    "name": "Rosario – Vamos las Bandas, diciembre 2026 y enero 2027",
+    "title_prefix": "¡Vamos las Bandas!",
+    "category": "music",
+    "categories": [
+      "outdoors",
+      "community"
+    ],
+    "url": "https://www.rosario.gob.ar/inicio/verano-en-la-isla-de-los-inventos-0",
+    "timezone": "America/Argentina/Cordoba",
+    "season_start": "2026-12-19",
+    "season_end": "2027-01-30",
+    "days": "Saturday",
+    "horizon_days": 78,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "ARS"
+    },
+    "blurb": "Recitales gratuitos en la Calle de la Celebración. Entrá por calle Schiffner, dentro del parque. Se suspende por lluvia.",
+    "_measured": "2026-12-14. The city publishes seven Saturday lineups. Use the concert photo on the corresponding monthly program. The December heading runs to the 31st but the last set is on the 26th.",
+    "sites": [
+      {
+        "name": "La Isla de los Inventos",
+        "address": "Av. Wheelwright 1402",
+        "city": "Rosario",
+        "region": "Santa Fe",
+        "country": "Argentina",
+        "lat": -32.937234376,
+        "lon": -60.640313908,
+        "coords_exact": true,
+        "url": "https://www.rosario.gob.ar/inicio/vamos-las-bandas-en-diciembre",
+        "start": "20:00",
+        "end": "23:30",
+        "poster_image_url": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-bandas.jpg.webp?itok=A-HdC8xp",
+        "season_start": "2026-12-19",
+        "season_end": "2026-12-19",
+        "notes": "Con Mercedes Borrell, Carlos Aguirre y Tunisia."
+      },
+      {
+        "name": "La Isla de los Inventos",
+        "address": "Av. Wheelwright 1402",
+        "city": "Rosario",
+        "region": "Santa Fe",
+        "country": "Argentina",
+        "lat": -32.937234376,
+        "lon": -60.640313908,
+        "coords_exact": true,
+        "url": "https://www.rosario.gob.ar/inicio/vamos-las-bandas-en-diciembre",
+        "start": "20:00",
+        "end": "23:30",
+        "poster_image_url": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-bandas.jpg.webp?itok=A-HdC8xp",
+        "season_start": "2026-12-26",
+        "season_end": "2026-12-26",
+        "notes": "Con Los Románticos del Paraná, Chula Suleimen y Calabaza."
+      },
+      {
+        "name": "La Isla de los Inventos",
+        "address": "Av. Wheelwright 1402",
+        "city": "Rosario",
+        "region": "Santa Fe",
+        "country": "Argentina",
+        "lat": -32.937234376,
+        "lon": -60.640313908,
+        "coords_exact": true,
+        "url": "https://www.rosario.gob.ar/inicio/vamos-las-bandas-en-enero",
+        "start": "20:00",
+        "end": "23:30",
+        "poster_image_url": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-bandas.jpg.webp?itok=rKY_4qZU",
+        "season_start": "2027-01-02",
+        "season_end": "2027-01-02",
+        "notes": "Con Mod4, Session Groove y El espíritu frenético de la noche."
+      },
+      {
+        "name": "La Isla de los Inventos",
+        "address": "Av. Wheelwright 1402",
+        "city": "Rosario",
+        "region": "Santa Fe",
+        "country": "Argentina",
+        "lat": -32.937234376,
+        "lon": -60.640313908,
+        "coords_exact": true,
+        "url": "https://www.rosario.gob.ar/inicio/vamos-las-bandas-en-enero",
+        "start": "20:00",
+        "end": "23:30",
+        "poster_image_url": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-bandas.jpg.webp?itok=rKY_4qZU",
+        "season_start": "2027-01-09",
+        "season_end": "2027-01-09",
+        "notes": "Con Gabo Bocchio, Los ojos del panda y Marley Sessions."
+      },
+      {
+        "name": "La Isla de los Inventos",
+        "address": "Av. Wheelwright 1402",
+        "city": "Rosario",
+        "region": "Santa Fe",
+        "country": "Argentina",
+        "lat": -32.937234376,
+        "lon": -60.640313908,
+        "coords_exact": true,
+        "url": "https://www.rosario.gob.ar/inicio/vamos-las-bandas-en-enero",
+        "start": "20:00",
+        "end": "23:30",
+        "poster_image_url": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-bandas.jpg.webp?itok=rKY_4qZU",
+        "season_start": "2027-01-16",
+        "season_end": "2027-01-16",
+        "notes": "Con The substants, Fresita Veneno y La otra solange."
+      },
+      {
+        "name": "La Isla de los Inventos",
+        "address": "Av. Wheelwright 1402",
+        "city": "Rosario",
+        "region": "Santa Fe",
+        "country": "Argentina",
+        "lat": -32.937234376,
+        "lon": -60.640313908,
+        "coords_exact": true,
+        "url": "https://www.rosario.gob.ar/inicio/vamos-las-bandas-en-enero",
+        "start": "20:00",
+        "end": "23:30",
+        "poster_image_url": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-bandas.jpg.webp?itok=rKY_4qZU",
+        "season_start": "2027-01-23",
+        "season_end": "2027-01-23",
+        "notes": "Con Ana Milagros, Alyx y Kia."
+      },
+      {
+        "name": "La Isla de los Inventos",
+        "address": "Av. Wheelwright 1402",
+        "city": "Rosario",
+        "region": "Santa Fe",
+        "country": "Argentina",
+        "lat": -32.937234376,
+        "lon": -60.640313908,
+        "coords_exact": true,
+        "url": "https://www.rosario.gob.ar/inicio/vamos-las-bandas-en-enero",
+        "start": "20:00",
+        "end": "23:30",
+        "poster_image_url": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-bandas.jpg.webp?itok=rKY_4qZU",
+        "season_start": "2027-01-30",
+        "season_end": "2027-01-30",
+        "notes": "Con Joaco Garcia, Luz Senial y Lucas Bolero."
+      }
+    ]
+  },
+  {
+    "name": "Rosario – Cine sobre las vías, diciembre 2026 y enero 2027",
+    "title_prefix": "Cine sobre las vías",
+    "category": "theater",
+    "categories": [
+      "outdoors",
+      "community"
+    ],
+    "url": "https://www.rosario.gob.ar/inicio/verano-en-la-isla-de-los-inventos-0",
+    "timezone": "America/Argentina/Cordoba",
+    "season_start": "2026-12-20",
+    "season_end": "2027-01-31",
+    "days": "Sunday",
+    "horizon_days": 78,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "ARS"
+    },
+    "blurb": "Traé tu reposera para ver una película sorpresa al aire libre. El Cairo Cine Público revela el título al comenzar la función. Entrada gratuita. Se suspende por lluvia.",
+    "_measured": "2026-12-14. The two city detail pages confirm seven Sundays from 20:30 to 23:30. Hold February because the end changes to 23:02.",
+    "sites": [
+      {
+        "name": "La Isla de los Inventos",
+        "address": "Av. Wheelwright 1402",
+        "city": "Rosario",
+        "region": "Santa Fe",
+        "country": "Argentina",
+        "lat": -32.937234376,
+        "lon": -60.640313908,
+        "coords_exact": true,
+        "url": "https://www.rosario.gob.ar/inicio/cine-sobre-las-vias-en-diciembre",
+        "start": "20:30",
+        "end": "23:30",
+        "poster_image_url": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-cine.jpg.webp?itok=8zCxleZZ",
+        "season_end": "2026-12-27"
+      },
+      {
+        "name": "La Isla de los Inventos",
+        "address": "Av. Wheelwright 1402",
+        "city": "Rosario",
+        "region": "Santa Fe",
+        "country": "Argentina",
+        "lat": -32.937234376,
+        "lon": -60.640313908,
+        "coords_exact": true,
+        "url": "https://www.rosario.gob.ar/inicio/cine-sobre-las-vias-en-enero",
+        "start": "20:30",
+        "end": "23:30",
+        "poster_image_url": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-cine.jpg.webp?itok=yJmwzOYC",
+        "season_start": "2027-01-03"
+      }
+    ]
   }
 ]

@@ -302,6 +302,22 @@ check(len(santa) == 10 and santa[0].start_local[:16] == "2026-12-15T14:00"
       "Santa arrives on the 15th and photo hours end before the elves program closes")
 check(all(e.source_details.get("free") and e.poster_image_url for e in museum + circus + bonfires + santa),
       "the Seattle and Cape Town programs keep their free entry and artwork")
+with patch.dict(os.environ, {"MAPSEE_TODAY": "20261214"}):
+    island = [e for p in live_programs if p["name"].startswith("Rosario – ")
+              for e in P.program_events(p, NoNetwork())]
+    plunge = P.program_events(next(p for p in live_programs if p["name"] ==
+                                   "New Year’s Day Polar Bear Plunge at Matthews Beach 2027"), NoNetwork())
+check(len(island) == len({e.fingerprint for e in island}) == 34
+      and not any(e.start_local[:10] in ("2026-12-25", "2027-01-01") for e in island)
+      and all(e.poster_image_url and e.source_details.get("free") for e in island),
+      "Rosario keeps its free summer series distinct and closes on both holidays")
+check(sorted((e.start_utc, e.end_utc) for e in island if e.start_local.startswith("2026-12-20")) == [
+    ("2026-12-20T13:00:00Z", "2026-12-20T16:00:00Z"),
+    ("2026-12-20T23:30:00Z", "2026-12-21T02:30:00Z")],
+      "the Sunday railcar library and outdoor film use separate Argentina time slots")
+check(len(plunge) == 1 and plunge[0].start_utc == "2027-01-01T19:45:00Z"
+      and plunge[0].end_local is None and plunge[0].end_utc is None,
+      "a timed program without a posted finish does not get a date-only end at midnight")
 closing = {r.start_local[:10]: r.end_local[11:16] for r in rides}
 check(len(rides) == len(closing) == 22 and "2026-12-25" not in closing
       and all(end == ("15:00" if day in ("2026-12-24", "2026-12-31") else "20:00")

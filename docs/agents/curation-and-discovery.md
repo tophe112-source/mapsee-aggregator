@@ -1,5 +1,16 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Rosario railcar mornings and outdoor films, two Buenos Aires parks and Seattle (December 14, 2026).**
+  La Isla de los Inventos lists 34 free dates across four programs. Its
+  seasonal page closes December 25 and January 1 despite the Friday labels.
+  On December 20 and 27 keep both the 10:00 library and 20:30 film. Check
+  February's cinema end time before extending it. Buenos Aires publishes
+  hours, a pin and photos for each of two outdoor holiday programs.
+  Seattle's last Pioneer Park carolers perform December 17 from 3 to 5 p.m.
+  despite the midnight calendar export. At Matthews Beach the kids start at
+  11:45 a.m. and the main plunge starts at noon. A missing finish on a timed
+  program previously became 23:59:59. Leave it unset for sync's estimate.
+
 - **Seattle shore concerts and museum days, Cape Town Waterfront (December 13, 2026).**
   Seattle Parks lists six remaining free bonfires. Argosy gives the choir
   and 20-minute set at each park. In Volunteer Park the December 19 meetup

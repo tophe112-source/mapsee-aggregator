@@ -136,17 +136,16 @@ def _to_float(value: Any) -> Optional[float]:
         return None
 
 
-_PUNCT_RE = re.compile(r"[^\w\s]", re.UNICODE)
-_WS_RE = re.compile(r"\s+")
+_WORD_RE = re.compile(r"\w+")
 
 
 def normalize_text(value: Optional[str]) -> str:
     """Lower-case, de-punctuate, collapse whitespace, drop a leading 'the '."""
     if not value:
         return ""
-    text = value.lower().strip().replace("&", "and")
-    text = _PUNCT_RE.sub(" ", text)
-    text = _WS_RE.sub(" ", text).strip()
+    # Each run of punctuation or whitespace separates two Unicode words.
+    # Expand '&' first so existing keys for names like A&B stay stable.
+    text = " ".join(_WORD_RE.findall(value.lower().replace("&", "and")))
     if text.startswith("the "):
         text = text[4:]
     return text

@@ -1,5 +1,13 @@
 # The sync, EventStore, upserts, paging, cursors, fingerprints and series
 
+- **Preserve the stored text keys when speeding up event fingerprints.**
+  On December 14, 2026 extracting Unicode words after ampersand expansion
+  took 16.681 ms per 2,518 fingerprints versus 24.983 ms for the two regex
+  replacements (local medians, six passes of 15 batches). Every key matched
+  4ac98c5, including 513 Nearby rows. The 105 program configs produced the
+  same 2,005 records with geocoding disabled. Keep the stored hash examples
+  in test_event_details.py independent of the current normalizer.
+
 - **Size import requests once per ID and preserve every Meetup match.**
   On December 12, 2026, two local replays of 5,000 ownership candidates
   used 1.73–1.83 CPU seconds before and 0.06–0.08 after incremental URL

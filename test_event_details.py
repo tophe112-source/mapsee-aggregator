@@ -10,7 +10,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from mapsee_event_details import ramart_details, read_ramart_details
-from mapsee_ingest import EventStore, NormalizedEvent, make_fingerprint
+from mapsee_ingest import EventStore, NormalizedEvent, make_fingerprint, normalize_text
 import mapsee_ingest_ics as ICS
 from mapsee_supabase_sync import to_row, needs_detail_sync
 
@@ -32,6 +32,20 @@ def page(title=TITLE, artist='Mallory Olesen Willing', tickets='<div>$104</div><
             + '<p>Learn wheel throwing and create pottery.</p></div></div>'
             '<div id="buy-tickets"><h2>Buy Tickets</h2><div>' + tickets + '</div></div>'
             '<footer><p>Instructor/Artist: Footer Name</p><div>$1 Non-Member</div></footer>')
+
+
+class EventIdentity(unittest.TestCase):
+    def test_existing_fingerprints_keep_unicode_words_and_ampersands(self):
+        # Compare with stored keys, not another call through the same normalizer.
+        self.assertEqual(make_fingerprint("The A&B  你好—اتصل\u2003niño", "2026-12-20",
+                                          " La Isla\n de los Inventos "),
+                         "ea5751e3d550e8dcef5864320d837fdc18c07506")
+        self.assertEqual(make_fingerprint("  THE__foo & bar！  ", "2026-12-15", "São Paulo"),
+                         "cf8918c33498f00abc0b43f871cc01df384ea183")
+        self.assertEqual(normalize_text("...The!!!"), "the")
+        self.assertEqual(normalize_text("🎶\t---"), "")
+        self.assertEqual(make_fingerprint("Show", "2027-01-08", "---", "Rosario"),
+                         make_fingerprint("Show", "2027-01-08", "Rosario"))
 
 
 class Details(unittest.TestCase):
