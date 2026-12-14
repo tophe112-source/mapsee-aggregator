@@ -81288,5 +81288,111 @@
       "pin_unnamed": false
     },
     "_metro": "Montreal, Canada"
+  },
+  {
+    "name": "Community Use For the Old Station",
+    "category": "community",
+    "_found": "osm:community_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/7c05e2666ded84d19a0671d76e7d2ed01a45f8a8a6de8ac2c83fcf757c48725f%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", London, United Kingdom",
+    "limit": 300,
+    "venue": {
+      "name": "Community Use For the Old Station",
+      "lat": 51.59478,
+      "lon": -0.1319119,
+      "pin_unnamed": false
+    },
+    "_metro": "London, United Kingdom"
+  },
+  {
+    "name": "St Hugh's Community Centre",
+    "category": "community",
+    "_found": "osm:community_centre -> my-calendar+jsonld-event",
+    "url": "https://hlca.org.uk/?feed=my-calendar-ics",
+    "geocode_suffix": ", London",
+    "limit": 300,
+    "venue": {
+      "name": "St Hugh's Community Centre",
+      "city": "London",
+      "postal_code": "SE20 8PL",
+      "lat": 51.4137257,
+      "lon": -0.0664059,
+      "street_hint": "42 Castledine Road",
+      "pin_unnamed": false
+    },
+    "_metro": "London, United Kingdom"
+  },
+  {
+    "name": "Bradbury House",
+    "category": "community",
+    "_found": "osm:community_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/reception%40bradbury-house.co.uk/public/basic.ics",
+    "geocode_suffix": ", Manchester, United Kingdom",
+    "limit": 300,
+    "venue": {
+      "name": "Bradbury House",
+      "lat": 53.4429118,
+      "lon": -1.9507643,
+      "pin_unnamed": false
+    },
+    "_metro": "Manchester, United Kingdom"
+  },
+  {
+    "name": "The Pyramid at Anderston",
+    "category": "community",
+    "_found": "osm:community_centre -> event-organiser",
+    "url": "https://www.thepyramid.scot/?feed=eo-events",
+    "geocode_suffix": ", Glasgow",
+    "limit": 300,
+    "venue": {
+      "name": "The Pyramid at Anderston",
+      "city": "Glasgow",
+      "postal_code": "G3 8DS",
+      "lat": 55.8615984,
+      "lon": -4.2749059,
+      "street_hint": "759-779 Argyle Street",
+      "pin_unnamed": false
+    },
+    "_metro": "Glasgow, United Kingdom"
+  },
+  {
+    "name": "Hinton Blewett Village Hall",
+    "category": "community",
+    "_found": "osm:community_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/qg0g5e0s3e8s234baa95vaj5i4%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Bristol, United Kingdom",
+    "limit": 300,
+    "venue": {
+      "name": "Hinton Blewett Village Hall",
+      "lat": 51.3089393,
+      "lon": -2.5809203,
+      "pin_unnamed": false
+    },
+    "_metro": "Bristol, United Kingdom"
+  },
+  {
+    "name": "Romanian Parish Church of Saint Makarios the Great",
+    "category": "community",
+    "_found": "osm:place_of_worship -> ics",
+    "url": "https://sfmacarie.org/calendar.ics",
+    "geocode_suffix": ", Leeds, United Kingdom",
+    "limit": 300,
+    "_metro": "Leeds, United Kingdom"
+  },
+  {
+    "name": "The Parish Trust - Trethomas Life Centre",
+    "category": "community",
+    "_found": "osm:community_centre -> ics",
+    "url": "https://hub.theparishtrust.org.uk/events/calendar.ics",
+    "geocode_suffix": ", Trethomas",
+    "limit": 300,
+    "venue": {
+      "name": "The Parish Trust - Trethomas Life Centre",
+      "city": "Trethomas",
+      "lat": 51.5919875,
+      "lon": -3.185732,
+      "pin_unnamed": false
+    },
+    "_metro": "Cardiff, United Kingdom"
   }
 ]

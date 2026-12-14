@@ -248,8 +248,8 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 162,
-  "metro_key": "AU:Hobart",
+  "metro": 178,
+  "metro_key": "GB:Brighton",
   "stuck": {}
  },
  "osm|community_centre,library": {

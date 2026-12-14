@@ -42749,6 +42749,63 @@
         "lon": 151.2026126
       },
       "_metro": "Sydney, Australia"
+    },
+    {
+      "name": "Rich Mix Cinema",
+      "category": "theater",
+      "_found": "osm:cinema -> jsonld-event",
+      "listing": [
+        "https://richmix.org.uk/live-events/brick-lane-jazz-festival-2027/"
+      ],
+      "link_pattern": "https://richmix\\.org\\.uk/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Rich Mix Cinema",
+        "address": "35-47 Bethnal Green Road",
+        "city": "London",
+        "postal_code": "E1 6LA",
+        "lat": 51.5243518,
+        "lon": -0.0730953
+      },
+      "_metro": "London, United Kingdom"
+    },
+    {
+      "name": "St. Mary's Community Hall",
+      "category": "community",
+      "_found": "osm:community_centre -> jsonld-event",
+      "listing": [
+        "https://stmaryswalkley.co.uk/all-events/"
+      ],
+      "link_pattern": "https://stmaryswalkley\\.co\\.uk/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "St. Mary's Community Hall",
+        "city": "Sheffield",
+        "postal_code": "S6 3RX",
+        "country": "GB",
+        "lat": 53.3917707,
+        "lon": -1.4995741
+      },
+      "_metro": "Sheffield, United Kingdom"
+    },
+    {
+      "name": "Melton Carnegie Museum",
+      "category": "arts",
+      "_found": "osm:museum -> jsonld-event",
+      "listing": [
+        "https://www.meltonmuseum.org/all-events/2027/03/park-life-the-hidden-heritage-of-leicesters-green-spaces-by-mathew-morris-ba-ma-acifa"
+      ],
+      "link_pattern": "https://www\\.meltonmuseum\\.org/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Melton Carnegie Museum",
+        "address": "Thorpe End",
+        "city": "Melton Mowbray",
+        "postal_code": "LE13 1RB",
+        "lat": 52.7646417,
+        "lon": -0.8808856
+      },
+      "_metro": "Nottingham, United Kingdom"
     }
   ],
   "_not_included": {
