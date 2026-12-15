@@ -11435,6 +11435,21 @@
         "street_hint": "5521 Mosholu Avenue"
       },
       "_metro": "New York, United States"
+    },
+    {
+      "name": "Mouse Arts and Letters Club",
+      "category": "community",
+      "_found": "osm:social_centre -> squarespace",
+      "collection": "https://mouseartsandletters.org/events",
+      "max_events": 200,
+      "venue": {
+        "name": "Mouse Arts and Letters Club",
+        "city": "Chicago",
+        "lat": 41.8378899,
+        "lon": -87.6411513,
+        "street_hint": "555 West 31st Street"
+      },
+      "_metro": "Chicago, United States"
     }
   ],
   "_not_included": {

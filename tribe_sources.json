@@ -51375,6 +51375,24 @@
       "default_country": "US",
       "_metro": "Kirby, Texas",
       "crawl_delay": 10.0
+    },
+    {
+      "name": "Southern California Children's Museum",
+      "category": "arts",
+      "_found": "osm:museum -> tribe+jsonld-event+ics",
+      "base_url": "https://socalkids.org",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Southern California Children's Museum",
+        "address": "459 East Colorado Boulevard",
+        "city": "Pasadena",
+        "region": "CA",
+        "postal_code": "91101",
+        "lat": 34.146022,
+        "lon": -118.1408994
+      },
+      "_metro": "Los Angeles, United States"
     }
   ],
   "_not_included": {

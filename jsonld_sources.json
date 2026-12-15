@@ -42806,6 +42806,65 @@
         "lon": -0.8808856
       },
       "_metro": "Nottingham, United Kingdom"
+    },
+    {
+      "name": "The Dads' Club",
+      "category": "community",
+      "_found": "osm:community_centre -> jsonld-event",
+      "listing": [
+        "https://vwdadsclub.org/events"
+      ],
+      "link_pattern": "https://vwdadsclub\\.org/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "The Dads' Club",
+        "city": "Glendale",
+        "region": "5",
+        "postal_code": "91208",
+        "lat": 34.1730794,
+        "lon": -118.2281266,
+        "street_hint": "1728 Cañada Boulevard"
+      },
+      "_metro": "Los Angeles, United States"
+    },
+    {
+      "name": "Visceral Adventure Lounge",
+      "category": "community",
+      "_found": "osm:events_venue -> wix",
+      "listing": [
+        "https://www.visceraladventure.com/calendar"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Visceral Adventure Lounge",
+        "address": "3638 West Grand Avenue",
+        "city": "Chicago",
+        "lat": 41.903003,
+        "lon": -87.717963
+      },
+      "_metro": "Chicago, United States"
+    },
+    {
+      "name": "Oakton Community Center",
+      "category": "community",
+      "_found": "osm:community_centre -> jsonld-event",
+      "listing": [
+        "https://www.skokieparks.org/events"
+      ],
+      "link_pattern": "https://www\\.skokieparks\\.org/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Oakton Community Center",
+        "city": "Skokie",
+        "region": "IL",
+        "postal_code": "60076",
+        "lat": 42.0258317,
+        "lon": -87.7436119,
+        "street_hint": "4701 Oakton Street"
+      },
+      "_metro": "Chicago, United States"
     }
   ],
   "_not_included": {

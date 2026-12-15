@@ -81439,5 +81439,86 @@
     "geocode_suffix": ", New York, United States",
     "limit": 300,
     "_metro": "New York, United States"
+  },
+  {
+    "name": "Saint Michael Orthodox Church",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/jm0d0noh69oh70lb1jkfnn6p50%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Whittier, CA",
+    "limit": 300,
+    "_metro": "Los Angeles, United States"
+  },
+  {
+    "name": "Saint Michael Antiochian Orthodox Church",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/admin%40stmichaelvannuys.org/public/basic.ics",
+    "geocode_suffix": ", Van Nuys, CA",
+    "limit": 300,
+    "_metro": "Los Angeles, United States"
+  },
+  {
+    "name": "Bridgeport Music Collective",
+    "category": "arts",
+    "_found": "osm:arts_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/b1105af39c03efa00f2ffa1f74a507333aa0d3a00f076837d332e92349b057fa%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Chicago",
+    "limit": 300,
+    "_metro": "Chicago, United States"
+  },
+  {
+    "name": "Peace Runners 773 HQ",
+    "category": "community",
+    "_found": "osm:community_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/0e424a5574e20cf063447e065634d72c19db60567fc9dd073f482f59526f0b70%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Chicago",
+    "limit": 300,
+    "venue": {
+      "name": "Peace Runners 773 HQ",
+      "city": "Chicago",
+      "lat": 41.8756802,
+      "lon": -87.7150628,
+      "street_hint": "3563 West 5th Avenue",
+      "pin_unnamed": false
+    },
+    "_metro": "Chicago, United States"
+  },
+  {
+    "name": "University Park Baptist Church",
+    "category": "community",
+    "_found": "osm:place_of_worship -> ics",
+    "url": "https://outlook.office365.com/owa/calendar/a887baf4cf8b4815a49ab56d094ee371@UPBChouston.org/7e3ffbeabdc247c1902fbebc39513fb76614175599372615575/calendar.ics",
+    "geocode_suffix": ", Houston, TX",
+    "limit": 300,
+    "_metro": "Houston, United States"
+  },
+  {
+    "name": "Orissa Culture Center",
+    "category": "community",
+    "_found": "osm:community_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c_npvpekpp0om9svej0dv543vd8c%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Houston, TX",
+    "limit": 300,
+    "venue": {
+      "name": "Orissa Culture Center",
+      "city": "Houston",
+      "region": "TX",
+      "postal_code": "77047",
+      "lat": 29.6125635,
+      "lon": -95.376548,
+      "street_hint": "3101 Fuqua Street",
+      "pin_unnamed": false
+    },
+    "_metro": "Houston, United States"
+  },
+  {
+    "name": "Church of the Resurrection",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c_a47k5l7k1bddtm8ds04gnt5690%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Washington, DC",
+    "limit": 300,
+    "_metro": "Washington DC, United States"
   }
 ]
