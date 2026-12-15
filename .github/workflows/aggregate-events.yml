@@ -1307,6 +1307,14 @@ jobs:
           else
             echo "no glenecho_sources.json — skipping"
           fi
+      # Small community calendars share rec's daily sync and complete-read
+      # manifest. The Mon/Thu extra job skips this subset (five pages at launch).
+      - name: Import daily Localist community calendars
+        id: ingest_localist_daily
+        if: matrix.group == 'rec'
+        continue-on-error: true
+        timeout-minutes: 8
+        run: python mapsee_ingest_localist.py --config localist_sources.json --cadence daily --store feeds_events.json
       # THE NATUURWERKDAG (natuurwerkdag.nl, LandschappenNL): the Netherlands'
       # national volunteer nature day, ~530 jobs on Friday 6 and Saturday 7
       # November 2026, from the finder page (one request) plus each job's page
@@ -1987,7 +1995,7 @@ jobs:
           # actually RUNS it never did, so it has never once executed. Keyless it
           # no-ops in a line, exactly like the ticketing adapters above.
           [ -n "$RECREATION_GOV_KEY" ] && python mapsee_ingest_recreation.py --within-days 120 --store extra_events.json
-          [ -f localist_sources.json ]    && python mapsee_ingest_localist.py    --config localist_sources.json    --store extra_events.json
+          [ -f localist_sources.json ]    && python mapsee_ingest_localist.py    --config localist_sources.json --cadence extra --store extra_events.json
           [ -f thesportsdb_leagues.json ] && python mapsee_ingest_thesportsdb.py --config thesportsdb_leagues.json --store extra_events.json
           exit 0                         # trailing "[ -f … ] && python" must not fail the step + skip the sync
       - name: Pull Eventbrite organizer events (official API — no-ops without EVENTBRITE_API_TOKEN)

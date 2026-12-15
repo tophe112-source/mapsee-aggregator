@@ -3,6 +3,22 @@
 > Part of mapsee-aggregator's agent notes — see `AGENTS.md` for the map. Read this file when the bug is about: an event on the map that is not happening, a source that says cancelled and a row that does not, what counts as evidence before a row comes off the map.
 > Every note below was measured before it was written; keep the numbers when you edit.
 
+- **Daily community calendars and sold-out events (December 15, 2026).**
+  Shawnee, Cleveland County and Plano returned 342 distinct Localist IDs in
+  five requests. Of those, 109 passed the local filters. The daily rec job
+  reads these three calendars, and the extra job skips them. Compare all
+  numbered pages, dates, counts and IDs before recording a complete read.
+  Keep filtered IDs as seen. A timeout, missing page, stale date or duplicate
+  ID cannot authorize retirement or reopening. Explicit cancellations still
+  target the tenant and ID even after a title, pin or schedule disappears.
+  Plano's December 19 family painting class said SOLD OUT in its title while
+  the API status was live. Keep it visible with SoldOut. An explicit live
+  update without that notice clears the offer via the usual only-new path.
+  Apalachicola's four registration links each cover multiple dates. Keep
+  individual calendar URLs for status checks. All six sampled organizer
+  pages including Kenmore changed verdict correctly in cancelled and
+  postponed fixtures. One Kenmore date already had a Meetup listing.
+
 - **An individual Meetup cancellation reaches the shared event link (2026-11-22).**
   In 14 sweeps from November 16–22, 17,688 URL verdicts included 204 gone
   listings and one page marked cancelled or postponed. That page was Meetup

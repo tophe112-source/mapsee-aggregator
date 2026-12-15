@@ -1852,6 +1852,16 @@ def qa(n, venue, point, **extra):
     return {"id": n, "title": f"Show {n}", "start_date": "2026-12-01 19:00:00", "venue": v}
 
 
+link_event = dict(qa(31, "Reserve", QATAR), website="https://tickets.example/series",
+                  url="https://reserve.example/event/jan-8")
+check("a shared registration URL remains the default",
+      T.to_event(link_event, QA_SITE).ticket_url == link_event["website"])
+check("a date-specific source exposes the organizer's individual status page",
+      T.to_event(link_event, dict(QA_SITE, prefer_event_url=True)).ticket_url == link_event["url"])
+with redirect_stdout(io.StringIO()):
+    one = T.ingest_site(_SiteSession([link_event, qa(32, "Reserve", QATAR)]), dict(QA_SITE, skip_ids=[31]))
+check("skip only the known duplicate occurrence", [e.source_id for e in one] == ["32"])
+
 centroid = [qa(1, "Aspire Zone", QATAR), qa(2, "Doha Golf Club", QATAR),
             qa(3, "Qatar National Convention Centre", QATAR),
             dict(qa(4, "Qatar National Convention Centre", QATAR), venue=dict(

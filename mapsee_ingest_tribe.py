@@ -759,6 +759,10 @@ def to_event(ev: Dict[str, Any], site: Dict[str, Any]) -> Optional[NormalizedEve
     website = ev.get("website") if isinstance(ev.get("website"), str) else ""
     website = website.strip()
     ticket_url = website if re.match(r"https?://", website, re.I) else (ev.get("url") or None)
+    # A single registration page can sell a whole series and report only
+    # its first date. Follow the individual organizer page for eventStatus.
+    if site.get("prefer_event_url") and re.match(r"https?://", ev.get("url") or "", re.I):
+        ticket_url = ev["url"]
     admission = normalize_admission_facts(
         ev.get("cost"), url=ticket_url, currency_hint=site.get("currency"),
         context=f"{name} {description or ''}")
@@ -950,6 +954,9 @@ def ingest_site(session, site: Dict[str, Any], admission_ids=frozenset(),
                     lone = without_shared_point(ev, shared)
                     moved = lone is not ev
                     ev = lone
+                    if ev.get("id") in (site.get("skip_ids") or ()):
+                        excluded += 1
+                        continue
                     if included is not None:
                         cats = ev.get("categories")
                         keys = {str(c[k]).strip().lower()

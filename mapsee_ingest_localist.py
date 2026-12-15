@@ -13,6 +13,10 @@ Config (localist_sources.json): a list of
       "max_pages": 40,              # optional; DEFAULT_MAX_PAGES pages of 100 otherwise
       "crawl_delay": 1,             # optional seconds between pages; DEFAULT_CRAWL_DELAY
       "skip_title": "regex",        # optional, case-insensitive, as in ics and tribe
+      "include_title": "regex",     # optional community subset of a mixed calendar
+      "skip_ids": [12345],          # duplicate source records
+      "daily": true,                # small public calendars in the rec manifest
+      "region": "OK",               # optional guard against mislocated pins
       "_found": "civic:state ..." } # a town hall's calendar: the town-hall filter applies
 
 A `measured_<when>` beside a max_pages is the tenant's distinct events in 90
@@ -31,6 +35,7 @@ import re
 import sys
 import time
 from collections import Counter
+from datetime import date, datetime, timezone
 from typing import Any, Dict, List, Optional, Tuple
 from urllib.parse import urlsplit
 
@@ -113,6 +118,12 @@ _TYPE_MAP = {
     "outdoor & recreation": "outdoors", "outdoor recreation": "outdoors",
     "outdoor recreation (kayak, paddle, hikes)": "outdoors",
     "nature & wildlife programs": "outdoors",
+    "family outing": "kids", "live concert": "music", "live theatre": "theater",
+    "live music, concerts, & performances": "music", "openings & exhibits": "arts",
+    "fun while learning": "learning", "classes & workshops": "learning",
+    "workshop/lesson/class": "learning", "farmers markets": "market",
+    "expo / market / vendor show": "market", "food trucks": "food",
+    "galleries & exhibitions": "arts", "fine arts & performing arts": "arts",
 }
 
 
@@ -301,6 +312,26 @@ def dead_status(wrap: Dict[str, Any]) -> Optional[str]:
     return status if status in DEAD_STATUSES else None
 
 
+def _stable_id(event, src):
+    host = urlsplit(src.get("base_url") or "").hostname
+    eid = str(event.get("id") or "").strip()
+    if host and eid.isascii() and eid.isdecimal():
+        return LOCALIST_FINGERPRINT_PREFIX + hashlib.sha1(f"{host}\n{eid}".encode()).hexdigest()
+    return None
+
+
+def _source(src):
+    return "localist:" + src["name"].lower().replace(" ", "-")
+
+
+# Visit Plano set status=live on "Family Day! Vibrant Holiday Tree - SOLD OUT!".
+# Only accept a standalone notice at a title edge, never ticket-policy prose.
+_SOLD_TITLE = re.compile(
+    r"^(?:\[sold[ -]out\]|sold[ -]out\s*[:!–—-])|"
+    r"(?:\s[-–—:]\s*|[\[(])sold[ -]out[!.)\]]*\s*$", re.I)
+_SOLD_STATUSES = frozenset({"soldout", "sold-out", "sold_out", "sold out"})
+
+
 def to_event(wrap: Dict[str, Any], src: Dict[str, Any], *,
              tombstone: bool = False) -> Optional[NormalizedEvent]:
     """The live row, or with tombstone=True the record of an event Localist marks
@@ -309,27 +340,31 @@ def to_event(wrap: Dict[str, Any], src: Dict[str, Any], *,
     EVENT's, so it covers every occurrence."""
     event = wrap.get("event") or {}
     title = (event.get("title") or "").strip()
-    if not title:
-        return None
     if bool(dead_status(wrap)) != tombstone:
         return None
+    stable = _stable_id(event, src)
+    event_id = str(event.get("id") or "").strip()
     # "CANCELED: Ecology Seminar Series: Joseph Hoyt" (UGA, 2026-10-05) was
     # stored under the title inside the notice; "CANCELLED" alone names nothing.
     if tombstone and notice_reason(title):
         title = strip_notice(title)
-        if not title:
-            return None
     inst0 = _instance(event)
     start = inst0.get("start")
     end = inst0.get("end")
-    if not start:
-        return None
     geo = event.get("geo") or {}
     try:
         lat = float(geo.get("latitude"))
         lon = float(geo.get("longitude"))
     except (TypeError, ValueError):
-        return None                                        # no coordinates -> can't map it
+        lat = lon = None
+    if not (title and start and lat is not None and lon is not None
+            and -90 <= lat <= 90 and -180 <= lon <= 180 and (lat or lon)):
+        # A withdrawn listing can lose its location, title or schedule. Never
+        # reconstruct a shared legacy key from missing data.
+        if tombstone and stable:
+            return NormalizedEvent(source=_source(src), source_id=event_id,
+                                   name=title or "", fingerprint=stable)
+        return None
     # Reproduce the old key for in-place adoption. Its date was the event's
     # first date, independent of the first occurrence in today's window.
     date_key = str(event.get("first_date") or start)[:10]
@@ -343,24 +378,45 @@ def to_event(wrap: Dict[str, Any], src: Dict[str, Any], *,
         desc = f"{line}\n\n{desc}" if desc else line
     place = event.get("location_name") or geo.get("street")
     old_key = make_fingerprint(title, date_key, place)
-    host = urlsplit(src.get("base_url") or "").hostname
-    event_id = str(event.get("id") or "").strip()
-    stable = (LOCALIST_FINGERPRINT_PREFIX + hashlib.sha1(f"{host}\n{event_id}".encode()).hexdigest()
-              if host and event_id.isascii() and event_id.isdecimal() else None)
+    url = event.get("localist_url") or event.get("url") or None
+    details = None
+    if src.get("daily") and stable and not tombstone:
+        status = str(event.get("status") or "").strip().lower()
+        if status in _SOLD_STATUSES or _SOLD_TITLE.search(title):
+            offer = {"availability": "SoldOut"}
+            if url:
+                offer["url"] = url
+            details = {"offer": offer}
+            if not _SOLD_TITLE.search(title):
+                desc = "Sold out." + ("\n\n" + desc if desc else "")
+        elif status == "live":
+            # Under --only-new, {} refreshes the row and clears a prior sold
+            # notice without claiming that tickets are currently in stock.
+            details = {}
+    category, categories = _categories(event, src.get("category"))
+    if src.get("daily") and category == "community":
+        # The visitor bureau files children's classes and markets together
+        # as "Special Events". Retain community as a secondary category.
+        for rx, tag in ((r"\b(?:family (?:fun )?day|kids night out|story ?time)\b", "kids"),
+                        (r"\b(?:farmers'?|quest|craft) market\b", "market"),
+                        (r"\bworkshops?\b", "learning")):
+            if re.search(rx, title, re.I):
+                category, categories = tag, ["community"]
+                break
     nev = NormalizedEvent(
-        source="localist:" + src["name"].lower().replace(" ", "-"),
+        source=_source(src),
         source_id=event_id or old_key,
         name=title,
         description=desc,
         start_local=start,
         end_local=end,
         venue_name=place,
-        latitude=lat, longitude=lon,
+        latitude=lat, longitude=lon, coords_exact=src.get("daily") is True,
         address=geo.get("street"), city=geo.get("city"),
         region=geo.get("state"), country=geo.get("country"), postal_code=geo.get("zip"),
-        **dict(zip(("category", "categories"), _categories(event, src.get("category")))),
+        category=category, categories=categories,
         poster_image_url=event.get("photo_url") or None,
-        ticket_url=event.get("localist_url") or event.get("url") or None,
+        ticket_url=url, source_details=details,
         legacy_fingerprints=[old_key] if stable else [],
     )
     nev.fingerprint = stable or old_key
@@ -396,6 +452,11 @@ def ingest(store: EventStore, session, src: Dict[str, Any]) -> int:
     # "Indigenous Peoples Day", is a free day of canoeing and flintknapping at
     # Hanging Rock State Park, which the holiday rule would have refused.
     skip_title = None
+    include_title = re.compile(src["include_title"], re.I) if src.get("include_title") else None
+    daily = src.get("daily") is True
+    skip_ids = {str(i) for i in src.get("skip_ids", ())}
+    if daily:
+        store.complete_reads.pop(_source(src), None)
     if src.get("skip_title"):
         try:
             skip_title = re.compile(src["skip_title"], re.I)
@@ -425,6 +486,8 @@ def ingest(store: EventStore, session, src: Dict[str, Any]) -> int:
     seen_wraps = 0
     pages = 0
     total_pages: Optional[int] = None
+    manifest = None
+    complete = daily
     last = False
     for page in range(1, max_pages + 1):
         if page > 1 and delay > 0:
@@ -451,6 +514,25 @@ def ingest(store: EventStore, session, src: Dict[str, Any]) -> int:
             break
         pages += 1
         events = data.get("events") or []
+        if daily:
+            # Page drift, stale snapshots, duplicate IDs or a missing page
+            # must never authorize absence or reopening. Still take explicit
+            # cancellations and useful rows from every successful page.
+            meta = data.get("page") or {}
+            dates = data.get("date") or {}
+            try:
+                first, final = date.fromisoformat(dates["first"]), date.fromisoformat(dates["last"])
+                if abs((first - datetime.now(timezone.utc).date()).days) > 1:
+                    # A stale live flag could clear yesterday's sold-out notice.
+                    print(f"::warning::Localist {name}: ignoring stale page dated {first}")
+                    break
+                snapshot = (first, final, int(meta["total"]), int(meta["total_items"]))
+                if manifest is None:
+                    manifest = snapshot
+                complete &= (bool(events) and snapshot == manifest and int(meta["current"]) == page
+                             and (final - first).days == int(days))
+            except (TypeError, ValueError, KeyError):
+                complete = False
         if not events:
             last = True
             break
@@ -462,10 +544,16 @@ def ingest(store: EventStore, session, src: Dict[str, Any]) -> int:
             key = event.get("id")
             if key is None:
                 key = ("_noid", seen_wraps)
+            elif daily:
+                key = str(key).strip()
             prev = best.get(key)
             if prev is None:
                 best[key] = wrap
                 order.append(key)
+            elif daily and (dead_status(prev) or dead_status(wrap)):
+                # An explicitly cancelled event is off across all instances.
+                if dead_status(wrap):
+                    best[key] = wrap
             elif _instance_start(event) < _instance_start(prev.get("event") or {}):
                 best[key] = wrap
         # THE LAST PAGE IS THE ONE THE API NAMES. page.total is the page count
@@ -493,6 +581,25 @@ def ingest(store: EventStore, session, src: Dict[str, Any]) -> int:
     costs: Counter = Counter()                            # what cost_line said of each kept row
     for key in order:
         dead = dead_status(best[key])
+        if daily:
+            event = best[key]["event"]
+            identity = _stable_id(event, src)
+            if not identity:
+                complete = False
+                continue
+            # A filter change, a missing pin or an unreadable row is not a
+            # deletion. Only keys missing from the publisher can be absent.
+            store.mark_seen(_source(src), identity)
+            if not dead:
+                status = str(event.get("status") or "").strip().lower()
+                if status != "live" and status not in _SOLD_STATUSES:
+                    complete = False
+                    continue
+                if (event.get("private") or event.get("rejected")
+                        or event.get("show_in_listings") is False
+                        or event.get("publish_status") != "published"
+                        or event.get("experience") != "inperson"):
+                    continue
         nev = to_event(best[key], src, tombstone=bool(dead))
         if not nev:
             continue
@@ -520,13 +627,20 @@ def ingest(store: EventStore, session, src: Dict[str, Any]) -> int:
                          or CIVIC_HOLIDAY_RX.match(nev.name.strip())):
             governance += 1
             continue
-        if skip_title and skip_title.search(nev.name):
+        if (str(key) in skip_ids or (skip_title and skip_title.search(nev.name))
+                or (include_title and not include_title.search(nev.name))
+                or (src.get("region") and nev.region != src["region"])):
             title_filtered += 1
             continue
         store.upsert(nev)
         kept += 1
         costs[cost_line((best[key].get("event") or {}))[1]] += 1
     collapsed = seen_wraps - len(order)
+    if daily:
+        if complete and last and manifest and not collapsed and (pages, seen_wraps) == manifest[2:]:
+            store.mark_complete(_source(src), manifest[0], manifest[1])
+        else:
+            print(f"::warning::Localist {name}: incomplete snapshot, no absence or reopening")
     print(f"[localist] {name}: kept {kept} of {len(order)} event(s) on {pages} page(s)"
           + (f" ({collapsed} duplicate occurrence wrap(s) collapsed)" if collapsed else "")
           + (f" ({governance} town-hall row(s) refused)" if governance else "")
@@ -541,6 +655,7 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="Import Localist calendars into the Mapsee store.")
     ap.add_argument("--config", required=True)
     ap.add_argument("--store", default="mapsee_events.json")
+    ap.add_argument("--cadence", choices=("daily", "extra", "all"), default="all")
     a = ap.parse_args(argv)
     sources = json.loads(open(a.config, encoding="utf-8").read())
     session = requests.Session()
@@ -548,6 +663,8 @@ def main(argv=None) -> int:
     store = EventStore(a.store)
     total = 0
     for src in sources:
+        if a.cadence != "all" and (src.get("daily") is True) != (a.cadence == "daily"):
+            continue
         try:
             total += ingest(store, session, src)
         except Exception as exc:

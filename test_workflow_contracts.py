@@ -56,7 +56,7 @@ class WorkflowContracts(unittest.TestCase):
                       'ava', 'rallybound', 'luminate', 'recitals', 'scms', 'waterfront', 'kct', 'annual'},
             'rec': {'toronto_rec', 'linkedevents', 'perfectmind', 'drupal_fullcalendar', 'revize',
                     'glenecho', 'montreal_loisirs', 'phl_parks', 'barcelona', 'lcsd', 'madrid',
-                    'facility_hours', 'natuurwerkdag', 'galaxydigital'},
+                    'facility_hours', 'natuurwerkdag', 'galaxydigital', 'localist'},
         }
         found = {group: set() for group in expected}
         for step in job['steps']:
@@ -70,6 +70,12 @@ class WorkflowContracts(unittest.TestCase):
                 self.assertNotIn('|| true', step['run'])
         self.assertEqual(found, expected)
         steps = job['steps']
+        daily = next(s for s in steps if s.get('id') == 'ingest_localist_daily')
+        self.assertIn('--cadence daily --store feeds_events.json', daily['run'])
+        extra_localist = [s['run'] for s in workflow['jobs']['extra_sources']['steps']
+                          if 'mapsee_ingest_localist.py' in s.get('run', '')]
+        self.assertEqual(len(extra_localist), 1)
+        self.assertIn('--cadence extra --store extra_events.json', extra_localist[0])
         save = next(s for s in steps if s.get('uses') == 'actions/cache/save@v4')
         self.assertEqual(save['if'], 'always()')
         self.assertIn('matrix.group', save['with']['key'])

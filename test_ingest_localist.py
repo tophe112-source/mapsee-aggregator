@@ -54,12 +54,14 @@ import json
 import os
 import sys
 import tempfile
+from datetime import datetime, timezone
 from contextlib import redirect_stdout
 from unittest.mock import patch
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import mapsee_ingest_localist as L  # noqa: E402
+import mapsee_supabase_sync as sync  # noqa: E402
 from catalog_discover_osm import CIVIC_HOLIDAY_RX  # noqa: E402
 from mapsee_ingest import EventStore  # noqa: E402
 
@@ -345,6 +347,80 @@ _, canceled, _, _ = run(DNCR, Tenant([[notice]]))
 check("a title cancellation targets the stable ID and retains the old key for transition",
       not canceled.records and canceled.tombstones[before.fingerprint]["legacy"] == before.legacy_fingerprints)
 
+# Daily community calendars use the same IDs through edits and sparse cancellations.
+daily = dict(DNCR, daily=True)
+def public(w, **fields):
+    ev = dict(w["event"], status="live", publish_status="published", experience="inperson")
+    ev.update(fields)
+    return {"event": ev}
+
+
+def daily_walk(pages, src=daily, **kw):
+    # The fixture page header is Oct 11 through Jan 9. Freeze only the
+    # adapter's freshness check, leaving EventStore and sync clocks alone.
+    with patch.object(L, "datetime") as clock:
+        clock.now.return_value = datetime(2026, 10, 11, tzinfo=timezone.utc)
+        return run(src, Tenant(pages, **kw))[1]
+
+
+live = public(BIRD_HIKE_NOV)
+sold = public(BIRD_HIKE_NOV, status="soldout")
+fp = before.fingerprint
+available = daily_walk([[live]])
+sold_row = daily_walk([[sold]]).records[fp]
+open_row = available.records[fp]
+check("a sold-out event stays visible with an explicit offer and notice",
+      sold_row["source_details"]["offer"]["availability"] == "SoldOut"
+      and sold_row["description"].startswith("Sold out."))
+check("both selling out and reopening refresh in only-new mode",
+      all(sync.needs_detail_sync(row, {fp: False}) for row in (sold_row, open_row))
+      and open_row["source_details"] == {} and "Sold out." not in (open_row.get("description") or ""))
+check("an organizer's sold-out title overrides a live flag",
+      daily_walk([[public(BIRD_HIKE_NOV, title="Family Day! Tree - SOLD OUT!")]])
+      .records[fp]["source_details"]["offer"]["availability"] == "SoldOut")
+check("sold-out policy text alone is not a status",
+      L.to_event(public(BIRD_HIKE_NOV, description_text="If sold out, join the list"), daily).source_details == {})
+for field in ("title", "geo", "event_instances"):
+    sparse = public(BIRD_HIKE_NOV, status="postponed")
+    sparse["event"].pop(field, None)
+    s = daily_walk([[sparse]])
+    check("postponement missing " + field + " targets only the stable ID",
+          fp in s.tombstones and not s.tombstones[fp].get("legacy") and not s.records)
+check("a tenant-free sparse cancellation has no safe target",
+      L.to_event({"event": {"id": 42, "status": "canceled"}}, {"name": "unknown"}, tombstone=True) is None)
+hidden = daily_walk([[public(BIRD_HIKE_NOV, geo=None)]])
+check("loss of a pin counts as seen, never as deletion", fp in hidden.seen and not hidden.records)
+check("unpublished, remote and private rows stay off the map", all(
+    not daily_walk([[public(BIRD_HIKE_NOV, **update)]]).records
+    for update in [dict(private=True), dict(experience="virtual"), dict(publish_status="draft")]))
+check("scope limits do not block cancellation",
+      fp in daily_walk([[public(BIRD_HIKE_NOV, status="canceled")]],
+                       dict(daily, include_title="nothing", region="OK")).tombstones)
+first, second = [live], [public(NIGHT_HIKE)]
+whole = daily_walk([first, second])
+check("a whole, fresh, distinct walk enables the rec manifest", len(whole.complete_reads) == 1)
+partial = [daily_walk([first, second], fail_on=2), daily_walk([first, []]),
+           daily_walk([first, second], dict(daily, max_pages=1)), daily_walk([first], block=False),
+           daily_walk([first, first]), daily_walk([[public(BIRD_HIKE_NOV, status=None)]])]
+check("failed, short, capped, unnumbered, repeated and ambiguous walks cannot retire or reopen",
+      not any(s.complete_reads for s in partial))
+check("an explicit cancellation wins over a conflicting live copy on a later page",
+      fp in daily_walk([[public(BIRD_HIKE_NOV, status="canceled")], first]).tombstones)
+with patch.object(L, "datetime") as clock:
+    clock.now.return_value = datetime(2026, 10, 16, tzinfo=timezone.utc)
+    stale = run(daily, Tenant([first]))[1]
+    check("a stale page cannot clear sold-out status or authorize absence or reopening",
+          not stale.complete_reads and not stale.records)
+whole.save()
+current = sync.cancellation_inputs(whole.path)
+manifest = os.path.join(os.path.dirname(whole.path), "manifest.json")
+sync.write_manifest(manifest, None, current)
+remaining = daily_walk([second])
+remaining.save()
+gone = sync.absent_fingerprints(sync.load_manifest(manifest), sync.cancellation_inputs(remaining.path),
+                                datetime(2026, 10, 12, tzinfo=timezone.utc))[0]
+check("a verified whole read can retire a removed dated event", set(gone) == {fp}, gone)
+
 # --------------------------------------------------------------------------- #
 # 9. the config: every max_pages is a whole number of pages, and every tenant
 #    the 2026-10-11 measurement put above the default carries one
@@ -355,6 +431,16 @@ bad = [s.get("name") for s in cfg
        if "max_pages" in s and (not isinstance(s["max_pages"], int) or isinstance(s["max_pages"], bool)
                                 or s["max_pages"] < 1)]
 check("every configured max_pages is a positive integer", not bad, bad)
+with tempfile.TemporaryDirectory() as tmp, patch.object(L, "ingest", return_value=0) as visit:
+    groups = {}
+    for cadence in ("daily", "extra"):
+        L.main(["--config", os.path.join(here, "localist_sources.json"),
+                "--store", os.path.join(tmp, cadence + ".json"), "--cadence", cadence])
+        groups[cadence] = {call.args[2]["base_url"] for call in visit.call_args_list}
+        visit.reset_mock()
+    check("daily and extra calendar runs are disjoint and cover every source",
+          not groups["daily"] & groups["extra"] and
+          groups["daily"] | groups["extra"] == {s["base_url"] for s in cfg})
 measured_over = [s.get("name") for s in cfg
                  if any(k.startswith("measured_") for k in s)
                  and max(int(v) for k, v in s.items() if k.startswith("measured_"))

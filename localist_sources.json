@@ -374,5 +374,43 @@
     "base_url": "https://calendar.charleston.edu",
     "days": 90,
     "_metro": "Charleston SC, United States"
+  },
+  {
+    "name": "Visit Shawnee community calendar",
+    "base_url": "https://events.visitshawnee.com",
+    "_metro": "Shawnee OK, United States",
+    "days": 90,
+    "daily": true,
+    "max_pages": 5,
+    "region": "OK",
+    "skip_ids": [53682891332348],
+    "_duplicates": "The March 6 Generation Why all-day entry repeats the same conference with a timed 9 a.m. listing.",
+    "skip_title": "\\b(?:trap shoot|gun\\s*show)\\b|^(?:check-in at|general session\\b|dismissal$)",
+    "_note": "2026-12-15. Public API, robots allow with 1 second delay. 91 IDs on one page. Only 49 have pins and one points to Minnesota. Keep the local calendar, excluding conference logistics."
+  },
+  {
+    "name": "Cleveland County community calendar",
+    "base_url": "https://clevelandcounty.enterprise.localist.com",
+    "_metro": "Shelby NC, United States",
+    "_found": "civic:county community calendar",
+    "days": 90,
+    "daily": true,
+    "max_pages": 5,
+    "region": "NC",
+    "skip_ids": [52488101174206],
+    "_duplicates": "Tuesday Morning Atelier Group repeats Open Studio at the same arts council. Keep the listing with a noon finish.",
+    "skip_title": "\\b(?:board meeting|town hall meeting|concealed carry|rifle|steel challenge)\\b",
+    "_note": "2026-12-15. 49 published in-person events on one public page including book clubs, adoption days and markets. Robots allow with 1 second delay. Exclude municipal business."
+  },
+  {
+    "name": "Visit Plano family activities and markets",
+    "base_url": "https://events.visitplano.com",
+    "_metro": "Plano TX, United States",
+    "days": 90,
+    "daily": true,
+    "max_pages": 6,
+    "region": "TX",
+    "include_title": "\\b(?:story ?time|family (?:fun |activity )?day|kids night out|holiday lights|lights on the farmstead|gingerbread|farmers'? market|quest market|craft (?:fair|market)|workshops?|park cleanup|nature walk|guided hike|lantern festival|joy festival)\\b",
+    "_note": "2026-12-15. 202 events on three public pages. Robots allow with 1 second delay. Target participatory programs and seasonal markets. The general music calendar overlaps existing touring shows. A sold-out family class had a live status and a title notice."
   }
 ]

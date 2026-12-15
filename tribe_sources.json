@@ -2,6 +2,61 @@
   "_comment": "WordPress sites running 'The Events Calendar' (Modern Tribe), read through its public REST API at /wp-json/tribe/events/v1/events. No key. Each entry: base_url, a mapsee category, and crawl_delay in SECONDS taken from that site's own robots.txt - these are small nonprofits on shared hosting and the delay is the deal. Before adding a source, read its robots.txt: if the User-agent:* group disallows /wp-json/ or the event path, it does not belong here (WORT-FM 89.9 is the example - 2,355 events, and disallowed). Probing the endpoint also triages a candidate in one request: JSON with an 'events' key means yes, a rest_no_route error means WordPress without the plugin, HTML means not WordPress.",
   "sites": [
     {
+      "name": "Swamp Creek Habitat Restoration Project (Kenmore, WA)",
+      "base_url": "https://swampcreekwatershed.org",
+      "category": "volunteer",
+      "crawl_delay": 2,
+      "within_days": 90,
+      "timezone": "America/Los_Angeles",
+      "currency": "USD",
+      "venue": {
+        "name": "Swamp Creek South",
+        "tribe_id": 1481,
+        "address": "7913 NE 175th St",
+        "city": "Kenmore",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98028",
+        "lat": 47.7555792,
+        "lon": -122.2345027,
+        "coords_exact": true
+      },
+      "_note": "2026-12-15. Two all-ages work parties on December 19 and January 9 at 11 a.m. Pacific. Use the organizer’s map pin in event 6199 only for venue 1481. Both event pages expose eventStatus and the feed supplies two distinct photos. Robots allows /wp-json/ and details. Skip 6199 because Meetup already covers the December work party at the same time and address.",
+      "skip_ids": [
+        6199
+      ]
+    },
+    {
+      "name": "Apalachicola National Estuarine Research Reserve – Stewardship Series (Eastpoint, FL)",
+      "base_url": "https://www.apalachicolareserve.com",
+      "category": "learning",
+      "category_aliases": {
+        "stewardship-serise": "outdoors"
+      },
+      "crawl_delay": 2,
+      "within_days": 90,
+      "timezone": "America/New_York",
+      "currency": "USD",
+      "include_categories": [
+        12
+      ],
+      "free_only": true,
+      "venue": {
+        "name": "Apalachicola National Estuarine Research Reserve",
+        "tribe_id": 438,
+        "address": "108 Island Dr.",
+        "city": "Eastpoint",
+        "region": "FL",
+        "country": "US",
+        "postal_code": "32328",
+        "lat": 29.7302976,
+        "lon": -84.8855773,
+        "coords_exact": true
+      },
+      "_note": "2026-12-15. Category 12 is the publisher’s stewardship series. 12 of 13 dates say Free at venue 438, including 11 January–March sessions. Four registration pages agree on the pin. Reserve a place in advance. Boat classes request ages 16+. The workshop with no published price has no venue. Robots permits REST, pages and all four photos. Check the individual date pages for cancellations because the ticket links are shared across a series.",
+      "prefer_event_url": true
+    },
+    {
       "name": "The Comedy Bureau (Los Angeles + NYC)",
       "base_url": "https://thecomedybureau.com",
       "category": "theater",
