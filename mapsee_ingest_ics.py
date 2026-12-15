@@ -1235,9 +1235,13 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
     # dated 2032-2034 and none in the next 90 days (row review, 2026-10-10).
     # The legacy reading is paired with these index for index, so it is
     # permuted the same way; the store keys rows by fingerprint, not position.
-    order = sorted(range(len(events)), key=lambda i: (_start_key(events[i]), i))
-    events = [events[i] for i in order]
-    if old_events is not None:
+    # Python's stable sort keeps equal starts in feed order, including when
+    # a limit or resume cursor falls between two events at the same time.
+    if old_events is None:
+        events.sort(key=_start_key)
+    else:
+        order = sorted(range(len(events)), key=lambda i: _start_key(events[i]))
+        events = [events[i] for i in order]
         old_events = [old_events[i] for i in order]
     label = "ics:" + src["name"].lower().replace(" ", "-")
     geocode = make_location_geocoder(session, src.get("geocode_suffix", ""))

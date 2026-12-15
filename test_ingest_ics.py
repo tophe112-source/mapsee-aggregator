@@ -847,6 +847,21 @@ with patch.object(ICS, "_fetch_ics", return_value=(NEWEST_FIRST_ICS, "200")), \
           [r.name for r in order_store.rows])
 
 
+# Ties crossing a cap must pick the same item as the original index sort.
+TIED_ICS = NEWEST_FIRST_ICS.replace("20910110T150000Z", "20900110T150000Z")
+with patch.object(ICS, "_fetch_ics", return_value=(TIED_ICS, "200")), \
+     patch.object(ICS, "make_location_geocoder", side_effect=lambda *_: (lambda loc: (38.9, -76.9))):
+    tied_store = VenueStore()
+    ICS.ingest_ics(tied_store, None, {"name": "ties", "url": "x", "limit": 1})
+    check("a cap between equal starts preserves source order",
+          [r.name for r in tied_store.rows] == ["Grocery Giveaway 2091"], tied_store.rows)
+    resumed = VenueStore()
+    ICS.ingest_ics(resumed, None, {"name": "ties", "url": "x", "limit": 2},
+                   start_offset=1, start_kept=1)
+    check("a resumed feed continues with the other event at that time",
+          [r.name for r in resumed.rows] == ["Grocery Giveaway 2090"], resumed.rows)
+
+
 # --- publisher-verified attendance notes survive the public prose cap -------
 # The Grove calendar's important cancellation caveat is near the END of a long
 # recurring-event description. The database row caps prose at 800 characters,

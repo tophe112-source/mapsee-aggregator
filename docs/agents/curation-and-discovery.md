@@ -1,5 +1,20 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Washington First Day Hikes and Auckland volunteer calendars (December 15, 2026).**
+  Seven programs produced the same 28 fingerprints twice with geocoding
+  disabled. Washington lists 10 free walks and a separate planting at
+  Deception Pass. The 9 a.m. planting needs one ticket per car at Pass Lake.
+  The 1 p.m. walk starts at Bowman Bay and needs no booking. Saltwater was
+  already on the map. Kaipātiki lists 8 free sessions at its EcoHub. Respect
+  its /assets exclusion. Urban Ark welcomes drop-ins at 9 more sessions but
+  gives no price. Check the meeting schedule as well as the calendar before
+  adding May, which says both the 9th and the 16th.
+  On the 42 UW Botanic Gardens VEVENTs, stable in-place sorting took 0.061 ms
+  versus 0.073 ms and peaked at 3,654 versus 6,726 traced bytes. On 100 copies
+  shuffled together the peak fell from 692,900 to 297,480 bytes. Both paths
+  preserved equal starts and legacy pairs, including 3 malformed starts added
+  to that larger input. These measurements cover only local sorting.
+
 - **Rosario railcar mornings and outdoor films, two Buenos Aires parks and Seattle (December 14, 2026).**
   La Isla de los Inventos lists 34 free dates across four programs. Its
   seasonal page closes December 25 and January 1 despite the Friday labels.
