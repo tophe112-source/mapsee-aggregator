@@ -1,5 +1,22 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Municipal Things rounds are separate from events (December 15, 2026).**
+  Yokohama's site policy §3 permits numbers and simple tables. Use original
+  labels, measurements and terms only. Keep photos, email addresses and city
+  prose out. Asahi has 10 lots and Konan 4. The second list reuses November
+  numbers in December, so key by source, round and lot. Each round in
+  `things_rounds.json` needs a reviewed window, printed inventory and current
+  application notice. Check the city application system for exact cutoff times.
+  Save the validator and SHA-256 from the same complete response. A new PDF
+  or changed notice withholds all lots until reviewed. Keep sold or withdrawn
+  IDs in the round with `state` set to `sold` or `removed`. Never roll dates
+  forward just because an old PDF is still accessible. Run
+  `python mapsee_sync_things.py` before applying. The December dry run returned
+  5 conditional 304s, saving 1,677,380 body bytes over five full downloads.
+  Two scheduled checks share the event pruner each day. Renewals write once
+  per source when 24 hours or less remain, capped at the round deadline.
+  See `test_sync_things.py` for closed, moderated and interrupted reads.
+
 - **Washington First Day Hikes and Auckland volunteer calendars (December 15, 2026).**
   Seven programs produced the same 28 fingerprints twice with geocoding
   disabled. Washington lists 10 free walks and a separate planting at

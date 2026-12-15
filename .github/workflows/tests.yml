@@ -30,6 +30,7 @@ on:
       - "festival_sources.benaroya-snapshot.json"
       - "recital_sources.json"
       - "scms_sources.json"
+      - "things_rounds.json"
       - "fixtures/scms-events-*.html"
       - "waterfront_sources.json"
       - "fixtures/waterfront/**"
@@ -88,6 +89,7 @@ on:
       - "festival_sources.benaroya-snapshot.json"
       - "recital_sources.json"
       - "scms_sources.json"
+      - "things_rounds.json"
       - "fixtures/scms-events-*.html"
       - "waterfront_sources.json"
       - "fixtures/waterfront/**"
@@ -687,6 +689,8 @@ jobs:
       # near runs, which may only ADD a hide the near run's own probe proved.
       - name: The prune sweep pages by keyset, and the URL index only adds proven hides
         run: python test_prune_cancelled.py
+      - name: Check Things expiry, removals and seller isolation
+        run: python test_sync_things.py
 
       # R1: from ../mapsee 0248 a standing row's stored window is the anchor
       # the sync last wrote, so a walker windowed on starts_at never meets a

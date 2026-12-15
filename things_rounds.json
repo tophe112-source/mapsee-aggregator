@@ -1,0 +1,159 @@
+[
+  {
+    "source_name": "横浜市資源循環局 旭工場",
+    "source_url": "https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/gomi-recycle/shokai/shokyaku/kojo-as/reuse.html",
+    "source_license_url": "https://www.city.yokohama.lg.jp/aboutweb/sitepolicy.html",
+    "application_start": "2026-12-09T10:00:00+09:00",
+    "expires_at": "2027-01-05T07:00:00Z",
+    "lat": 35.483,
+    "address": "横浜市旭区白根2丁目8番1号",
+    "notes": "横浜市内にお住まいか、通勤・通学している方が対象です。転売不可。1月5日16時までに市の案内に従ってメールで応募してください。希望は３点まで、当選は１点。1月7日に当選者のみに通知。受け取りは1月9〜30日（日曜を除く）。本人確認書類と市内在住・通勤・通学の証明書が必要です。事前見学はできません。",
+    "lon": 139.555,
+    "edition": "2026-12",
+    "currency": "JPY",
+    "documents": [
+      {
+        "url": "https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/gomi-recycle/shokai/shokyaku/kojo-as/reuse.html",
+        "sha256": "1ba3ab670864039ea43f677a2e887ced7fc8e3070b30deebb7c54caa89184698",
+        "last_modified": "Wed, 09 Dec 2026 01:03:00 GMT"
+      },
+      {
+        "url": "https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/gomi-recycle/shokai/shokyaku/kojo-as/reuse.files/0143_20261126.pdf",
+        "sha256": "7cd09444c93aa369ab64421c24c474888b4ea06d76c3b5a69260377967f97428",
+        "etag": "\"425d9-66126f9c868b9\""
+      },
+      {
+        "url": "https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/gomi-recycle/shokai/shokyaku/kojo-as/reuse.files/0145_20261207.pdf",
+        "sha256": "e9faf6cb58719b14dc45cd15efd76d7e8f6c53f1b81065ea6628112868093200",
+        "etag": "\"f4697-66200068e8e4a\""
+      }
+    ],
+    "items": [
+      {
+        "id": "3A",
+        "title": "無料抽選 3A 台車",
+        "category": "tools",
+        "price_cents": 0,
+        "details": "サイズ（cm）荷台48×35、折畳時48×35×12。"
+      },
+      {
+        "id": "3B",
+        "title": "無料抽選 3B 折り畳みカート",
+        "category": "tools",
+        "price_cents": 0,
+        "details": "サイズ（cm）118×66×102、折畳時28×66×85。全体に汚れがあります。"
+      },
+      {
+        "id": "3C",
+        "title": "無料抽選 3C キャスター付きラック",
+        "category": "furniture",
+        "price_cents": 0,
+        "details": "サイズ（cm）45×38×51。"
+      },
+      {
+        "id": "3D",
+        "title": "無料抽選 3D スツール",
+        "category": "furniture",
+        "price_cents": 0,
+        "details": "サイズ（cm）31×31×38。"
+      },
+      {
+        "id": "3E",
+        "title": "無料抽選 3E 折畳椅子",
+        "category": "furniture",
+        "price_cents": 0,
+        "details": "サイズ（cm）54×57×82、折畳時25×22×82。"
+      },
+      {
+        "id": "3F",
+        "title": "無料抽選 3F 折畳テーブル",
+        "category": "furniture",
+        "price_cents": 0,
+        "details": "サイズ（cm）60×54×29.5、折畳時60×45×5.5。"
+      },
+      {
+        "id": "3G",
+        "title": "無料抽選 3G 突っ張り棚 2個",
+        "category": "home",
+        "price_cents": 0,
+        "details": "サイズ（cm）23.5×63〜93。未開封で、外装に汚れと破れがあります。"
+      },
+      {
+        "id": "3H",
+        "title": "無料抽選 3H キャスター付き衣装ケース 3個",
+        "category": "home",
+        "price_cents": 0,
+        "details": "サイズ（cm）外寸73×44×35。"
+      },
+      {
+        "id": "3I",
+        "title": "無料抽選 3I 黒の衣装ケース 2個",
+        "category": "home",
+        "price_cents": 0,
+        "details": "サイズ（cm）外寸62×44×33。バックルが緩んでいます。"
+      },
+      {
+        "id": "3J",
+        "title": "無料抽選 3J 引き出し式衣装ケース 2個",
+        "category": "home",
+        "price_cents": 0,
+        "details": "サイズ（cm）外寸65×40×30、キャスター付きは高さ33。"
+      }
+    ]
+  },
+  {
+    "source_name": "横浜市資源循環局 港南事務所",
+    "source_url": "https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/gomi-recycle/shokai/jimusho/konan/20230802083446830.html",
+    "source_license_url": "https://www.city.yokohama.lg.jp/aboutweb/sitepolicy.html",
+    "application_start": "2026-12-07T08:00:00+09:00",
+    "expires_at": "2026-12-21T14:30:00Z",
+    "lat": 35.378,
+    "address": "横浜市港南区日野南３丁目１番２号",
+    "notes": "横浜市内に住む方、通勤・通学する方が対象の無料抽選です。営利目的は不可。市の電子申請で12月21日23時30分までに1人1点のみ応募できます。12月28日午前8時に市のサイトで結果発表予定。個別の連絡はありません。当選者は発表から2週間以内に港南事務所でお引き取りください。申込番号を含む完了画面全体と顔写真・住所の確認ができる身分証が必要です。修繕はされていません。",
+    "lon": 139.57,
+    "edition": "2026-12",
+    "currency": "JPY",
+    "documents": [
+      {
+        "url": "https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/gomi-recycle/shokai/jimusho/konan/20230802083446830.html",
+        "sha256": "5092d1a16a9828ce77b7c36bc832387015a10fff8b071769f6722e189324ce16",
+        "last_modified": "Sun, 06 Dec 2026 23:02:52 GMT"
+      },
+      {
+        "url": "https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/gomi-recycle/shokai/jimusho/konan/20230802083446830.files/0088_20261027.pdf",
+        "sha256": "e8bca6c3926fc737a35ae278282518450590c13162784b31c80d91d1563812fc",
+        "etag": "\"4c7fe-65ecae4e6a552\""
+      }
+    ],
+    "items": [
+      {
+        "id": "0800389",
+        "title": "無料抽選 0800389 いす",
+        "category": "furniture",
+        "price_cents": 0,
+        "details": "サイズ（cm）幅50×奥行50×高さ70。傷があります。"
+      },
+      {
+        "id": "0800313",
+        "title": "無料抽選 0800313 踏み台",
+        "category": "furniture",
+        "price_cents": 0,
+        "details": "サイズ（cm）幅30×奥行35×高さ40。傷があります。"
+      },
+      {
+        "id": "0500414",
+        "title": "無料抽選 0500414 ブックスタンド",
+        "category": "home",
+        "price_cents": 0,
+        "details": "サイズ（cm）幅27×奥行24×高さ68。傷があります。"
+      },
+      {
+        "id": "0700411",
+        "title": "無料抽選 0700411 折りたたみいす",
+        "category": "furniture",
+        "price_cents": 0,
+        "details": "サイズ（cm）幅90×奥行60×高さ87。傷と汚れがあります。"
+      }
+    ]
+  }
+]

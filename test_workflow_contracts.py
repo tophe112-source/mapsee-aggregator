@@ -983,6 +983,14 @@ class WorkflowContracts(unittest.TestCase):
             result = subprocess.run([sys.executable, '-E', '-S', 'mapsee_prune_cancelled.py', '--help'],
                                     cwd=directory, capture_output=True, text=True)
             self.assertEqual(result.returncode, 0, result.stderr)
+            things = next(s for s in steps if 'mapsee_sync_things.py' in s.get('run', ''))
+            self.assertEqual(things['if'], "${{ github.event_name == 'schedule' }}")
+            self.assertEqual(things['run'], 'python mapsee_sync_things.py --apply')
+            self.assertTrue(things['continue-on-error'])
+            self.assertTrue((Path(directory) / 'things_rounds.json').is_file())
+            result = subprocess.run([sys.executable, '-E', '-S', 'mapsee_sync_things.py', '--help'],
+                                    cwd=directory, capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
 
     @unittest.skipUnless(shutil.which('bash'), 'needs bash')
     def test_prune_cancelled_mornings_are_near_and_only_sunday_or_a_blank_dispatch_is_full(self):
