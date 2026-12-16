@@ -11450,6 +11450,38 @@
         "street_hint": "555 West 31st Street"
       },
       "_metro": "Chicago, United States"
+    },
+    {
+      "name": "Social Good Place",
+      "category": "community",
+      "_found": "osm:community_centre -> squarespace",
+      "collection": "https://socialgoodplace.org/calendar",
+      "max_events": 200,
+      "venue": {
+        "name": "Social Good Place",
+        "city": "Portland",
+        "region": "OR",
+        "postal_code": "97215",
+        "lat": 45.5137875,
+        "lon": -122.6159481,
+        "street_hint": "4511 Southeast Main Street"
+      },
+      "_metro": "Portland OR, United States"
+    },
+    {
+      "name": "Thurber Center",
+      "category": "arts",
+      "_found": "osm:arts_centre -> squarespace",
+      "collection": "https://www.thurberhouse.org/events",
+      "max_events": 200,
+      "venue": {
+        "name": "Thurber Center",
+        "address": "91 Jefferson Avenue",
+        "postal_code": "43215",
+        "lat": 39.9659809,
+        "lon": -82.9851541
+      },
+      "_metro": "Columbus, United States"
     }
   ],
   "_not_included": {

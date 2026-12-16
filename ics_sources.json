@@ -81650,5 +81650,32 @@
     "geocode_suffix": ", Minneapolis, United States",
     "limit": 300,
     "_metro": "Minneapolis, United States"
+  },
+  {
+    "name": "St. Louis Friends Meeting",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/8e9e619da59e6357174aa756e743dbb308930df8d685899d46dbe57203b5b0c4%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Saint Louis, MO",
+    "limit": 300,
+    "_metro": "St. Louis, United States"
+  },
+  {
+    "name": "Orangevale History Museum",
+    "category": "arts",
+    "_found": "osm:museum -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c_d5cd245712e4f912cac75201b32d3fb9c78aae8ee1670dd3f87c570c7a0a701d%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Sacramento, United States",
+    "limit": 300,
+    "_metro": "Sacramento, United States"
+  },
+  {
+    "name": "Saint Gabriel the Archangel Catholic Church",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/jo24nss7996h151iu773ojrmca5q3c0u%40import.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Indianapolis",
+    "limit": 300,
+    "_metro": "Indianapolis, United States"
   }
 ]

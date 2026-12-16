@@ -248,8 +248,8 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 194,
-  "metro_key": "US:Denver",
+  "metro": 209,
+  "metro_key": "US:Nashville",
   "stuck": {}
  },
  "osm|community_centre,library": {

@@ -42927,6 +42927,86 @@
         "street_hint": "4649 Sunnyside Avenue North"
       },
       "_metro": "Seattle, United States"
+    },
+    {
+      "name": "Holy Ghost Catholic Church",
+      "category": "community",
+      "_found": "osm:place_of_worship -> modern-events+jsonld-event",
+      "listing": [
+        "https://holyghostchurch.org/calendar/"
+      ],
+      "link_pattern": "https://holyghostchurch\\.org/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Holy Ghost Catholic Church",
+        "address": "1900 California Street",
+        "city": "Denver",
+        "region": "CO",
+        "postal_code": "80202",
+        "lat": 39.7481052,
+        "lon": -104.9880009
+      },
+      "_metro": "Denver, United States"
+    },
+    {
+      "name": "Alexandria Branch Library",
+      "category": "learning",
+      "_found": "osm:library -> jsonld-event",
+      "listing": [
+        "https://cc-pl.org/event/17156909"
+      ],
+      "link_pattern": "https://cc\\-pl\\.org/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Alexandria Branch Library",
+        "city": "Alexandria",
+        "region": "KY",
+        "postal_code": "41001-1187",
+        "lat": 38.9513955,
+        "lon": -84.3941544,
+        "street_hint": "8333 Alexandria Pike"
+      },
+      "_metro": "Cincinnati, United States"
+    },
+    {
+      "name": "Platte County Community Center South",
+      "category": "community",
+      "_found": "osm:community_centre -> jsonld-event",
+      "listing": [
+        "https://kansascityymca.org/events/"
+      ],
+      "link_pattern": "https://kansascityymca\\.org/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Platte County Community Center South",
+        "city": "Parkville",
+        "region": "MO",
+        "postal_code": "64152",
+        "lat": 39.206178,
+        "lon": -94.6844267,
+        "street_hint": "8875 Clark Avenue"
+      },
+      "_metro": "Kansas City, United States"
+    },
+    {
+      "name": "The Attic Comedy Club",
+      "category": "theater",
+      "_found": "osm:theatre -> jsonld-event",
+      "listing": [
+        "https://theatticcomedyclub.com/open-mic-columbus"
+      ],
+      "link_pattern": "https://theatticcomedyclub\\.com/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "The Attic Comedy Club",
+        "address": "892 Oak Street",
+        "city": "Columbus",
+        "region": "OH",
+        "postal_code": "43205",
+        "lat": 39.963065,
+        "lon": -82.9765604
+      },
+      "_metro": "Columbus, United States"
     }
   ],
   "_not_included": {
