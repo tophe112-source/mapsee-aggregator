@@ -34,9 +34,11 @@ import os
 import re
 import sys
 import time
+import unicodedata
 from dataclasses import replace
 from datetime import datetime, timedelta, timezone
 from typing import Any, Dict, Optional, Tuple
+from urllib.parse import quote, unquote, urlsplit
 
 try:
     import requests
@@ -164,6 +166,35 @@ CANCELLED_STATUSES = {"cancelled", "canceled", "cancelled_perm", "autosched_canc
 _MEETUP_GROUP_SLUG = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]*$")
 _MEETUP_GROUP_NAME_PLACEHOLDERS = {"", "group", "meetup", "meetup group", "unknown",
                                   "unnamed", "no name", "n/a", "none", "null"}
+
+
+def _public_group_path(slug, event_url):
+    """Retain international group names only when the native event confirms the path."""
+    if not isinstance(slug, str) or not 0 < len(slug.strip()) <= 200:
+        return None
+    slug = slug.strip()
+    if _MEETUP_GROUP_SLUG.fullmatch(slug):
+        return slug
+    if not isinstance(event_url, str):
+        return None
+    try:
+        url = urlsplit(event_url)
+        if url.scheme != "https" or url.netloc.lower() not in {"meetup.com", "www.meetup.com"}:
+            return None
+        path = re.fullmatch(r"/(?:[a-z]{2}(?:-[A-Za-z]{2})?/)?([^/]+)/events/[0-9]+/?", url.path)
+        value = unquote(slug, errors="strict")
+        if not path or unquote(path[1], errors="strict") != value:
+            return None
+    except ValueError:
+        return None
+    # Encode exactly once. No separators, dot segments, control characters,
+    # double encoding or query/fragment characters can become part of a slug.
+    if not value[0].isalnum() or not all(
+            ch.isalnum() or ch in "-_" or unicodedata.category(ch) in {"Mn", "Mc", "So"}
+            for ch in value):
+        return None
+    encoded = quote(value, safe="")
+    return encoded if len(encoded) <= 1900 else None
 
 
 def to_event(ev: Dict[str, Any], category: str = "community",
@@ -296,13 +327,12 @@ def to_record(ev: Dict[str, Any], category: str = "community",
     # when no ticket prices are published. Retain that before sync truncation.
     admission = normalize_admission_facts(None, context=f"{title} {desc or ''}")
     details = dict(admission or {})
-    slug = group_data.get("urlname")
+    slug = _public_group_path(group_data.get("urlname"), ev.get("eventUrl"))
     if (isinstance(group, str) and 0 < len(group.strip()) <= 200
             and group.strip().casefold() not in _MEETUP_GROUP_NAME_PLACEHOLDERS
-            and isinstance(slug, str) and len(slug.strip()) <= 200
-            and _MEETUP_GROUP_SLUG.fullmatch(slug.strip())):
+            and slug):
         details["organizer"] = {"type": "Organization", "name": group.strip(),
-                                "url": f"https://www.meetup.com/{slug.strip()}/"}
+                                "url": f"https://www.meetup.com/{slug}/"}
     nev = NormalizedEvent(
         source="meetup",
         source_id=str(ev.get("id")),

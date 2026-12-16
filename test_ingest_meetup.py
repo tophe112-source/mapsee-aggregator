@@ -119,6 +119,20 @@ check("a real group name and URL are retained as organizer metadata",
                       "url": "https://www.meetup.com/Seattle-Makers/"}})
 check("a missing group URL adds no organizer metadata",
       to_event(node(group={"name": "Seattle Makers"})).source_details, None)
+intl_path = "cafeteria-la-xarradeta-%EF%B8%8F"
+intl_url = f"https://www.meetup.com/{intl_path}/events/317819295/"
+for slug in (intl_path, "cafeteria-la-xarradeta-\ufe0f"):
+    group = {"name": "Cafetería La Xarradeta", "urlname": slug}
+    check("international native group slug is encoded once",
+          to_event(node(group=group, eventUrl=intl_url)).source_details["organizer"]["url"],
+          f"https://www.meetup.com/{intl_path}/")
+    for link in (None, intl_url.replace("www.meetup.com", "meetup.com.example.org"),
+                 intl_url.replace(intl_path, "unrelated")):
+        check("an unconfirmed international path cannot name a group",
+              to_event(node(group=group, eventUrl=link)).source_details, None)
+for slug in ("a%2Fb", "a%252Fb", "a%00", "a%2e%2e", "a%23", "a%3Fb", "a%FF", "a%5Cb"):
+    check("no separators or unsafe bytes in group URLs",
+          MEETUP._public_group_path(slug, intl_url.replace(intl_path, slug)), None)
 check("a malformed group URL adds no organizer metadata",
       to_event(node(group={"name": "Seattle Makers", "urlname": "../profile"})).source_details,
       None)

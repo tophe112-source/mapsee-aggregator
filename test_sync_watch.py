@@ -46,6 +46,20 @@ def desc(**kw):
 
 
 check("genre is a field a refresh fills", "genre" in _FILLABLE)
+for label, domain in (("LIVE NATION MUSIC", "www.livenation.com"),
+                      ("SAN ANTONIO LIVESTOCK & EXPO", "www.sarodeo.com")):
+    rec = ev(promoter=label).as_record("now")
+    check("exact Ticketmaster promoter has the official domain",
+          SY.to_row(rec, TENANT)["source_details"] == {
+              "organizer": {"type": "Organization", "name": label, "url": f"https://{domain}/"}})
+    check("a promoter link does not force a daily admission refresh", "source_details" not in rec)
+    for other in (ev(source="other", promoter=label), ev(promoter=label+" 2")):
+        check("other sources and similar names keep no inferred organization",
+              "source_details" not in SY.to_row(other.as_record("now"), TENANT))
+    previous = {"organizer": {"type": "Organization", "name": "Local producer",
+                              "url": "https://example.org/"}, "free": False}
+    check("the native organizer and admission metadata take precedence",
+          SY.to_row(dict(rec, source_details=previous), TENANT)["source_details"] == previous)
 raw = {"id": "tm-1", "name": "Seattle Sounders FC vs. CF Montreal", "dates": {"start": {"localDate": "2026-10-24", "localTime": "19:30:00"}},
        "classifications": [{"primary": True, "segment": {"name": "Sports"}, "genre": {"name": "Soccer"}, "subGenre": {"name": "MLS"}}],
        "_embedded": {"venues": [{"name": "Lumen Field", "location": {"latitude": "47.595", "longitude": "-122.332"}}]}}

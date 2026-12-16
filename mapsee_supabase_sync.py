@@ -2009,6 +2009,14 @@ def _pick_artist(rec: Dict[str, Any]) -> Optional[str]:
     return _headliner(rec) or name or None
 
 
+# Exact public promoter labels in Ticketmaster's Discovery feed. These are
+# the organizers' domains, not sales pages or a venue inferred from a title.
+_TM_ORGANIZERS = {
+    "LIVE NATION MUSIC": "https://www.livenation.com/",
+    "SAN ANTONIO LIVESTOCK & EXPO": "https://www.sarodeo.com/",
+}
+
+
 def _host_name(rec: Dict[str, Any]) -> str:
     """The actual promoter when Ticketmaster gives a real one; otherwise 'mapsee.me'.
     Skips generic filler like 'PROMOTED BY VENUE'."""
@@ -2517,6 +2525,13 @@ def to_row(rec: Dict[str, Any], host_id: str) -> Dict[str, Any]:
         # Presence-sensitive, like agendas: a thin source must not erase a
         # richer one. A successful page read may deliberately clear old facts.
         row["source_details"] = rec["source_details"] or None
+    # Enrich the outgoing row during its normal sync. Putting static domains
+    # into the store's time-sensitive admission data would force daily refreshes.
+    if _src == "ticketmaster" and row["host_name"] in _TM_ORGANIZERS:
+        details = dict(row.get("source_details") or {})
+        details.setdefault("organizer", {"type": "Organization", "name": row["host_name"],
+                                          "url": _TM_ORGANIZERS[row["host_name"]]})
+        row["source_details"] = details
     return row
 
 

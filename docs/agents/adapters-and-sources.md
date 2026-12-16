@@ -3,6 +3,13 @@
 > Part of mapsee-aggregator's agent notes — see `AGENTS.md` for the map. Read this file when the bug is about: Luma, parkrun, businesses vs events, a malformed record, schema.org by accident, webcal, JSON-LD, Overpass slots, seattlecenter, a helper's inherited contract.
 > Every note below was measured before it was written; keep the numbers when you edit.
 
+- **ORGANIZER LINKS NEED A VERIFIED SOURCE (2026-12-16).**
+  Meetup can encode a Unicode group name as `cafeteria-la-xarradeta-%EF%B8%8F`.
+  Match the native event path before accepting the group URL. During normal
+  sync 2 exact Ticketmaster promoter labels have reviewed domains, LIVE NATION
+  MUSIC and SAN ANTONIO LIVESTOCK & EXPO. Preserve supplied organizer details.
+  All 117 local test scripts passed, including the Meetup and sync fixtures.
+
 - **VOLUNTEER LISTINGS NEED THE ORGANIZER'S FINISH AND MEETING POINT (2026-11-22).**
   Richmond Audubon's December 5 Meetup published 07:30–12:00 EST. Dropping
   `endTime` made the three-hour volunteer fallback end the listing at 10:30.
