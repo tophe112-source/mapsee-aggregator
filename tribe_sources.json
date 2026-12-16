@@ -51478,6 +51478,43 @@
         "lon": -122.5185244
       },
       "_metro": "Seattle, United States"
+    },
+    {
+      "name": "Capital Gymnastics",
+      "category": "fitness",
+      "_found": "osm:sports_centre -> tribe+jsonld-event+ics",
+      "base_url": "https://capgym.com",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Capital Gymnastics",
+        "address": "419 Kingston Lacy Boulevard",
+        "city": "Pflugerville",
+        "region": "TX",
+        "postal_code": "78660",
+        "lat": 30.4765772,
+        "lon": -97.6156986
+      },
+      "_metro": "Austin, United States",
+      "crawl_delay": 10.0
+    },
+    {
+      "name": "Wilson-Gray YMCA Youth and Family Center",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe+jsonld-event+ics",
+      "base_url": "https://ghymca.org",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Wilson-Gray YMCA Youth and Family Center",
+        "city": "Hartford",
+        "region": "CT",
+        "postal_code": "06120",
+        "lat": 41.7778686,
+        "lon": -72.6841119,
+        "street_hint": "444 Albany Avenue"
+      },
+      "_metro": "Hartford, United States"
     }
   ],
   "_not_included": {

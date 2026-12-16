@@ -467,6 +467,48 @@
       "times_seen": 1,
       "venue": null
     },
+    "city of fairfax's chocolate lover's festival": {
+      "dates": [],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "name": "City of Fairfax's Chocolate Lover's Festival",
+      "ref_keys": [
+        "94196472bcbe"
+      ],
+      "referrers": [
+        {
+          "source": "ics:fairfax-county-public-library---city-of-fairfax-regional-library-(dc-metro)",
+          "start": "2027-02-07",
+          "title": "Marsha and the Positrons",
+          "url": "https://librarycalendar.fairfaxcounty.gov/event/17970040"
+        }
+      ],
+      "sample": "shows that are a ton of family-friendly fun - Entertaining for both kids and grownups! This program is a part of the City of Fairfax's Chocolate Lover's Festival and sponsored by the Friends of the City of Fairfax Regional Library - thank you! Registration Meeting Room 101 No registration is",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
+    "city of fairfax's chocolate lovers' festival": {
+      "dates": [],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "name": "City of Fairfax's Chocolate Lovers' Festival",
+      "ref_keys": [
+        "52f081405aaf"
+      ],
+      "referrers": [
+        {
+          "source": "ics:fairfax-county-public-library---city-of-fairfax-regional-library-(dc-metro)",
+          "start": "2027-02-06",
+          "title": "Uncle Ty-rone Live",
+          "url": "https://librarycalendar.fairfaxcounty.gov/event/17969263"
+        }
+      ],
+      "sample": "This program is a part of the City of Fairfax's Chocolate Lovers' Festival and is sponsored by the Friends of City of Fairfax Regional Library - Thank you! REGISTRATION Meeting room 101 No registration is required but space is limited",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
     "contemporanea film festival": {
       "dates": [],
       "first_seen": "2026-11-08",
@@ -2973,12 +3015,36 @@
       "times_seen": 5,
       "venue": null
     },
+    "stoke newington early music festival": {
+      "dates": [
+        "2027-01-24"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "name": "Stoke Newington Early Music Festival",
+      "ref_keys": [
+        "b58efc0de772"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-01-24",
+          "title": "Mozart and the Great Balloon Debates",
+          "url": "https://www.towertheatre.org.uk/event/mozart-and-the-great-balloon-debates/"
+        }
+      ],
+      "sample": "Presented by the Stoke Newington Early Music Festival at Sunday 24 January at 7.30pm at the T ower Theatre High culture classical music meets TV game show elimination contest! Three highly articulate classical music singers, all with the surname Gilchrist, represent characters from Mozart’s operas:",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
     "stratford festival": {
       "dates": [],
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-16",
       "name": "Stratford Festival",
       "ref_keys": [
+        "6ba715d4ca71",
         "c0d93509075f",
         "d16d7adbc782"
       ],
@@ -2994,11 +3060,17 @@
           "start": "2027-03-09",
           "title": "Shakespeare Lectures: Prof. Deanne Williams on The Taming of the Shrew",
           "url": "https://tpl.bibliocommons.com/events/6afdbb12e2267c00335d426d"
+        },
+        {
+          "source": "bibliocommons",
+          "start": "2027-03-16",
+          "title": "Shakespeare Lectures: Dr. Philippa Sheppard on The Merchant of Venice and Playing Shylock",
+          "url": "https://tpl.bibliocommons.com/events/6afdbb000ad4ed003a040bcc"
         }
       ],
       "sample": "Misha Teramura will examine Shakespeare’s Hamlet as part of this year’s Shakespeare Lectures in collaboration with the Stratford Festival. No registration is required.",
       "state": "pending",
-      "times_seen": 2,
+      "times_seen": 3,
       "venue": null
     },
     "sun valley music festival": {

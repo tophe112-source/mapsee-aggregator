@@ -1137,6 +1137,206 @@
       "max": 500,
       "default_country": "Italy",
       "_found": "discover gancio:fedidb 2026-12-09"
+    },
+    {
+      "name": "PHILLY ASK A PUNK",
+      "base_url": "https://philly.askapunk.net",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "La Kelo Gaztetxea",
+      "base_url": "https://lakelogaztetxea.net",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "Sa Pratza",
+      "base_url": "https://sapratza.in",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "Ainriail",
+      "base_url": "https://ainriail.org",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "FS Physik/Atmo Kalender",
+      "base_url": "https://cal.fs-physik-atmo.uni-mainz.de",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "Germany",
+      "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "Newfoundland Ask A Punk",
+      "base_url": "https://newfoundlandaskapunk.ca",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "Canada",
+      "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "QUÉBEC Ask A Punk",
+      "base_url": "https://quebec.askapunk.net",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "ATLANTA DIY",
+      "base_url": "https://atlanta.askapunk.net",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "BUFFALO ASK A PUNK",
+      "base_url": "https://buffalo.askapunk.net",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "Events@umu",
+      "base_url": "https://events.accum.se",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "Sweden",
+      "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "Tsí Tkarón:to' Food Not Bombs Federation",
+      "base_url": "https://tfnb.ca",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "Canada",
+      "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "main-taunus social",
+      "base_url": "https://events.main-taunus.social",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "Hacker Convoca.la",
+      "base_url": "https://hacker.convoca.la",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "MARCA DURO!",
+      "base_url": "https://marcaduro.org",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:gancio.org/instances 2026-12-16"
+    },
+    {
+      "name": "fuori.org",
+      "base_url": "https://fuori.org",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:gancio.org/instances 2026-12-16"
+    },
+    {
+      "name": "Hattiesburg DIY",
+      "base_url": "https://hattiesburg.askapunk.net",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "spoe.digital - Kalender",
+      "base_url": "https://kalender.spoe.digital",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "sciam!",
+      "base_url": "https://sciamsciam.org",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:gancio.org/instances 2026-12-16"
+    },
+    {
+      "name": "Sottosuolo",
+      "base_url": "https://sottosuolo.ch",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "Switzerland",
+      "_found": "discover gancio:gancio.org/instances 2026-12-16"
+    },
+    {
+      "name": "Art Calendar / Calendrier des arts",
+      "base_url": "https://agenda.bibittes.net",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "Agenda Subterrania",
+      "base_url": "https://agenda.subterrania.es",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "Spain",
+      "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "Verkehrswendetermine-HH.ddnss.de",
+      "base_url": "https://fahrradtermine-hamburg.ddnss.de",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "Germany",
+      "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "halkal.nodoj.de",
+      "base_url": "https://halkal.nodoj.de",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "Germany",
+      "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "lu citrone",
+      "base_url": "https://lucitr.one",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-16"
     }
   ],
   "_tried_and_dead": {

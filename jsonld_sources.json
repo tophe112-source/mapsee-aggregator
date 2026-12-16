@@ -43007,6 +43007,26 @@
         "lon": -82.9765604
       },
       "_metro": "Columbus, United States"
+    },
+    {
+      "name": "West Indian Social Club of Hartford",
+      "category": "community",
+      "_found": "osm:community_centre -> modern-events+jsonld-event",
+      "listing": [
+        "https://www.westindiansocialclub.org/events/"
+      ],
+      "link_pattern": "https://www\\.westindiansocialclub\\.org/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "West Indian Social Club of Hartford",
+        "city": "Hartford",
+        "region": "CT",
+        "postal_code": "06120",
+        "lat": 41.7969998,
+        "lon": -72.6623822,
+        "street_hint": "3340 Main Street"
+      },
+      "_metro": "Hartford, United States"
     }
   ],
   "_not_included": {

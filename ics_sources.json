@@ -81677,5 +81677,85 @@
     "geocode_suffix": ", Indianapolis",
     "limit": 300,
     "_metro": "Indianapolis, United States"
+  },
+  {
+    "name": "Duvall — Home Page Calendar",
+    "category": "community",
+    "url": "https://www.duvallwa.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+    "geocode_suffix": ", Duvall, Washington",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Home Page Calendar]",
+    "_metro": "Duvall, Washington",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Duvall — Big Rock Ballfield Schedule",
+    "category": "community",
+    "url": "https://www.duvallwa.gov/common/modules/iCalendar/iCalendar.aspx?catID=28&feed=calendar",
+    "geocode_suffix": ", Duvall, Washington",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Big Rock Ballfield Schedule]",
+    "_metro": "Duvall, Washington",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Westlake Village — WLV Community Park Fields 4-6",
+    "category": "community",
+    "url": "https://www.wlv.org/common/modules/iCalendar/iCalendar.aspx?catID=27&feed=calendar",
+    "geocode_suffix": ", Westlake Village, California",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[WLV Community Park Fields 4-6]",
+    "_metro": "Westlake Village, California",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Westlake Village — WLV Community Park Fields 1-3",
+    "category": "community",
+    "url": "https://www.wlv.org/common/modules/iCalendar/iCalendar.aspx?catID=41&feed=calendar",
+    "geocode_suffix": ", Westlake Village, California",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[WLV Community Park Fields 1-3]",
+    "_metro": "Westlake Village, California",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Saint Michaels Episcopal Church",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/holymichael.org_393031363431392d333837%40resource.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Raleigh, NC",
+    "limit": 300,
+    "_metro": "Raleigh, United States"
+  },
+  {
+    "name": "Second Baptist Church",
+    "category": "community",
+    "_found": "osm:place_of_worship -> events-manager",
+    "url": "https://secondbaptistchurchny.org/regularevents/?ical=1",
+    "geocode_suffix": ", City of Lackawanna, NY",
+    "limit": 300,
+    "_metro": "Buffalo, United States"
+  },
+  {
+    "name": "F. N. Manross Memorial Library",
+    "category": "learning",
+    "_found": "osm:library -> event-organiser",
+    "url": "https://bristollib.com/?feed=eo-events",
+    "geocode_suffix": ", Bristol, CT",
+    "limit": 300,
+    "venue": {
+      "name": "F. N. Manross Memorial Library",
+      "city": "Bristol",
+      "region": "CT",
+      "postal_code": "06010",
+      "lat": 41.6761439,
+      "lon": -72.8979502,
+      "street_hint": "260 Central Street",
+      "aliases": [
+        "Mancross Memorial Library"
+      ],
+      "pin_unnamed": false
+    },
+    "_metro": "Hartford, United States"
   }
 ]
