@@ -602,9 +602,10 @@
     "data privacy week": {
       "dates": [],
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-16",
       "name": "Data Privacy Week",
       "ref_keys": [
+        "3f5b8728fc7c",
         "54efda21ed8e",
         "85cd75ccb3d9"
       ],
@@ -620,11 +621,17 @@
           "start": "2027-01-26",
           "title": "Data and Ethics",
           "url": "https://www.spl.org/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D214829236"
+        },
+        {
+          "source": "ics:the-seattle-public-library---events-(seattle)",
+          "start": "2027-02-18",
+          "title": "Data & Ethics",
+          "url": "https://www.spl.org/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D214829487"
         }
       ],
       "sample": "Join Seattle IT to learn more during Data Privacy Week.",
       "state": "pending",
-      "times_seen": 2,
+      "times_seen": 3,
       "venue": null
     },
     "day one film festival": {
@@ -1774,14 +1781,111 @@
     "midsumma festival": {
       "dates": [],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "name": "Midsumma Festival",
       "ref_keys": [
+        "024779cc1943",
+        "0345ee792ef5",
+        "03bf6ef90cc8",
+        "04442cafc5b3",
+        "09c5c782b963",
+        "0af748c3e9eb",
+        "0cc1983a92be",
+        "0ebe9f2cab2e",
+        "148fbc1d0815",
+        "1c56ba794bfb",
+        "1e95dbfee1cb",
+        "1f02a893e1b1",
+        "207417144718",
+        "20d0a54c729c",
+        "20faf1bc0e5b",
+        "22fa0f1f5be2",
+        "237999fd84ec",
+        "24186c29759c",
+        "2a61e8e76e06",
         "2a94951e9173",
+        "2af7c939ed85",
+        "2d246e9de36c",
+        "2d87b7b803aa",
+        "3047c46bb4a4",
+        "30b0c04bd336",
+        "31f4a32b0211",
+        "395fd58803fb",
+        "3aa04a81c4ce",
+        "3f2830ae304e",
+        "4080395dc055",
+        "45e47f60fdf8",
         "4b59dc2ba062",
-        "a2a394cd7125"
+        "4c51b6db6729",
+        "4caeeb75e027",
+        "5db12fd02796",
+        "604587e0b1b5",
+        "63cf9038706a",
+        "65c2e81606cd",
+        "66dc9743f28b",
+        "67e9a7674fe8",
+        "6ade111885ac",
+        "6beca849186f",
+        "6ddc3d7b48c5",
+        "7064e1d7ca75",
+        "7f570c3b010c",
+        "821284e296ed",
+        "83739dddfea9",
+        "86f75af462a8",
+        "91fef218002f",
+        "94e88071b872",
+        "986009cf23b4",
+        "9a835f967f55",
+        "9d5415d46e1b",
+        "9ef485f6e95d",
+        "a186d848671c",
+        "a2a394cd7125",
+        "a547f5548dd3",
+        "abb21a41f577",
+        "b2684cd133f5",
+        "b4b66a52f366",
+        "c27047f69b86",
+        "c28edfc2e316",
+        "c2c339e72287",
+        "c2d689f5f1db",
+        "c43292552dd1",
+        "c4ca3d57b776",
+        "c4f7f7489b74",
+        "c82487563feb",
+        "c8cfd7d51a3b",
+        "cb2ba45b08fa",
+        "cf8490524b06",
+        "d80e597c1e06",
+        "d9fda0d20e79",
+        "db261462b6dc",
+        "dd0031498ec2",
+        "dfcd04b83234",
+        "e079e417396e",
+        "e1b76ab5c667",
+        "e386ac5420c2",
+        "e6ef3cdbed3b",
+        "e9780a54c675",
+        "ebd2ee98e0c3",
+        "ef73d55a3487",
+        "fcaf883221e8",
+        "fdb154ed8ec7",
+        "fe390823d65a",
+        "feacf1bbadbd",
+        "fff1f627bcf4"
       ],
       "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-01-21",
+          "title": "Reflector: A Double Bill",
+          "url": "https://www.midsumma.org.au/whats-on/events/reflector-a-double-bill/"
+        },
+        {
+          "source": "tribe",
+          "start": "2027-01-22",
+          "title": "Reflector: A Double Bill",
+          "url": "https://www.midsumma.org.au/whats-on/events/reflector-a-double-bill/"
+        },
         {
           "source": "tribe",
           "start": "2027-01-27",
@@ -1803,7 +1907,7 @@
       ],
       "sample": "Queer Archives and Thorne Harbour Health for a vibrant journey through St Kilda’s LGBTQIA+ history as part of Midsumma Festival! Guided by a fabulous local queer historian Nick Henderson, this immersive walking tour explores the landmarks, venues, and stories that shaped St Kilda’s queer",
       "state": "covered",
-      "times_seen": 3,
+      "times_seen": 88,
       "venue": null
     },
     "more than a festival": {
@@ -1844,6 +1948,27 @@
         }
       ],
       "sample": "MLK Day at NMAAM is part of Nashville MLK Day Week 2027. Come from the march and convocation, then spend the afternoon with us on Broadway. Admission is free. Please RSVP so we can plan for you: it helps us staff the galleries, prep youth activities and save you a seat for the afternoon’s programs.",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
+    "national black arts festival": {
+      "dates": [],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "name": "National Black Arts Festival",
+      "ref_keys": [
+        "fe7cb51c6d23"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-02-10",
+          "title": "Salamishah Tillet in Conversation with Jamal Ahmad",
+          "url": "https://www.atlantahistorycenter.com/event/salamishah-tillet/"
+        }
+      ],
+      "sample": "@ This event is made in partnership with National Black Arts Festival. Not-Yet Members $12 Ticket Members $6 Login Insiders Free Login Online ticket sales close at 5pm EST on the day of the event. Tickets will be available at the door prior to the event start time. In a piercing blend of biography,",
       "state": "pending",
       "times_seen": 1,
       "venue": null
@@ -2774,36 +2899,6 @@
       "sample": "It’s Christmas Spectacular time! There will be no Wednesday night church service during Spectacular week. Instead, join us for the Christmas Spectacular, December 18–20! You can be part of the fun by volunteering or inviting a friend, family member, or coworker to come experience it with you. We",
       "state": "pending",
       "times_seen": 1,
-      "venue": null
-    },
-    "spirit and place festival": {
-      "dates": [
-        "2026-11-05/2026-11-15"
-      ],
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-12",
-      "name": "Spirit & Place Festival",
-      "ref_keys": [
-        "a12558e545ba",
-        "dc8e5f97b8a3"
-      ],
-      "referrers": [
-        {
-          "source": "tribe",
-          "start": "2026-11-10",
-          "title": "Common Read Conversation: Daniel Kraus and Dr. Abigail Fraeman",
-          "url": "https://events.iu.edu/research/event/2368484-the-indianapolis-common-read-community"
-        },
-        {
-          "source": "tribe",
-          "start": "2026-11-11",
-          "title": "Beyond These Gates: Remembering Home, the Prison, and Place Yet to Be",
-          "url": "https://kankanindy.com/events/BEYONDTHESEGATES"
-        }
-      ],
-      "sample": "This event is part of the Spirit & Place Festival (Nov. 5–15). Learn more at spiritandplace.org. The Indianapolis Common Read Conversation is a Spirit & Place event.",
-      "state": "pending",
-      "times_seen": 2,
       "venue": null
     },
     "squirrel fest": {

@@ -81520,5 +81520,135 @@
     "geocode_suffix": ", Washington, DC",
     "limit": 300,
     "_metro": "Washington DC, United States"
+  },
+  {
+    "name": "Orange Beach",
+    "category": "community",
+    "_found": "civic:city -> civicplus",
+    "url": "https://www.orangebeachal.gov/common/modules/iCalendar/iCalendar.aspx?catID=29&feed=calendar",
+    "geocode_suffix": ", Orange Beach, Alabama",
+    "limit": 300,
+    "_metro": "Orange Beach, Alabama",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Livingston",
+    "category": "community",
+    "_found": "civic:city -> ics",
+    "url": "https://www.livingstonmontana.org/calendar/ical/%2A/calendar.ics",
+    "geocode_suffix": ", Livingston, Montana",
+    "limit": 300,
+    "_metro": "Livingston, Montana",
+    "crawl_delay": 15.0
+  },
+  {
+    "name": "Southworth Library",
+    "category": "learning",
+    "_found": "osm:library -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/lrtvjqk3bfp1odfuqlmg5li0a4%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Braintree, MA",
+    "limit": 300,
+    "venue": {
+      "name": "Southworth Library",
+      "city": "Braintree",
+      "region": "MA",
+      "postal_code": "02184",
+      "lat": 42.2077087,
+      "lon": -71.0057103,
+      "street_hint": "745 Washington Street",
+      "pin_unnamed": false
+    },
+    "_metro": "Boston, United States"
+  },
+  {
+    "name": "Muir Beach Community Center",
+    "category": "community",
+    "_found": "osm:community_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/5lta6b55med672mt4lhivm5auk%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", San Francisco, United States",
+    "limit": 300,
+    "venue": {
+      "name": "Muir Beach Community Center",
+      "lat": 37.8620014,
+      "lon": -122.5785619,
+      "pin_unnamed": false
+    },
+    "_metro": "San Francisco, United States"
+  },
+  {
+    "name": "SF Dharma Collective",
+    "category": "community",
+    "_found": "osm:community_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/6lmk34aeh3mpas0kop9ve8hc94%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", San Francisco, United States",
+    "limit": 300,
+    "venue": {
+      "name": "SF Dharma Collective",
+      "lat": 37.7526252,
+      "lon": -122.4106552,
+      "street_hint": "2929 24th Street",
+      "pin_unnamed": false
+    },
+    "_metro": "San Francisco, United States"
+  },
+  {
+    "name": "Cafe du Nord",
+    "category": "music",
+    "_found": "osm:music_venue -> ics",
+    "url": "https://cafedunord.com/shows.ics",
+    "geocode_suffix": ", San Francisco, United States",
+    "limit": 300,
+    "_metro": "San Francisco, United States"
+  },
+  {
+    "name": "RE:Frame Youth Arts Center",
+    "category": "community",
+    "_found": "osm:community_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/reframephx.org_cbjm491cu9bq0u6v3h6s47n1g8%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Phoenix, AZ",
+    "limit": 300,
+    "venue": {
+      "name": "RE:Frame Youth Arts Center",
+      "city": "Phoenix",
+      "region": "AZ",
+      "postal_code": "85041",
+      "lat": 33.410469,
+      "lon": -112.075034,
+      "street_hint": "37 West Jones Avenue",
+      "aliases": [
+        "reframe",
+        "re frame",
+        "reframe house",
+        "re:frame house",
+        "re frame house",
+        "RE:Frame Centro de Artes para Jóvenes"
+      ],
+      "pin_unnamed": false
+    },
+    "_metro": "Phoenix, United States"
+  },
+  {
+    "name": "IsGood Woodworks",
+    "category": "community",
+    "_found": "osm:community_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/contact%40isgoodwoodworks.com/public/basic.ics",
+    "geocode_suffix": ", Seattle, United States",
+    "limit": 300,
+    "venue": {
+      "name": "IsGood Woodworks",
+      "lat": 47.5605109,
+      "lon": -122.3390784,
+      "pin_unnamed": false
+    },
+    "_metro": "Seattle, United States"
+  },
+  {
+    "name": "Church of Saint Pascal Baylon",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/stpascals.org_5mi1fr91oq66pdupmtip0dml5k%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Minneapolis, United States",
+    "limit": 300,
+    "_metro": "Minneapolis, United States"
   }
 ]

@@ -42865,6 +42865,68 @@
         "street_hint": "4701 Oakton Street"
       },
       "_metro": "Chicago, United States"
+    },
+    {
+      "name": "BCYF Hyde Park",
+      "category": "community",
+      "_found": "osm:community_centre -> jsonld-event",
+      "listing": [
+        "https://www.boston.gov/calendar/age-strong-memory-cafe-codman-square"
+      ],
+      "link_pattern": "https://www\\.boston\\.gov/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "BCYF Hyde Park",
+        "city": "Hyde Park",
+        "region": "MA",
+        "postal_code": "02136",
+        "lat": 42.2564117,
+        "lon": -71.1209633,
+        "street_hint": "1179 River Street"
+      },
+      "_metro": "Boston, United States"
+    },
+    {
+      "name": "Gallery B612",
+      "category": "arts",
+      "_found": "osm:gallery -> wix",
+      "listing": [
+        "https://www.galleryb612.com/gallery-events"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details-registration/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Gallery B612",
+        "address": "1915 1st Avenue South",
+        "city": "Seattle",
+        "region": "WA",
+        "postal_code": "98134",
+        "lat": 47.5854742,
+        "lon": -122.334488
+      },
+      "_metro": "Seattle, United States"
+    },
+    {
+      "name": "Seattle Genealogical Society",
+      "category": "learning",
+      "_found": "osm:library -> modern-events+jsonld-event",
+      "listing": [
+        "https://seagensoc.org/events/"
+      ],
+      "link_pattern": "https://seagensoc\\.org/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Seattle Genealogical Society",
+        "city": "Seattle",
+        "region": "WA",
+        "postal_code": "98103",
+        "country": "US",
+        "lat": 47.6643245,
+        "lon": -122.3311925,
+        "street_hint": "4649 Sunnyside Avenue North"
+      },
+      "_metro": "Seattle, United States"
     }
   ],
   "_not_included": {

@@ -51448,6 +51448,36 @@
         "lon": -118.1408994
       },
       "_metro": "Los Angeles, United States"
+    },
+    {
+      "name": "Muurame",
+      "category": "community",
+      "_found": "civic:city -> tribe+jsonld-event+ics",
+      "base_url": "https://www.muurame.fi",
+      "within_days": 365,
+      "max_pages": 15,
+      "default_city": "Muurame",
+      "default_region": null,
+      "default_country": "FI",
+      "_metro": "Muurame, Finland"
+    },
+    {
+      "name": "Sisters Cider House",
+      "category": "food",
+      "_found": "osm:brewery -> tribe+gcal-embed",
+      "base_url": "https://sistersciderhouse.com",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Sisters Cider House",
+        "address": "278 Windslow Way East",
+        "city": "Bainbridge Island",
+        "region": "WA",
+        "postal_code": "98110",
+        "lat": 47.6250346,
+        "lon": -122.5185244
+      },
+      "_metro": "Seattle, United States"
     }
   ],
   "_not_included": {
