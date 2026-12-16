@@ -250,7 +250,12 @@
  "osm": {
   "metro": 223,
   "metro_key": "US:Richmond",
-  "stuck": {}
+  "stuck": {
+   "US:Richmond": {
+    "day": 20261216,
+    "n": 1
+   }
+  }
  },
  "osm|community_centre,library": {
   "metro": 225,
