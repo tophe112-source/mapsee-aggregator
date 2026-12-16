@@ -1100,7 +1100,10 @@ class EventStore:
             if conflict:
                 rec["source_details"] = dict(previous, free=False)
                 rec["description"] = admission_description(rec.get("description"), rec["source_details"])
-            elif ev.source_details is not None or same_owner:
+            elif ev.source_details is not None or (
+                    same_owner and ("source_details" in rec or rec.get("description") != ev.description)):
+                # Two identical reads without a price are still unknown. An
+                # empty dict would queue a detail clear on every later sync.
                 # Native admission fields replace only pricing facts. A thinner
                 # source must not discard another reader's performer details.
                 details = dict(previous)

@@ -179,6 +179,20 @@ class AdmissionRefresh(unittest.TestCase):
         self.assertEqual(row["lon"], -122.33)
         self.assertEqual(row["external_id"], FINGERPRINT)
 
+    def test_unchanged_unknown_admission_does_not_schedule_a_clear(self):
+        def visit():
+            return native_event(None, source_id="15623", publisher="example.org",
+                                url="https://example.org/event/river-walk/")
+        self.store.upsert(visit())
+        self.save_and_reload()
+        repeat = visit()
+        repeat.poster_image_url = "https://example.org/river-walk.jpg"
+        self.store.upsert(repeat)
+        self.save_and_reload()
+        self.assertNotIn("source_details", self.record())
+        self.assertFalse(needs_detail_sync(self.record(), {FINGERPRINT: False}))
+        self.assertEqual(self.record()["poster_image_url"], repeat.poster_image_url)
+
     def test_cross_source_price_conflict_is_not_free_in_either_order(self):
         paid = native_event("12.50", source="jsonld",
                             source_id="https://other.example.test/event/one/")

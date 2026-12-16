@@ -17,6 +17,7 @@ from urllib.error import HTTPError
 from urllib.parse import urlencode, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
+from mapsee_standing import ACCEPT_GZIP, rest_text
 from robots_txt import Robots
 
 ROUNDS = Path(__file__).with_name("things_rounds.json")
@@ -137,8 +138,11 @@ def rest(method, filters, data=None):
     url = base + "/rest/v1/things_listings?" + urlencode(filters)
     body = json.dumps(data, ensure_ascii=False).encode() if data is not None else None
     req = Request(url, data=body, method=method, headers=headers)
+    # The same instructions appear on every lot. Keep the full comparison
+    # (including changed price and pickup details) and compress only the wire.
+    req.add_header(*ACCEPT_GZIP)
     with build_opener(NoRedirect()).open(req, timeout=10) as result:
-        return json.load(result)
+        return json.loads(rest_text(result))
 
 
 def ids(keys):

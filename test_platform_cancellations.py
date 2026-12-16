@@ -27,6 +27,7 @@ import sys
 import tempfile
 from contextlib import redirect_stdout
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 from unittest.mock import patch
 
 os.environ.setdefault("MAPSEE_TODAY", "20261005")
@@ -176,6 +177,58 @@ EBEV = {"id": "9001", "status": "live", "name": {"text": "Sunset Salsa"},
 
 def eb_run(store, ev):
     return EB.hydrate(store, Session([ev]), ev["id"])
+
+
+configured = json.loads(Path(__file__).with_name("eventbrite_organizers.json").read_text(
+    encoding="utf-8")).get("reviewed_events", [])
+check("  reviewed IDs and original fingerprints are unique",
+      (len({e["id"] for e in configured}), len({e["fingerprint"] for e in configured})),
+      (len(configured), len(configured)))
+for reviewed_entry in configured:
+    key = reviewed_entry["fingerprint"]
+    check("  reviewed Eventbrite ID, venue, original fingerprint and bounded date",
+          (reviewed_entry["id"].isdigit() and reviewed_entry["venue_id"].isdigit()
+           and len(key) == 40 and all(c in "0123456789abcdef" for c in key)
+           and datetime.strptime(reviewed_entry["through"], "%Y-%m-%d").date().isoformat()
+           == reviewed_entry["through"]), True)
+
+reviewed = dict(EBEV, listed=True, is_free=True, venue=dict(EBEV["venue"], id="31"),
+                ticket_availability={"is_sold_out": False})
+original_key = EB.to_event(reviewed).fingerprint
+entry = dict(id="9001", category="volunteer", through="2099-01-18", venue_id="31", coords_exact=True,
+             fingerprint=original_key, directions="Meet at the east entrance.")
+watch = fresh_store()
+check("  expired Eventbrite reviews make no requests",
+      EB.refresh_reviewed(watch, None, [entry], "2099-01-19"), 0)
+check("  reviewed public event enters the official API path",
+      EB.refresh_reviewed(watch, Session([reviewed]), [entry], "2099-01-18"), 1)
+check("  explicitly free, with verified directions",
+      (watch.records[original_key]["source_details"]["free"],
+       "east entrance" in watch.records[original_key]["description"]), (True, True))
+check("  the reviewed venue keeps its pin", watch.records[original_key]["coords_exact"], True)
+sold = dict(reviewed, ticket_availability={"is_sold_out": True})
+EB.reviewed_event(watch, sold, entry)
+for partial in (dict(reviewed, ticket_availability={}), dict(reviewed, id="9002"),
+                dict(reviewed, listed=None), dict(reviewed, is_free=None)):
+    check("  a mismatched or partial response cannot clear a sellout",
+          EB.reviewed_event(watch, partial, entry), None)
+check("  a sold-out session stays visible with its status",
+      watch.records[original_key]["source_details"]["offer"]["availability"], "SoldOut")
+changed = dict(reviewed, venue=dict(reviewed["venue"], id="32"), is_free=False)
+EB.reviewed_event(watch, changed, entry)
+check("  new venue drops old directions and reopening clears sold and free",
+      (len(watch.records), watch.records[original_key]["source_details"],
+       "east entrance" in watch.records[original_key]["description"],
+       "Sold out" in watch.records[original_key]["description"]), (1, {"free": False}, False, False))
+EB.reviewed_event(watch, dict(changed, status="canceled", name={"text": "Updated title"}), entry)
+check("  an explicit cancellation with a changed title targets the reviewed key",
+      (len(watch.records), list(watch.tombstones)), (0, [original_key]))
+for removal in (dict(reviewed, listed=False), dict(reviewed, password="required")):
+    watch = fresh_store()
+    EB.reviewed_event(watch, reviewed, entry)
+    EB.reviewed_event(watch, removal, entry)
+    check("  a withdrawn public listing leaves the reviewed store",
+          (len(watch.records), list(watch.tombstones)), (0, [original_key]))
 
 
 print("Eventbrite")

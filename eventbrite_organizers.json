@@ -1,5 +1,53 @@
 {
   "_comment": "Eventbrite via the official API v3. The API cannot list a third party's events (public search retired 2019; organization endpoints only serve orgs YOUR token belongs to; /o/ organizer-profile ids are a different id space), so ingestion is: discover event IDS from the public robots-allowed /d/<metro>/all-events/ pages, then hydrate every event through /v3/events/{id}?expand=venue,category under your token - all stored data comes from the API. 'pages' = discovery pages per metro (~20 events each; mind the 2000-calls/hour token quota). 'organizers' below is a curated REFERENCE list (most-active organizers per metro, harvested July 2026) - NOT fetched, since the API can't list them; kept for curation and in case Eventbrite grants org-level access later. include_my_organizations pulls orgs your own token owns via the full API path. PAGES=2 (raised from 1, Aug 2026): 1 page x 50 metros discovered exactly 20 events per metro and 1000 per sweep, which was the single cheapest lever on coverage. 2 pages doubles it to ~2000 - deliberately AT the 2000/hour token quota, not past it: hydration is one API call per new id, so pages=3 would spend the run sitting in 429 backoff rather than importing. Raise further only with a higher quota, or by spreading metros across more runs.",
+  "_reviewed_source": "https://www.kirklandwa.gov/Whats-Happening/Community-Events/Parks-and-Community-Services/Green-Kirkland/MLK-Jr.-Day-of-Service-2027-GKP",
+  "reviewed_events": [
+    {
+      "id": "2005054489954",
+      "venue_id": "300291843",
+      "fingerprint": "765f9bca76f39d65fe691b240f5ca3095af791b3",
+      "category": "volunteer",
+      "through": "2027-01-16",
+      "coords_exact": true,
+      "directions": "Use the east entrance at 10442 Forbes Creek Drive, away from the main lot. Register each person with Green Kirkland. Under 14s need an adult on site. Ages 14–17 need an adult sign-in, a signed waiver or an accompanying adult. Tools and gloves provided."
+    },
+    {
+      "id": "2005054286345",
+      "venue_id": "300291723",
+      "fingerprint": "4a09e8817938618f454116bfb8d7619d407ed626",
+      "category": "volunteer",
+      "through": "2027-01-18",
+      "coords_exact": true,
+      "directions": "Use the east entrance at 10442 Forbes Creek Drive, away from the main lot. Register each person with Green Kirkland. Under 14s need an adult on site. Ages 14–17 need an adult sign-in, a signed waiver or an accompanying adult. Tools and gloves provided."
+    },
+    {
+      "id": "2005054955346",
+      "venue_id": "300292026",
+      "fingerprint": "5ea266b623a6a9f9606e220cb66a2002a9877f3d",
+      "category": "volunteer",
+      "through": "2027-01-18",
+      "coords_exact": true,
+      "directions": "Meet in the south lot at 500 8th Street South. Register each person with Green Kirkland. Under 14s need an adult on site. Ages 14–17 need an adult sign-in, a signed waiver or an accompanying adult. Tools and gloves provided."
+    },
+    {
+      "id": "2005053536101",
+      "venue_id": "300291612",
+      "fingerprint": "c8c3cd59f8bdbb48197aa237b37018527b517536",
+      "category": "volunteer",
+      "through": "2027-01-18",
+      "coords_exact": true,
+      "directions": "Meet by the small picnic shelter near the play structure at the west entrance, 108th Avenue NE and NE 137th Place. Register each person with Green Kirkland. Under 14s need an adult on site. Ages 14–17 need an adult sign-in, a signed waiver or an accompanying adult. Tools and gloves provided."
+    },
+    {
+      "id": "2005716474969",
+      "venue_id": "300427844",
+      "fingerprint": "7bfcb8218738bf848944f934901a8dedcb3ce55c",
+      "category": "volunteer",
+      "through": "2027-01-18",
+      "coords_exact": true,
+      "directions": "Use the NE 102nd Street entrance and meet by the playground on the east side. Register each person with Green Kirkland. Under 14s need an adult on site. Ages 14–17 need an adult sign-in, a signed waiver or an accompanying adult. Tools and gloves provided."
+    }
+  ],
   "include_my_organizations": true,
   "pages": 2,
   "metros": [

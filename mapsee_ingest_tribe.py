@@ -753,6 +753,11 @@ def to_event(ev: Dict[str, Any], site: Dict[str, Any]) -> Optional[NormalizedEve
     extras = norm_categories(primary, labels, [aliases.get(label) for label in labels])
     description = (_volunteer_description(ev.get("description")) if "volunteer" in labels
                    else _clean(ev.get("description")))
+    # A mixed calendar can omit every structured venue. Require the actual
+    # meeting point in the instructions before supplying a station pin.
+    meeting = vd.get("meeting_text")
+    if meeting and (v or meeting.casefold() not in (description or "").casefold()):
+        return None
     # `website` is the organiser's free text, and a link without a scheme is no
     # link: 7 of BCUT Timisoara's 8 rows said "www.bcut.ro" and 26 of Trekanten's
     # "www.makerspace0220.dk" (2026-10-04). The event's own page is always whole.

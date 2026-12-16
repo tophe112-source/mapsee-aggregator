@@ -1,5 +1,20 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Check the station and registration detail before pinning a park event (December 16, 2026).**
+  Tokyo River Friends supplied 10 events at 3 stations with 0 structured
+  venues. Require the Funabori title and the station gate in the directions.
+  The 7 January–July dates agree with Meetup at 13:00–17:00 JST. Its image
+  host refused automated reads. The December 26 key matched the live event.
+  Seattle Parks' Winter Break Party is activity 94209, a free wreath party
+  for ages 12–15. The shared holiday banner is unrelated to that activity.
+  Green Kirkland's calendar has one 10:00–14:00 heading for 5 distinct
+  volunteer sessions at 4 parks. Use the organizer's Eventbrite IDs and
+  original adapter fingerprints in `reviewed_events` through the last UTC
+  day. The Mon/Thu extra job checks admission and sellouts in the same
+  official API read. Street interpolation shifted the four pins 11–63 m.
+  Keep the matching venue IDs and reviewed pins. The final replay of all
+  13 events made 0 geocoding calls and 0 writes.
+
 - **Municipal Things rounds are separate from events (December 15, 2026).**
   Yokohama's site policy §3 permits numbers and simple tables. Use original
   labels, measurements and terms only. Keep photos, email addresses and city

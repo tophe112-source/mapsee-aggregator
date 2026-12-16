@@ -2,6 +2,28 @@
   "_comment": "WordPress sites running 'The Events Calendar' (Modern Tribe), read through its public REST API at /wp-json/tribe/events/v1/events. No key. Each entry: base_url, a mapsee category, and crawl_delay in SECONDS taken from that site's own robots.txt - these are small nonprofits on shared hosting and the delay is the deal. Before adding a source, read its robots.txt: if the User-agent:* group disallows /wp-json/ or the event path, it does not belong here (WORT-FM 89.9 is the example - 2,355 events, and disallowed). Probing the endpoint also triages a candidate in one request: JSON with an 'events' key means yes, a rest_no_route error means WordPress without the plugin, HTML means not WordPress.",
   "sites": [
     {
+      "name": "Tokyo River Friends – Funabori station cleanups",
+      "base_url": "https://www.tokyoriverfriends.org",
+      "category": "volunteer",
+      "timezone": "Asia/Tokyo",
+      "within_days": 225,
+      "crawl_delay": 2,
+      "prefer_event_url": true,
+      "skip_title": "^(?!.*Arakawa River Clean Up \\(Funabori\\))",
+      "skip_ids": [15605],
+      "venue": {
+        "name": "Funabori Station",
+        "meeting_text": "Gather at Funabori Station (Shinjuku Line) outside the only ticket gate",
+        "city": "Tokyo",
+        "region": "Tokyo",
+        "country": "JP",
+        "lat": 35.683857,
+        "lon": 139.86414,
+        "coords_exact": true
+      },
+      "_note": "2026-12-16. Robots permits the REST calendar and detail pages. All 10 venue fields were empty across three rivers. The 7 Jan–Jul 2027 Funabori entries and their Meetup pages agree on the station gate, 13:00 gathering and 17:00 finish. Use the station pin and name of the existing December 26 Meetup event so the fingerprints agree. Skip its ID 15605. No published price or organizer flyer."
+    },
+    {
       "name": "Swamp Creek Habitat Restoration Project (Kenmore, WA)",
       "base_url": "https://swampcreekwatershed.org",
       "category": "volunteer",

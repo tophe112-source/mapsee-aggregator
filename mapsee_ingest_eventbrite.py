@@ -54,6 +54,7 @@ except ImportError:  # pragma: no cover
 
 from mapsee_ingest import (NormalizedEvent, EventStore, make_fingerprint, norm_categories,
                            notice_reason, strip_notice)
+from mapsee_admission import admission_description, normalize_admission_facts
 
 API = "https://www.eventbriteapi.com/v3"
 WEB_UA = "Mozilla/5.0 (compatible; MapseeAggregator/1.0; +https://mapsee.me; events@mapsee.me)"
@@ -273,6 +274,65 @@ def hydrate(store: EventStore, api, eid: str) -> Optional[str]:
     return _store(store, r.json())
 
 
+def reviewed_event(store, event, entry):
+    """An ID published by the organizer. Keep the original key on a reschedule."""
+    if str(event.get("id")) != entry["id"]:
+        return None
+    nev, cancelled = to_record(event, entry["category"])
+    if nev is None:
+        return None
+    same_listing = (nev.fingerprint == entry["fingerprint"]
+                    and str(event["venue"].get("id")) == entry["venue_id"])
+    nev.fingerprint = entry["fingerprint"]
+    if cancelled:
+        return store.cancel(nev, cancelled)
+    if event.get("listed") is False or event.get("password"):
+        return store.cancel(nev, "no longer publicly listed")
+    availability = event.get("ticket_availability") or {}
+    if (event.get("listed") is not True or event.get("status") not in ("live", "started")
+            or not isinstance(event.get("is_free"), bool)
+            or not isinstance(availability.get("is_sold_out"), bool)):
+        return None  # a partial API response cannot clear a previous sellout
+    sold = availability["is_sold_out"]
+    details = {"free": False}
+    if event["is_free"]:
+        currency = (availability.get("minimum_ticket_price") or {}).get("currency")
+        details = normalize_admission_facts(0, currency_hint=currency, url=nev.ticket_url)
+    if sold:
+        details.setdefault("offer", {}).update(availability="SoldOut", url=nev.ticket_url)
+    # Stop repeating directions if the organizer changes the venue or date.
+    notes = entry.get("directions") if same_listing else None
+    # Reviewed park pins sit at the venue. Street interpolation moved the
+    # four Kirkland points by 11–63 metres and spent a Census request.
+    nev.coords_exact = same_listing and entry.get("coords_exact") is True
+    text = "\n".join(part for part in ("Sold out." if sold else None, notes, nev.description) if part)
+    nev.description = admission_description(text, details)
+    nev.source_details = details
+    nev.admission_checked = True
+    store.upsert(nev)
+    return "kept"
+
+
+def refresh_reviewed(store, api, entries, today):
+    """Bounded by the last scheduled day. No discovery or extra request for tickets."""
+    kept = 0
+    for entry in entries:
+        eid = entry["id"]
+        if today > entry["through"] or not re.fullmatch(r"[0-9]+", eid):
+            continue
+        try:
+            response = _api_get(api, f"{API}/events/{eid}/", {"expand": "venue,category,ticket_availability"})
+            if response is None or response.status_code in (401, 403, 429):
+                print("[eventbrite] reviewed reads paused")
+                break
+            result = reviewed_event(store, response.json(), entry) if response.status_code == 200 else None
+            print(f"[eventbrite] reviewed {eid}: {result or 'deferred'}")
+            kept += result == "kept"
+        except (requests.RequestException, ValueError, KeyError, TypeError, AttributeError) as exc:
+            print(f"[eventbrite] reviewed {eid} deferred: {type(exc).__name__}")
+    return kept
+
+
 # ---- your own organizations (full API path) ----------------------------------
 def my_organization_ids(api) -> List[Dict[str, Any]]:
     out, cont = [], None
@@ -326,6 +386,7 @@ def main(argv=None) -> int:
     ap.add_argument("--store", default="mapsee_events.json")
     ap.add_argument("--organizations-only", action="store_true",
                     help="Import the token's organizations. The residential importer handles metro discovery.")
+    ap.add_argument("--reviewed", action="store_true", help="Also refresh reviewed public event IDs")
     a = ap.parse_args(argv)
 
     token = os.environ.get("EVENTBRITE_API_TOKEN", "").strip() or os.environ.get("EVENTBRITE_OAUTH_TOKEN", "").strip()
@@ -353,6 +414,10 @@ def main(argv=None) -> int:
                 total += ingest_organization(store, api, org)
             except Exception as exc:
                 print(f"[eventbrite] org {org.get('name','?')} FAILED: {exc}")
+
+    if a.reviewed:
+        total += refresh_reviewed(store, api, cfg.get("reviewed_events", []),
+                                  datetime.now(timezone.utc).date().isoformat())
 
     # 2) metro discovery (ids only) -> official-API hydration
     pages = int(cfg.get("pages", 1))

@@ -268,6 +268,17 @@ for calendar_zone, expected_start, expected_end in (
           calendar_session.params)
 
 
+gate = "Gather at Funabori Station (Shinjuku Line) outside the only ticket gate"
+station = dict(SITE, venue=dict(name="Funabori Station", meeting_text=gate,
+                                lat=35.683857, lon=139.86414, coords_exact=True))
+placed = T.to_event(row(venue=[], description="<p>" + gate.upper() + "</p>"), station)
+check("empty venues require the described meeting point", placed and placed.coords_exact
+      and placed.venue_name == "Funabori Station" and placed.latitude == 35.683857)
+check("a different station, missing description or explicit venue cannot inherit the pin",
+      T.to_event(row(venue=[], description=gate.replace("Funabori", "Myoden")), station) is None
+      and T.to_event(row(venue=[], description=None), station) is None
+      and T.to_event(row(description=gate), station) is None)
+
 # `free_only` is opt-in and rejects unknown/paid/conditional rows before the
 # converter can resolve a venue or apply any configured place fallback.
 scoped_rows = [row(id=41, cost="Free"), row(id=42, cost=None),

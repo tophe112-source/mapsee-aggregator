@@ -1,6 +1,8 @@
 """Offline contracts for the scheduled Things source checks."""
 import copy
+import gzip
 import hashlib
+import io
 import json
 import unittest
 from datetime import timedelta
@@ -44,6 +46,20 @@ class ThingsTest(unittest.TestCase):
     def run_check(self, evidence="verified", now=NOW, apply=True):
         self.calls.clear()
         return things.reconcile(self.source, evidence, now, apply, self.db)
+
+    @patch.dict("os.environ", SUPABASE_URL="https://db.example", SUPABASE_SERVICE_ROLE_KEY="test")
+    @patch("mapsee_sync_things.build_opener")
+    def test_rest_accepts_compressed_and_plain_lot_details(self, opener):
+        rows = list(things.records(self.source).values())
+        data = json.dumps(rows, ensure_ascii=False).encode()
+        for encoding, body in [("gzip", gzip.compress(data)), ("identity", data)]:
+            response = io.BytesIO(body)
+            response.headers = {"Content-Encoding": encoding}
+            opener.return_value.open.return_value = response
+            self.assertEqual(things.rest("GET", {"owner_id": "is.null"}), rows)
+            request = opener.return_value.open.call_args.args[0]
+            self.assertEqual(request.get_header("Accept-encoding"), "gzip")
+            self.assertIn("owner_id=is.null", request.full_url)
 
     def test_reviewed_inventory(self):
         self.assertEqual([len(things.records(s)) for s in ROUNDS[:2]], [10, 4])

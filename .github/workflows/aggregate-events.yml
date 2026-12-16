@@ -2003,7 +2003,7 @@ jobs:
           EVENTBRITE_API_TOKEN: ${{ secrets.EVENTBRITE_API_TOKEN }}
         run: |
           if [ -f eventbrite_organizers.json ]; then
-            python mapsee_ingest_eventbrite.py --config eventbrite_organizers.json --store eventbrite_events.json --organizations-only || true
+            python mapsee_ingest_eventbrite.py --config eventbrite_organizers.json --store eventbrite_events.json --organizations-only --reviewed || true
           else
             echo "no eventbrite_organizers.json — skipping"
           fi

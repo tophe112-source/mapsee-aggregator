@@ -1,5 +1,14 @@
 # The sync, EventStore, upserts, paging, cursors, fingerprints and series
 
+- **An unchanged missing price is still missing (December 16, 2026).**
+  Re-reading the Tokyo River Friends feed produced 7 empty detail objects
+  on 7 previously unpriced events. Each would request an unnecessary detail
+  refresh. After the guard, both passes produced identical public rows and
+  0 detail clears. A publisher withdrawing an actual offer still clears it.
+  For Things, full comparison of 14 live lots across two reads transferred
+  13,717 response bytes plain versus 2,436 with the standing pruner's gzip
+  helper. All fields matched. This measures payload bytes only.
+
 - **Preserve the stored text keys when speeding up event fingerprints.**
   On December 14, 2026 extracting Unicode words after ampersand expansion
   took 16.681 ms per 2,518 fingerprints versus 24.983 ms for the two regex

@@ -5496,5 +5496,41 @@
         "_coords": "https://maps.app.goo.gl/vN4myRiAouqUNPrH8"
       }
     ]
+  },
+  {
+    "name": "Teen Holiday Wreath Making Party (Seattle, December 2026)",
+    "title_prefix": "Teen Holiday Wreath Making Party",
+    "category": "community",
+    "categories": [
+      "arts"
+    ],
+    "url": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/88318?onlineSiteId=0&from_original_cui=true",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-17",
+    "season_end": "2026-12-17",
+    "days": "Thursday",
+    "horizon_days": 7,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Ages 12–15 can make a holiday wreath and listen to music in the Teen Room. Register with Seattle Parks for activity #94209. The city holiday calendar calls this the Winter Break Party.",
+    "_measured": "2026-12-16. Seattle Parks holiday roundup and the registration page agree on December 17, 4–6 p.m. PST, free. The registration page listed 16 openings and confirmed ages 12 to under 16. No duplicate under either name across 51 nearby events.",
+    "sites": [
+      {
+        "name": "Miller Community Center",
+        "address": "330 19th Ave E",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98112",
+        "lat": 47.6217681,
+        "lon": -122.306964,
+        "coords_exact": true,
+        "_coords": "Seattle Parks facility map link at https://www.seattle.gov/parks/community-centers/miller-community-center",
+        "start": "16:00",
+        "end": "18:00"
+      }
+    ]
   }
 ]
