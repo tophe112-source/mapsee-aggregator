@@ -248,8 +248,8 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 239,
-  "metro_key": "US:Savannah",
+  "metro": 1,
+  "metro_key": "DK:Copenhagen",
   "stuck": {}
  },
  "osm|community_centre,library": {

@@ -81854,5 +81854,34 @@
     "limit": 300,
     "_metro": "Boise, United States",
     "crawl_delay": 10.0
+  },
+  {
+    "name": "Blessed Sacrament Church",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/webmaster%40bscstvsyr.org/public/basic.ics",
+    "geocode_suffix": ", Syracuse, NY",
+    "limit": 300,
+    "_metro": "Syracuse, United States"
+  },
+  {
+    "name": "Fletcher Branch Library",
+    "category": "learning",
+    "_found": "osm:library -> libcal+civicplus",
+    "url": "https://hendersoncountync.gov/common/modules/iCalendar/iCalendar.aspx?catID=25&feed=calendar",
+    "geocode_suffix": ", Fletcher, NC",
+    "limit": 300,
+    "venue": {
+      "name": "Fletcher Branch Library",
+      "city": "Fletcher",
+      "region": "NC",
+      "postal_code": "28732-8257",
+      "lat": 35.4345077,
+      "lon": -82.5038038,
+      "street_hint": "120 Library Road",
+      "pin_unnamed": false
+    },
+    "_metro": "Asheville, United States",
+    "crawl_delay": 10.0
   }
 ]
