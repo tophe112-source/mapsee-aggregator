@@ -81757,5 +81757,102 @@
       "pin_unnamed": false
     },
     "_metro": "Hartford, United States"
+  },
+  {
+    "name": "Kakegawa",
+    "category": "community",
+    "_found": "civic:city -> ics",
+    "url": "https://www.city.kakegawa.shizuoka.jp/kanko/event/202612/list.ics",
+    "geocode_suffix": ", Kakegawa, Japan",
+    "limit": 300,
+    "_metro": "Kakegawa, Japan"
+  },
+  {
+    "name": "Lexington",
+    "category": "community",
+    "_found": "civic:city -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/1ella6o3i3rsgpdu05en2kd1bc%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Lexington, Tennessee",
+    "limit": 300,
+    "_metro": "Lexington, Tennessee"
+  },
+  {
+    "name": "Fort Lupton — Fitness",
+    "category": "fitness",
+    "url": "https://www.fortluptonco.gov/common/modules/iCalendar/iCalendar.aspx?catID=33&feed=calendar",
+    "geocode_suffix": ", Fort Lupton, Colorado",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Fitness]",
+    "_metro": "Fort Lupton, Colorado",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Fort Lupton — Library All Events",
+    "category": "learning",
+    "url": "https://www.fortluptonco.gov/common/modules/iCalendar/iCalendar.aspx?catID=32&feed=calendar",
+    "geocode_suffix": ", Fort Lupton, Colorado",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Library All Events]",
+    "_metro": "Fort Lupton, Colorado",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Fort Lupton — Events & Programs",
+    "category": "community",
+    "url": "https://www.fortluptonco.gov/common/modules/iCalendar/iCalendar.aspx?catID=47&feed=calendar",
+    "geocode_suffix": ", Fort Lupton, Colorado",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Events & Programs]",
+    "_metro": "Fort Lupton, Colorado",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Fort Lupton — Library Programs- Adults",
+    "category": "learning",
+    "url": "https://www.fortluptonco.gov/common/modules/iCalendar/iCalendar.aspx?catID=42&feed=calendar",
+    "geocode_suffix": ", Fort Lupton, Colorado",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Library Programs- Adults]",
+    "_metro": "Fort Lupton, Colorado",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Fort Lupton — Library Programs- Teens",
+    "category": "kids",
+    "url": "https://www.fortluptonco.gov/common/modules/iCalendar/iCalendar.aspx?catID=40&feed=calendar",
+    "geocode_suffix": ", Fort Lupton, Colorado",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Library Programs- Teens]",
+    "_metro": "Fort Lupton, Colorado",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Fort Lupton — Library Programs- Babies & PK",
+    "category": "learning",
+    "url": "https://www.fortluptonco.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
+    "geocode_suffix": ", Fort Lupton, Colorado",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Library Programs- Babies & PK]",
+    "_metro": "Fort Lupton, Colorado",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Apostolic Life Center",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/sls%40alcomaha.org/public/basic.ics",
+    "geocode_suffix": ", Omaha, NE",
+    "limit": 300,
+    "_metro": "Omaha, United States"
+  },
+  {
+    "name": "Liberty Hall",
+    "category": "community",
+    "_found": "osm:events_venue -> civicplus",
+    "url": "https://www.staridaho.org/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+    "geocode_suffix": ", Boise, United States",
+    "limit": 300,
+    "_metro": "Boise, United States",
+    "crawl_delay": 10.0
   }
 ]

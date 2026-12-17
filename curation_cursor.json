@@ -1,6 +1,6 @@
 {
  "civic": {
-  "country": "IE",
+  "country": "JP",
   "offset": 2140,
   "offsets": {
    "AE": 13,
@@ -18,7 +18,7 @@
    "IN": 360,
    "IS": 0,
    "JM": 4,
-   "JP": 520,
+   "JP": 640,
    "KR": 240,
    "LT": 0,
    "MX": 360,
@@ -29,7 +29,7 @@
    "PT": 480,
    "SE": 120,
    "SI": 292,
-   "US": 2690,
+   "US": 2702,
    "ZA": 400
   },
   "visited": [
@@ -248,14 +248,9 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 223,
-  "metro_key": "US:Richmond",
-  "stuck": {
-   "US:Richmond": {
-    "day": 20261216,
-    "n": 1
-   }
-  }
+  "metro": 239,
+  "metro_key": "US:Savannah",
+  "stuck": {}
  },
  "osm|community_centre,library": {
   "metro": 225,
@@ -269,21 +264,21 @@
  },
  "socrata": {
   "art events": 0,
-  "community events": 400,
-  "events": 800,
+  "community events": 0,
+  "events": 900,
   "farmers markets": 0,
   "festivals": 0,
   "fitness classes": 0,
   "library events": 0,
-  "library programs": 200,
-  "parks events": 100,
+  "library programs": 0,
+  "parks events": 0,
   "races permits": 0,
   "recreation classes": 0,
-  "recreation programs": 0,
+  "recreation programs": 100,
   "road races": 0,
-  "special events": 200,
-  "volunteer": 0,
-  "wellness programs": 200,
-  "youth programs": 100
+  "special events": 0,
+  "volunteer": 100,
+  "wellness programs": 300,
+  "youth programs": 200
  }
 }

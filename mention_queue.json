@@ -1823,7 +1823,7 @@
     "midsumma festival": {
       "dates": [],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "name": "Midsumma Festival",
       "ref_keys": [
         "024779cc1943",
@@ -1884,6 +1884,7 @@
         "a2a394cd7125",
         "a547f5548dd3",
         "abb21a41f577",
+        "b0f061181695",
         "b2684cd133f5",
         "b4b66a52f366",
         "c27047f69b86",
@@ -1949,7 +1950,7 @@
       ],
       "sample": "Queer Archives and Thorne Harbour Health for a vibrant journey through St Kilda’s LGBTQIA+ history as part of Midsumma Festival! Guided by a fabulous local queer historian Nick Henderson, this immersive walking tour explores the landmarks, venues, and stories that shaped St Kilda’s queer",
       "state": "covered",
-      "times_seen": 88,
+      "times_seen": 89,
       "venue": null
     },
     "more than a festival": {
@@ -3020,12 +3021,19 @@
         "2027-01-24"
       ],
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "name": "Stoke Newington Early Music Festival",
       "ref_keys": [
+        "6044128adc12",
         "b58efc0de772"
       ],
       "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-01-24",
+          "title": "Mozart and the Great Balloon Debate",
+          "url": "https://www.towertheatre.org.uk/event/mozart-and-the-great-balloon-debates/"
+        },
         {
           "source": "tribe",
           "start": "2027-01-24",
@@ -3035,7 +3043,7 @@
       ],
       "sample": "Presented by the Stoke Newington Early Music Festival at Sunday 24 January at 7.30pm at the T ower Theatre High culture classical music meets TV game show elimination contest! Three highly articulate classical music singers, all with the surname Gilchrist, represent characters from Mozart’s operas:",
       "state": "pending",
-      "times_seen": 1,
+      "times_seen": 2,
       "venue": null
     },
     "stratford festival": {
@@ -3281,9 +3289,10 @@
         "2027-04-02/2027-04-03"
       ],
       "first_seen": "2026-11-08",
-      "last_seen": "2026-11-08",
+      "last_seen": "2026-12-17",
       "name": "Washington State Science & Engineering Fair",
       "ref_keys": [
+        "a0e0eac8b432",
         "cb071176d11e",
         "cc4a8ac964cd"
       ],
@@ -3299,11 +3308,17 @@
           "start": "2027-01-23",
           "title": "Science Project Launch",
           "url": "https://krl.bibliocommons.com/events/6ac911929dbc2b002c8d767b"
+        },
+        {
+          "source": "bibliocommons",
+          "start": "2027-02-18",
+          "title": "Science Project Launch",
+          "url": "https://krl.bibliocommons.com/events/6b22d0017e8dd0230b901bd7"
         }
       ],
       "sample": "Learn what the 70th Annual Washington State Science & Engineering Fair (WSSEF) has to offer students in grades 1–12. Whether your student already has a project idea or simply loves asking questions and exploring how things work, this session is a great place to start. The WSSEF offers students oppor",
       "state": "pending",
-      "times_seen": 2,
+      "times_seen": 3,
       "venue": null
     },
     "wellington heritage festival": {

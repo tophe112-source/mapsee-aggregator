@@ -10,7 +10,9 @@
       "crawl_delay": 2,
       "prefer_event_url": true,
       "skip_title": "^(?!.*Arakawa River Clean Up \\(Funabori\\))",
-      "skip_ids": [15605],
+      "skip_ids": [
+        15605
+      ],
       "venue": {
         "name": "Funabori Station",
         "meeting_text": "Gather at Funabori Station (Shinjuku Line) outside the only ticket gate",
@@ -51537,6 +51539,25 @@
         "street_hint": "444 Albany Avenue"
       },
       "_metro": "Hartford, United States"
+    },
+    {
+      "name": "Central Union Church Windward",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe",
+      "base_url": "https://centralunionchurch.org",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Central Union Church Windward",
+        "address": "38 Kaneohe Bay Drive",
+        "city": "Kailua",
+        "region": "HI",
+        "postal_code": "96734",
+        "lat": 21.4221583,
+        "lon": -157.7490822
+      },
+      "_metro": "Honolulu, United States",
+      "crawl_delay": 10.0
     }
   ],
   "_not_included": {
