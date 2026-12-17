@@ -4,6 +4,28 @@
     "url": "https://www.trumba.com/calendars/seattlegov-city-wide.ics",
     "category": "community",
     "geocode_suffix": ", Seattle, WA",
+    "location_overrides": [
+      {
+        "uid": "http://uid.trumba.com/event/215652278",
+        "location": "4500 21st Ave SW, Seattle, WA 98106",
+        "venue": {
+          "name": "Pigeon Point Park (Main Entrance), 1901 SW Genesee St",
+          "event_link": {
+            "from": "http://seattle.greencitypartnerships.org/event/45467/",
+            "to": "https://dnda.org/calendar/pigeon-point-park-165-259-736-155/"
+          },
+          "address": "1901 SW Genesee St",
+          "city": "Seattle",
+          "region": "WA",
+          "country": "US",
+          "postal_code": "98106",
+          "lat": 47.563026,
+          "lon": -122.35796,
+          "coords_exact": true
+        },
+        "_note": "2026-12-17. Jan 18 MLK volunteer check-in is about 470 m from the city pin. DNDA names the main entrance at https://dnda.org/calendar/pigeon-point-park-165-259-736-155/ and publishes this point for the same address at https://www.idealist.org/en/volunteer-opportunity/2831522255754260976f92b755ea8365-plant-trees-for-mlk-day-of-service-dnda-nature-seattle."
+      }
+    ],
     "limit": 500,
     "_found": "civic:city -> ics (hand-curated)",
     "skip_title": "\\b(?:committee|commission(?:ers)?|council|(?:advisory|preservation|standards|district)\\s+board|review\\s+panel)\\b",

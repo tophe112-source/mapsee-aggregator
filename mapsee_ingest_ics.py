@@ -42,6 +42,9 @@ Config per source (JSON list):
                      are only ever matched, never geocoded or written to a row.
                      A verified venue point with an address can explicitly set
                      `coords_exact: true` to bypass Census re-geocoding too.
+    location_overrides optional [{location, venue, uid?}]. Match LOCATION
+                     exactly and, if configured, the nonempty VEVENT UID.
+                     Keep the original LOCATION in the event fingerprint.
     url_venues       optional [{pattern, venue}]: a VEVENT that carries neither
                      LOCATION nor GEO, whose URL matches `pattern` (a regex,
                      searched in the absolute URL), is pinned to that `venue`
@@ -755,12 +758,15 @@ def _url_venue(src: Dict[str, Any], ev: Dict[str, Any],
     return next((venue for rx, venue in rules if rx.search(url)), None)
 
 
-def _location_override(src: Dict[str, Any], location: Optional[str]) -> Optional[Dict[str, Any]]:
+def _location_override(src: Dict[str, Any], location: Optional[str],
+                       uid: str = "") -> Optional[Dict[str, Any]]:
     """Return a source-configured, exact LOCATION pin, if one matches."""
     if not location:
         return None
     for rule in src.get("location_overrides", []):
         if isinstance(rule, dict) and rule.get("location") == location:
+            if "uid" in rule and (not uid or rule["uid"] != uid):
+                continue
             venue = rule.get("venue")
             if _venue_pin(venue):
                 return venue
@@ -1411,7 +1417,9 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
             loc = None                                # "TBD" names no place; see the pattern
         fingerprint_loc = loc
         had_source_location = bool(loc)
-        venue = _location_override(src, loc)
+        uid = (ev.get("UID", ("", {}))[0] or "").strip()
+        venue = _location_override(src, loc, uid)
+        link = (venue or {}).get("event_link")
         geo = _geo_point(ev)
         # Before GEO, as an exact override is: the venue pin is a checked
         # point, and the only one the map links the venue's events by. But a
@@ -1487,7 +1495,12 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
             note = attendance_note.strip()
             desc = f"{note}\n\n{desc}" if desc else note
         url = _event_url(ev, src)
-        uid = (ev.get("UID", ("", {}))[0] or "").strip()
+        # A city calendar link may redirect to a generic landing page.
+        # Keep a publisher's replacement link if the feed changes again.
+        if url and isinstance(link, dict) and url == link.get("from") and str(link.get("to")).startswith("https://"):
+            if desc:
+                desc = desc.replace(url, link["to"])
+            url = link["to"]
         source_id = uid
         if uid:                                       # see uid_dates
             dates = uid_dates.setdefault(uid, {})

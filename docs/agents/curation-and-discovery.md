@@ -1,5 +1,33 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Akishima has separate offers and wanted tables (December 17, 2026).**
+  The two tables both use 12-1. The offer is a low table and the request
+  is a bicycle. Use only the first table between the two exact headings.
+  Check the municipal update date, eligibility rules and the digest of
+  each row's three normalized cells. The server rebuilds the page daily.
+  Use the publication year in the key, including when a November item
+  remains available in January. The reviewed ETag returned a 304, avoiding
+  36,549 bytes. The robots file added 103 bytes. A changed row waits for
+  review. A missing row on a complete board closes once. A failed request
+  leaves leases alone and still honors reviewed sold or removed flags.
+  For 10 Yokohama lots, selecting just the five state columns on a changed
+  or gone source cut the compressed fixture from 1,373 to 366 bytes.
+  Public search returned 4 Akishima offers plus the original 14 Yokohama
+  lots. The Akishima pin is the referral desk. Recheck before the Dec 28
+  office closing used as our cutoff. See the city's policy on PDL 1.0.
+
+- **Check both the event ID and the entrance (December 17, 2026).**
+  The Seattle city feed put the Jan 18 Pigeon Point check-in about 470 m
+  from DNDA's published main entrance. Scope the override to UID plus the
+  exact old LOCATION. Keep that raw location for the cancellation key.
+  The old link redirected to a general page. A new link from the city wins.
+  On a 500-event replay, 1 of 218 keys changed its details and 0 changed
+  identity. Leverkusen's NABU calendar only exposes dates in JSON-LD.
+  Check individual iCal exports for local hours. The two Jan 13 sessions
+  in Manfort meet back to back at 17:00 and 19:00 CET. Only the first
+  explicitly offers free entry. Five January additions took Nearby from
+  182 to 187 with no losses. Use original factual notices without photos.
+
 - **Check the station and registration detail before pinning a park event (December 16, 2026).**
   Tokyo River Friends supplied 10 events at 3 stations with 0 structured
   venues. Require the Funabori title and the station gate in the directions.

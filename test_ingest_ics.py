@@ -1469,6 +1469,37 @@ for source_url, location, expected, point in address_cases:
     check(f"GSC address: {location}: another room gets no inferred address",
           ICS._location_override(source, location + " - Other room") is None)
 
+# Multiple work parties can use the same park address but different entrances.
+# The publisher's original LOCATION still keys a later cancellation.
+garden = "Grove Community Garden"
+main_gate = dict(VERIFIED_GROVE, name="Garden main entrance", coords_exact=True,
+                 event_link={"from": "https://calendar.example.test/event/grove-exact-pin",
+                             "to": "https://organizer.example.test/work-party"})
+gated_source = {
+    "url": "https://calendar.example.test/grove.ics", "name": garden,
+    "location_overrides": [{"location": garden, "uid": "grove-exact-pin", "venue": main_gate}],
+}
+gated_store = VenueStore()
+for fixture in (EXACT_PIN_ICS, EXACT_PIN_ICS.replace("END:VEVENT", "STATUS:CANCELLED\r\nEND:VEVENT")):
+    with patch.object(ICS, "_fetch_ics", return_value=(fixture, "200")), redirect_stdout(io.StringIO()):
+        ICS.ingest_ics(gated_store, None, gated_source)
+gated_event, = gated_store.rows
+gated_cancel, = gated_store.cancelled
+new_link = "https://calendar.example.test/event/new"
+updated = EXACT_PIN_ICS.replace(main_gate["event_link"]["from"], new_link)
+updated_store = VenueStore()
+with patch.object(ICS, "_fetch_ics", return_value=(updated, "200")), redirect_stdout(io.StringIO()):
+    ICS.ingest_ics(updated_store, None, gated_source)
+check("the organizer replaces only a known stale event link",
+      gated_event.ticket_url == main_gate["event_link"]["to"] and updated_store.rows[0].ticket_url == new_link)
+check("exact UID and LOCATION select the event's entrance without changing cancellation identity",
+      gated_event.venue_name == main_gate["name"] and gated_event.coords_exact
+      and gated_event.fingerprint == gated_cancel.fingerprint == exact_record["fingerprint"])
+check("a different or missing UID, or a changed publisher location, bypasses the entrance override",
+      ICS._location_override(gated_source, garden, "other") is None
+      and ICS._location_override(gated_source, garden) is None
+      and ICS._location_override(gated_source, garden + " East", "grove-exact-pin") is None)
+
 if fails:
     raise SystemExit(f"{len(fails)} ICS test(s) failed: {', '.join(fails)}")
 print("all ICS tests passed")

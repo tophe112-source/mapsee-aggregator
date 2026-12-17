@@ -63,6 +63,10 @@ def check(label, cond, detail=""):
         fails.append(label)
 
 
+check("markup, entities and Unicode whitespace collapse between words",
+      T._clean("<p>Alpha&nbsp;\r\n&emsp;東京</p><p>Beta\x1f Gamma\t</p>") == "Alpha 東京 Beta Gamma")
+check("empty markup remains absent", T._clean("<p>\t&nbsp;</p>") is None)
+
 SITE = {"name": "test", "base_url": "https://example.org", "category": "fitness"}
 
 VENUE = {"venue": "Valmont Bike Park", "address": "3160 Airport Rd",

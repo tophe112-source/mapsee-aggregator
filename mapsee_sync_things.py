@@ -1,13 +1,16 @@
-"""Sync reviewed municipal distribution rounds to Things. Stdlib, dry by default.
+"""Sync reviewed municipal giveaways and sales to Things. Stdlib, dry by default.
 
 Source files are evidence, never input text for listings. A changed application
 notice, inventory or rules sheet removes the round from view pending review.
 A failed probe cannot renew availability or turn an outage into a sale.
+Akishima publishes a complete offers table alongside a separate wanted table.
+Only the reviewed offers can renew. Never publish new rows automatically.
 """
 import argparse
 import hashlib
 import json
 import os
+import re
 import time
 import uuid
 from datetime import datetime, timedelta, timezone
@@ -16,6 +19,7 @@ from types import SimpleNamespace
 from urllib.error import HTTPError
 from urllib.parse import urlencode, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
+from xml.etree import ElementTree
 
 from mapsee_standing import ACCEPT_GZIP, rest_text
 from robots_txt import Robots
@@ -23,10 +27,58 @@ from robots_txt import Robots
 ROUNDS = Path(__file__).with_name("things_rounds.json")
 CITY = "https://www.city.yokohama.lg.jp/"
 POLICY = CITY + "aboutweb/sitepolicy.html"
+AKISHIMA = "https://www.city.akishima.lg.jp/"
+BOARD = AKISHIMA + "kurashi/sumai/1001857.html"
+BOARD_POLICY = AKISHIMA + "about/1006647.html"
 UA = "MapseeAggregator/1.0 (+https://mapsee.me; events@mapsee.me) Things"
 LEASE = timedelta(hours=48)
 RENEW = timedelta(hours=24)
 MAX_BYTES = 2_000_000
+
+
+def board_offers(body, doc):
+    """Return ID -> row digest only for a complete, reviewed Akishima table.
+
+    The site rebuilds daily. Its Last-Modified is not the board revision.
+    A stale edition, changed rules or unexpected structure cannot close a lot.
+    """
+    page = body.decode("utf-8", "replace")
+    if '<article id="content">' not in page or "</article>" not in page or "</html>" not in page:
+        return "deferred"
+    revision = re.search(r'<meta name="modified_date" content="(\d{4})年(\d{1,2})月(\d{1,2})日">', page)
+    if not revision or tuple(map(int, revision.groups())) < tuple(doc["reviewed_date"]):
+        return "deferred"
+    article = page.split('<article id="content">', 1)[1].split("</article>", 1)[0]
+    heading, wanted = "<h2>ゆずります（無償）</h2>", "<h2>ゆずってください（無償）</h2>"
+    if article.count(heading) != 1 or article.count(wanted) != 1:
+        return "changed"
+    rules, _, rest = article.partition(heading)
+    rules = rules.partition("<h2>利用するには</h2>")[2]
+    table, marker, _ = rest.partition(wanted)
+    if not marker or hashlib.sha256(rules.encode()).hexdigest() != doc["rules_sha256"]:
+        return "changed"
+    # Parse only the small, well-formed table. Reject directives, hidden
+    # rows and new layouts rather than treating a partial match as removal.
+    if "<!" in table or "<?" in table or len(table) > 100_000:
+        return "changed"
+    try:
+        root = ElementTree.fromstring(table.strip().replace("&times;", "×"))
+    except ElementTree.ParseError:
+        return "changed"
+    if (root.tag != "table" or [x.tag for x in root] != ["thead", "tbody"]
+            or [x.text for x in root.findall("thead/tr/th/p")] != ["番号", "品名", "寸法等"]):
+        return "changed"
+    offers = {}
+    for row in root.find("tbody"):
+        if (row.tag != "tr" or [x.tag for x in row] != ["td"] * 3
+                or any(x.attrib or x.tag not in ("tr", "td", "p") for x in row.iter())):
+            return "changed"
+        cells = [" ".join("".join(cell.itertext()).split()) for cell in row]
+        number = cells[0]
+        if not all(cells) or number in offers or not re.fullmatch(r"\d{1,2}-\d+", number):
+            return "changed"
+        offers[number] = hashlib.sha256("\n".join(cells).encode()).hexdigest()
+    return offers or "changed"
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -40,10 +92,12 @@ class Publisher:
         self.robots = Robots(self, timeout=8)
         self.opener = build_opener(NoRedirect())
         self.requests = self.bytes = self.unchanged = 0
-        self.blocked = False
+        self.blocked = set()
 
     def get(self, url, timeout=8, allow_redirects=False, headers=None):
-        if not url.startswith(CITY) or self.blocked:
+        host = urlsplit(url).netloc
+        if (not (url.startswith(CITY) or url in (BOARD, AKISHIMA + "robots.txt"))
+                or host in self.blocked):
             raise ValueError("unapproved URL or publisher refused requests")
         self.requests += 1
         req = Request(url, headers={"User-Agent": UA, **(headers or {})})
@@ -58,14 +112,15 @@ class Publisher:
         except HTTPError as exc:
             exc.close()
             if exc.code in (401, 403, 429):
-                self.blocked = True
+                self.blocked.add(host)
             return SimpleNamespace(status_code=exc.code, content=b"")
 
     def probe(self, documents):
         for doc in documents:
             url = doc["url"]
             rule = self.robots.check(url)
-            if self.blocked or not rule["allowed"] or rule["status"] not in ("ok", "http404", "http410"):
+            if (urlsplit(url).netloc in self.blocked or not rule["allowed"]
+                    or rule["status"] not in ("ok", "http404", "http410")):
                 return "deferred"
             time.sleep(max(1.5, rule["crawl_delay"] or 0))
             # Validators collected along with the reviewed SHA-256. Never
@@ -84,6 +139,8 @@ class Publisher:
             body = response.content
             if response.status_code != 200:
                 return "deferred"
+            if url == BOARD:
+                return board_offers(body, doc)
             if url.endswith(".pdf"):
                 if not body.startswith(b"%PDF-") or b"%%EOF" not in body[-1024:]:
                     return "deferred"
@@ -103,11 +160,19 @@ def instant(value):
 
 def records(source):
     docs = source["documents"]
-    if (len(docs) < 2 or docs[0]["url"] != source["source_url"]
-            or source["source_license_url"] != POLICY
-            or not all(d["url"].startswith(CITY) and len(d["sha256"]) == 64 for d in docs)
+    board = source["source_url"] == BOARD
+    if (not docs or docs[0]["url"] != source["source_url"]
+            or not all(len(d["sha256"]) == 64 for d in docs)
             or not 1 <= len(source["items"]) <= 40):
         raise ValueError("check reviewed round and evidence")
+    if board:
+        if (len(docs) != 1 or source["source_license_url"] != BOARD_POLICY
+                or len(docs[0]["rules_sha256"]) != 64 or len(docs[0]["reviewed_date"]) != 3
+                or any(i["price_cents"] != 0 or len(i["row_sha256"]) != 64 for i in source["items"])):
+            raise ValueError("check Akishima offer evidence")
+    elif (len(docs) < 2 or source["source_license_url"] != POLICY
+          or not all(d["url"].startswith(CITY) for d in docs)):
+        raise ValueError("check Yokohama round and evidence")
     result = {}
     for item in source["items"]:
         key = "#".join((source["source_url"], source["edition"], item["id"]))
@@ -151,36 +216,51 @@ def ids(keys):
 
 def reconcile(source, evidence, now, apply=False, db=rest):
     """Only mutate this edition's imported IDs. Never unhide or reopen a closed row."""
-    if evidence == "deferred":
-        return {}
-    if evidence not in ("verified", "gone", "changed"):
-        raise ValueError("unknown probe result")
     rows = records(source)
+    states = {}
+    if isinstance(evidence, dict) and evidence and source["source_url"] == BOARD:
+        for uid, item in zip(rows, source["items"]):
+            digest = evidence.get(item["id"])
+            if digest is None:
+                states[uid] = "gone"
+            elif digest != item["row_sha256"]:
+                states[uid] = "changed"
+        evidence = "verified"
+    if evidence not in ("verified", "gone", "changed", "deferred"):
+        raise ValueError("unknown probe result")
+    if evidence == "deferred":
+        # Only a reviewed sold/removed state is conclusive during an outage.
+        # Leave every other listing and its existing lease alone.
+        rows = {uid: None for uid, fields in rows.items() if fields is None}
+        if not rows:
+            return {}
     until = min(instant(source["expires_at"]), now + LEASE)
     if not instant(source["application_start"]) <= now < until:
         return {}
     origin = {k: source[k] for k in ("source_url", "source_name", "source_license_url")}
     scope = {k: "eq." + value for k, value in origin.items()}
     scope["owner_id"] = "is.null"
-    columns = ("id,status,hidden_at,expires_at,source_checked_at,kind,price_cents,currency,"
-               "title,category,condition,description,place_name,lat,lon")
+    columns = "id,status,hidden_at,expires_at,source_checked_at"
+    if evidence == "verified":
+        columns += ",kind,price_cents,currency,title,category,condition,description,place_name,lat,lon"
     old = {r["id"]: r for r in db("GET", dict(scope, id=ids(rows), select=columns))}
     stamp = now.isoformat()
     renewal = dict(source_checked_at=stamp, updated_at=stamp, expires_at=until.isoformat())
     add, close, hold, renew, edits = [], [], [], [], []
     for uid, fields in rows.items():
+        state = states.get(uid, evidence)
         row = old.get(uid)
         if not row:
-            if fields and evidence == "verified":
+            if fields and state == "verified":
                 add.append(dict(fields, **origin, **renewal, id=uid))
             continue
         if (row["hidden_at"] or row["status"] != "available"
                 or instant(row["source_checked_at"]) > now):
             continue
         expiry = instant(row["expires_at"])
-        if fields is None or evidence == "gone":
+        if fields is None or state == "gone":
             close.append(uid)
-        elif evidence == "changed":
+        elif state == "changed":
             if expiry > now:
                 hold.append(uid)
         elif any(row[k] != value for k, value in fields.items()):
@@ -218,11 +298,23 @@ def sync(sources, apply=False, publisher=None, db=rest, now=None):
         label = source["source_url"] + " " + source["edition"]
         try:
             records(source)
-            evidence = reader.probe(source["documents"])
+            try:
+                evidence = reader.probe(source["documents"])
+            except Exception as exc:
+                # Preserve the failed check signal while honoring reviewed closures.
+                print("::warning::Things probe failed", label, type(exc).__name__, getattr(exc, "code", ""))
+                failures += 1
+                evidence = "deferred"
+            else:
+                if isinstance(evidence, dict):
+                    reviewed = {i["id"]: i["row_sha256"] for i in source["items"]}
+                    if evidence != reviewed:
+                        print("::warning::Things offers changed", label)
+                elif evidence != "verified":
+                    print("::warning::Things source needs review", label, evidence)
             counts = reconcile(source, evidence, check_at, apply, db)
-            if evidence != "verified":
-                print("::warning::Things source needs review", label, evidence)
-            print("Things", "apply" if apply else "dry-run", label, evidence, counts)
+            verdict = "offers" if isinstance(evidence, dict) else evidence
+            print("Things", "apply" if apply else "dry-run", label, verdict, counts)
         except Exception as exc:
             # Isolate publishers. Never print a response body, authorization or full request.
             print("::warning::Things check failed", label, type(exc).__name__, getattr(exc, "code", ""))

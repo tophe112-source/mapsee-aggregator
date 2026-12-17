@@ -34,7 +34,7 @@ class ThingsTest(unittest.TestCase):
             self.assertEqual(filters[k], "eq." + self.source[k])
         selected = [r for uid, r in self.rows.items() if uid in filters["id"]]
         if method == "GET":
-            return copy.deepcopy(selected)
+            return [{k: r[k] for k in filters["select"].split(",")} for r in selected]
         self.assertEqual(method, "PATCH")
         self.assertEqual(filters["hidden_at"], "is.null")
         self.assertEqual(filters["status"], "eq.available")
@@ -114,6 +114,49 @@ class ThingsTest(unittest.TestCase):
         self.assertEqual(self.run_check("gone")["close"], 7)
         self.assertEqual([a["status"], b["status"], c["status"]], ["available", "reserved", "available"])
 
+    def test_robots_refusal_only_closes_reviewed_lots(self):
+        self.run_check()
+        now = NOW + timedelta(days=1)  # the other lots would normally renew
+        ids = list(self.rows)
+        for item, state in zip(self.source["items"], ("sold", "removed", "sold", "removed", "sold")):
+            item["state"] = state
+        self.rows[ids[2]]["hidden_at"] = NOW.isoformat()
+        self.rows[ids[3]]["status"] = "reserved"
+        self.rows[ids[4]]["source_checked_at"] = (now + timedelta(minutes=5)).isoformat()
+        self.source["items"][5]["price_cents"] = 300
+        del self.rows[ids[6]]
+        before = copy.deepcopy(self.rows)
+        self.assertEqual(self.run_check("deferred", now, apply=False)["close"], 2)
+        self.assertEqual(self.calls, ["GET"])
+        self.assertEqual(self.rows, before)
+
+        reader = things.Publisher()
+        reader.robots.check = Mock(return_value={"allowed": False})
+        reader.get = Mock()
+        db = Mock(side_effect=self.db)
+        self.calls.clear()
+        self.assertEqual(things.sync([self.source], True, reader, db, now), 0)
+        reader.get.assert_not_called()
+        self.assertEqual(self.calls, ["GET", "PATCH"])
+        self.assertEqual(db.call_args_list[0].args[1]["id"], things.ids(ids[:5]))
+        for uid in ids[:2]:
+            before[uid].update(status="closed", updated_at=now.isoformat(), source_checked_at=now.isoformat())
+        self.assertEqual(self.rows, before)
+        self.assertEqual(self.run_check("deferred", now)["close"], 0)
+        self.assertEqual(self.calls, ["GET"])
+
+    def test_probe_exception_still_reports_failure_and_closes_only_reviewed_lots(self):
+        self.run_check()
+        self.calls.clear()
+        reader = things.Publisher()
+        reader.probe = Mock(side_effect=TimeoutError())
+        self.assertEqual(things.sync([self.source], True, reader, self.db, NOW), 1)
+        self.assertFalse(self.calls)
+        self.source["items"][0]["state"] = "removed"
+        self.assertEqual(things.sync([self.source], True, reader, self.db, NOW), 1)
+        self.assertEqual(self.calls, ["GET", "PATCH"])
+        self.assertEqual([r["status"] for r in self.rows.values()], ["closed"] + ["available"] * 9)
+
     def test_changed_sheet_holds_instead_of_claiming_sold(self):
         self.run_check()
         self.assertEqual(self.run_check("changed")["hold"], 10)
@@ -134,6 +177,7 @@ class ThingsTest(unittest.TestCase):
         self.assertTrue(all(things.instant(r["expires_at"]) == deadline for r in self.rows.values()))
         reader = Mock()
         db = Mock()
+        self.source["items"][0]["state"] = "sold"
         for when in (deadline, things.instant(self.source["application_start"]) - timedelta(seconds=1)):
             things.sync([self.source], True, reader, db, when)
         reader.probe.assert_not_called()
@@ -141,6 +185,76 @@ class ThingsTest(unittest.TestCase):
 
     def test_bad_manifest_never_touches_database(self):
         self.source["items"].append(self.source["items"][0])
+        with self.assertRaises(ValueError):
+            self.run_check()
+        self.assertFalse(self.calls)
+
+    @staticmethod
+    def board(rows):
+        return ('<html><meta name="modified_date" content="2026年12月3日">'
+                '<article id="content"><h2>利用するには</h2>rules<h2>ゆずります（無償）</h2>'
+                '<table><thead><tr><th><p>番号</p></th><th><p>品名</p></th><th><p>寸法等</p></th>'
+                '</tr></thead><tbody>' + rows + '</tbody></table><h2>ゆずってください（無償）</h2>'
+                '<table><tr><td>12-1</td><td>自転車</td><td>大人用</td></tr></table></article></html>').encode()
+
+    def set_board(self):
+        self.source = copy.deepcopy(next(s for s in ROUNDS if s["source_url"] == things.BOARD))
+        self.source["items"] = [i for i in self.source["items"] if i["id"] in ("10-2", "12-1")]
+        self.doc = self.source["documents"][0]
+        self.doc["rules_sha256"] = hashlib.sha256(b"rules").hexdigest()
+        self.stone = '<tr><td>10-2</td><td>漬物石</td><td>（直径25センチメートル&times;高さ10センチメートル）</td></tr>'
+        self.table = '<tr><td>12-1</td><td><p>座卓</p></td><td>（縦93センチメートル&times;横153センチメートル&times;高さ36.5センチメートル）</td></tr>'
+
+    @patch("mapsee_sync_things.time.sleep")
+    def test_board_ignores_wanted_and_unreviewed_rows(self, sleep):
+        self.set_board()
+        reader = things.Publisher()
+        reader.robots.check = Mock(return_value=dict(status="ok", allowed=True, crawl_delay=None))
+        reader.get = Mock(return_value=SimpleNamespace(status_code=200, content=self.board(self.stone+self.table)))
+        def probe():
+            return reader.probe([self.doc])
+        self.assertEqual(self.run_check(probe())["add"], 2)
+        self.assertEqual(self.run_check(probe())["add"], 0)
+        self.assertEqual(self.calls, ["GET"])
+        ids = list(self.rows)
+        reader.get.return_value.content = self.board(self.stone + self.table.replace("12-1", "12-2"))
+        # ID 12-1 still appears on the page, but only in wanted ads.
+        result = self.run_check(probe(), NOW + timedelta(hours=25))
+        self.assertEqual((result["close"], result["renew"], result["add"]), (1, 1, 0))
+        self.assertEqual(self.rows[ids[1]]["status"], "closed")
+        reader.get.return_value.content = self.board(self.stone.replace("25", "30")+self.table)
+        self.assertEqual(self.run_check(probe(), NOW + timedelta(hours=26))["hold"], 1)
+        self.assertEqual(self.rows[ids[1]]["status"], "closed")
+        self.assertEqual(len(self.rows), 2)
+        self.rows.clear()
+        self.assertEqual(self.run_check(probe())["add"], 1)
+        self.assertNotIn(ids[0], self.rows)
+
+    def test_board_ambiguous_changes_never_confirm_removal(self):
+        self.set_board()
+        self.run_check()
+        for body in [self.board(self.stone)[:-20], self.board(self.stone).replace(b"rules", b"new"),
+                     self.board(self.stone).replace("12月3日".encode(), "11月2日".encode()),
+                     self.board(""), self.board(self.stone*2), self.board(self.stone.replace("td", "th")),
+                     self.board(self.stone.replace("<tr>", "<tr hidden='hidden'>"))]:
+            evidence = things.board_offers(body, self.doc)
+            self.assertIn(evidence, ("deferred", "changed"))
+            self.assertFalse(self.run_check(evidence, NOW + timedelta(hours=25)).get("close"))
+        self.assertTrue(all(r["status"] == "available" for r in self.rows.values()))
+
+    def test_publisher_isolation(self):
+        reader = things.Publisher()
+        reader.blocked.add("www.city.yokohama.lg.jp")
+        reader.opener = Mock()
+        for url in (things.CITY, things.AKISHIMA + "other", things.BOARD + "?redirect=1"):
+            with self.assertRaises(ValueError):
+                reader.get(url)
+        reader.opener.open.assert_not_called()
+        reader.opener.open.side_effect = TimeoutError()
+        with self.assertRaises(TimeoutError):
+            reader.get(things.BOARD)
+        self.set_board()
+        self.source["source_license_url"] = things.POLICY
         with self.assertRaises(ValueError):
             self.run_check()
         self.assertFalse(self.calls)

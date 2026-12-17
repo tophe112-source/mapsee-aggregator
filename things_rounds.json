@@ -155,5 +155,65 @@
         "details": "サイズ（cm）幅90×奥行60×高さ87。傷と汚れがあります。"
       }
     ]
+  },
+  {
+    "source_name": "昭島市役所 暮らしの安心係",
+    "source_url": "https://www.city.akishima.lg.jp/kurashi/sumai/1001857.html",
+    "source_license_url": "https://www.city.akishima.lg.jp/about/1006647.html",
+    "application_start": "2026-12-02T08:30:00+09:00",
+    "expires_at": "2026-12-28T08:15:00Z",
+    "lat": 35.706,
+    "address": "東京都昭島市田中町1-17-1 2階10番窓口",
+    "notes": "昭島市民限定。営利目的での利用はできません。地図は市役所の問い合わせ窓口です。品物の受け渡し場所は当事者同士で決めてください。市のページで番号を確認し、暮らしの安心係に電話または窓口でお問い合わせください。紹介は先着順で、すでに譲渡済みの場合があります。\n昭島市「生活用品交換情報」（PDL 1.0）をもとにMapseeが編集。",
+    "lon": 139.354,
+    "edition": "2026",
+    "currency": "JPY",
+    "documents": [
+      {
+        "url": "https://www.city.akishima.lg.jp/kurashi/sumai/1001857.html",
+        "sha256": "6c4be300c110bed742010a07c387820077d50b0738e1b1db4adf0c08ca4ef976",
+        "etag": "\"8ec5-662d67dfee007\"",
+        "rules_sha256": "2a831d564478650a45387ce079a2849221528f903b215d4ec7e743a29c9d3392",
+        "reviewed_date": [
+          2026,
+          12,
+          2
+        ]
+      }
+    ],
+    "items": [
+      {
+        "id": "10-1",
+        "title": "漬物容器 2点（10-1）",
+        "category": "home",
+        "price_cents": 0,
+        "details": "大は直径33cm・高さ32cm、小は直径25cm・高さ29cm。",
+        "row_sha256": "2dfe2a0d56513d18b206fc36705d0b3cb15bd8b12c7515af7388307dbc8945c1"
+      },
+      {
+        "id": "10-2",
+        "title": "漬物石（10-2）",
+        "category": "home",
+        "price_cents": 0,
+        "details": "直径25cm、高さ10cm。",
+        "row_sha256": "230ec6608693465252c6f88c094d285fe4548b477fdbf450ec73a61b47d68674"
+      },
+      {
+        "id": "11-1",
+        "title": "子犬用トリミング台（11-1）",
+        "category": "tools",
+        "price_cents": 0,
+        "details": "縦45cm、横85cm、高さ75cm。",
+        "row_sha256": "a144bef68ca752df5d43c59993846a46a27cce588ada073387b7857597106f0b"
+      },
+      {
+        "id": "12-1",
+        "title": "座卓（12-1）",
+        "category": "furniture",
+        "price_cents": 0,
+        "details": "縦93cm、横153cm、高さ36.5cm。",
+        "row_sha256": "c0f39f3f35d9cb14dc254dc648962857c86fce127eb3ad3e28f3aedf462cf8d7"
+      }
+    ]
   }
 ]

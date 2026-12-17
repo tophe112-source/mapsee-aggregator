@@ -89,8 +89,7 @@ def _clean(s: Optional[str]) -> Optional[str]:
     if not s:
         return None
     s = html_mod.unescape(_TAG.sub(" ", str(s)))
-    s = re.sub(r"\s+", " ", s).strip()
-    return s or None
+    return " ".join(s.split()) or None
 
 
 def _volunteer_description(source_html):

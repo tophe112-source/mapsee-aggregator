@@ -5532,5 +5532,158 @@
         "end": "18:00"
       }
     ]
+  },
+  {
+    "name": "Leverkusen Streuobstwiesen pflegen (Januar 2027)",
+    "title_prefix": "Streuobstwiesen pflegen",
+    "category": "volunteer",
+    "categories": [
+      "outdoors",
+      "community"
+    ],
+    "url": "https://nabu-leverkusen.de/veranstaltungen/",
+    "timezone": "Europe/Berlin",
+    "season_start": "2027-01-13",
+    "season_end": "2027-01-23",
+    "days": "Wednesday Saturday",
+    "horizon_days": 45,
+    "blurb": "Das Team der Biologischen Station zeigt, wie man die Obstwiesen in Opladen pflegt. Treffpunkt ist die ehemalige Bananenreiferei. Bitte vorab über die Kontaktadresse auf der Veranstaltungsseite anmelden.",
+    "_measured": "2026-12-17. NABU iCal 13715 and 13717 give different hours on January 13 and 23. The other January 23 course meets at the pool. No price stated.",
+    "sites": [
+      {
+        "name": "NABU-Naturschutzstation Opladen",
+        "address": "Stauffenbergstraße 17",
+        "city": "Leverkusen",
+        "country": "DE",
+        "postal_code": "51379",
+        "lat": 51.069497,
+        "lon": 7.0094537,
+        "coords_exact": true,
+        "_coords": "Biologische Station’s temporary site at https://www.nabu-bslk.de/ueber-uns/standorte/",
+        "start": "09:00",
+        "end": "12:30",
+        "season_start": "2027-01-13",
+        "season_end": "2027-01-13",
+        "url": "https://nabu-leverkusen.de/events/streuobstwiesenschutz-dezember-2-636/"
+      },
+      {
+        "name": "NABU-Naturschutzstation Opladen",
+        "address": "Stauffenbergstraße 17",
+        "city": "Leverkusen",
+        "country": "DE",
+        "postal_code": "51379",
+        "lat": 51.069497,
+        "lon": 7.0094537,
+        "coords_exact": true,
+        "_coords": "Biologische Station’s temporary site at https://www.nabu-bslk.de/ueber-uns/standorte/",
+        "start": "10:00",
+        "end": "13:00",
+        "season_start": "2027-01-23",
+        "season_end": "2027-01-23",
+        "url": "https://nabu-leverkusen.de/events/streuobstwiesenschutz-dezember-2-241/"
+      }
+    ]
+  },
+  {
+    "name": "Leverkusen Golden Ager Speed Dating zum Ehrenamt (Januar 2027)",
+    "title_prefix": "Golden Ager Speed Dating zum Ehrenamt",
+    "category": "volunteer",
+    "categories": [
+      "community"
+    ],
+    "url": "https://nabu-leverkusen.de/events/speeddating-2/",
+    "timezone": "Europe/Berlin",
+    "season_start": "2027-01-13",
+    "season_end": "2027-01-13",
+    "days": "Wednesday",
+    "horizon_days": 45,
+    "blurb": "Kurz vor oder schon im Ruhestand? Beim NABU können Sie besprechen, welche Aufgaben im Naturschutz zu Ihren Interessen passen. Die Teilnahme ist kostenlos. Sie können spontan vorbeikommen oder sich vorab per E-Mail anmelden.",
+    "_measured": "2026-12-17. NABU iCal 11946 runs 17:00–19:00 CET. The organizer welcomes walk-ins and explicitly confirms no charge.",
+    "sites": [
+      {
+        "name": "NABU-InfoTreff Manfort",
+        "address": "Gustav-Heinemann-Straße 11",
+        "city": "Leverkusen",
+        "country": "DE",
+        "postal_code": "51377",
+        "lat": 51.03184,
+        "lon": 7.01112,
+        "coords_exact": true,
+        "_coords": "NABU InfoTreff, OpenStreetMap node 8063046797",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "EUR"
+    }
+  },
+  {
+    "name": "Leverkusen Aktiventreff für Natur und Umwelt (Januar 2027)",
+    "title_prefix": "Aktiventreff für Natur und Umwelt",
+    "category": "community",
+    "categories": [
+      "volunteer"
+    ],
+    "url": "https://nabu-leverkusen.de/events/arbeitskreis-oeffentlichkeitsarbeit-januar/",
+    "timezone": "Europe/Berlin",
+    "season_start": "2027-01-13",
+    "season_end": "2027-01-13",
+    "days": "Wednesday",
+    "horizon_days": 45,
+    "blurb": "Lernen Sie die Ehrenamtlichen des NABU Leverkusen kennen und bringen Sie eigene Ideen für lokale Umweltprojekte mit. Neue Interessierte können einfach vorbeikommen.",
+    "_measured": "2026-12-17. NABU iCal 7827 is a separate public meeting at 19:00–21:00 CET after the retirement session. No price stated.",
+    "sites": [
+      {
+        "name": "NABU-InfoTreff Manfort",
+        "address": "Gustav-Heinemann-Straße 11",
+        "city": "Leverkusen",
+        "country": "DE",
+        "postal_code": "51377",
+        "lat": 51.03184,
+        "lon": 7.01112,
+        "coords_exact": true,
+        "_coords": "NABU InfoTreff, OpenStreetMap node 8063046797",
+        "start": "19:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "name": "Leverkusen Fotovortrag über Wales und die Seevögel auf Skomer (Januar 2027)",
+    "title_prefix": "Fotovortrag über Wales und die Seevögel auf Skomer",
+    "category": "learning",
+    "categories": [
+      "arts",
+      "community"
+    ],
+    "url": "https://nabu-leverkusen.de/events/shetland-grandiose-landschaften-faszinierende-tierwelt-fotovortrag/",
+    "timezone": "Europe/Berlin",
+    "season_start": "2027-01-20",
+    "season_end": "2027-01-20",
+    "days": "Wednesday",
+    "horizon_days": 45,
+    "blurb": "Reinhold Rieder, Wilfried Kaschube und Martin Franke zeigen Aufnahmen von ihrer Reise durch Wales und von den Papageitauchern und Sturmtauchern auf Skomer. Der Eintritt kostet 5 Euro. Kinder und Mitglieder haben freien Eintritt.",
+    "_measured": "2026-12-17. NABU iCal 12745 and the event page confirm January 20 from 19:00 to 20:30 CET. The page describes Wales despite an older Shetland slug. The general admission price is €5.",
+    "sites": [
+      {
+        "name": "NABU-InfoTreff Manfort",
+        "address": "Gustav-Heinemann-Straße 11",
+        "city": "Leverkusen",
+        "country": "DE",
+        "postal_code": "51377",
+        "lat": 51.03184,
+        "lon": 7.01112,
+        "coords_exact": true,
+        "_coords": "NABU InfoTreff, OpenStreetMap node 8063046797",
+        "start": "19:00",
+        "end": "20:30"
+      }
+    ],
+    "admission": {
+      "price": 5,
+      "priceCurrency": "EUR"
+    }
   }
 ]
