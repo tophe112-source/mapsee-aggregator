@@ -242,6 +242,103 @@ class ThingsTest(unittest.TestCase):
             self.assertFalse(self.run_check(evidence, NOW + timedelta(hours=25)).get("close"))
         self.assertTrue(all(r["status"] == "available" for r in self.rows.values()))
 
+    @patch("mapsee_sync_things.time.sleep")
+    def test_card_pause_and_restock_preserve_seller_and_moderation_state(self, sleep):
+        self.source = copy.deepcopy(next(s for s in ROUNDS if s["source_url"] in things.CARDS))
+        now = things.instant(self.source["application_start"])
+        doc = self.source["documents"][0]
+        rules = "<p>One per visitor</p><h3>在庫状況</h3>\n<p>在庫あり</p><h3>配布にあたって</h3>"
+        doc["rules_sha256"] = hashlib.sha256(rules.encode()).hexdigest()
+        reader = things.Publisher()
+        reader.robots.check = Mock(return_value=dict(status="ok", allowed=True, crawl_delay=0))
+        reader.get = Mock()
+
+        def probe(section):
+            page = ('<html><article id="content"><!-- ▲▲▲ END box ▲▲▲ --></div>'
+                    + section + '<h3>デザイン</h3></article></html>')
+            reader.get.return_value = SimpleNamespace(status_code=200, content=page.encode())
+            return reader.probe([doc])
+
+        self.assertEqual(self.run_check(probe(rules), now)["add"], 1)
+        self.assertEqual(self.run_check(probe(rules), now)["add"], 0)
+        self.assertEqual(self.calls, ["GET"])
+        row, = self.rows.values()
+        for changed in [rules.replace("在庫あり", "在庫なし"), rules.replace("在庫あり", ""),
+                        "Distribution suspended" + rules, rules.replace("One", "Two")]:
+            self.assertEqual(probe(changed), "changed")
+        self.assertEqual(things.card_stock(b"<html>", doc), "deferred")
+        now += timedelta(hours=2)
+        self.assertEqual(self.run_check(probe(rules.replace("在庫あり", "配布休止")), now)["hold"], 1)
+        self.assertEqual(row["status"], "available")
+        self.assertEqual(things.instant(row["expires_at"]), now)
+        self.assertEqual(self.run_check(probe(rules), now + timedelta(hours=1))["renew"], 1)
+        row["hidden_at"] = now.isoformat()
+        self.assertEqual(self.run_check(probe(rules), now + timedelta(hours=27))["renew"], 0)
+        self.assertEqual(self.calls, ["GET"])
+        self.source["items"][0]["price_cents"] = 100
+        with self.assertRaises(ValueError):
+            self.run_check("verified", now)
+
+    @patch("mapsee_sync_things.time.sleep")
+    def test_yokohama_retail_needs_both_price_list_and_stock_notice(self, sleep):
+        self.source = copy.deepcopy(next(s for s in ROUNDS if s["edition"] == "izumi"))
+        now = things.instant(self.source["application_start"])
+        docs = self.source["documents"]
+        reader = things.Publisher()
+        reader.robots.check = Mock(return_value=dict(status="ok", allowed=True, crawl_delay=0))
+        reader.get = Mock()
+        same = SimpleNamespace(status_code=304, content=b"")
+
+        def check(*responses):
+            reader.get.side_effect = responses
+            return self.run_check(reader.probe(docs), now)
+
+        self.assertEqual(check(same, same)["add"], 1)
+        row, = self.rows.values()
+        self.assertEqual((row["kind"], row["price_cents"], row["currency"]), ("sell", 40000, "JPY"))
+        self.assertEqual([c.args[0] for c in reader.get.call_args_list], [d["url"] for d in docs])
+        now += timedelta(hours=25)
+        before = row.copy()
+        check(same, SimpleNamespace(status_code=503, content=b""))
+        self.assertEqual(self.calls, [])
+        self.assertEqual(row, before)
+        for index, change in enumerate(["sold out", "price changed"]):
+            page = ('<html><main id="tmp_main">' + change + '</main></html>').encode()
+            response = SimpleNamespace(status_code=200, content=page)
+            self.assertEqual(check(*([same] * index + [response]))["hold"], 1)
+            self.assertEqual(things.instant(row["expires_at"]), now)
+            self.assertEqual(row["status"], "available")
+            now += timedelta(minutes=1)
+            self.assertEqual(check(same, same)["renew"], 1)
+        self.assertEqual(check(same, SimpleNamespace(status_code=410, content=b""))["close"], 1)
+        check(same, same)
+        self.assertEqual((row["status"], self.calls), ("closed", ["GET"]))
+
+    @patch("mapsee_sync_things.MAX_BYTES", 256)
+    def test_publisher_gzip_bounds_and_accounting(self):
+        reader = things.Publisher()
+        reader.opener = Mock()
+        def fetch(body, encoding="gzip", length=None):
+            response = io.BytesIO(body)
+            response.status = 200
+            response.headers = {"Content-Encoding": encoding, "Content-Length": length or len(body)}
+            reader.opener.open.return_value = response
+            return reader.get(things.BOARD, headers={"If-None-Match": '"old"'})
+
+        original = b"a" * 256
+        packed = gzip.compress(original)
+        self.assertEqual(fetch(packed).content, original)
+        self.assertEqual(reader.bytes, len(packed))
+        request = reader.opener.open.call_args.args[0]
+        self.assertEqual(request.get_header("Accept-encoding"), "gzip")
+        self.assertEqual(request.get_header("If-none-match"), '"old"')
+        self.assertEqual(fetch(original, "identity").content, original)
+        for args in [(packed[:-3],), (b"error",), (b"",), (packed, "br"),
+                     (gzip.compress(original + b"b"),), (original + b"b", "identity"),
+                     (packed, "gzip", len(packed) + 1)]:
+            with self.assertRaises((ValueError, EOFError, gzip.BadGzipFile)):
+                fetch(*args)
+
     def test_publisher_isolation(self):
         reader = things.Publisher()
         reader.blocked.add("www.city.yokohama.lg.jp")

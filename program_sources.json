@@ -5685,5 +5685,616 @@
       "price": 5,
       "priceCurrency": "EUR"
     }
+  },
+  {
+    "name": "Washington State Parks – First Day Hike 2027, coastal and inland trails",
+    "title_prefix": "First Day Hike",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "url": "https://parks.wa.gov/find-activity/activity-search/first-day-hikes",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-01",
+    "season_end": "2027-01-01",
+    "days": "Friday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Join Washington State Parks on New Year’s Day. No Discover Pass is needed.",
+    "_source": "https://stateofwatourism.com/event/washington-state-parks-first-day-hikes/",
+    "_measured": "2026-12-18. Nine dated park pages, including two routes with different starting points at Beacon Rock. The Potholes page has its own trail photo. Eight use the state tourism campaign photo.",
+    "sites": [
+      {
+        "name": "Keystone Spit",
+        "city": "Coupeville",
+        "region": "WA",
+        "country": "US",
+        "lat": 48.15825,
+        "lon": -122.67099,
+        "coords_exact": true,
+        "_coords": "Admiralty Inlet Geographic Response Plan BL-AI-19.1 boat launch.",
+        "url": "https://parks.wa.gov/find-activity/event-calendar/2027/jan/central-whidbey-state-park-area-keystone-spit-coupeville-wa",
+        "start": "13:00",
+        "end": "14:00",
+        "notes": "Meet at the Keystone Jetty boat ramp parking lot by the Coupeville ferry for a 1.8-mile walk over rocks and driftwood. All ages welcome. Minors need a parent or guardian. Register by email via the event page and give 48 hours’ notice if you need to cancel.",
+        "poster_image_url": "https://stateofwatourism.com/wp-content/uploads/2026/12/3.png"
+      },
+      {
+        "name": "Larrabee State Park, Clayton Beach",
+        "city": "Bellingham",
+        "region": "WA",
+        "country": "US",
+        "lat": 48.6482,
+        "lon": -122.487,
+        "coords_exact": true,
+        "_coords": "https://www.wta.org/go-hiking/hikes/clayton-beach",
+        "url": "https://parks.wa.gov/find-activity/event-calendar/2027/jan/larrabee-first-day-hike",
+        "start": "10:00",
+        "end": "11:30",
+        "notes": "Explore local history on a one-mile ranger walk to Clayton Beach. Meet at the Lost Lake trailhead parking lot. Expect two staircases. No registration needed.",
+        "poster_image_url": "https://stateofwatourism.com/wp-content/uploads/2026/12/3.png"
+      },
+      {
+        "name": "Lime Kiln Point State Park",
+        "city": "Friday Harbor",
+        "region": "WA",
+        "country": "US",
+        "lat": 48.5155,
+        "lon": -123.1492,
+        "coords_exact": true,
+        "_coords": "https://www.wta.org/go-hiking/hikes/lime-kiln-state-park",
+        "url": "https://parks.wa.gov/find-activity/event-calendar/2027/jan/lime-kiln-point-first-day-hike",
+        "start": "11:00",
+        "end": "14:00",
+        "notes": "Pick up supplies from the ranger beside the Interpretive Center in the lower parking lot. Try a family sensory scavenger hunt at your own pace, with accessible stations and routes from 0.2 to 2 miles. No registration needed.",
+        "poster_image_url": "https://stateofwatourism.com/wp-content/uploads/2026/12/3.png"
+      },
+      {
+        "name": "Rockport State Park",
+        "city": "Rockport",
+        "region": "WA",
+        "country": "US",
+        "lat": 48.488,
+        "lon": -121.6142,
+        "coords_exact": true,
+        "_coords": "https://www.wta.org/go-hiking/hikes/rockport-state-park",
+        "url": "https://parks.wa.gov/find-activity/event-calendar/2027/jan/rockport-first-day-hike",
+        "start": "13:00",
+        "end": "16:00",
+        "notes": "Meet at the day-use picnic parking area. Explore old-growth forest on the 2.8-mile Evergreen Trail and stay for a hot drink. Expect a few short, steep stretches. All ages welcome. No registration needed.",
+        "poster_image_url": "https://stateofwatourism.com/wp-content/uploads/2026/12/3.png"
+      },
+      {
+        "name": "Potholes State Park",
+        "city": "Othello",
+        "region": "WA",
+        "country": "US",
+        "lat": 46.980597,
+        "lon": -119.350669,
+        "coords_exact": true,
+        "url": "https://parks.wa.gov/find-activity/event-calendar/2027/jan/potholes-first-day-hike",
+        "start": "10:00",
+        "end": "12:00",
+        "notes": "Meet in the day-use parking lot near Shelter 1. Look for wildlife along the reservoir on a 2.5-mile Frenchman Hills Trail walk. Register by email via the park event page.",
+        "poster_image_url": "https://parks.wa.gov/sites/default/files/styles/banner_image/public/2026-12/Potholes%20State%20Park%20December%2016th%2C%202026.jpg?itok=FFPV01sa"
+      },
+      {
+        "name": "South Cle Elum Depot",
+        "city": "South Cle Elum",
+        "region": "WA",
+        "country": "US",
+        "lat": 47.1834,
+        "lon": -120.9559,
+        "coords_exact": true,
+        "_coords": "https://www.wta.org/go-hiking/hikes/south-cle-elum-yard",
+        "address": "801 Milwaukee Avenue",
+        "url": "https://parks.wa.gov/find-activity/event-calendar/2027/jan/south-cle-elum-first-day-hike",
+        "start": "10:00",
+        "end": "11:00",
+        "notes": "Snowshoe along the old railroad route toward the Yakima River on a guided outing, 1.5 miles each way. Bring snowshoes and winter gear. No registration needed.",
+        "poster_image_url": "https://stateofwatourism.com/wp-content/uploads/2026/12/3.png"
+      },
+      {
+        "name": "Beacon Rock State Park, Summit Trail",
+        "city": "Stevenson",
+        "region": "WA",
+        "country": "US",
+        "lat": 45.628614733137,
+        "lon": -122.02215826371,
+        "coords_exact": true,
+        "url": "https://parks.wa.gov/find-activity/event-calendar/2027/jan/beacon-rock-state-first-day-hike",
+        "start": "10:00",
+        "end": "11:00",
+        "notes": "Meet at the picnic tables at the summit trailhead for a steep 1.8-mile hike with 800 feet of climbing. Register by email via the park event page.",
+        "poster_image_url": "https://stateofwatourism.com/wp-content/uploads/2026/12/3.png"
+      },
+      {
+        "name": "Beacon Rock State Park, Doetsch Loop",
+        "city": "Stevenson",
+        "region": "WA",
+        "country": "US",
+        "lat": 45.61871001028,
+        "lon": -122.02789426612,
+        "coords_exact": true,
+        "url": "https://parks.wa.gov/find-activity/event-calendar/2027/jan/beacon-rock-first-day-hike-doetsch-loop-trail",
+        "start": "13:00",
+        "end": "14:00",
+        "notes": "Meet at the picnic shelter in the Doetsch day-use area. Explore local history and wildlife on a flat, paved 1.2-mile loop suitable for wheelchairs and strollers. Register by email via the park event page.",
+        "poster_image_url": "https://stateofwatourism.com/wp-content/uploads/2026/12/3.png"
+      },
+      {
+        "name": "Cape Disappointment at Seaview Beach Approach",
+        "city": "Seaview",
+        "region": "WA",
+        "country": "US",
+        "lat": 46.330441151932,
+        "lon": -124.0659175157,
+        "coords_exact": true,
+        "url": "https://parks.wa.gov/find-activity/event-calendar/2027/jan/cape-disappointment-first-day-hike",
+        "start": "10:00",
+        "end": "11:30",
+        "notes": "Meet outside the park at the end of Seaview Beach Approach. Learn about tides and currents on a one-mile walk along the sand. All ages welcome. No registration needed.",
+        "poster_image_url": "https://stateofwatourism.com/wp-content/uploads/2026/12/3.png"
+      }
+    ]
+  },
+  {
+    "name": "New Year’s Eve Old Trails Fire Walk (Spokane, 2026-12-31)",
+    "title_prefix": "New Year’s Eve Old Trails Fire Walk",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "url": "https://washington-state-parks.trumba.com/inland-nw-region-events/New-Years-Eve-Hike-at-Bowl-and-Pitcher/E215284563",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-31",
+    "season_end": "2026-12-31",
+    "days": "Thursday",
+    "horizon_days": 60,
+    "blurb": "Meet in the day-use parking lot below the upper campground. Walk a one-mile loop with park staff to see how the 2026 Old Trails Fire spread. Ages 10 and up. Expect stairs and a short steep climb. Register online for this time slot.",
+    "_source": "https://www.trumba.com/calendars/inland-nw-region-events.ics",
+    "sites": [
+      {
+        "name": "Bowl and Pitcher, Riverside State Park",
+        "city": "Spokane",
+        "lat": 47.695888,
+        "lon": -117.495547,
+        "region": "WA",
+        "country": "US",
+        "coords_exact": true,
+        "start": "13:30",
+        "end": "14:30",
+        "poster_image_url": "https://www.trumba.com/i/DgDwKb9MwxkMaEjLrO1s1atA.jpg"
+      }
+    ],
+    "_measured": "2026-12-18. The state calendar supplies this single session in Pacific time. No price stated."
+  },
+  {
+    "name": "First Day Hike at 9 am (Spokane, 2027-01-01)",
+    "title_prefix": "First Day Hike at 9 am",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "url": "https://washington-state-parks.trumba.com/inland-nw-region-events/9am-First-Day-Hike-at-Bowl-and-Pitcher/E214115463",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-01",
+    "season_end": "2027-01-01",
+    "days": "Friday",
+    "horizon_days": 60,
+    "blurb": "No Discover Pass is needed on January 1. Meet in the day-use parking lot below the upper campground. Walk a one-mile loop with park staff to see how the 2026 Old Trails Fire spread. Ages 10 and up. Expect stairs and a short steep climb. Register online for this time slot.",
+    "_source": "https://www.trumba.com/calendars/inland-nw-region-events.ics",
+    "sites": [
+      {
+        "name": "Bowl and Pitcher, Riverside State Park",
+        "city": "Spokane",
+        "lat": 47.695888,
+        "lon": -117.495547,
+        "region": "WA",
+        "country": "US",
+        "coords_exact": true,
+        "start": "09:00",
+        "end": "10:00",
+        "poster_image_url": "https://www.trumba.com/i/DgDwKb9MwxkMaEjLrO1s1atA.jpg"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_measured": "2026-12-18. Free hike confirmed by https://parks.wa.gov/find-activity/activity-search/first-day-hikes. Each group has its own registration link."
+  },
+  {
+    "name": "First Day Hike at 11 am (Spokane, 2027-01-01)",
+    "title_prefix": "First Day Hike at 11 am",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "url": "https://washington-state-parks.trumba.com/inland-nw-region-events/11am-First-Day-Hike-at-Bowl-and-Pitcher/E214115468",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-01",
+    "season_end": "2027-01-01",
+    "days": "Friday",
+    "horizon_days": 60,
+    "blurb": "No Discover Pass is needed on January 1. Meet in the day-use parking lot below the upper campground. Walk a one-mile loop with park staff to see how the 2026 Old Trails Fire spread. Ages 10 and up. Expect stairs and a short steep climb. Register online for this time slot.",
+    "_source": "https://www.trumba.com/calendars/inland-nw-region-events.ics",
+    "sites": [
+      {
+        "name": "Bowl and Pitcher, Riverside State Park",
+        "city": "Spokane",
+        "lat": 47.695888,
+        "lon": -117.495547,
+        "region": "WA",
+        "country": "US",
+        "coords_exact": true,
+        "start": "11:00",
+        "end": "12:00",
+        "poster_image_url": "https://www.trumba.com/i/DgDwKb9MwxkMaEjLrO1s1atA.jpg"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_measured": "2026-12-18. Free hike confirmed by https://parks.wa.gov/find-activity/activity-search/first-day-hikes. Each group has its own registration link. The individual park listing and calendar agree on 11 am despite the statewide summary."
+  },
+  {
+    "name": "First Day Hike at 1:30 pm (Spokane, 2027-01-01)",
+    "title_prefix": "First Day Hike at 1:30 pm",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "url": "https://washington-state-parks.trumba.com/inland-nw-region-events/130pm-First-Day-Hike-at-Bowl-and-Pitcher/E215284568",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-01",
+    "season_end": "2027-01-01",
+    "days": "Friday",
+    "horizon_days": 60,
+    "blurb": "No Discover Pass is needed on January 1. Meet in the day-use parking lot below the upper campground. Walk a one-mile loop with park staff to see how the 2026 Old Trails Fire spread. Ages 10 and up. Expect stairs and a short steep climb. Register online for this time slot.",
+    "_source": "https://www.trumba.com/calendars/inland-nw-region-events.ics",
+    "sites": [
+      {
+        "name": "Bowl and Pitcher, Riverside State Park",
+        "city": "Spokane",
+        "lat": 47.695888,
+        "lon": -117.495547,
+        "region": "WA",
+        "country": "US",
+        "coords_exact": true,
+        "start": "13:30",
+        "end": "14:30",
+        "poster_image_url": "https://www.trumba.com/i/DgDwKb9MwxkMaEjLrO1s1atA.jpg"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_measured": "2026-12-18. Free hike confirmed by https://parks.wa.gov/find-activity/activity-search/first-day-hikes. Each group has its own registration link."
+  },
+  {
+    "name": "Smith Gap Snowshoe Hike (Mead, 2027-01-01)",
+    "title_prefix": "Smith Gap Snowshoe Hike",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "url": "https://washington-state-parks.trumba.com/inland-nw-region-events/Smith-Gap-Snowshoe-Hike/E214115512",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-01",
+    "season_end": "2027-01-01",
+    "days": "Friday",
+    "horizon_days": 60,
+    "blurb": "Meet at the Lower Kit Carson lot at the first hairpin bend. Snowshoe to the warming hut on a beginner-friendly 2.6-mile round trip for all ages. Bring your own snowshoes and register online. Parking requires a paid Sno-Park permit, even on January 1.",
+    "_source": "https://www.trumba.com/calendars/inland-nw-region-events.ics",
+    "sites": [
+      {
+        "name": "Mount Spokane State Park",
+        "address": "26902 N Mt Spokane Park Dr",
+        "city": "Mead",
+        "lat": 47.8851,
+        "lon": -117.0833,
+        "_coords": "WTA Trail 110/140 Loop, Lower Kit Carson trailhead.",
+        "region": "WA",
+        "country": "US",
+        "coords_exact": true,
+        "start": "09:00",
+        "end": "11:00",
+        "poster_image_url": "https://www.trumba.com/i/DgBcabKKmIHFQ79UfPoi8K%2AG.jpg"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_measured": "2026-12-18. Free hike confirmed by https://parks.wa.gov/find-activity/activity-search/first-day-hikes. Each group has its own registration link."
+  },
+  {
+    "name": "Summit Snowshoe Hike (Mead, 2027-01-01)",
+    "title_prefix": "Summit Snowshoe Hike",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "url": "https://washington-state-parks.trumba.com/inland-nw-region-events/Summit-Snowshoe-Hike/E214115515",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-01",
+    "season_end": "2027-01-01",
+    "days": "Friday",
+    "horizon_days": 60,
+    "blurb": "Meet at the Lower Selkirk lot. Climb 1,360 feet to Vista House on a strenuous 3.5-mile outing for experienced snowshoers ages 10 and up. Bring your own snowshoes and register online. Parking requires a paid Sno-Park permit, even on January 1.",
+    "_source": "https://www.trumba.com/calendars/inland-nw-region-events.ics",
+    "sites": [
+      {
+        "name": "Mount Spokane State Park",
+        "address": "27718 N Mt Spokane Park Dr",
+        "city": "Mead",
+        "lat": 47.904756,
+        "lon": -117.102214,
+        "_coords": "Washington State Parks Lower Selkirk lot coordinates in the walk details.",
+        "region": "WA",
+        "country": "US",
+        "coords_exact": true,
+        "start": "09:00",
+        "end": "12:00",
+        "poster_image_url": "https://www.trumba.com/i/DgAT8cW4Qt%2AKNTJ3wIl%2AdIym.jpg"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_measured": "2026-12-18. Free hike confirmed by https://parks.wa.gov/find-activity/activity-search/first-day-hikes. Each group has its own registration link."
+  },
+  {
+    "name": "Snowshoe Walk with Jack Nisbet (Mead, 2027-01-08)",
+    "title_prefix": "Snowshoe Walk with Jack Nisbet",
+    "category": "outdoors",
+    "categories": [
+      "community",
+      "learning"
+    ],
+    "url": "https://washington-state-parks.trumba.com/inland-nw-region-events/Snowshoe-Walk-with-Jack-Nisbet/E215222765",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-08",
+    "season_end": "2027-01-08",
+    "days": "Friday",
+    "horizon_days": 60,
+    "blurb": "Explore the mountain’s cultural and natural history on the gentle to moderate slopes of Summit Road with author and naturalist Jack Nisbet. Meet at the Lower Selkirk snowmobile parking lot. All ages welcome. The trail is unsuitable for strollers. Register online and check for weather and footwear updates before arriving. Parking requires a Sno-Park permit.",
+    "_source": "https://www.trumba.com/calendars/inland-nw-region-events.ics",
+    "sites": [
+      {
+        "name": "Mount Spokane State Park",
+        "address": "27718 N Mt Spokane Park Dr",
+        "city": "Mead",
+        "lat": 47.904756,
+        "lon": -117.102214,
+        "_coords": "Washington State Parks Lower Selkirk lot coordinates in the walk details.",
+        "region": "WA",
+        "country": "US",
+        "coords_exact": true,
+        "start": "13:00",
+        "end": "14:30",
+        "poster_image_url": "https://www.trumba.com/i/DgDau9by4BJhpjdoQEkJcQOl.jpg"
+      }
+    ],
+    "_measured": "2026-12-18. The state calendar supplies this single session in Pacific time. No price stated."
+  },
+  {
+    "name": "Snowshoe Walk with Matt Brinkman (Mead, 2027-01-22)",
+    "title_prefix": "Snowshoe Walk with Matt Brinkman",
+    "category": "outdoors",
+    "categories": [
+      "community",
+      "learning"
+    ],
+    "url": "https://washington-state-parks.trumba.com/inland-nw-region-events/Snowshoe-Walk-with-Matt-Brinkman/E215225186",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-22",
+    "season_end": "2027-01-22",
+    "days": "Friday",
+    "horizon_days": 60,
+    "blurb": "Look for signs of winter wildlife with biologist Matt Brinkman on a strenuous climb up Trail 131 to the Bald Knob picnic shelter. Meet at the Lower Selkirk snowmobile parking lot. All ages welcome. The trail is unsuitable for strollers. Register online and check for weather and footwear updates before arriving. Parking requires a Sno-Park permit.",
+    "_source": "https://www.trumba.com/calendars/inland-nw-region-events.ics",
+    "sites": [
+      {
+        "name": "Mount Spokane State Park",
+        "address": "27718 N Mt Spokane Park Dr",
+        "city": "Mead",
+        "lat": 47.904756,
+        "lon": -117.102214,
+        "_coords": "Washington State Parks Lower Selkirk lot coordinates in the walk details.",
+        "region": "WA",
+        "country": "US",
+        "coords_exact": true,
+        "start": "13:00",
+        "end": "14:30",
+        "poster_image_url": "https://www.trumba.com/i/DgDau9by4BJhpjdoQEkJcQOl.jpg"
+      }
+    ],
+    "_measured": "2026-12-18. The state calendar supplies this single session in Pacific time. No price stated."
+  },
+  {
+    "name": "Snowshoe Walk with Thurman Johnson (Mead, 2027-02-07)",
+    "title_prefix": "Snowshoe Walk with Thurman Johnson",
+    "category": "outdoors",
+    "categories": [
+      "community",
+      "learning"
+    ],
+    "url": "https://washington-state-parks.trumba.com/inland-nw-region-events/Snowshoe-Walk-with-Thurman-Johnson/E215225250",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-02-07",
+    "season_end": "2027-02-07",
+    "days": "Sunday",
+    "horizon_days": 60,
+    "blurb": "Explore native and introduced plants and their connections to local wildlife on Summit Road with plant biologist Thurman Johnson. Meet at the Lower Selkirk snowmobile parking lot. All ages welcome. The trail is unsuitable for strollers. Register online and check for weather and footwear updates before arriving. Parking requires a Sno-Park permit.",
+    "_source": "https://www.trumba.com/calendars/inland-nw-region-events.ics",
+    "sites": [
+      {
+        "name": "Mount Spokane State Park",
+        "address": "27718 N Mt Spokane Park Dr",
+        "city": "Mead",
+        "lat": 47.904756,
+        "lon": -117.102214,
+        "_coords": "Washington State Parks Lower Selkirk lot coordinates in the walk details.",
+        "region": "WA",
+        "country": "US",
+        "coords_exact": true,
+        "start": "13:00",
+        "end": "14:30",
+        "poster_image_url": "https://www.trumba.com/i/DgDau9by4BJhpjdoQEkJcQOl.jpg"
+      }
+    ],
+    "_measured": "2026-12-18. The state calendar supplies this single session in Pacific time. No price stated."
+  },
+  {
+    "name": "Second Saturday for Nature (Cape Town, January 2027)",
+    "title_prefix": "Second Saturday for Nature",
+    "category": "outdoors",
+    "categories": [
+      "community",
+      "learning"
+    ],
+    "url": "https://fynbosbeyond.org.za/event/second-saturday-for-nature-explore-discover-connect-with-nature-09-jan-2027/",
+    "timezone": "Africa/Johannesburg",
+    "season_start": "2027-01-09",
+    "season_end": "2027-01-09",
+    "days": "Saturday",
+    "horizon_days": 42,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "ZAR"
+    },
+    "blurb": "Meet at the Outdoor Labyrinth near the West Gate, number 8 on the park map. Join Fynbos and Beyond Foundation for a family nature walk to spot indigenous plants, birds and insects. Beginners are welcome. Book a free ticket through Quicket on the event page. Donations are optional.",
+    "_measured": "2026-12-18. Tribe event 102293 and Quicket 412550 agree on January 9 at 09:00–11:00 SAST. The organizer and its dated flyer confirm free entry. Registration is required. The feed has a blank cost and puts the park in the United States. Review each new date and meeting location before extending.",
+    "sites": [
+      {
+        "name": "Green Point Urban Park",
+        "address": "1 Fritz Sonnenberg Rd, Green Point",
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "postal_code": "8051",
+        "lat": -33.902527,
+        "lon": 18.400501,
+        "coords_exact": true,
+        "_coords": "The Outdoor Labyrinth inside the West Gate, https://labyrinthlocator.org/labyrinth/green-point-park-labyrinth/ . Quicket pins the park rather than the meeting point.",
+        "start": "09:00",
+        "end": "11:00",
+        "poster_image_url": "https://fynbosbeyond.org.za/wp-content/uploads/2026/12/Second-Saturday-Nature-Walk-09-Jan-2027.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Bree Street Open Sunday (Cape Town, 2026-12-20)",
+    "title_prefix": "Bree Street Open Sunday",
+    "category": "community",
+    "categories": [
+      "outdoors"
+    ],
+    "url": "https://luma.com/35cyaw69",
+    "timezone": "Africa/Johannesburg",
+    "season_start": "2026-12-20",
+    "season_end": "2026-12-20",
+    "days": "Sunday",
+    "horizon_days": 60,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "ZAR"
+    },
+    "blurb": "Walk or cycle along Bree Street between Wale and Strand, with games and space to play on part of Shortmarket Street too. Join anywhere along the route. The pin is outside Rosetta Roastery. This is the last open Sunday before the festive break.",
+    "_measured": "2026-12-18. The organiser confirms December 20 and a holiday break. https://www.activemobilityforum.co.za/projects/western-cape/open-streets-bree and https://www.missionforinnercity.org/events/event-detail/bree-street-sundays confirm 10:00–17:00 SAST. Cape Tourism confirms free walk-in entry.",
+    "sites": [
+      {
+        "name": "Cape Town City Centre",
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "postal_code": "8001",
+        "lat": -33.92118,
+        "lon": 18.41836,
+        "coords_exact": true,
+        "start": "10:00",
+        "end": "17:00",
+        "address": "101 Bree St"
+      }
+    ]
+  },
+  {
+    "name": "Lerotholi Avenue Open Sunday (Cape Town, 2027-01-31)",
+    "title_prefix": "Lerotholi Avenue Open Sunday",
+    "category": "community",
+    "categories": [
+      "outdoors"
+    ],
+    "url": "https://luma.com/2tuu5e7z",
+    "timezone": "Africa/Johannesburg",
+    "season_start": "2027-01-31",
+    "season_end": "2027-01-31",
+    "days": "Sunday",
+    "horizon_days": 60,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "ZAR"
+    },
+    "blurb": "Join neighbours for street games, chalk drawing and cycling on Lerotholi Avenue in Langa. Look for the gallery at number 16. All ages welcome. Sign up for updates from Young Urbanists.",
+    "_measured": "2026-12-18. The organiser and https://www.capetourism.com/bree-street-car-free-sundays-2026/ agree on the January 31 return in Langa at 10:00–17:00 SAST. The city notice with a noon start was for the previous season. https://16onlerotholi.africa/ confirms the address.",
+    "sites": [
+      {
+        "name": "16 on Lerotholi",
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "postal_code": "7455",
+        "lat": -33.94558,
+        "lon": 18.52552,
+        "coords_exact": true,
+        "start": "10:00",
+        "end": "17:00",
+        "address": "16 Lerotholi Ave, Langa"
+      }
+    ]
+  },
+  {
+    "name": "Bree Street Food Sunday (Cape Town, 2027-01-31)",
+    "title_prefix": "Bree Street Food Sunday",
+    "category": "food",
+    "categories": [
+      "outdoors",
+      "community"
+    ],
+    "url": "https://luma.com/gyjg83yo",
+    "timezone": "Africa/Johannesburg",
+    "season_start": "2027-01-31",
+    "season_end": "2027-01-31",
+    "days": "Sunday",
+    "horizon_days": 60,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "ZAR"
+    },
+    "blurb": "Explore lunch specials at participating restaurants along Bree Street from noon to 4 pm. Buy food directly from each restaurant. Featured dishes are advertised at R89 and prices may vary. Signing up for updates does not reserve a table or include a meal.",
+    "_measured": "2026-12-18. The organiser and https://www.capetownetc.com/lifestyle/bree-street-sundays-back-until-march/ confirm January 31 and R89 per featured dish. The 12:00–16:00 SAST lunch window differs from the street closure. No December Food Sunday.",
+    "sites": [
+      {
+        "name": "Cape Town City Centre",
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "postal_code": "8001",
+        "lat": -33.92129,
+        "lon": 18.41785,
+        "coords_exact": true,
+        "start": "12:00",
+        "end": "16:00",
+        "address": "Bree Street"
+      }
+    ]
   }
 ]

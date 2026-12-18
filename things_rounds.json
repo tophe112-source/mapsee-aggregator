@@ -215,5 +215,99 @@
         "row_sha256": "c0f39f3f35d9cb14dc254dc648962857c86fce127eb3ad3e28f3aedf462cf8d7"
       }
     ]
+  },
+  {
+    "source_name": "アキシマエンシス 郷土資料室",
+    "source_url": "https://www.city.akishima.lg.jp/kurashi/sumai/1001689/1001744/1001745.html",
+    "source_license_url": "https://www.city.akishima.lg.jp/about/1006647.html",
+    "application_start": "2026-12-18T10:00:00+09:00",
+    "expires_at": "2026-12-27T08:30:00Z",
+    "lat": 35.712,
+    "address": "東京都昭島市つつじが丘3-3-15",
+    "notes": "JR昭島駅または中神駅の北口から徒歩約10分。配布は平日10時〜19時30分、土日祝10時〜17時30分。月曜は休館（祝日の場合は翌平日）。特別整理期間と12月28日〜1月4日も休館です。\n昭島市「市制施行70周年記念デザインマンホールカード」（PDL 1.0）をもとにMapseeが編集。",
+    "lon": 139.369,
+    "edition": "2024-12-20",
+    "currency": "JPY",
+    "documents": [
+      {
+        "url": "https://www.city.akishima.lg.jp/kurashi/sumai/1001689/1001744/1001745.html",
+        "sha256": "d9eb88d8e90b7e7f06a41287f6eca8adf96d2287ba87c23f97d4129efe0d47f7",
+        "etag": "\"9498-662ea9befd521\"",
+        "rules_sha256": "eaab914e6bddf0895e7c95139c2dc5819c8af472422940195498d3811da609d1"
+      }
+    ],
+    "items": [
+      {
+        "id": "1001745",
+        "title": "昭島市制70周年記念マンホールカード",
+        "category": "general",
+        "price_cents": 0,
+        "details": "無料。本人が窓口で受け取れるのは1人1枚です。予約・郵送・代理受取はできません。転売はご遠慮ください。配布時に簡単なアンケートがあります。訪問前に市のページで在庫状況をご確認ください。"
+      }
+    ]
+  },
+  {
+    "source_name": "昭島観光案内所",
+    "source_url": "https://www.city.akishima.lg.jp/kurashi/sumai/1001689/1001744/1001746.html",
+    "source_license_url": "https://www.city.akishima.lg.jp/about/1006647.html",
+    "application_start": "2026-12-18T10:00:00+09:00",
+    "expires_at": "2026-12-29T06:00:00Z",
+    "lat": 35.714,
+    "address": "東京都昭島市代官山2-3-6",
+    "notes": "JR昭島駅北口の西側階段下。冬の配布は平日9時〜17時、土日祝10時〜15時。月曜と木曜は定休（祝日の場合は翌日）。12月29日は10時〜15時のみ。12月30日〜1月4日はお休みです。\n昭島市「くじらマンホールカード」（PDL 1.0）をもとにMapseeが編集。",
+    "lon": 139.361,
+    "edition": "2018-04-28",
+    "currency": "JPY",
+    "documents": [
+      {
+        "url": "https://www.city.akishima.lg.jp/kurashi/sumai/1001689/1001744/1001746.html",
+        "sha256": "903aaf0f7a0f155e2ecf4caf67acc04591ad85443f604e91dbb80f97996d251a",
+        "etag": "\"93b0-662ea9bf00401\"",
+        "rules_sha256": "78f7f9c6cd4f33720738a7fed1605c568ee7e667cc8c1eef315374f2e07c33d6"
+      }
+    ],
+    "items": [
+      {
+        "id": "1001746",
+        "title": "昭島市のくじらマンホールカード",
+        "category": "general",
+        "price_cents": 0,
+        "details": "無料。本人が窓口で受け取れるのは1人1枚です。予約・郵送・代理受取はできません。転売はご遠慮ください。配布時に簡単なアンケートがあります。訪問前に市のページで在庫状況をご確認ください。"
+      }
+    ]
+  },
+  {
+    "source_name": "横浜市役所 市政刊行物・グッズ販売コーナー",
+    "source_url": "https://www.city.yokohama.lg.jp/izumi/shokai/mascot/izzungoods.html",
+    "source_license_url": "https://www.city.yokohama.lg.jp/aboutweb/sitepolicy.html",
+    "application_start": "2026-12-18T15:00:00+09:00",
+    "expires_at": "2026-12-28T08:00:00Z",
+    "lat": 35.45,
+    "lon": 139.634,
+    "address": "横浜市中区本町6-50-10 3階",
+    "edition": "izumi",
+    "currency": "JPY",
+    "notes": "市役所3階の売り場で購入できます。郵送・返品・交換はできません。土日祝と12月29日〜1月3日は閉庁です。訪問前に売り場へ在庫と販売時間をご確認ください。\n横浜市「有償刊行物一覧」と泉区「いっずんグッズの販売」をもとにMapseeが編集。",
+    "documents": [
+      {
+        "url": "https://www.city.yokohama.lg.jp/izumi/shokai/mascot/izzungoods.html",
+        "sha256": "8eeec555450fd7e62d839074526fad6990f2eff8f9b6e4787c437d4229b84eee",
+        "etag": "\"a7d8-65e2d2fd6d4e9\""
+      },
+      {
+        "url": "https://www.city.yokohama.lg.jp/city-info/gyosei-kansa/joho/shiminjoho/corner/yu2.html",
+        "sha256": "40d8f8beb3e1226c798a1f88b43768c057e620b0763d2402d715aa45ca0b50ea",
+        "etag": "\"203b0-662e1cfb6a362\""
+      }
+    ],
+    "items": [
+      {
+        "id": "izzun-acrylic-keychain",
+        "title": "いっずん アクリルキーホルダー",
+        "category": "general",
+        "price_cents": 40000,
+        "details": "横浜市泉区のキャラクター「いっずん」のキーホルダー。税込400円。"
+      }
+    ]
   }
 ]

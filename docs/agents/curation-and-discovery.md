@@ -1,5 +1,25 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Two free cards and a ¥400 keychain brought Things to 21 offers (December 18, 2026).**
+  Akishima's two cards have different pickup desks. Keep the page ID and
+  original edition on restock. Check the intro, pickup rules and explicit
+  在庫あり before renewing. Yokohama's counter sells only the keychain from
+  the Izumi range. The × in its price list means no postal sales. Check both
+  the list and the mascot page for withdrawals or price and stock changes.
+  A changed document pauses the listing for review. A 410 closes it. A
+  timeout leaves the 48-hour expiry alone. Recheck the three holiday cutoffs
+  on Dec 27, 28 and 29 in Japan. Replay wrote 0 rows. The three Akishima
+  HTML bodies together took 29,877 bytes with gzip, down from 112,397 with
+  identical decoded contents. Conditional checks still take priority.
+
+- **Four walks share a trailhead at Bowl and Pitcher (December 18, 2026).**
+  Keep the Dec 31 walk separate. The Jan 1 groups have three registration
+  IDs and start at 9, 11 and 1:30 Pacific. Include those times in the title
+  because program identity uses the day. Smith Gap and Summit both start
+  at 9 but use different lots. The Jan 1 parking waiver excludes Sno-Parks.
+  Fourteen Nearby searches went from 28 to 50 distinct events across
+  Washington and Cape Town. All 19 selected images matched share previews.
+
 - **Akishima has separate offers and wanted tables (December 17, 2026).**
   The two tables both use 12-1. The offer is a low table and the request
   is a bicycle. Use only the first table between the two exact headings.

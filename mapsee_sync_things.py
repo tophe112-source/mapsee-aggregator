@@ -7,7 +7,9 @@ Akishima publishes a complete offers table alongside a separate wanted table.
 Only the reviewed offers can renew. Never publish new rows automatically.
 """
 import argparse
+import gzip
 import hashlib
+import io
 import json
 import os
 import re
@@ -30,10 +32,29 @@ POLICY = CITY + "aboutweb/sitepolicy.html"
 AKISHIMA = "https://www.city.akishima.lg.jp/"
 BOARD = AKISHIMA + "kurashi/sumai/1001857.html"
 BOARD_POLICY = AKISHIMA + "about/1006647.html"
+CARDS = {AKISHIMA + f"kurashi/sumai/1001689/1001744/{number}.html": number
+         for number in ("1001745", "1001746")}
 UA = "MapseeAggregator/1.0 (+https://mapsee.me; events@mapsee.me) Things"
 LEASE = timedelta(hours=48)
 RENEW = timedelta(hours=24)
 MAX_BYTES = 2_000_000
+
+
+def card_stock(body, doc):
+    """A distribution pause can end. Hold until the reviewed offer returns."""
+    page = body.decode("utf-8", "replace")
+    start = '<article id="content">'
+    if start not in page or "</article>" not in page or "</html>" not in page:
+        return "deferred"
+    article = page.partition(start)[2].partition("</article>")[0]
+    # The site rebuilds daily. Omit its update stamp, but include the intro,
+    # where a special closure could precede the otherwise normal stock table.
+    rules, end, _ = article.partition("<!-- ▲▲▲ END box ▲▲▲ --></div>")[2].partition("<h3>デザイン</h3>")
+    if (not end or page.count(start) != 1 or rules.count("<h3>在庫状況</h3>") != 1
+            or "<h3>在庫状況</h3>\n<p>在庫あり</p><h3>配布にあたって</h3>" not in rules
+            or hashlib.sha256(rules.encode()).hexdigest() != doc["rules_sha256"]):
+        return "changed"
+    return "verified"
 
 
 def board_offers(body, doc):
@@ -96,11 +117,13 @@ class Publisher:
 
     def get(self, url, timeout=8, allow_redirects=False, headers=None):
         host = urlsplit(url).netloc
-        if (not (url.startswith(CITY) or url in (BOARD, AKISHIMA + "robots.txt"))
+        if (not (url.startswith(CITY) or url in (BOARD, AKISHIMA + "robots.txt") or url in CARDS)
                 or host in self.blocked):
             raise ValueError("unapproved URL or publisher refused requests")
         self.requests += 1
         req = Request(url, headers={"User-Agent": UA, **(headers or {})})
+        if url == BOARD or url in CARDS:
+            req.add_header(*ACCEPT_GZIP)
         try:
             with self.opener.open(req, timeout=timeout) as response:
                 data = response.read(MAX_BYTES + 1)
@@ -108,6 +131,16 @@ class Publisher:
                 size = response.headers.get("Content-Length")
                 if len(data) > MAX_BYTES or (size and int(size) != len(data)):
                     raise ValueError("incomplete or oversized document")
+                # Count wire bytes above. Limit decompressed bytes separately,
+                # including the case where a single short response expands too far.
+                encoding = response.headers.get("Content-Encoding", "").strip().lower()
+                if encoding == "gzip":
+                    with gzip.GzipFile(fileobj=io.BytesIO(data)) as stream:
+                        data = stream.read(MAX_BYTES + 1)
+                    if not data or len(data) > MAX_BYTES:
+                        raise ValueError("empty or oversized compressed document")
+                elif encoding not in ("", "identity"):
+                    raise ValueError("unexpected content encoding")
                 return SimpleNamespace(status_code=response.status, content=data)
         except HTTPError as exc:
             exc.close()
@@ -141,6 +174,8 @@ class Publisher:
                 return "deferred"
             if url == BOARD:
                 return board_offers(body, doc)
+            if url in CARDS:
+                return card_stock(body, doc)
             if url.endswith(".pdf"):
                 if not body.startswith(b"%PDF-") or b"%%EOF" not in body[-1024:]:
                     return "deferred"
@@ -165,7 +200,13 @@ def records(source):
             or not all(len(d["sha256"]) == 64 for d in docs)
             or not 1 <= len(source["items"]) <= 40):
         raise ValueError("check reviewed round and evidence")
-    if board:
+    if source["source_url"] in CARDS:
+        if (len(docs) != 1 or source["source_license_url"] != BOARD_POLICY
+                or len(docs[0]["rules_sha256"]) != 64 or len(source["items"]) != 1
+                or source["items"][0]["id"] != CARDS[source["source_url"]]
+                or source["items"][0]["price_cents"] != 0):
+            raise ValueError("check Akishima card evidence")
+    elif board:
         if (len(docs) != 1 or source["source_license_url"] != BOARD_POLICY
                 or len(docs[0]["rules_sha256"]) != 64 or len(docs[0]["reviewed_date"]) != 3
                 or any(i["price_cents"] != 0 or len(i["row_sha256"]) != 64 for i in source["items"])):
