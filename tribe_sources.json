@@ -51626,6 +51626,70 @@
       },
       "_metro": "Gothenburg, Sweden",
       "crawl_delay": 10.0
+    },
+    {
+      "name": "Virtskuchl",
+      "category": "community",
+      "_found": "osm:events_venue -> tribe",
+      "base_url": "https://www.virtskuchl.at",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Virtskuchl",
+        "address": "151 Murbergstraße",
+        "city": "Fernitz-Mellach",
+        "postal_code": "8072",
+        "lat": 46.951256,
+        "lon": 15.5084291
+      },
+      "_metro": "Graz, Austria"
+    },
+    {
+      "name": "LaVallée",
+      "category": "arts",
+      "_found": "osm:arts_centre -> tribe+jsonld-event+ics",
+      "base_url": "https://lavallee.brussels",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "LaVallée",
+        "lat": 50.8586533,
+        "lon": 4.3422773
+      },
+      "_metro": "Brussels, Belgium"
+    },
+    {
+      "name": "Desperate Literature",
+      "category": "learning",
+      "_found": "osm:books -> tribe+jsonld-event+ics",
+      "base_url": "https://desperateliterature.com",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Desperate Literature",
+        "address": "8 Calle de la Cava Baja",
+        "city": "Madrid",
+        "postal_code": "28005",
+        "lat": 40.4133805,
+        "lon": -3.7084112
+      },
+      "_metro": "Madrid, Spain"
+    },
+    {
+      "name": "Parroquia San Fermín de los Navarros",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe",
+      "base_url": "https://www.sanfermindelosnavarros.org",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Parroquia San Fermín de los Navarros",
+        "address": "10 Paseo de Eduardo Dato",
+        "postal_code": "28010",
+        "lat": 40.4325077,
+        "lon": -3.6925429
+      },
+      "_metro": "Madrid, Spain"
     }
   ],
   "_not_included": {

@@ -43075,6 +43075,102 @@
         "lon": 10.0922427
       },
       "_metro": "Aarhus, Denmark"
+    },
+    {
+      "name": "Pijp- en Tabaksmuseum",
+      "category": "arts",
+      "_found": "osm:museum -> wix",
+      "listing": [
+        "https://www.pijpentabaksmuseum.be/activiteiten"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Pijp- en Tabaksmuseum",
+        "address": "29 Regentiestraat",
+        "postal_code": "9100",
+        "lat": 51.1683885,
+        "lon": 4.1440588
+      },
+      "_metro": "Antwerp, Belgium"
+    },
+    {
+      "name": "Klimzaal Balance",
+      "category": "fitness",
+      "_found": "osm:sports_centre -> wix",
+      "listing": [
+        "https://www.klimzaalbalance.be/agenda"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Klimzaal Balance",
+        "address": "109 Louis Van Houttestraat",
+        "postal_code": "9050",
+        "lat": 51.041222,
+        "lon": 3.7445464
+      },
+      "_metro": "Ghent, Belgium"
+    },
+    {
+      "name": "Buurthuis ROER",
+      "category": "community",
+      "_found": "osm:community_centre -> wix",
+      "listing": [
+        "https://www.ccmeulestede.be/agenda"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/events/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Buurthuis ROER",
+        "city": "Gent",
+        "postal_code": "9000",
+        "lat": 51.0726503,
+        "lon": 3.7319821,
+        "street_hint": "5 Roerstraat"
+      },
+      "_metro": "Ghent, Belgium"
+    },
+    {
+      "name": "Borgerhof",
+      "category": "community",
+      "_found": "osm:events_venue -> wix",
+      "listing": [
+        "https://www.devrijevalk.be/event-list"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Borgerhof",
+        "address": "10 Winningenstraat",
+        "city": "Alt-Hoeselt",
+        "postal_code": "3730",
+        "lat": 50.8280596,
+        "lon": 5.4933136
+      },
+      "_metro": "Liege, Belgium"
+    },
+    {
+      "name": "The BCN Studio",
+      "category": "arts",
+      "_found": "osm:arts_centre -> wix",
+      "listing": [
+        "https://www.thebcnstudio.com/whats-on"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/events/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "The BCN Studio",
+        "address": "26 Carrer d'Elkano",
+        "lat": 41.3728145,
+        "lon": 2.1644091
+      },
+      "_metro": "Barcelona, Spain"
     }
   ],
   "_not_included": {

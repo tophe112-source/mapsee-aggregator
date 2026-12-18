@@ -81914,5 +81914,30 @@
     "geocode_suffix": ", Estoril",
     "limit": 300,
     "_metro": "Lisbon, Portugal"
+  },
+  {
+    "name": "Local anarquista Magdalena",
+    "category": "learning",
+    "_found": "osm:library -> ics",
+    "url": "https://localanarquistamagdalena.org/wp-json/tender-library/v1/events/14285.ics",
+    "geocode_suffix": ", Madrid, Spain",
+    "limit": 300,
+    "venue": {
+      "name": "Local anarquista Magdalena",
+      "lat": 40.410378,
+      "lon": -3.7056227,
+      "street_hint": "11 Calle de las Dos Hermanas",
+      "pin_unnamed": false
+    },
+    "_metro": "Madrid, Spain"
+  },
+  {
+    "name": "Parroquia San José María Rubio",
+    "category": "community",
+    "_found": "osm:place_of_worship -> my-calendar+jsonld-event",
+    "url": "https://parroquiacanaveral.archimadrid.es/?feed=my-calendar-ics",
+    "geocode_suffix": ", Madrid",
+    "limit": 300,
+    "_metro": "Madrid, Spain"
   }
 ]
