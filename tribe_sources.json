@@ -51558,6 +51558,74 @@
       },
       "_metro": "Honolulu, United States",
       "crawl_delay": 10.0
+    },
+    {
+      "name": "Bassam Freiha Art Foundation",
+      "category": "arts",
+      "_found": "osm:gallery -> tribe",
+      "base_url": "https://bfaf.ae",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Bassam Freiha Art Foundation",
+        "address": "Saadiyat Cultural District",
+        "city": "Abu Dhabi",
+        "lat": 24.533313,
+        "lon": 54.4166989
+      },
+      "_metro": "Abu Dhabi, United Arab Emirates"
+    },
+    {
+      "name": "Hangár 19",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe",
+      "base_url": "https://hangar19.cz",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Hangár 19",
+        "lat": 50.134412,
+        "lon": 14.5496551
+      },
+      "_metro": "Prague, Czechia"
+    },
+    {
+      "name": "Equmeniakyrkan Fiskebäck",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe+jsonld-event+ics",
+      "base_url": "https://fiskeback.com",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Equmeniakyrkan Fiskebäck",
+        "address": "16 Citrusgatan",
+        "city": "Västra Frölunda",
+        "postal_code": "426 54",
+        "country": "SE",
+        "lat": 57.653921,
+        "lon": 11.8735023
+      },
+      "_metro": "Gothenburg, Sweden",
+      "crawl_delay": 10.0
+    },
+    {
+      "name": "Johannebergs Equmeniakyrka",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe+jsonld-event+ics",
+      "base_url": "https://johannebergsequmeniakyrka.se",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Johannebergs Equmeniakyrka",
+        "address": "17 Pilbågsgatan",
+        "city": "Göteborg",
+        "postal_code": "412 59",
+        "country": "SE",
+        "lat": 57.6848343,
+        "lon": 11.9863338
+      },
+      "_metro": "Gothenburg, Sweden",
+      "crawl_delay": 10.0
     }
   ],
   "_not_included": {

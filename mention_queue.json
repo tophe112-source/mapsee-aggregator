@@ -1823,7 +1823,7 @@
     "midsumma festival": {
       "dates": [],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "name": "Midsumma Festival",
       "ref_keys": [
         "024779cc1943",
@@ -1857,6 +1857,7 @@
         "3f2830ae304e",
         "4080395dc055",
         "45e47f60fdf8",
+        "49d2a52d15a5",
         "4b59dc2ba062",
         "4c51b6db6729",
         "4caeeb75e027",
@@ -1950,7 +1951,7 @@
       ],
       "sample": "Queer Archives and Thorne Harbour Health for a vibrant journey through St Kilda’s LGBTQIA+ history as part of Midsumma Festival! Guided by a fabulous local queer historian Nick Henderson, this immersive walking tour explores the landmarks, venues, and stories that shaped St Kilda’s queer",
       "state": "covered",
-      "times_seen": 89,
+      "times_seen": 90,
       "venue": null
     },
     "more than a festival": {
@@ -2475,13 +2476,35 @@
       "times_seen": 1,
       "venue": null
     },
+    "pokémon week": {
+      "dates": [],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "name": "Pokémon week",
+      "ref_keys": [
+        "da4ff9a1709d"
+      ],
+      "referrers": [
+        {
+          "source": "ics:somerset-county-library-system-of-new-jersey---raritan,-bridgewater,-warren-township-(new-york)",
+          "start": "2027-02-22",
+          "title": "Culinary Creators: Poké Ball Donuts",
+          "url": "https://sclsnj.libnet.info/events"
+        }
+      ],
+      "sample": "Gotta catch 'em all! Celebrate Pokémon week by transforming plain donuts into tasty Poké Balls. Come craft, snack, and have fun with us!",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
     "rebalance bath festival of wellbeing drawing": {
       "dates": [],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-18",
       "name": "ReBalance Bath Festival of Wellbeing Drawing",
       "ref_keys": [
-        "2236eda6b620"
+        "2236eda6b620",
+        "5a2ac354ab5d"
       ],
       "referrers": [
         {
@@ -2489,11 +2512,17 @@
           "start": "2027-02-02",
           "title": "The art of mindfulness",
           "url": "https://www.brlsi.org/whatson/the-art-of-mindfulness/"
+        },
+        {
+          "source": "tribe",
+          "start": "2027-02-02",
+          "title": "The art of mindfulness – drawing workshop",
+          "url": "https://www.brlsi.org/whatson/the-art-of-mindfulness/"
         }
       ],
       "sample": "Part of the ReBalance Bath Festival of Wellbeing Drawing, Colour and the Present Moment Join artist and drawing tutor Jane Hildreth for a creative three-hour workshop exploring how drawing can become a way of slowing down, looking more closely and being present. We will explore the relationship",
       "state": "pending",
-      "times_seen": 1,
+      "times_seen": 2,
       "venue": null
     },
     "richmond environmental film festival": {
@@ -2940,6 +2969,27 @@
         }
       ],
       "sample": "It’s Christmas Spectacular time! There will be no Wednesday night church service during Spectacular week. Instead, join us for the Christmas Spectacular, December 18–20! You can be part of the fun by volunteering or inviting a friend, family member, or coworker to come experience it with you. We",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
+    "spirit of brigid festival": {
+      "dates": [],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "name": "Spirit of Brigid Festival",
+      "ref_keys": [
+        "d8af3da5a89a"
+      ],
+      "referrers": [
+        {
+          "source": "ics:riverbank-arts-centre-(newbridge,-ireland)",
+          "start": "2027-01-30",
+          "title": "SPIRIT OF BRIGID: Awakening Your Inner Storyteller – Storytelling workshop with Candlelit Tales",
+          "url": "https://www.riverbank.ie/event/awakening-your-inner-storyteller/"
+        }
+      ],
+      "sample": "This event is part of Spirit of Brigid Festival 2027.",
       "state": "pending",
       "times_seen": 1,
       "venue": null

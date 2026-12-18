@@ -43027,6 +43027,54 @@
         "street_hint": "3340 Main Street"
       },
       "_metro": "Hartford, United States"
+    },
+    {
+      "name": "Kulturhus Trommen",
+      "category": "arts",
+      "_found": "osm:arts_centre -> jsonld-event",
+      "listing": [
+        "https://www.trommen.dk/events/julemusen"
+      ],
+      "link_pattern": "https://www\\.trommen\\.dk/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Kulturhus Trommen",
+        "lat": 55.8805086,
+        "lon": 12.4971878
+      },
+      "_metro": "Copenhagen, Denmark"
+    },
+    {
+      "name": "Roklubben ARA",
+      "category": "fitness",
+      "_found": "osm:sports_centre -> modern-events+jsonld-event",
+      "listing": [
+        "https://www.roklubbenara.dk/kalender/"
+      ],
+      "link_pattern": "https://www\\.roklubbenara\\.dk/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Roklubben ARA",
+        "lat": 56.1648876,
+        "lon": 10.2185287
+      },
+      "_metro": "Aarhus, Denmark"
+    },
+    {
+      "name": "Skjoldhøj Gruppe, Det Danske Spejderkorps",
+      "category": "community",
+      "_found": "osm:club -> jsonld-event",
+      "listing": [
+        "https://www.truespejder.dk/begivenhed/dhl-1-2027"
+      ],
+      "link_pattern": "https://www\\.truespejder\\.dk/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Skjoldhøj Gruppe, Det Danske Spejderkorps",
+        "lat": 56.178079,
+        "lon": 10.0922427
+      },
+      "_metro": "Aarhus, Denmark"
     }
   ],
   "_not_included": {
