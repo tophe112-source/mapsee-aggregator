@@ -314,6 +314,62 @@ class ThingsTest(unittest.TestCase):
         check(same, same)
         self.assertEqual((row["status"], self.calls), ("closed", ["GET"]))
 
+    def test_one_notice_seven_pickups_and_one_withdrawal(self):
+        self.source = copy.deepcopy(next(s for s in ROUNDS if s["edition"] == "2026-03-13"))
+        now = things.instant(self.source["application_start"])
+        self.assertEqual(self.run_check(now=now)["add"], 7)
+        self.assertEqual(len({(r["lat"], r["lon"]) for r in self.rows.values()}), 7)
+        for item, row in zip(self.source["items"], self.rows.values()):
+            self.assertIn(item["address"], row["place_name"])
+            self.assertEqual((row["lat"], row["lon"]), (item["lat"], item["lon"]))
+        self.assertEqual(self.run_check(now=now)["add"], 0)
+        self.assertEqual(self.calls, ["GET"])
+        first, second, *rest = self.rows.values()
+        self.source["items"][0]["state"] = "removed"
+        second["status"] = "reserved"
+        now += timedelta(hours=1)
+        counts = self.run_check("changed", now)
+        self.assertEqual((counts["close"], counts["hold"]), (1, 5))
+        self.assertEqual((first["status"], second["status"]), ("closed", "reserved"))
+        self.assertTrue(all(things.instant(r["expires_at"]) == now for r in rest))
+        self.assertEqual(self.run_check(now=now + timedelta(minutes=1))["renew"], 5)
+        self.assertEqual(self.run_check(now=things.instant(self.source["expires_at"])), {})
+        item = self.source["items"][1]
+        for key, value in (("address", ""), ("lon", 181), ("lat", None)):
+            with patch.dict(item, {key: value}), self.assertRaises(ValueError):
+                things.records(self.source)
+        with patch.dict(self.source, {"lat": 35}), self.assertRaises(ValueError):
+            things.records(self.source)
+
+    @patch("mapsee_sync_things.time.sleep")
+    def test_shared_stock_check_expires_between_runs_and_keeps_desk_evidence(self, sleep):
+        sources = [s for s in ROUNDS if s["edition"] in ("izumi", "izumi-ward-shop")]
+        city, ward = sources
+        self.assertTrue(set(things.records(city)).isdisjoint(things.records(ward)))
+        self.assertEqual([r["price_cents"] for r in things.records(ward).values()],
+                         [60000, 120000, 140000])
+        now = max(things.instant(s["application_start"]) for s in sources)
+        reader = things.Publisher()
+        reader.robots.check = Mock(return_value=dict(status="ok", allowed=True, crawl_delay=0))
+        same = SimpleNamespace(status_code=304, content=b"")
+        updated = SimpleNamespace(status_code=200, content=b'<html id="tmp_main">sold out</html>')
+        reader.get = Mock(side_effect=[same, same, updated, updated, TimeoutError()])
+        with patch.object(things, "reconcile", return_value={}) as apply:
+            for expected, error in [(("verified", "changed"), 0), (("changed", "changed"), 0),
+                                    (("deferred", "deferred"), 1)]:
+                self.assertEqual(things.sync(sources, publisher=reader, now=now), error)
+                self.assertEqual(tuple(call.args[1] for call in apply.call_args_list), expected)
+                apply.reset_mock()
+        self.assertEqual([call.args[0] for call in reader.get.call_args_list],
+                         [city["source_url"], city["documents"][1]["url"], ward["documents"][1]["url"],
+                          city["source_url"], city["source_url"]])
+        # A new reviewed hash on the same URL is independent evidence.
+        cache = {}
+        doc = city["documents"][0]
+        reader.get.side_effect = [same, updated]
+        self.assertEqual(reader.probe([doc], cache), "verified")
+        self.assertEqual(reader.probe([dict(doc, sha256="a" * 64)], cache), "changed")
+
     @patch("mapsee_sync_things.MAX_BYTES", 256)
     def test_publisher_gzip_bounds_and_accounting(self):
         reader = things.Publisher()

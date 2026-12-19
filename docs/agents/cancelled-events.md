@@ -3,6 +3,17 @@
 > Part of mapsee-aggregator's agent notes — see `AGENTS.md` for the map. Read this file when the bug is about: an event on the map that is not happening, a source that says cancelled and a row that does not, what counts as evidence before a row comes off the map.
 > Every note below was measured before it was written; keep the numbers when you edit.
 
+- **Bound compressed publisher pages twice (December 19, 2026).** The
+  cancellation checker reads at most 600,000 bytes on the wire and scans
+  at most 600,000 decoded bytes. A status found at the limit cannot hide
+  a listing because a mixed calendar can extend beyond it. A bad gzip
+  trailer or short transfer also leaves the listing alone. On 255 saved
+  pages, gzip at level 6 modeled 6,081,837 versus 33,068,196 bytes with
+  identical results. Nine explicit status fixtures also matched. Three
+  live pages delivered 160,652 bytes for 256,865 scanned, including one
+  plain response. The fourth host's robots check failed. Count publisher
+  bytes separately from the REST tally and leave the crawl delays in place.
+
 - **Daily community calendars and sold-out events (December 15, 2026).**
   Shawnee, Cleveland County and Plano returned 342 distinct Localist IDs in
   five requests. Of those, 109 passed the local filters. The daily rec job

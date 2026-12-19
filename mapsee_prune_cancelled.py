@@ -104,6 +104,8 @@ Run:  python mapsee_prune_cancelled.py                    # dry run, the default
 """
 import argparse
 import collections
+import gzip
+import io
 import json
 import os
 import re
@@ -123,6 +125,7 @@ from mapsee_standing import (ACCEPT_GZIP, StandingWalkError, parse_slice, rest_t
 SUPABASE_URL = os.environ.get("SUPABASE_URL", "").rstrip("/")
 SERVICE_KEY = os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "")
 PAGE = 500
+PAGE_BYTES = 600_000
 
 UA = ("MapseeAggregator/1.0 (+https://mapsee.me; events@mapsee.me) "
       "cancellation-check")
@@ -317,7 +320,7 @@ class _RobotsSession:
             return self._Answer(e.code, body)
 
 
-def cancellation_verdict(url: str, timeout: int = 20, robots=None, confirmed=None) -> str:
+def cancellation_verdict(url: str, timeout: int = 20, robots=None, confirmed=None, page_bytes=None) -> str:
     """"cancelled" | "gone" | "live" | "unknown" | "robots". Only the first two
     act. `robots` (a robots_txt.Robots) is asked first when given: a page it
     does not plainly allow is never fetched."""
@@ -331,14 +334,35 @@ def cancellation_verdict(url: str, timeout: int = 20, robots=None, confirmed=Non
         return "robots"
     try:
         req = urllib.request.Request(url, headers={"user-agent": UA})
+        req.add_header(*ACCEPT_GZIP)
         with urllib.request.urlopen(req, timeout=timeout) as r:
             ct = (r.headers.get("content-type") or "").lower()
             if "html" not in ct and "json" not in ct and "text" not in ct:
                 return "unknown"
-            body = r.read(600_000)
+            encoding = (r.headers.get("Content-Encoding") or "identity").strip().lower()
+            if encoding not in ("identity", "gzip"):
+                return "unknown"
+            # Bound both wire and expanded data. Reading past the final byte
+            # of a short gzip member also checks its trailer before any hide.
+            body = r.read(PAGE_BYTES)
+            wire = len(body)
+            size = r.headers.get("Content-Length")
+            if size and wire != min(int(size), PAGE_BYTES):
+                return "unknown"
+            if encoding == "gzip":
+                with gzip.GzipFile(fileobj=io.BytesIO(body)) as stream:
+                    body = stream.read(PAGE_BYTES)
+            if page_bytes is not None:
+                page_bytes["pages"] += 1
+                page_bytes["wire"] += wire
+                page_bytes["scanned"] += len(body)
+                page_bytes["gzip"] += int(encoding == "gzip")
             html = body.decode("utf-8", "replace")
             verdict = page_verdict(html)
-            if confirmed is not None and verdict == "cancelled" and len(body) < 600_000:
+            # A truncated calendar could have a contrary status below the cut.
+            if verdict == "cancelled" and len(body) == PAGE_BYTES:
+                return "unknown"
+            if confirmed is not None and verdict == "cancelled":
                 start = meetup_cancelled_start(url, r.geturl(), html)
                 if start is not None:
                     confirmed[url] = start
@@ -947,8 +971,12 @@ def main():
 
     robots = robots_txt.Robots(_RobotsSession())      # one robots.txt per host per run
     confirmed_starts = {}
+    page_bytes = collections.Counter()
     verdicts, budget_hit, paced = probe_all(order, robots, args.delay, args.max_seconds, began,
-                                            verdict=partial(cancellation_verdict, confirmed=confirmed_starts))
+                                            verdict=partial(cancellation_verdict, confirmed=confirmed_starts,
+                                                            page_bytes=page_bytes))
+    print(f"  Publisher pages read: {page_bytes['pages']} ({page_bytes['gzip']} gzip), "
+          f"{page_bytes['wire']} body bytes on the wire, {page_bytes['scanned']} bytes scanned")
     if budget_hit:
         print(f"  BUDGET: stopped after {args.max_seconds}s with {budget_hit} URL(s) "
               f"unprobed; they are left for the next run")

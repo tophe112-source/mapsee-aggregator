@@ -1,5 +1,23 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **One Yokohama notice covers seven free pickup desks (December 19, 2026).**
+  Keep the building number in each item's ID and its public address and
+  coordinates together. Review the first edition again by Dec 23 JST before
+  the second starts. The city promises restock notices but supplies no live
+  quantities. The three paid goods at Izumi Ward Office share a stock page
+  with City Hall's ¥400 keychain. Check each outlet's second document even
+  if the common page gave a 304. One run across 31 listings used 15 public
+  requests including robots, ten 304s and 30,391 body bytes. Shared evidence
+  saved one request and one 1.5 s pause. Replay wrote zero rows.
+
+- **The Seattle MLK youth march starts in the park (December 19, 2026).**
+  The Jan 16 program flyer below the Parkways banner gives 11 am gathering,
+  11:30 speeches and 12:30 departure, with no end time. Keep one event at
+  the starting park. In Western Australia the Dec 20 concert and Jan 3
+  concert meet at Excelsior and Evans. No concert Dec 27. In Yokohama
+  three installations each have 11 nights remaining. Seven public windows
+  went from 71 to 120 unique listings with all 49 share previews verified.
+
 - **Two free cards and a ¥400 keychain brought Things to 21 offers (December 18, 2026).**
   Akishima's two cards have different pickup desks. Keep the page ID and
   original edition on restock. Check the intro, pickup rules and explicit

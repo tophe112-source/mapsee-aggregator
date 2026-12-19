@@ -22,6 +22,7 @@ All against a fake PostgREST (sb() patched): no network, no database.
 """
 import argparse
 import contextlib
+import gzip
 import io
 import json
 import os
@@ -302,14 +303,16 @@ page_event = {"@type": "LiteraryEvent", "eventStatus": "https://schema.org/Event
 page_bytes = ('<script type="application/ld+json">' + json.dumps(page_event) + '</script>').encode()
 
 
-def page_run(database, *args, body=page_bytes):
+def page_run(database, *args, body=page_bytes, encoding="identity", size=None):
     with patch.object(PRUNE.urllib.request, "urlopen") as fetch:
         response = fetch.return_value.__enter__.return_value
-        response.headers = {"content-type": "text/html"}
+        response.headers = {"content-type": "text/html", "Content-Encoding": encoding,
+                            "Content-Length": str(len(body) if size is None else size)}
         response.geturl.return_value = page_url
-        response.read.return_value = body
+        response.read.side_effect = lambda count: body[:count]
         result = run(database, "--days", "2", *args, probe=PRUNE.cancellation_verdict)
         check("the whole run fetches the shared listing once", fetch.call_count, 1)
+        check("the page request accepts gzip", fetch.call_args.args[0].get_header("Accept-encoding"), "gzip")
         return result
 
 
@@ -323,6 +326,27 @@ check("one matching occurrence gets all three identical stamps",
       (0, True, True))
 check("another start on that URL stays visible",
       (db.rows[later["id"]]["hidden_at"], db.rows[later["id"]].get("cancelled_at")), (None, None))
+
+packed_page = gzip.compress(page_bytes)
+gzdb = FakeDB([match, later])
+code, trace = page_run(gzdb, "--apply", body=packed_page, encoding="GZip")
+check("report publisher bytes separately from database traffic",
+      f"Publisher pages read: 1 (1 gzip), {len(packed_page)} body bytes on the wire, "
+      f"{len(page_bytes)} bytes scanned" in trace, True)
+check("the same occurrence on a compressed page receives the cancellation",
+      (bool(gzdb.rows[match["id"]].get("page_cancelled_at")), gzdb.rows[later["id"]]["hidden_at"]),
+      (True, None))
+oversize = page_bytes + b" " * PRUNE.PAGE_BYTES + page_bytes.replace(b"EventCancelled", b"EventScheduled")
+for label, payload, encoding, size in (
+        ("truncated trailer", packed_page[:-3], "gzip", None),
+        ("short transfer", packed_page, "gzip", len(packed_page) + 9),
+        ("unsupported encoding", page_bytes, "br", None),
+        ("invalid stream", page_bytes, "gzip", None),
+        ("truncated calendar", oversize, "identity", None),
+        ("compressed truncated calendar", gzip.compress(oversize), "gzip", None)):
+    partial = FakeDB([match])
+    page_run(partial, "--apply", body=payload, encoding=encoding, size=size)
+    check(label + " cannot hide a listing", [c for c in partial.calls if c[0] == "PATCH"], [])
 
 far_match, far_other = row(910, 10, page_url), row(911, 11, page_url)
 far_rows = [match, far_match, far_other]
@@ -480,7 +504,6 @@ check("a dry run writes nothing and says what the index would add",
 # The REAL sb(), with only urlopen stubbed: it asks for gzip, decodes what the
 # server says it compressed, reads a plain answer as before, and counts bytes.
 # --------------------------------------------------------------------------- #
-import gzip
 
 
 class _Answer:

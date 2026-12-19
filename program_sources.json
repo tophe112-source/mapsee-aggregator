@@ -6296,5 +6296,703 @@
         "address": "Bree Street"
       }
     ]
+  },
+  {
+    "name": "Seattle Parks – MLK Jr. Youth March and Celebration 2027",
+    "title_prefix": "MLK Jr. Youth March and Celebration",
+    "category": "community",
+    "categories": [
+      "kids",
+      "outdoors"
+    ],
+    "url": "https://parkways.seattle.gov/2026/12/18/2027-mlk-jr-day-youth-march-celebration-saturday-january-16/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-16",
+    "season_end": "2027-01-16",
+    "days": "Saturday",
+    "horizon_days": 42,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Gather at the park at 11 am for a celebration of Dr. King led by young Seattle residents. Speeches and performances begin at 11:30 am. At 12:30 pm, join the march to Rainier Community Center at 4600 38th Ave S for music, food and family activities. Everyone is welcome. No RSVP needed. Seattle Parks has not announced a finish time. The end time shown is an estimate.",
+    "_measured": "2026-12-19. Seattle Parks announced this Saturday event on Dec 18. Its full program flyer gives the start and procession times. The celebration has no published end time. No match at either end of the route.",
+    "sites": [
+      {
+        "name": "Martin Luther King Jr. Civil Rights Memorial Park",
+        "address": "2200 Martin Luther King Jr. Way S",
+        "city": "Seattle",
+        "region": "WA",
+        "postal_code": "98144",
+        "country": "US",
+        "lat": 47.5827,
+        "lon": -122.2971,
+        "coords_exact": true,
+        "_coords": "The city confirms the meeting address at https://www.seattle.gov/parks/parks/martin-luther-king-jr-memorial-park and Pacer park 201828 gives the park coordinates.",
+        "start": "11:00",
+        "poster_image_url": "https://parkways.seattle.gov/wp-content/uploads/sites/25/2026/12/SPR-MLK_public-IG_2.png"
+      }
+    ]
+  },
+  {
+    "name": "Sunset at Subi – Christmas Concert (Shenton Park, 2026-12-20)",
+    "title_prefix": "Sunset at Subi – Christmas Concert",
+    "category": "music",
+    "categories": [
+      "community",
+      "outdoors"
+    ],
+    "url": "https://www.subiaco.wa.gov.au/see-do/good-to-know/events/sunset-subi-christmas-concert-1d4627e0",
+    "timezone": "Australia/Perth",
+    "season_start": "2026-12-20",
+    "season_end": "2026-12-20",
+    "days": "Sunday",
+    "horizon_days": 70,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "AUD"
+    },
+    "blurb": "Sing carols with the Australian Girls Choir and the Joi Ride Band. Families can also take a photo with Santa. Bring a picnic and a blanket or low chair. The City of Subiaco provides Auslan interpretation, accessible toilets and accessible parking.",
+    "_source": "https://www.subiaco.wa.gov.au/see-do/things-to-see-do/concerts/",
+    "_measured": "2026-12-19. The dated listing and 2026–27 city brochure agree on the artist, park and 6–8 pm AWST slot. No concert on Dec 27.",
+    "sites": [
+      {
+        "name": "Lake Jualbup",
+        "address": "Excelsior Street and Evans Street",
+        "city": "Shenton Park",
+        "region": "Western Australia",
+        "country": "Australia",
+        "postal_code": "6008",
+        "lat": -31.9600574,
+        "lon": 115.8138477,
+        "coords_exact": true,
+        "_coords": "The city brochure names the corner of Excelsior and Evans Streets. OpenStreetMap ways 56724592 and 5517056 meet there.",
+        "start": "18:00",
+        "end": "20:00",
+        "poster_image_url": "https://www.subiaco.wa.gov.au/media/sqogj4sj/13516_sunset-subi_digital-banner_fa-150dpi.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sunset at Subi – Randa and the Soul Kingdom (Shenton Park, 2027-01-03)",
+    "title_prefix": "Sunset at Subi – Randa and the Soul Kingdom",
+    "category": "music",
+    "categories": [
+      "community",
+      "outdoors"
+    ],
+    "url": "https://www.subiaco.wa.gov.au/see-do/good-to-know/events/sunset-subi-randa-and-the-soul-kingdom-658770f1",
+    "timezone": "Australia/Perth",
+    "season_start": "2027-01-03",
+    "season_end": "2027-01-03",
+    "days": "Sunday",
+    "horizon_days": 70,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "AUD"
+    },
+    "blurb": "Join Randa Khamis and her horn section for original funk songs and soul classics. Bring a picnic and a blanket or low chair. The City of Subiaco provides Auslan interpretation, accessible toilets and accessible parking.",
+    "_source": "https://www.subiaco.wa.gov.au/see-do/things-to-see-do/concerts/",
+    "_measured": "2026-12-19. The dated listing and 2026–27 city brochure agree on the artist, park and 6–8 pm AWST slot. No concert on Dec 27.",
+    "sites": [
+      {
+        "name": "Lake Jualbup",
+        "address": "Excelsior Street and Evans Street",
+        "city": "Shenton Park",
+        "region": "Western Australia",
+        "country": "Australia",
+        "postal_code": "6008",
+        "lat": -31.9600574,
+        "lon": 115.8138477,
+        "coords_exact": true,
+        "_coords": "The city brochure names the corner of Excelsior and Evans Streets. OpenStreetMap ways 56724592 and 5517056 meet there.",
+        "start": "18:00",
+        "end": "20:00",
+        "poster_image_url": "https://www.subiaco.wa.gov.au/media/sqogj4sj/13516_sunset-subi_digital-banner_fa-150dpi.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sunset at Subi – AJ Hix and His Rhythm Six (Subiaco, 2027-01-10)",
+    "title_prefix": "Sunset at Subi – AJ Hix and His Rhythm Six",
+    "category": "music",
+    "categories": [
+      "community",
+      "outdoors"
+    ],
+    "url": "https://www.subiaco.wa.gov.au/see-do/good-to-know/events/sunset-subi-aj-hix-and-his-rhythm-six-36dc573c",
+    "timezone": "Australia/Perth",
+    "season_start": "2027-01-10",
+    "season_end": "2027-01-10",
+    "days": "Sunday",
+    "horizon_days": 70,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "AUD"
+    },
+    "blurb": "Dance the Lindy Hop to swing standards with trumpeter Adrian Hicks and singer Sofie Kerr. Bring a picnic and a blanket or low chair. The City of Subiaco provides Auslan interpretation, accessible toilets and accessible parking.",
+    "_source": "https://www.subiaco.wa.gov.au/see-do/things-to-see-do/concerts/",
+    "_measured": "2026-12-19. The dated listing and 2026–27 city brochure agree on the artist, park and 6–8 pm AWST slot. No concert on Dec 27.",
+    "sites": [
+      {
+        "name": "Market Square Park",
+        "address": "300 Roberts Road",
+        "city": "Subiaco",
+        "region": "Western Australia",
+        "country": "Australia",
+        "postal_code": "6008",
+        "lat": -31.944583,
+        "lon": 115.826851,
+        "coords_exact": true,
+        "_coords": "https://www.destinationperth.com.au/listing/market-square-park/2981/ . The concert page rounds to two decimals.",
+        "start": "18:00",
+        "end": "20:00",
+        "poster_image_url": "https://www.subiaco.wa.gov.au/media/sqogj4sj/13516_sunset-subi_digital-banner_fa-150dpi.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sunset at Subi – De Cuba Son (Subiaco, 2027-01-17)",
+    "title_prefix": "Sunset at Subi – De Cuba Son",
+    "category": "music",
+    "categories": [
+      "community",
+      "outdoors"
+    ],
+    "url": "https://www.subiaco.wa.gov.au/see-do/good-to-know/events/sunset-subi-de-cuba-son-9cfb1252",
+    "timezone": "Australia/Perth",
+    "season_start": "2027-01-17",
+    "season_end": "2027-01-17",
+    "days": "Sunday",
+    "horizon_days": 70,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "AUD"
+    },
+    "blurb": "Try a few steps with the Agua dancers as De Cuba Son plays salsa, timba and Latin jazz. Bring a picnic and a blanket or low chair. The City of Subiaco provides Auslan interpretation, accessible toilets and accessible parking.",
+    "_source": "https://www.subiaco.wa.gov.au/see-do/things-to-see-do/concerts/",
+    "_measured": "2026-12-19. The dated listing and 2026–27 city brochure agree on the artist, park and 6–8 pm AWST slot. No concert on Dec 27.",
+    "sites": [
+      {
+        "name": "Market Square Park",
+        "address": "300 Roberts Road",
+        "city": "Subiaco",
+        "region": "Western Australia",
+        "country": "Australia",
+        "postal_code": "6008",
+        "lat": -31.944583,
+        "lon": 115.826851,
+        "coords_exact": true,
+        "_coords": "https://www.destinationperth.com.au/listing/market-square-park/2981/ . The concert page rounds to two decimals.",
+        "start": "18:00",
+        "end": "20:00",
+        "poster_image_url": "https://www.subiaco.wa.gov.au/media/sqogj4sj/13516_sunset-subi_digital-banner_fa-150dpi.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sunset at Subi – Renegade (Subiaco, 2027-01-24)",
+    "title_prefix": "Sunset at Subi – Renegade",
+    "category": "music",
+    "categories": [
+      "community",
+      "outdoors"
+    ],
+    "url": "https://www.subiaco.wa.gov.au/see-do/good-to-know/events/sunset-subi-renegade-a1625be4",
+    "timezone": "Australia/Perth",
+    "season_start": "2027-01-24",
+    "season_end": "2027-01-24",
+    "days": "Sunday",
+    "horizon_days": 70,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "AUD"
+    },
+    "blurb": "Listen for country versions of pop favourites alongside songs by Johnny Cash and other country artists. Bring a picnic and a blanket or low chair. The City of Subiaco provides Auslan interpretation, accessible toilets and accessible parking.",
+    "_source": "https://www.subiaco.wa.gov.au/see-do/things-to-see-do/concerts/",
+    "_measured": "2026-12-19. The dated listing and 2026–27 city brochure agree on the artist, park and 6–8 pm AWST slot. No concert on Dec 27.",
+    "sites": [
+      {
+        "name": "Market Square Park",
+        "address": "300 Roberts Road",
+        "city": "Subiaco",
+        "region": "Western Australia",
+        "country": "Australia",
+        "postal_code": "6008",
+        "lat": -31.944583,
+        "lon": 115.826851,
+        "coords_exact": true,
+        "_coords": "https://www.destinationperth.com.au/listing/market-square-park/2981/ . The concert page rounds to two decimals.",
+        "start": "18:00",
+        "end": "20:00",
+        "poster_image_url": "https://www.subiaco.wa.gov.au/media/sqogj4sj/13516_sunset-subi_digital-banner_fa-150dpi.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sunset at Subi – LandSlide (Subiaco, 2027-01-31)",
+    "title_prefix": "Sunset at Subi – LandSlide",
+    "category": "music",
+    "categories": [
+      "community",
+      "outdoors"
+    ],
+    "url": "https://www.subiaco.wa.gov.au/see-do/good-to-know/events/sunset-subi-landslide-a-fleetwood-mac-stevie-nicks-851b2955",
+    "timezone": "Australia/Perth",
+    "season_start": "2027-01-31",
+    "season_end": "2027-01-31",
+    "days": "Sunday",
+    "horizon_days": 70,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "AUD"
+    },
+    "blurb": "Join Perth tribute band LandSlide for the music of Fleetwood Mac and Stevie Nicks on the 50th anniversary of Rumours. Bring a picnic and a blanket or low chair. The City of Subiaco provides Auslan interpretation, accessible toilets and accessible parking.",
+    "_source": "https://www.subiaco.wa.gov.au/see-do/things-to-see-do/concerts/",
+    "_measured": "2026-12-19. The dated listing and 2026–27 city brochure agree on the artist, park and 6–8 pm AWST slot. No concert on Dec 27.",
+    "sites": [
+      {
+        "name": "Market Square Park",
+        "address": "300 Roberts Road",
+        "city": "Subiaco",
+        "region": "Western Australia",
+        "country": "Australia",
+        "postal_code": "6008",
+        "lat": -31.944583,
+        "lon": 115.826851,
+        "coords_exact": true,
+        "_coords": "https://www.destinationperth.com.au/listing/market-square-park/2981/ . The concert page rounds to two decimals.",
+        "start": "18:00",
+        "end": "20:00",
+        "poster_image_url": "https://www.subiaco.wa.gov.au/media/sqogj4sj/13516_sunset-subi_digital-banner_fa-150dpi.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Teddy Bears Picnic (Millbridge, 2027-01-08)",
+    "title_prefix": "Teddy Bears Picnic",
+    "category": "kids",
+    "categories": [
+      "community",
+      "outdoors"
+    ],
+    "url": "https://www.dardanup.wa.gov.au/events/teddy-bears-picnic/934",
+    "timezone": "Australia/Perth",
+    "season_start": "2027-01-08",
+    "season_end": "2027-01-08",
+    "days": "Friday",
+    "horizon_days": 70,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "AUD"
+    },
+    "blurb": "Bring a favourite teddy and a picnic blanket for stories with the Story Fairy, sensory games and a teddy bear hunt. All ages welcome. No booking needed.",
+    "_source": "https://www.dardanup.wa.gov.au/our-community/events/summer-vibes.aspx",
+    "_measured": "2026-12-19. Shire library event 934 and the park directory agree on Cadell View and Swan Avenue.",
+    "sites": [
+      {
+        "name": "Cadell Park",
+        "address": "Cadell View and Swan Avenue",
+        "city": "Millbridge",
+        "region": "Western Australia",
+        "country": "Australia",
+        "postal_code": "6232",
+        "lat": -33.30639,
+        "lon": 115.7314,
+        "coords_exact": true,
+        "_coords": "https://location.zone/au/prk/cadell-park and the Shire parks directory.",
+        "start": "10:00",
+        "end": "11:00",
+        "poster_image_url": "https://www.dardanup.wa.gov.au/Profiles/dardanup/Assets/ClientData/Images/Events/Library_Events/teddy_bears_picnic.png"
+      }
+    ]
+  },
+  {
+    "name": "Eaton Twilight Markets and Southern Coffee Cruise (Eaton, 2027-01-16)",
+    "title_prefix": "Eaton Twilight Markets and Southern Coffee Cruise",
+    "category": "market",
+    "categories": [
+      "music",
+      "community"
+    ],
+    "url": "https://www.dardanup.wa.gov.au/events/eaton-twilight-markets/775",
+    "timezone": "Australia/Perth",
+    "season_start": "2027-01-16",
+    "season_end": "2027-02-20",
+    "days": "Saturday",
+    "horizon_days": 70,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "AUD"
+    },
+    "blurb": "Browse handmade goods, see classic cars and motorbikes, and hear local musicians by the water. Food trucks sell dinner. No booking needed. Check the Shire page if it rains or gets very hot.",
+    "_source": "https://www.dardanup.wa.gov.au/our-community/events/summer-vibes.aspx",
+    "_measured": "2026-12-19. Event 775 gives only Jan 16 and Feb 20. The summer calendar shows the market and the car display together.",
+    "sites": [
+      {
+        "name": "Eaton Foreshore",
+        "address": "2 Pratt Road",
+        "city": "Eaton",
+        "region": "Western Australia",
+        "country": "Australia",
+        "postal_code": "6232",
+        "lat": -33.3116117,
+        "lon": 115.7002408,
+        "coords_exact": true,
+        "_coords": "Shire of Dardanup registration page 2004873013152, event:location.",
+        "season_start": "2027-01-16",
+        "season_end": "2027-01-16",
+        "start": "16:00",
+        "end": "19:30",
+        "poster_image_url": "https://www.dardanup.wa.gov.au/Profiles/dardanup/Assets/ClientData/PACE/eaton_twilight_markets.jpg"
+      },
+      {
+        "name": "Eaton Foreshore",
+        "address": "2 Pratt Road",
+        "city": "Eaton",
+        "region": "Western Australia",
+        "country": "Australia",
+        "postal_code": "6232",
+        "lat": -33.3116117,
+        "lon": 115.7002408,
+        "coords_exact": true,
+        "_coords": "Shire of Dardanup registration page 2004873013152, event:location.",
+        "season_start": "2027-02-20",
+        "season_end": "2027-02-20",
+        "start": "16:00",
+        "end": "19:30",
+        "poster_image_url": "https://www.dardanup.wa.gov.au/Profiles/dardanup/Assets/ClientData/PACE/eaton_twilight_markets.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Outdoor Yoga with Gyani (Eaton, 2027-01-20)",
+    "title_prefix": "Outdoor Yoga with Gyani",
+    "category": "fitness",
+    "categories": [
+      "community",
+      "outdoors"
+    ],
+    "url": "https://www.dardanup.wa.gov.au/events/yoga-with-gyani/921",
+    "timezone": "Australia/Perth",
+    "season_start": "2027-01-20",
+    "season_end": "2027-01-27",
+    "days": "Wednesday",
+    "horizon_days": 70,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "AUD"
+    },
+    "blurb": "Ages 16 and up can join this outdoor class at any experience level. Bring water and a mat if you have one. No booking needed. Sign up for reminders on the Shire page and check for weather changes.",
+    "_source": "https://www.dardanup.wa.gov.au/our-community/events/summer-vibes.aspx",
+    "_measured": "2026-12-19. Event 921 has an old year in the body. Its dates table, summer calendar and both registration pages agree on Wednesday Jan 20 and 27 in 2027.",
+    "sites": [
+      {
+        "name": "Eaton Foreshore",
+        "address": "2 Pratt Road",
+        "city": "Eaton",
+        "region": "Western Australia",
+        "country": "Australia",
+        "postal_code": "6232",
+        "lat": -33.3116117,
+        "lon": 115.7002408,
+        "coords_exact": true,
+        "_coords": "Shire of Dardanup registration page 2004873013152, event:location.",
+        "season_start": "2027-01-20",
+        "season_end": "2027-01-20",
+        "start": "18:00",
+        "end": "19:15",
+        "poster_image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198140672%2F2807001798611%2F1%2Foriginal.20261117-075111?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.831&fp-y=0.553&s=a02f4007ad39db1f39a01ffa65726866",
+        "notes": "Meet by the beach."
+      },
+      {
+        "name": "Carramar Park",
+        "address": "5 Shire Place",
+        "city": "Dardanup",
+        "region": "Western Australia",
+        "country": "Australia",
+        "postal_code": "6236",
+        "lat": -33.3996452,
+        "lon": 115.7577045,
+        "coords_exact": true,
+        "_coords": "Shire of Dardanup registration pages 2004873916855 and 2004873800507, event:location.",
+        "season_start": "2027-01-27",
+        "season_end": "2027-01-27",
+        "start": "18:00",
+        "end": "19:15",
+        "poster_image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198140645%2F2807001798611%2F1%2Foriginal.20261117-074954?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.784&fp-y=0.52&s=079c49a97b835c97ff7f163be64fb8b8",
+        "notes": "Look for the shaded area in the new part of the park."
+      }
+    ]
+  },
+  {
+    "name": "Leschenault Scouts Family Fun Day and Wonder Hunters Sensory Play (Burekup, 2027-01-22)",
+    "title_prefix": "Leschenault Scouts Family Fun Day and Wonder Hunters Sensory Play",
+    "category": "kids",
+    "categories": [
+      "community",
+      "outdoors"
+    ],
+    "url": "https://www.dardanup.wa.gov.au/events/leschenault-scouts-family-fun-day-and-wonder-hunters-sensory-play/925",
+    "timezone": "Australia/Perth",
+    "season_start": "2027-01-22",
+    "season_end": "2027-01-22",
+    "days": "Friday",
+    "horizon_days": 70,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "AUD"
+    },
+    "blurb": "Try an obstacle course and knot tying with the Scouts or join Wonder Hunters for sensory play. All ages welcome. Wear closed shoes and bring water, a hat and sunscreen. No booking needed. Check the Shire page for weather changes.",
+    "_source": "https://www.dardanup.wa.gov.au/our-community/events/summer-vibes.aspx",
+    "_measured": "2026-12-19. Use Burekup Oval. The Shire location field, calendar and registration page 2004876478517 agree despite a conflicting venue label.",
+    "sites": [
+      {
+        "name": "Burekup Oval",
+        "address": "1 Sykes Avenue",
+        "city": "Burekup",
+        "region": "Western Australia",
+        "country": "Australia",
+        "postal_code": "6227",
+        "lat": -33.3097694,
+        "lon": 115.8136989,
+        "coords_exact": true,
+        "_coords": "Shire of Dardanup registration page 2004876478517, event:location.",
+        "start": "09:30",
+        "end": "11:30",
+        "poster_image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198141879%2F2807001798611%2F1%2Foriginal.20261117-082612?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.496&fp-y=0.5&s=28575ee2c2195b29ff61e8e2e01f214c"
+      }
+    ]
+  },
+  {
+    "name": "Leschenault Scouts Family Fun Day (Dardanup, 2027-01-29)",
+    "title_prefix": "Leschenault Scouts Family Fun Day",
+    "category": "kids",
+    "categories": [
+      "community",
+      "outdoors"
+    ],
+    "url": "https://www.dardanup.wa.gov.au/events/leschenault-scouts-family-fun-day/918",
+    "timezone": "Australia/Perth",
+    "season_start": "2027-01-29",
+    "season_end": "2027-01-29",
+    "days": "Friday",
+    "horizon_days": 70,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "AUD"
+    },
+    "blurb": "Race a family member through an obstacle course, practise tying knots and solve challenges together. Wear closed shoes and bring water, a hat and sunscreen. All ages welcome. No booking needed. Check the Shire page for weather changes.",
+    "_source": "https://www.dardanup.wa.gov.au/our-community/events/summer-vibes.aspx",
+    "_measured": "2026-12-19. Use Carramar Park. The Shire location field, calendar and registration page 2004873916855 agree despite a conflicting venue label.",
+    "sites": [
+      {
+        "name": "Carramar Park",
+        "address": "5 Shire Place",
+        "city": "Dardanup",
+        "region": "Western Australia",
+        "country": "Australia",
+        "postal_code": "6236",
+        "lat": -33.3996452,
+        "lon": 115.7577045,
+        "coords_exact": true,
+        "_coords": "Shire of Dardanup registration pages 2004873916855 and 2004873800507, event:location.",
+        "start": "09:30",
+        "end": "11:30",
+        "poster_image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198296918%2F2807001798611%2F1%2Foriginal.20261119-040506?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.254&fp-y=0.666&s=f356375026aa7c440f0769e0ca3599b6"
+      }
+    ]
+  },
+  {
+    "name": "Story Time in the Park (Dardanup, 2027-02-12)",
+    "title_prefix": "Story Time in the Park",
+    "category": "kids",
+    "categories": [
+      "community",
+      "outdoors"
+    ],
+    "url": "https://www.dardanup.wa.gov.au/events/story-time-in-the-park-dardanup/933",
+    "timezone": "Australia/Perth",
+    "season_start": "2027-02-12",
+    "season_end": "2027-02-12",
+    "days": "Friday",
+    "horizon_days": 70,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "AUD"
+    },
+    "blurb": "Join the library team for stories, songs and crafts with children aged five and under. Bring snacks and a picnic blanket.",
+    "_source": "https://www.dardanup.wa.gov.au/our-community/events/summer-vibes.aspx",
+    "_measured": "2026-12-19. The Shire lists the morning library programme separately from the evening concert at the same park.",
+    "sites": [
+      {
+        "name": "Carramar Park",
+        "address": "5 Shire Place",
+        "city": "Dardanup",
+        "region": "Western Australia",
+        "country": "Australia",
+        "postal_code": "6236",
+        "lat": -33.3996452,
+        "lon": 115.7577045,
+        "coords_exact": true,
+        "_coords": "Shire of Dardanup registration pages 2004873916855 and 2004873800507, event:location.",
+        "start": "10:00",
+        "end": "10:45",
+        "poster_image_url": "https://www.dardanup.wa.gov.au/Profiles/dardanup/Assets/ClientData/Images/Events/Library_Events/storytime_in_the_park_2.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Summer Sounds (Dardanup, 2027-02-12)",
+    "title_prefix": "Summer Sounds",
+    "category": "music",
+    "categories": [
+      "community",
+      "outdoors"
+    ],
+    "url": "https://www.dardanup.wa.gov.au/events/summer-sounds/924",
+    "timezone": "Australia/Perth",
+    "season_start": "2027-02-12",
+    "season_end": "2027-02-12",
+    "days": "Friday",
+    "horizon_days": 70,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "AUD"
+    },
+    "blurb": "Bring a picnic blanket to hear local musicians on the grass. There are activities for children and food trucks selling dinner. All ages welcome. No booking needed. Check the Shire page for weather changes.",
+    "_source": "https://www.dardanup.wa.gov.au/our-community/events/summer-vibes.aspx",
+    "_measured": "2026-12-19. The Shire lists 5:30–7:30 pm AWST. Musicians to be announced.",
+    "sites": [
+      {
+        "name": "Carramar Park",
+        "address": "5 Shire Place",
+        "city": "Dardanup",
+        "region": "Western Australia",
+        "country": "Australia",
+        "postal_code": "6236",
+        "lat": -33.3996452,
+        "lon": 115.7577045,
+        "coords_exact": true,
+        "_coords": "Shire of Dardanup registration pages 2004873916855 and 2004873800507, event:location.",
+        "start": "17:30",
+        "end": "19:30",
+        "poster_image_url": "https://www.dardanup.wa.gov.au/Profiles/dardanup/Assets/ClientData/SUNNERSOUNDS2026-150.jpg"
+      }
+    ]
+  },
+  {
+    "name": "ヨルノヨ2026 クジランド（横浜）",
+    "title_prefix": "ヨルノヨ2026 クジランド",
+    "category": "arts",
+    "categories": [
+      "outdoors",
+      "community"
+    ],
+    "url": "https://yorunoyo.yokohama/contents/kujira/",
+    "timezone": "Asia/Tokyo",
+    "season_start": "2026-12-20",
+    "season_end": "2026-12-30",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 14,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "JPY"
+    },
+    "blurb": "赤レンガ倉庫側のスロープから屋上へ。ウッドデッキを泳ぐ全長25メートルの光のくじらを追いかけてみましょう。子ども向けのエリアもあります。 予約不要。強風や荒天などで変更・中止となる場合があります。お出かけ前に公式サイトをご確認ください。",
+    "_source": "https://yorunoyo.yokohama/faq/",
+    "_measured": "2026-12-19. The organizer confirms free nightly viewing from Dec 4 to 30, 17:00–21:05 JST. Include the 11 remaining nights. The organizer publishes the 2026 campaign poster as its share image.",
+    "sites": [
+      {
+        "name": "横浜港大さん橋国際客船ターミナル屋上広場",
+        "address": "中区海岸通1-1-4",
+        "city": "横浜市",
+        "region": "神奈川県",
+        "country": "JP",
+        "lat": 35.45118,
+        "lon": 139.64732,
+        "coords_exact": true,
+        "_coords": "Osanbashi rooftop deck, https://photo-kataru.com/684_Ohsanbashi.htm",
+        "start": "17:00",
+        "end": "21:05",
+        "poster_image_url": "https://yorunoyo.yokohama/wp-content/themes/yorunoyo/assets/photo/web/kv26i.webp"
+      }
+    ]
+  },
+  {
+    "name": "ヨルノヨ2026 Ｙキューブ（横浜）",
+    "title_prefix": "ヨルノヨ2026 Ｙキューブ",
+    "category": "arts",
+    "categories": [
+      "outdoors",
+      "community"
+    ],
+    "url": "https://yorunoyo.yokohama/contents/y-cube/",
+    "timezone": "Asia/Tokyo",
+    "season_start": "2026-12-20",
+    "season_end": "2026-12-30",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 14,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "JPY"
+    },
+    "blurb": "芝生広場で高さ10メートルの光の立方体を囲み、足元まで広がる映像を楽しめます。元町・中華街駅の4番出口から公園まで徒歩約3分です。 予約不要。強風や荒天などで変更・中止となる場合があります。お出かけ前に公式サイトをご確認ください。",
+    "_source": "https://yorunoyo.yokohama/faq/",
+    "_measured": "2026-12-19. The organizer confirms free nightly viewing from Dec 4 to 30, 17:00–21:05 JST. Include the 11 remaining nights. The organizer publishes the 2026 campaign poster as its share image.",
+    "sites": [
+      {
+        "name": "山下公園 芝生広場",
+        "address": "中区山下町279",
+        "city": "横浜市",
+        "region": "神奈川県",
+        "country": "JP",
+        "lat": 35.4457018,
+        "lon": 139.649897,
+        "coords_exact": true,
+        "_coords": "Yamashita Park near the central lawn, https://mapfan.com/spots/SC34A%2CJ%2CHI",
+        "start": "17:00",
+        "end": "21:05",
+        "poster_image_url": "https://yorunoyo.yokohama/wp-content/themes/yorunoyo/assets/photo/web/kv26i.webp"
+      }
+    ]
+  },
+  {
+    "name": "ヨルノヨ2026 帆船日本丸（横浜）",
+    "title_prefix": "ヨルノヨ2026 帆船日本丸",
+    "category": "arts",
+    "categories": [
+      "outdoors",
+      "community"
+    ],
+    "url": "https://yorunoyo.yokohama/contents/nippon-maru/",
+    "timezone": "Asia/Tokyo",
+    "season_start": "2026-12-20",
+    "season_end": "2026-12-30",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 14,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "JPY"
+    },
+    "blurb": "ドックの周りを歩きながら、帆船の船体に映る光と霧、レーザーの演出をさまざまな角度から楽しめます。桜木町駅から徒歩約5分です。 予約不要。強風や荒天などで変更・中止となる場合があります。お出かけ前に公式サイトをご確認ください。",
+    "_source": "https://yorunoyo.yokohama/faq/",
+    "_measured": "2026-12-19. The organizer confirms free nightly viewing from Dec 4 to 30, 17:00–21:05 JST. Include the 11 remaining nights. The organizer publishes the 2026 campaign poster as its share image.",
+    "sites": [
+      {
+        "name": "日本丸メモリアルパーク ドック周辺",
+        "address": "西区みなとみらい2-1-1",
+        "city": "横浜市",
+        "region": "神奈川県",
+        "country": "JP",
+        "lat": 35.4538686,
+        "lon": 139.6326592,
+        "coords_exact": true,
+        "_coords": "Public dockside, https://mapfan.com/spots/SC34A%2CJ%2C9S5",
+        "start": "17:00",
+        "end": "21:05",
+        "poster_image_url": "https://yorunoyo.yokohama/wp-content/themes/yorunoyo/assets/photo/web/kv26i.webp"
+      }
+    ]
   }
 ]

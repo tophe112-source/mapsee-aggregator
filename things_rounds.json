@@ -309,5 +309,147 @@
         "details": "横浜市泉区のキャラクター「いっずん」のキーホルダー。税込400円。"
       }
     ]
+  },
+  {
+    "source_name": "横浜市中区 れきけんカード",
+    "source_url": "https://www.city.yokohama.lg.jp/naka/kurashi/machizukuri_kankyo/machizukuri/rekiken/rekikencard.html",
+    "source_license_url": "https://www.city.yokohama.lg.jp/aboutweb/sitepolicy.html",
+    "application_start": "2026-12-17T18:00:00+09:00",
+    "expires_at": "2026-12-23T12:00:00Z",
+    "edition": "2026-03-13",
+    "currency": "JPY",
+    "notes": "中区の歴史的な建物を紹介するカード（第1弾）。各施設で1人1枚、手渡しで無料配布。郵送・取り置きはありません。在庫がなくなり次第終了します。お出かけ前に区の案内と開館時間をご確認ください。\n横浜市中区「れきけんカード」の配布情報をもとにMapseeが編集。",
+    "documents": [
+      {
+        "url": "https://www.city.yokohama.lg.jp/naka/kurashi/machizukuri_kankyo/machizukuri/rekiken/rekikencard.html",
+        "sha256": "695d9c9f02d99d82bc596c474ddf4bad18ece76cdc700afe77edc76ba71ae277",
+        "etag": "\"df10-662c9f3f7368c\""
+      },
+      {
+        "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/naka/2026/1217rekiken.files/0009_20261216.pdf",
+        "sha256": "51302677c6d06f789ac90e309e4f7638ed7abbfe876f83a1c48062482eaa3bf1",
+        "etag": "\"98bc4-662b9d5624d6d\""
+      }
+    ],
+    "items": [
+      {
+        "id": "n01",
+        "title": "れきけんカード 01 赤レンガ倉庫",
+        "category": "general",
+        "price_cents": 0,
+        "details": "2号館の案内所で受け取れます。区の案内では11時〜20時。クリスマス期間は営業時間が変わることがあります。",
+        "address": "横浜市中区新港1丁目1番地 赤レンガ倉庫2号館1階インフォメーション",
+        "lat": 35.453,
+        "lon": 139.643
+      },
+      {
+        "id": "n02",
+        "title": "れきけんカード 02 横浜税関本関庁舎",
+        "category": "general",
+        "price_cents": 0,
+        "details": "資料展示室「クイーンのひろば」で10時〜16時に受け取れます。施設点検日は休室です。",
+        "address": "横浜市中区海岸通1丁目1番地 横浜税関1階 資料展示室",
+        "lat": 35.449,
+        "lon": 139.642
+      },
+      {
+        "id": "n03",
+        "title": "れきけんカード 03 神奈川県庁本庁舎",
+        "category": "general",
+        "price_cents": 0,
+        "details": "平日8時30分〜17時15分、正面入口で配布。土日祝は閉庁です。入庁時は受付の案内に従ってください。",
+        "address": "横浜市中区日本大通1番地 神奈川県庁本庁舎 正面入口",
+        "lat": 35.448,
+        "lon": 139.643
+      },
+      {
+        "id": "n07",
+        "title": "れきけんカード 07 旧日本綿花横浜支店倉庫",
+        "category": "general",
+        "price_cents": 0,
+        "details": "別館の受付で9時〜21時、土日は17時まで。第1・3・5日曜と祝日は休館です。12月20日（日）はお休みです。",
+        "address": "横浜市中区日本大通35番地 中区役所別館1階 なか区民活動センター受付",
+        "lat": 35.445,
+        "lon": 139.642
+      },
+      {
+        "id": "n08",
+        "title": "れきけんカード 08 横浜市イギリス館",
+        "category": "general",
+        "price_cents": 0,
+        "details": "開館日の9時30分〜17時に1階事務室で受け取れます。",
+        "address": "横浜市中区山手町115番地3 横浜市イギリス館1階事務室",
+        "lat": 35.439,
+        "lon": 139.654
+      },
+      {
+        "id": "n09",
+        "title": "れきけんカード 09 ベーリック・ホール",
+        "category": "general",
+        "price_cents": 0,
+        "details": "開館日の9時30分〜17時に1階の受付で受け取れます。",
+        "address": "横浜市中区山手町72番地 ベーリック・ホール1階受付",
+        "lat": 35.438,
+        "lon": 139.651
+      },
+      {
+        "id": "n10",
+        "title": "れきけんカード 10 旧内田家住宅（外交官の家）",
+        "category": "general",
+        "price_cents": 0,
+        "details": "山手イタリア山庭園内の「外交官の家」で、開館日の9時30分〜17時に受け取れます。",
+        "address": "横浜市中区山手町16番地 外交官の家1階事務室",
+        "lat": 35.437,
+        "lon": 139.643
+      }
+    ]
+  },
+  {
+    "source_name": "横浜市泉区役所 1階売店",
+    "source_url": "https://www.city.yokohama.lg.jp/izumi/shokai/mascot/izzungoods.html",
+    "source_license_url": "https://www.city.yokohama.lg.jp/aboutweb/sitepolicy.html",
+    "application_start": "2026-12-19T08:45:00+09:00",
+    "expires_at": "2026-12-28T08:00:00Z",
+    "lat": 35.418,
+    "lon": 139.489,
+    "address": "横浜市泉区和泉中央北5丁目1番1号",
+    "edition": "izumi-ward-shop",
+    "currency": "JPY",
+    "notes": "泉区役所1階の売店で購入できます。返品・交換はできません。区役所は12月29日〜1月3日閉庁。売店の営業時間と在庫は来店前にご確認ください。\n横浜市泉区「いっずんグッズの販売」「泉区役所 アクセス・駐車場」をもとにMapseeが編集。",
+    "documents": [
+      {
+        "url": "https://www.city.yokohama.lg.jp/izumi/shokai/mascot/izzungoods.html",
+        "sha256": "8eeec555450fd7e62d839074526fad6990f2eff8f9b6e4787c437d4229b84eee",
+        "etag": "\"a7d8-65e2d2fd6d4e9\""
+      },
+      {
+        "url": "https://www.city.yokohama.lg.jp/izumi/madoguchi-shisetsu/kuyakusho/annai/access-parking.html",
+        "sha256": "cff5640bbf50142424dd529fd2f4e1656e88c644d29a3dfc9e7f41c5a46ad290",
+        "etag": "\"cede-662a86a61d458\""
+      }
+    ],
+    "items": [
+      {
+        "id": "izzun-hand-towel",
+        "title": "いっずん ハンドタオル",
+        "category": "home",
+        "price_cents": 60000,
+        "details": "横浜市泉区のマスコット「いっずん」のハンドタオル。税込600円。"
+      },
+      {
+        "id": "izzun-mascot-keychain",
+        "title": "いっずん マスコットキーホルダー",
+        "category": "general",
+        "price_cents": 120000,
+        "details": "横浜市泉区のマスコット「いっずん」のマスコットキーホルダー。税込1,200円。"
+      },
+      {
+        "id": "izzun-kids-shirt",
+        "title": "いっずん キッズTシャツ",
+        "category": "kids",
+        "price_cents": 140000,
+        "details": "横浜市泉区のマスコット「いっずん」のキッズTシャツ。税込1,400円。"
+      }
+    ]
   }
 ]

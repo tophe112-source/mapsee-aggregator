@@ -148,41 +148,54 @@ class Publisher:
                 self.blocked.add(host)
             return SimpleNamespace(status_code=exc.code, content=b"")
 
-    def probe(self, documents):
+    def probe(self, documents, checked=None):
+        # Two sellers can share a stock notice but have different pickup rules.
+        # Share just the verdict for identical evidence during this sync.
+        if checked is None:
+            checked = {}
         for doc in documents:
-            url = doc["url"]
-            rule = self.robots.check(url)
-            if (urlsplit(url).netloc in self.blocked or not rule["allowed"]
-                    or rule["status"] not in ("ok", "http404", "http410")):
+            key = json.dumps(doc, sort_keys=True)
+            if key not in checked:
+                checked[key] = "deferred"  # don't retry a failed request within this run
+                checked[key] = self._probe_document(doc)
+            if checked[key] != "verified":
+                return checked[key]
+        return "verified"
+
+    def _probe_document(self, doc):
+        url = doc["url"]
+        rule = self.robots.check(url)
+        if (urlsplit(url).netloc in self.blocked or not rule["allowed"]
+                or rule["status"] not in ("ok", "http404", "http410")):
+            return "deferred"
+        time.sleep(max(1.5, rule["crawl_delay"] or 0))
+        # Validators collected along with the reviewed SHA-256. Never
+        # remember a validator from a response we haven't verified.
+        headers = {}
+        if doc.get("etag"):
+            headers["If-None-Match"] = doc["etag"]
+        elif doc.get("last_modified"):
+            headers["If-Modified-Since"] = doc["last_modified"]
+        response = self.get(url, headers=headers)
+        if response.status_code == 304 and headers:
+            self.unchanged += 1
+            return "verified"
+        if response.status_code in (404, 410):
+            return "gone"
+        body = response.content
+        if response.status_code != 200:
+            return "deferred"
+        if url == BOARD:
+            return board_offers(body, doc)
+        if url in CARDS:
+            return card_stock(body, doc)
+        if url.endswith(".pdf"):
+            if not body.startswith(b"%PDF-") or b"%%EOF" not in body[-1024:]:
                 return "deferred"
-            time.sleep(max(1.5, rule["crawl_delay"] or 0))
-            # Validators collected along with the reviewed SHA-256. Never
-            # remember a validator from a response we haven't verified.
-            headers = {}
-            if doc.get("etag"):
-                headers["If-None-Match"] = doc["etag"]
-            elif doc.get("last_modified"):
-                headers["If-Modified-Since"] = doc["last_modified"]
-            response = self.get(url, headers=headers)
-            if response.status_code == 304 and headers:
-                self.unchanged += 1
-                continue
-            if response.status_code in (404, 410):
-                return "gone"
-            body = response.content
-            if response.status_code != 200:
-                return "deferred"
-            if url == BOARD:
-                return board_offers(body, doc)
-            if url in CARDS:
-                return card_stock(body, doc)
-            if url.endswith(".pdf"):
-                if not body.startswith(b"%PDF-") or b"%%EOF" not in body[-1024:]:
-                    return "deferred"
-            elif b'id="tmp_main"' not in body or b"</html>" not in body:
-                return "deferred"
-            if hashlib.sha256(body).hexdigest() != doc["sha256"]:
-                return "changed"
+        elif b'id="tmp_main"' not in body or b"</html>" not in body:
+            return "deferred"
+        if hashlib.sha256(body).hexdigest() != doc["sha256"]:
+            return "changed"
         return "verified"
 
 
@@ -214,6 +227,8 @@ def records(source):
     elif (len(docs) < 2 or source["source_license_url"] != POLICY
           or not all(d["url"].startswith(CITY) for d in docs)):
         raise ValueError("check Yokohama round and evidence")
+    location = {"address", "lat", "lon"}
+    shared = bool(location.intersection(source))
     result = {}
     for item in source["items"]:
         key = "#".join((source["source_url"], source["edition"], item["id"]))
@@ -223,12 +238,25 @@ def records(source):
         if (uid in result or not item["id"] or type(price) is not int or price < 0
                 or state not in ("available", "sold", "removed")):
             raise ValueError("bad listing identity, price or state")
-        result[uid] = None if state != "available" else dict(
+        if state != "available":
+            result[uid] = None
+            continue
+        # A municipal round can name one desk for the entire batch or one
+        # public pickup location per item. Never splice two partial locations.
+        if shared and location.intersection(item):
+            raise ValueError("ambiguous pickup location")
+        pickup = source if shared else item
+        if (not location.issubset(pickup) or not isinstance(pickup["address"], str)
+                or not pickup["address"].strip()
+                or type(pickup["lat"]) not in (float, int) or not -90 <= pickup["lat"] <= 90
+                or type(pickup["lon"]) not in (float, int) or not -180 <= pickup["lon"] <= 180):
+            raise ValueError("check reviewed pickup location")
+        result[uid] = dict(
             kind="give" if price == 0 else "sell", price_cents=price, currency=source["currency"],
             title=item["title"], category=item["category"], condition=None,
             description=item["details"] + "\n" + source["notes"],
-            place_name=source["source_name"] + "（" + source["address"] + "）",
-            lat=source["lat"], lon=source["lon"])
+            place_name=source["source_name"] + "（" + pickup["address"] + "）",
+            lat=pickup["lat"], lon=pickup["lon"])
     return result
 
 
@@ -332,6 +360,7 @@ def reconcile(source, evidence, now, apply=False, db=rest):
 def sync(sources, apply=False, publisher=None, db=rest, now=None):
     reader = publisher or Publisher()
     failures = 0
+    checked = {}
     for source in sources:
         check_at = now or datetime.now(timezone.utc)
         if not instant(source["application_start"]) <= check_at < instant(source["expires_at"]):
@@ -340,7 +369,7 @@ def sync(sources, apply=False, publisher=None, db=rest, now=None):
         try:
             records(source)
             try:
-                evidence = reader.probe(source["documents"])
+                evidence = reader.probe(source["documents"], checked)
             except Exception as exc:
                 # Preserve the failed check signal while honoring reviewed closures.
                 print("::warning::Things probe failed", label, type(exc).__name__, getattr(exc, "code", ""))
