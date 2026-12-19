@@ -81939,5 +81939,64 @@
     "geocode_suffix": ", Madrid",
     "limit": 300,
     "_metro": "Madrid, Spain"
+  },
+  {
+    "name": "St. Joseph — City Events",
+    "category": "community",
+    "url": "https://www.sjcity.com/common/modules/iCalendar/iCalendar.aspx?catID=25&feed=calendar",
+    "geocode_suffix": ", St. Joseph, Michigan",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[City Events]",
+    "_metro": "St. Joseph, Michigan",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "St. Joseph — St. Joe Today Events",
+    "category": "community",
+    "url": "https://www.sjcity.com/common/modules/iCalendar/iCalendar.aspx?catID=26&feed=calendar",
+    "geocode_suffix": ", St. Joseph, Michigan",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[St. Joe Today Events]",
+    "_metro": "St. Joseph, Michigan",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Bonner Springs — City Calendar",
+    "category": "community",
+    "url": "https://www.bonnersprings.org/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+    "geocode_suffix": ", Bonner Springs, Kansas",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[City Calendar]",
+    "_metro": "Bonner Springs, Kansas",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Bonner Springs — Parks & Recreation",
+    "category": "community",
+    "url": "https://www.bonnersprings.org/common/modules/iCalendar/iCalendar.aspx?catID=21&feed=calendar",
+    "geocode_suffix": ", Bonner Springs, Kansas",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Parks & Recreation]",
+    "_metro": "Bonner Springs, Kansas",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Plain City",
+    "category": "community",
+    "_found": "civic:city -> ics",
+    "url": "https://www.plaincityutah.gov/event_times/1819/calendar.ics",
+    "geocode_suffix": ", Plain City, Utah",
+    "limit": 300,
+    "_metro": "Plain City, Utah"
+  },
+  {
+    "name": "Webster City — Parks & Recreation Activities",
+    "category": "community",
+    "url": "https://www.webstercity.com/common/modules/iCalendar/iCalendar.aspx?catID=26&feed=calendar",
+    "geocode_suffix": ", Webster City, Iowa",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Parks & Recreation Activities]",
+    "_metro": "Webster City, Iowa",
+    "crawl_delay": 10.0
   }
 ]

@@ -300,12 +300,13 @@
     "brisasia festival": {
       "dates": [],
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-19",
       "name": "BrisAsia Festival",
       "ref_keys": [
         "0281b6700883",
         "0b9c44f312ae",
         "0e0519d4cf47",
+        "1129cdb364ef",
         "1237cc32a57f",
         "1250e4ca016d",
         "15a6781699d3",
@@ -373,7 +374,7 @@
       ],
       "sample": "Bookings required: Yes BrisAsia Comedy Gala is presented as part of BrisAsia Festival . Stories, surprises and seriously opinionated Aunties are taking over the stage for one unforgettable night! Discover multicultural and multilingual improv comedy inspired by real stories from Asian-Australian",
       "state": "pending",
-      "times_seen": 35,
+      "times_seen": 36,
       "venue": null
     },
     "cascadia nw arts and music festival": {
@@ -533,7 +534,7 @@
     "copenhagen jazz festival": {
       "dates": [],
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-19",
       "name": "Copenhagen Jazz Festival",
       "ref_keys": [
         "0255d511df19",
@@ -555,6 +556,7 @@
         "c5dca9c8d372",
         "c73731b84ac4",
         "cef0c8d537f6",
+        "df62ffac9db0",
         "e8962bcc0cc2",
         "eae34179c144",
         "f7a1d41b3b33",
@@ -596,7 +598,7 @@
       ],
       "sample": "Our Sunday services are also an integral part of the annual Copenhagen Jazz Festival. We welcome everyone equally, regardless of nationality, denomination, gender or sexuality. Pastor: Maria Fihl Music Morten Kjær – vokal Claus Waidtløw – tenorsax Olivier Antunes – piano 8 November 2026 1 pm – 2 pm ",
       "state": "pending",
-      "times_seen": 25,
+      "times_seen": 26,
       "venue": null
     },
     "coventry village's winter wonder holiday fest": {
@@ -1498,12 +1500,13 @@
     "manchester literature festival": {
       "dates": [],
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-19",
       "name": "Manchester Literature Festival",
       "ref_keys": [
         "5de88ce5b4c5",
         "636fee051251",
         "64dab8065b7a",
+        "a9dfd894e65a",
         "d50a35eb4beb",
         "def707855b29"
       ],
@@ -1541,7 +1544,7 @@
       ],
       "sample": "Perfect for under 4’s and their families in partnership with Manchester Literature Festival. No need to book, just come along. Oldham Libraries View Organiser Website Add to calendar Google Calendar iCalendar Outlook 365 Outlook Live",
       "state": "pending",
-      "times_seen": 5,
+      "times_seen": 6,
       "venue": null
     },
     "maryland stem fest": {
@@ -1823,7 +1826,7 @@
     "midsumma festival": {
       "dates": [],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "name": "Midsumma Festival",
       "ref_keys": [
         "024779cc1943",
@@ -1832,6 +1835,7 @@
         "04442cafc5b3",
         "09c5c782b963",
         "0af748c3e9eb",
+        "0b70f5c9ef34",
         "0cc1983a92be",
         "0ebe9f2cab2e",
         "148fbc1d0815",
@@ -1951,7 +1955,35 @@
       ],
       "sample": "Queer Archives and Thorne Harbour Health for a vibrant journey through St Kilda’s LGBTQIA+ history as part of Midsumma Festival! Guided by a fabulous local queer historian Nick Henderson, this immersive walking tour explores the landmarks, venues, and stories that shaped St Kilda’s queer",
       "state": "covered",
-      "times_seen": 90,
+      "times_seen": 91,
+      "venue": null
+    },
+    "mister rogers week": {
+      "dates": [],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "name": "Mister Rogers Week",
+      "ref_keys": [
+        "8422e6a07518",
+        "c91bb2e90f86"
+      ],
+      "referrers": [
+        {
+          "source": "ics:phoenix-public-library---south-mountain-(phoenix)",
+          "start": "2027-03-16",
+          "title": "Whatever You're Feeling is Okay! A Mister Rogers Music & Movement Storytime",
+          "url": "https://calendar.phoenixpubliclibrary.org/event/18291703"
+        },
+        {
+          "source": "ics:phoenix-public-library---south-mountain-(phoenix)",
+          "start": "2027-03-18",
+          "title": "Won't You Be My Neighbor? A Mister Rogers Family Storytime",
+          "url": "https://calendar.phoenixpubliclibrary.org/event/18291728"
+        }
+      ],
+      "sample": "Join us for a very special Music & Movement during Mister Rogers Week! In addition to singing, reading and building our literacy skills, we will be celebrating our feelings and how we can deal with and express our emotions. Fred Rogers was an American television host, author, and producer of Mister",
+      "state": "covered",
+      "times_seen": 2,
       "venue": null
     },
     "more than a festival": {
@@ -3204,12 +3236,19 @@
     "texas holocaust remembrance week": {
       "dates": [],
       "first_seen": "2026-11-10",
-      "last_seen": "2026-11-10",
+      "last_seen": "2026-12-19",
       "name": "Texas Holocaust Remembrance Week",
       "ref_keys": [
+        "420dcf487871",
         "689f9eea10e2"
       ],
       "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-02-07",
+          "title": "Janusz & Stefa the Musical by Opera Leggara",
+          "url": "https://shalomaustin.org/event/shalom-austin-arts-culture-janusz-stefa-the-musical-by-opera-leggara/"
+        },
         {
           "source": "tribe",
           "start": "2027-02-07",
@@ -3219,7 +3258,7 @@
       ],
       "sample": "Janusz and Stefa was created in honor of the Texas Holocaust Remembrance Week, and it’s on tour all over the state. Registration information will be available soon!",
       "state": "pending",
-      "times_seen": 1,
+      "times_seen": 2,
       "venue": null
     },
     "trance blues festival": {
