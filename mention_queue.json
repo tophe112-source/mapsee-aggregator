@@ -300,7 +300,7 @@
     "brisasia festival": {
       "dates": [],
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "name": "BrisAsia Festival",
       "ref_keys": [
         "0281b6700883",
@@ -319,6 +319,7 @@
         "754b560f1912",
         "7d0ebd02f1f9",
         "8483e81fd7e1",
+        "84927048e2cd",
         "88f7183722c0",
         "8b9aebb2d618",
         "96fc8d3b1ac3",
@@ -374,7 +375,7 @@
       ],
       "sample": "Bookings required: Yes BrisAsia Comedy Gala is presented as part of BrisAsia Festival . Stories, surprises and seriously opinionated Aunties are taking over the stage for one unforgettable night! Discover multicultural and multilingual improv comedy inspired by real stories from Asian-Australian",
       "state": "pending",
-      "times_seen": 36,
+      "times_seen": 37,
       "venue": null
     },
     "cascadia nw arts and music festival": {
@@ -534,11 +535,12 @@
     "copenhagen jazz festival": {
       "dates": [],
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "name": "Copenhagen Jazz Festival",
       "ref_keys": [
         "0255d511df19",
         "0a6b63126c7f",
+        "0d24a29a2fcf",
         "32aebbc9c5ff",
         "405eb11cd6d7",
         "47df42a26d55",
@@ -598,7 +600,7 @@
       ],
       "sample": "Our Sunday services are also an integral part of the annual Copenhagen Jazz Festival. We welcome everyone equally, regardless of nationality, denomination, gender or sexuality. Pastor: Maria Fihl Music Morten Kjær – vokal Claus Waidtløw – tenorsax Olivier Antunes – piano 8 November 2026 1 pm – 2 pm ",
       "state": "pending",
-      "times_seen": 26,
+      "times_seen": 27,
       "venue": null
     },
     "coventry village's winter wonder holiday fest": {
@@ -3008,9 +3010,10 @@
     "spirit of brigid festival": {
       "dates": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-20",
       "name": "Spirit of Brigid Festival",
       "ref_keys": [
+        "7d5c574ece5c",
         "d8af3da5a89a"
       ],
       "referrers": [
@@ -3019,11 +3022,17 @@
           "start": "2027-01-30",
           "title": "SPIRIT OF BRIGID: Awakening Your Inner Storyteller – Storytelling workshop with Candlelit Tales",
           "url": "https://www.riverbank.ie/event/awakening-your-inner-storyteller/"
+        },
+        {
+          "source": "ics:riverbank-arts-centre-(newbridge,-ireland)",
+          "start": "2027-01-30",
+          "title": "SPIRIT OF BRIGID: Candlelit Tales – Goddesses of Spring",
+          "url": "https://www.riverbank.ie/event/spirit-of-brigid-candlelit-tales-goddesses-of-spring/"
         }
       ],
       "sample": "This event is part of Spirit of Brigid Festival 2027.",
       "state": "pending",
-      "times_seen": 1,
+      "times_seen": 2,
       "venue": null
     },
     "squirrel fest": {

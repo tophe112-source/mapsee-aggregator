@@ -43171,6 +43171,306 @@
         "lon": 2.1644091
       },
       "_metro": "Barcelona, Spain"
+    },
+    {
+      "name": "Museum de la Imaginación",
+      "category": "arts",
+      "_found": "osm:museum -> wix",
+      "listing": [
+        "https://www.museoimaginacion.com/event-list"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Museum de la Imaginación",
+        "address": "13 Calle Martínez Campos",
+        "postal_code": "29001",
+        "lat": 36.7152695,
+        "lon": -4.4235689
+      },
+      "_metro": "Malaga, Spain"
+    },
+    {
+      "name": "Schul- und Gemeindebibliothek Wila",
+      "category": "learning",
+      "_found": "osm:library -> wix",
+      "listing": [
+        "https://www.bibli-wila.ch/veranstaltungen"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Schul- und Gemeindebibliothek Wila",
+        "lat": 47.4229634,
+        "lon": 8.8468527
+      },
+      "_metro": "Zurich, Switzerland"
+    },
+    {
+      "name": "Centro de Estudos Espíritas Allan Kardec",
+      "category": "community",
+      "_found": "osm:place_of_worship -> wix",
+      "listing": [
+        "https://www.ceeak.ch/eventos"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Centro de Estudos Espíritas Allan Kardec",
+        "lat": 47.4960963,
+        "lon": 8.7498995
+      },
+      "_metro": "Zurich, Switzerland"
+    },
+    {
+      "name": "mille et deux feuilles",
+      "category": "learning",
+      "_found": "osm:books -> wix",
+      "listing": [
+        "https://www.1002f.ch/veranstaltungen"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/events/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "mille et deux feuilles",
+        "address": "6 Glasmalergasse",
+        "postal_code": "8004",
+        "lat": 47.3743798,
+        "lon": 8.5301477
+      },
+      "_metro": "Zurich, Switzerland"
+    },
+    {
+      "name": "Brauerei Oerlikon",
+      "category": "community",
+      "_found": "osm:bar -> wix",
+      "listing": [
+        "https://www.brauerei-oerlikon.ch/events"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Brauerei Oerlikon",
+        "address": "72 Thurgauerstrasse",
+        "city": "Zürich",
+        "postal_code": "8050",
+        "lat": 47.4180356,
+        "lon": 8.5546788
+      },
+      "_metro": "Zurich, Switzerland"
+    },
+    {
+      "name": "Quartiertreff Fluntern",
+      "category": "community",
+      "_found": "osm:events_venue -> wix",
+      "listing": [
+        "https://www.lokalfluntern.ch/programm"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Quartiertreff Fluntern",
+        "lat": 47.3792444,
+        "lon": 8.5542869
+      },
+      "_metro": "Zurich, Switzerland"
+    },
+    {
+      "name": "Internat der Tanz Akademie Zürich (taZ-Internat)",
+      "category": "fitness",
+      "_found": "osm:dance -> jsonld-event",
+      "listing": [
+        "https://www.zhdk.ch/veranstaltung/62481"
+      ],
+      "link_pattern": "https://www\\.zhdk\\.ch/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Internat der Tanz Akademie Zürich (taZ-Internat)",
+        "address": "26 Karl-Stauffer-Strasse",
+        "city": "Zürich",
+        "postal_code": "8008",
+        "country": "CH",
+        "lat": 47.354775,
+        "lon": 8.5728103
+      },
+      "_metro": "Zurich, Switzerland"
+    },
+    {
+      "name": "Centre Socioculturel Les Libellules",
+      "category": "community",
+      "_found": "osm:social_facility -> wix+jsonld-event",
+      "listing": [
+        "https://www.cscleslibellules.fr/agenda"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Centre Socioculturel Les Libellules",
+        "address": "228 Avenue des Alpes",
+        "city": "Gex",
+        "lat": 46.3341336,
+        "lon": 6.0643592
+      },
+      "_metro": "Geneva, Switzerland"
+    },
+    {
+      "name": "Jazz-Club Lörrach",
+      "category": "community",
+      "_found": "osm:clubhouse -> wix",
+      "listing": [
+        "https://www.jazztone.de/"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/events/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Jazz-Club Lörrach",
+        "lat": 47.6322291,
+        "lon": 7.6807954
+      },
+      "_metro": "Basel, Switzerland"
+    },
+    {
+      "name": "Kulturkirche Paulus",
+      "category": "community",
+      "_found": "osm:events_venue -> wix",
+      "listing": [
+        "https://www.kulturkirche-paulus.ch/veranstaltungen"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Kulturkirche Paulus",
+        "lat": 47.5517276,
+        "lon": 7.5782333
+      },
+      "_metro": "Basel, Switzerland"
+    },
+    {
+      "name": "The Beast Comedy Club",
+      "category": "theater",
+      "_found": "osm:theatre -> wix",
+      "listing": [
+        "https://www.thebeastbasel.com/"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details-registration/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "The Beast Comedy Club",
+        "address": "10 Pfluggässlein",
+        "city": "Basel",
+        "postal_code": "4001",
+        "lat": 47.5560556,
+        "lon": 7.5893072
+      },
+      "_metro": "Basel, Switzerland"
+    },
+    {
+      "name": "Nordstern",
+      "category": "music",
+      "_found": "osm:nightclub -> jsonld-event",
+      "listing": [
+        "https://www.nordstern.com:443/off-events"
+      ],
+      "link_pattern": "https://www\\.nordstern\\.com:443/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Nordstern",
+        "address": "19 Westquaistrasse",
+        "city": "Basel",
+        "postal_code": "4057",
+        "country": "CH",
+        "lat": 47.5837956,
+        "lon": 7.586816
+      },
+      "_metro": "Basel, Switzerland"
+    },
+    {
+      "name": "Fokusköniz",
+      "category": "community",
+      "_found": "osm:place_of_worship -> wix",
+      "listing": [
+        "https://www.fokus-gemeinde-koeniz.ch/veranstaltungen"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Fokusköniz",
+        "address": "5 Gartenstadtstrasse",
+        "city": "Köniz",
+        "postal_code": "3098",
+        "lat": 46.9259912,
+        "lon": 7.4153447
+      },
+      "_metro": "Bern, Switzerland"
+    },
+    {
+      "name": "Il Circolino",
+      "category": "community",
+      "_found": "osm:community_centre -> wix",
+      "listing": [
+        "https://www.ilcircolinobielbienne.ch/"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/dettagli-e-registrazioni/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Il Circolino",
+        "lat": 47.1426283,
+        "lon": 7.2466051,
+        "street_hint": "25 Rue Haute / Obergasse"
+      },
+      "_metro": "Bern, Switzerland"
+    },
+    {
+      "name": "MAF - Musée Artistes Femmes",
+      "category": "arts",
+      "_found": "osm:museum -> wix",
+      "listing": [
+        "https://www.le-maf.ch/agenda"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "MAF - Musée Artistes Femmes",
+        "address": "3 Rue de la Louve",
+        "city": "Lausanne",
+        "postal_code": "1003",
+        "lat": 46.5220089,
+        "lon": 6.6319393
+      },
+      "_metro": "Lausanne, Switzerland"
+    },
+    {
+      "name": "Molinari Art Center",
+      "category": "fitness",
+      "_found": "osm:dance -> wix",
+      "listing": [
+        "https://www.molinariartcenter.com/portfolio-1"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/dettagli-e-registrazioni/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Molinari Art Center",
+        "address": "51 Via Antonino Lo Surdo",
+        "city": "Roma",
+        "postal_code": "00146",
+        "lat": 41.8627405,
+        "lon": 12.470118
+      },
+      "_metro": "Rome, Italy"
     }
   ],
   "_not_included": {

@@ -51690,6 +51690,112 @@
         "lon": -3.6925429
       },
       "_metro": "Madrid, Spain"
+    },
+    {
+      "name": "Hermandad de la Salud",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe+jsonld-event+ics",
+      "base_url": "https://www.hermandaddelasalud.org",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Hermandad de la Salud",
+        "postal_code": "29009",
+        "lat": 36.7228434,
+        "lon": -4.4263518,
+        "street_hint": "5 Calle Trinidad"
+      },
+      "_metro": "Malaga, Spain"
+    },
+    {
+      "name": "Drachenbootclub Meilen",
+      "category": "community",
+      "_found": "osm:club -> tribe+jsonld-event",
+      "base_url": "https://drachenboot-meilen.ch",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Drachenbootclub Meilen",
+        "lat": 47.2667658,
+        "lon": 8.6498182
+      },
+      "_metro": "Zurich, Switzerland"
+    },
+    {
+      "name": "Schiessanlage Guldital",
+      "category": "fitness",
+      "_found": "osm:sports_centre -> tribe+my-calendar+jsonld-event+ics",
+      "base_url": "https://schuetzenverein-rickenbach.ch",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Schiessanlage Guldital",
+        "lat": 47.5594934,
+        "lon": 8.8060405
+      },
+      "_metro": "Zurich, Switzerland",
+      "crawl_delay": 10.0
+    },
+    {
+      "name": "Basilica parrocchiale dei Santi Pietro e Paolo",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe+jsonld-event+ics",
+      "base_url": "https://www.santipietroepaoloroma.it",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Basilica parrocchiale dei Santi Pietro e Paolo",
+        "lat": 41.833704,
+        "lon": 12.4593082
+      },
+      "_metro": "Rome, Italy"
+    },
+    {
+      "name": "Oratorio di San Francesco Saverio",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe+jsonld-event+ics",
+      "base_url": "https://caravita.org",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Oratorio di San Francesco Saverio",
+        "lat": 41.8991294,
+        "lon": 12.4807587
+      },
+      "_metro": "Rome, Italy"
+    },
+    {
+      "name": "Chiesa di Sant'Anselmo all'Aventino",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe",
+      "base_url": "https://www.collegiosantanselmo.com",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Chiesa di Sant'Anselmo all'Aventino",
+        "lat": 41.8821932,
+        "lon": 12.4779829
+      },
+      "_metro": "Rome, Italy",
+      "crawl_delay": 10.0
+    },
+    {
+      "name": "カルッツかわさき 川崎市スポーツ・文化総合センター",
+      "category": "theater",
+      "_found": "osm:theatre -> tribe+jsonld-event+ics",
+      "base_url": "https://culttz.city.kawasaki.jp",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "カルッツかわさき 川崎市スポーツ・文化総合センター",
+        "address": "4",
+        "city": "川崎市",
+        "region": "神奈川県",
+        "postal_code": "210-0011",
+        "lat": 35.5296175,
+        "lon": 139.7089254
+      },
+      "_metro": "Tokyo, Japan"
     }
   ],
   "_not_included": {

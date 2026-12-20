@@ -1,6 +1,6 @@
 {
  "civic": {
-  "country": "AT",
+  "country": "DK",
   "offset": 2140,
   "offsets": {
    "AE": 13,
@@ -10,7 +10,7 @@
    "CA": 249,
    "CH": 600,
    "DE": 307,
-   "DK": 0,
+   "DK": 120,
    "ES": 230,
    "FI": 800,
    "GB": 360,
@@ -248,14 +248,9 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 35,
-  "metro_key": "ES:Malaga",
-  "stuck": {
-   "ES:Malaga": {
-    "day": 20261219,
-    "n": 1
-   }
-  }
+  "metro": 49,
+  "metro_key": "JP:Kyoto",
+  "stuck": {}
  },
  "osm|community_centre,library": {
   "metro": 225,
@@ -269,21 +264,21 @@
  },
  "socrata": {
   "art events": 0,
-  "community events": 200,
-  "events": 1100,
+  "community events": 300,
+  "events": 1200,
   "farmers markets": 0,
   "festivals": 0,
   "fitness classes": 0,
   "library events": 0,
-  "library programs": 200,
-  "parks events": 0,
+  "library programs": 0,
+  "parks events": 100,
   "races permits": 0,
   "recreation classes": 0,
-  "recreation programs": 300,
+  "recreation programs": 400,
   "road races": 0,
-  "special events": 200,
-  "volunteer": 300,
-  "wellness programs": 500,
-  "youth programs": 100
+  "special events": 0,
+  "volunteer": 0,
+  "wellness programs": 0,
+  "youth programs": 200
  }
 }
