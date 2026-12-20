@@ -437,6 +437,23 @@ def _ts(value) -> str:
     return urllib.parse.quote(dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.%fZ"), safe="")
 
 
+def _group_row(rows_by_url, row):
+    """Consume one decoded row. Keep the original text only for guarded writes."""
+    if row.get("claimed_by"):
+        return
+    match = TICKETS_LINE.search(row.get("description") or "")
+    if not match:
+        return
+    url = match.group(1)
+    # Only meetup_cancelled_start can confirm a specific occurrence. Its
+    # PATCH compares the entire original description to protect edits.
+    # A loose hostname check keeps extra text on lookalikes, never drops
+    # it for a possible match, and avoids parsing every URL in the sweep.
+    if "meetup.com" not in url.lower():
+        row.pop("description")
+    rows_by_url[url].append(row)
+
+
 def collect(args):
     """Upcoming aggregator rows, grouped by the source URL that would prove them off."""
     now = time.time()
@@ -486,11 +503,7 @@ def collect(args):
                 break
             for row in batch:
                 scanned += 1
-                if row.get("claimed_by"):
-                    continue                       # the venue owns this listing
-                m = TICKETS_LINE.search(row.get("description") or "")
-                if m:
-                    rows_by_url[m.group(1)].append(row)
+                _group_row(rows_by_url, row)
             if len(batch) < PAGE:
                 break
             last = batch[-1]
@@ -578,11 +591,7 @@ def collect_standing(args, seen_ids):
                     continue                       # the window already has it
                 seen_ids.add(row.get("id"))
                 scanned += 1
-                if row.get("claimed_by"):
-                    continue                       # the venue owns this listing
-                m = TICKETS_LINE.search(row.get("description") or "")
-                if m:
-                    rows_by_url[m.group(1)].append(row)
+                _group_row(rows_by_url, row)
     except StandingWalkError as e:
         print(f"  standing slice {k}/{n}: {e}", file=sys.stderr)
         skipped.append(f"standing {k}/{n}")

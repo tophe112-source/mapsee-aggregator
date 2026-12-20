@@ -6994,5 +6994,272 @@
         "poster_image_url": "https://yorunoyo.yokohama/wp-content/themes/yorunoyo/assets/photo/web/kv26i.webp"
       }
     ]
+  },
+  {
+    "name": "¿Qué le pasó a la Navidad? (Bogotá 2026, 19:00)",
+    "title_prefix": "¿Qué le pasó a la Navidad? (19:00)",
+    "category": "kids",
+    "categories": [
+      "theater",
+      "community"
+    ],
+    "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-sur-de-bogota-en-navidad-obra-teatro-parque-el-tunal",
+    "timezone": "America/Bogota",
+    "season_start": "2026-12-20",
+    "season_end": "2026-12-23",
+    "days": "Sunday Monday Tuesday Wednesday",
+    "horizon_days": 14,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "COP"
+    },
+    "blurb": "Una niña busca la semilla de la Navidad en un barrio del sur de Bogotá. Disfruta en familia de acrobacias aéreas, proyecciones y música en vivo. Entrada libre hasta completar el aforo. Llega temprano. Los menores deben ir con un adulto responsable. No se admiten mascotas. La hora de fin es aproximada. Información de la Alcaldía Mayor de Bogotá (Bogota.gov.co).",
+    "_source": "https://bogota.gov.co/que-hacer/cultura/2026-12/recomendaciones-para-asistir-los-eventos-gratuitos-de-navidad-2026",
+    "_measured": "2026-12-20. Four remaining dates. Two dedicated city listings and the entry advisory agree on 19:00 and 21:00 despite the general festival page. The city gives no end time. The park address comes from https://bogota.gov.co/que-hacer/cultura/2026-12/asiste-planes-gratis-de-navidad-2026-en-parque-el-tunal-de-bogota . The city image returned an empty body in mobile Chrome on Mapsee.",
+    "sites": [
+      {
+        "name": "Parque Metropolitano El Tunal",
+        "address": "Calle 48C Sur #22-81, Tunjuelito",
+        "city": "Bogotá",
+        "region": "Bogotá D.C.",
+        "country": "Colombia",
+        "lat": 4.57189,
+        "lon": -74.13413,
+        "coords_exact": true,
+        "_coords": "Parque Metropolitano El Tunal, OpenStreetMap way 1377259992 via https://mapcarta.com/es/W1377259992 . Park pin, not a specific gate.",
+        "start": "19:00"
+      }
+    ]
+  },
+  {
+    "name": "¿Qué le pasó a la Navidad? (Bogotá 2026, 21:00)",
+    "title_prefix": "¿Qué le pasó a la Navidad? (21:00)",
+    "category": "kids",
+    "categories": [
+      "theater",
+      "community"
+    ],
+    "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-sur-de-bogota-en-navidad-obra-teatro-parque-el-tunal",
+    "timezone": "America/Bogota",
+    "season_start": "2026-12-20",
+    "season_end": "2026-12-23",
+    "days": "Sunday Monday Tuesday Wednesday",
+    "horizon_days": 14,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "COP"
+    },
+    "blurb": "Una niña busca la semilla de la Navidad en un barrio del sur de Bogotá. Disfruta en familia de acrobacias aéreas, proyecciones y música en vivo. Entrada libre hasta completar el aforo. Llega temprano. Los menores deben ir con un adulto responsable. No se admiten mascotas. La hora de fin es aproximada. Información de la Alcaldía Mayor de Bogotá (Bogota.gov.co).",
+    "_source": "https://bogota.gov.co/que-hacer/cultura/2026-12/recomendaciones-para-asistir-los-eventos-gratuitos-de-navidad-2026",
+    "_measured": "2026-12-20. Four remaining dates. Two dedicated city listings and the entry advisory agree on 19:00 and 21:00 despite the general festival page. The city gives no end time. The park address comes from https://bogota.gov.co/que-hacer/cultura/2026-12/asiste-planes-gratis-de-navidad-2026-en-parque-el-tunal-de-bogota . The city image returned an empty body in mobile Chrome on Mapsee.",
+    "sites": [
+      {
+        "name": "Parque Metropolitano El Tunal",
+        "address": "Calle 48C Sur #22-81, Tunjuelito",
+        "city": "Bogotá",
+        "region": "Bogotá D.C.",
+        "country": "Colombia",
+        "lat": 4.57189,
+        "lon": -74.13413,
+        "coords_exact": true,
+        "_coords": "Parque Metropolitano El Tunal, OpenStreetMap way 1377259992 via https://mapcarta.com/es/W1377259992 . Park pin, not a specific gate.",
+        "start": "21:00"
+      }
+    ]
+  },
+  {
+    "name": "Imaginaria, la ciudad que volvió a jugar (Bogotá 2026, 18:45)",
+    "title_prefix": "Imaginaria, la ciudad que volvió a jugar (18:45)",
+    "category": "kids",
+    "categories": [
+      "theater",
+      "community"
+    ],
+    "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/programacion-de-navidad-2026-en-la-plaza-de-bolivar-de-bogota",
+    "timezone": "America/Bogota",
+    "season_start": "2026-12-20",
+    "season_end": "2026-12-23",
+    "days": "Sunday Monday Tuesday Wednesday",
+    "horizon_days": 14,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "COP"
+    },
+    "blurb": "Sigue a Ítalo, un perro gigante de peluche que busca a su niño entre juguetes, acróbatas y proyecciones sobre el Palacio de Justicia. Entrada libre hasta completar el aforo. Llega temprano. Los menores deben ir con un adulto responsable. No se admiten mascotas. La hora de fin es aproximada. Información de la Alcaldía Mayor de Bogotá (Bogota.gov.co).",
+    "_source": "https://bogota.gov.co/que-hacer/cultura/2026-12/recomendaciones-para-asistir-los-eventos-gratuitos-de-navidad-2026",
+    "_measured": "2026-12-20. Four remaining dates. The city entry advisory, Dec 13 gallery and lead confirm all three sessions in 2026 despite a stale 2025 date in the footer. The city image returned an empty body in mobile Chrome on Mapsee.",
+    "sites": [
+      {
+        "name": "Plaza de Bolívar",
+        "address": "Carrera 7 #11-10, La Candelaria",
+        "city": "Bogotá",
+        "region": "Bogotá D.C.",
+        "country": "Colombia",
+        "lat": 4.59806,
+        "lon": -74.0758,
+        "coords_exact": true,
+        "_coords": "https://es.wikipedia.org/wiki/Plaza_de_Bol%C3%ADvar",
+        "start": "18:45",
+        "end": "19:25"
+      }
+    ],
+    "_artwork": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/fotos-asi-fue-inauguracion-de-imaginaria-y-quelec-navidad-es-cultura",
+    "_duration": "35–40 min estimate from https://revistasoyviajero.com/imaginaria-y-quelec-en-bogota-esta-noche-funciones-gratis-desde-las-seis-y-cuarenta-y-cinco/"
+  },
+  {
+    "name": "Imaginaria, la ciudad que volvió a jugar (Bogotá 2026, 20:00)",
+    "title_prefix": "Imaginaria, la ciudad que volvió a jugar (20:00)",
+    "category": "kids",
+    "categories": [
+      "theater",
+      "community"
+    ],
+    "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/programacion-de-navidad-2026-en-la-plaza-de-bolivar-de-bogota",
+    "timezone": "America/Bogota",
+    "season_start": "2026-12-20",
+    "season_end": "2026-12-23",
+    "days": "Sunday Monday Tuesday Wednesday",
+    "horizon_days": 14,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "COP"
+    },
+    "blurb": "Sigue a Ítalo, un perro gigante de peluche que busca a su niño entre juguetes, acróbatas y proyecciones sobre el Palacio de Justicia. Entrada libre hasta completar el aforo. Llega temprano. Los menores deben ir con un adulto responsable. No se admiten mascotas. La hora de fin es aproximada. Información de la Alcaldía Mayor de Bogotá (Bogota.gov.co).",
+    "_source": "https://bogota.gov.co/que-hacer/cultura/2026-12/recomendaciones-para-asistir-los-eventos-gratuitos-de-navidad-2026",
+    "_measured": "2026-12-20. Four remaining dates. The city entry advisory, Dec 13 gallery and lead confirm all three sessions in 2026 despite a stale 2025 date in the footer. The city image returned an empty body in mobile Chrome on Mapsee.",
+    "sites": [
+      {
+        "name": "Plaza de Bolívar",
+        "address": "Carrera 7 #11-10, La Candelaria",
+        "city": "Bogotá",
+        "region": "Bogotá D.C.",
+        "country": "Colombia",
+        "lat": 4.59806,
+        "lon": -74.0758,
+        "coords_exact": true,
+        "_coords": "https://es.wikipedia.org/wiki/Plaza_de_Bol%C3%ADvar",
+        "start": "20:00",
+        "end": "20:40"
+      }
+    ],
+    "_artwork": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/fotos-asi-fue-inauguracion-de-imaginaria-y-quelec-navidad-es-cultura",
+    "_duration": "35–40 min estimate from https://revistasoyviajero.com/imaginaria-y-quelec-en-bogota-esta-noche-funciones-gratis-desde-las-seis-y-cuarenta-y-cinco/"
+  },
+  {
+    "name": "Imaginaria, la ciudad que volvió a jugar (Bogotá 2026, 21:15)",
+    "title_prefix": "Imaginaria, la ciudad que volvió a jugar (21:15)",
+    "category": "kids",
+    "categories": [
+      "theater",
+      "community"
+    ],
+    "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/programacion-de-navidad-2026-en-la-plaza-de-bolivar-de-bogota",
+    "timezone": "America/Bogota",
+    "season_start": "2026-12-20",
+    "season_end": "2026-12-23",
+    "days": "Sunday Monday Tuesday Wednesday",
+    "horizon_days": 14,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "COP"
+    },
+    "blurb": "Sigue a Ítalo, un perro gigante de peluche que busca a su niño entre juguetes, acróbatas y proyecciones sobre el Palacio de Justicia. Entrada libre hasta completar el aforo. Llega temprano. Los menores deben ir con un adulto responsable. No se admiten mascotas. La hora de fin es aproximada. Información de la Alcaldía Mayor de Bogotá (Bogota.gov.co).",
+    "_source": "https://bogota.gov.co/que-hacer/cultura/2026-12/recomendaciones-para-asistir-los-eventos-gratuitos-de-navidad-2026",
+    "_measured": "2026-12-20. Four remaining dates. The city entry advisory, Dec 13 gallery and lead confirm all three sessions in 2026 despite a stale 2025 date in the footer. The city image returned an empty body in mobile Chrome on Mapsee.",
+    "sites": [
+      {
+        "name": "Plaza de Bolívar",
+        "address": "Carrera 7 #11-10, La Candelaria",
+        "city": "Bogotá",
+        "region": "Bogotá D.C.",
+        "country": "Colombia",
+        "lat": 4.59806,
+        "lon": -74.0758,
+        "coords_exact": true,
+        "_coords": "https://es.wikipedia.org/wiki/Plaza_de_Bol%C3%ADvar",
+        "start": "21:15",
+        "end": "21:55"
+      }
+    ],
+    "_artwork": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/fotos-asi-fue-inauguracion-de-imaginaria-y-quelec-navidad-es-cultura",
+    "_duration": "35–40 min estimate from https://revistasoyviajero.com/imaginaria-y-quelec-en-bogota-esta-noche-funciones-gratis-desde-las-seis-y-cuarenta-y-cinco/"
+  },
+  {
+    "name": "Quelec y la semilla del futuro (Bogotá 2026, 19:00)",
+    "title_prefix": "Quelec y la semilla del futuro (19:00)",
+    "category": "kids",
+    "categories": [
+      "theater",
+      "community"
+    ],
+    "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-de-navidad-2026-en-plaza-cultural-la-santama-de-bogota",
+    "timezone": "America/Bogota",
+    "season_start": "2026-12-20",
+    "season_end": "2026-12-23",
+    "days": "Sunday Monday Tuesday Wednesday",
+    "horizon_days": 14,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "COP"
+    },
+    "blurb": "Quelec y su abuela buscan devolverle la luz a su ciudad. La obra reúne a bailarines y acróbatas con una orquesta sinfónica y un coro en vivo. Entrada libre hasta completar el aforo. Llega temprano. Los menores deben ir con un adulto responsable. No se admiten mascotas. La hora de fin es aproximada. Información de la Alcaldía Mayor de Bogotá (Bogota.gov.co).",
+    "_source": "https://bogota.gov.co/que-hacer/cultura/2026-12/recomendaciones-para-asistir-los-eventos-gratuitos-de-navidad-2026",
+    "_measured": "2026-12-20. Four remaining dates. Two sessions per night. Dec 13 gallery shows the 2026 production. Rejected the listing header showing 2025. The city image returned an empty body in mobile Chrome on Mapsee.",
+    "sites": [
+      {
+        "name": "Plaza Cultural La Santamaría",
+        "address": "Carrera 6 #26-50, San Diego",
+        "city": "Bogotá",
+        "region": "Bogotá D.C.",
+        "country": "Colombia",
+        "lat": 4.613047,
+        "lon": -74.068056,
+        "coords_exact": true,
+        "_coords": "https://es.wikipedia.org/wiki/Plaza_Cultural_la_Santamar%C3%ADa",
+        "start": "19:00",
+        "end": "19:40"
+      }
+    ],
+    "_artwork": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/fotos-asi-fue-inauguracion-de-imaginaria-y-quelec-navidad-es-cultura",
+    "_duration": "35–40 min estimate from https://revistasoyviajero.com/imaginaria-y-quelec-en-bogota-esta-noche-funciones-gratis-desde-las-seis-y-cuarenta-y-cinco/"
+  },
+  {
+    "name": "Quelec y la semilla del futuro (Bogotá 2026, 21:00)",
+    "title_prefix": "Quelec y la semilla del futuro (21:00)",
+    "category": "kids",
+    "categories": [
+      "theater",
+      "community"
+    ],
+    "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-de-navidad-2026-en-plaza-cultural-la-santama-de-bogota",
+    "timezone": "America/Bogota",
+    "season_start": "2026-12-20",
+    "season_end": "2026-12-23",
+    "days": "Sunday Monday Tuesday Wednesday",
+    "horizon_days": 14,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "COP"
+    },
+    "blurb": "Quelec y su abuela buscan devolverle la luz a su ciudad. La obra reúne a bailarines y acróbatas con una orquesta sinfónica y un coro en vivo. Entrada libre hasta completar el aforo. Llega temprano. Los menores deben ir con un adulto responsable. No se admiten mascotas. La hora de fin es aproximada. Información de la Alcaldía Mayor de Bogotá (Bogota.gov.co).",
+    "_source": "https://bogota.gov.co/que-hacer/cultura/2026-12/recomendaciones-para-asistir-los-eventos-gratuitos-de-navidad-2026",
+    "_measured": "2026-12-20. Four remaining dates. Two sessions per night. Dec 13 gallery shows the 2026 production. Rejected the listing header showing 2025. The city image returned an empty body in mobile Chrome on Mapsee.",
+    "sites": [
+      {
+        "name": "Plaza Cultural La Santamaría",
+        "address": "Carrera 6 #26-50, San Diego",
+        "city": "Bogotá",
+        "region": "Bogotá D.C.",
+        "country": "Colombia",
+        "lat": 4.613047,
+        "lon": -74.068056,
+        "coords_exact": true,
+        "_coords": "https://es.wikipedia.org/wiki/Plaza_Cultural_la_Santamar%C3%ADa",
+        "start": "21:00",
+        "end": "21:40"
+      }
+    ],
+    "_artwork": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/fotos-asi-fue-inauguracion-de-imaginaria-y-quelec-navidad-es-cultura",
+    "_duration": "35–40 min estimate from https://revistasoyviajero.com/imaginaria-y-quelec-en-bogota-esta-noche-funciones-gratis-desde-las-seis-y-cuarenta-y-cinco/"
   }
 ]

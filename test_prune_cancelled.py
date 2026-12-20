@@ -193,6 +193,13 @@ check("...and nothing else (started, beyond the horizon, hidden, community, priv
       sorted(set(got) - set(eligible)), [])
 check("scanned counts the claimed row and the row with no link as read", scanned, len(eligible) + 2)
 check("no window was skipped", skipped, [])
+check("discard the blurb after grouping ordinary links",
+      any("description" in r for group in by_url.values() for r in group), False)
+meetup_link = "https://WWW.Meetup.com/en-US/club/events/123/"
+original = row(57, 1, meetup_link)
+PRUNE._group_row(by_url, dict(original))
+check("a localized Meetup URL keeps the full description for the edit guard",
+      by_url[meetup_link], [original])
 listing = [p for m, p, _b, _pr in db.calls if m == "GET"]
 check("no request carries offset=", [p for p in listing if "offset=" in p], [])
 check("no request carries count=", [p for p in listing if "count=" in p], [])

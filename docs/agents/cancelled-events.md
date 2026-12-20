@@ -3,6 +3,16 @@
 > Part of mapsee-aggregator's agent notes — see `AGENTS.md` for the map. Read this file when the bug is about: an event on the map that is not happening, a source that says cancelled and a row that does not, what counts as evidence before a row comes off the map.
 > Every note below was measured before it was written; keep the numbers when you edit.
 
+- **Only Meetup needs the original description after URL grouping (December 20, 2026).**
+  Keep that text for the check against concurrent edits when marking a
+  specific occurrence cancelled. Other probes only need the extracted URL,
+  ID, start and title. Replaying 40,000 synthetic linked rows based on 917
+  saved records, including 8,000 Meetup links, took 39.60 MiB peak traced
+  Python allocations during collection, down from 111.51 MiB. All 21,334
+  URL groups, probe order, occurrence guards and far index matched. Database
+  transfer is unchanged. The Sunday run before this change read 232.2 MB
+  compressed from REST and 32,540,113 publisher bytes for 119,361,713 scanned.
+
 - **Bound compressed publisher pages twice (December 19, 2026).** The
   cancellation checker reads at most 600,000 bytes on the wire and scans
   at most 600,000 decoded bytes. A status found at the limit cannot hide

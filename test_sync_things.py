@@ -370,6 +370,59 @@ class ThingsTest(unittest.TestCase):
         self.assertEqual(reader.probe([doc], cache), "verified")
         self.assertEqual(reader.probe([dict(doc, sha256="a" * 64)], cache), "changed")
 
+    @patch("mapsee_sync_things.time.sleep")
+    def test_voucher_tracks_one_program_across_nurseries(self, sleep):
+        self.source = copy.deepcopy(next(s for s in ROUNDS if s["source_url"] == things.NURSERIES))
+        now = things.instant(self.source["application_start"])
+        docs = self.source["documents"]
+        reader = things.Publisher()
+        reader.robots.check = Mock(return_value=dict(status="ok", allowed=True, crawl_delay=0))
+        offer = b"one free native plant voucher. Apply online. Pine Rivers."
+        docs[0]["sha256"] = hashlib.sha256(offer).hexdigest()
+        body = b"<!--normalTemplateStart-->" + offer + b"<!--normalTemplateEnd--></html>"
+        response = SimpleNamespace(status_code=200, content=body)
+        reader.get = Mock(return_value=response)
+
+        def probe():
+            return reader.probe(docs)
+
+        self.assertEqual(probe(), "verified")
+        self.assertEqual(self.run_check(probe(), now)["add"], 1)
+        listing, = self.rows.values()
+        self.assertEqual((listing["kind"], listing["price_cents"], listing["currency"]), ("give", 0, "AUD"))
+        response.content = b"<script>analytics()</script>" + body
+        self.assertEqual(self.run_check(probe(), now)["add"], 0)
+        self.assertEqual(self.calls, ["GET"])
+        for incomplete in (body[:-10], body + body, b"maintenance"):
+            response.content = incomplete
+            self.assertEqual(probe(), "deferred")
+            self.assertEqual(self.run_check(probe(), now), {})
+            self.assertEqual(self.calls, [])
+        for changed in (body.replace(b"one free", b"no free"),
+                        body.replace(b"Pine Rivers", b"Closed"), body.replace(offer, b"")):
+            response.content = changed
+            self.assertEqual(probe(), "changed")
+        self.assertEqual(self.run_check(probe(), now)["hold"], 1)
+        self.assertEqual(listing["status"], "available")
+        self.assertEqual(things.instant(listing["expires_at"]), now)
+        response.status_code = 503
+        self.assertEqual(probe(), "deferred")
+        response.status_code = 410
+        self.assertEqual(self.run_check(probe(), now)["close"], 1)
+        self.assertEqual(self.run_check("verified", now)["renew"], 0)
+        self.assertEqual(listing["status"], "closed")
+
+    def test_voucher_cannot_become_a_shop_or_crawl_the_application(self):
+        src = next(s for s in ROUNDS if s["source_url"] == things.NURSERIES)
+        item, = src["items"]
+        for items in ([dict(item, price_cents=1)], [dict(item, id="tree")], [item, item]):
+            with self.assertRaises(ValueError):
+                things.records(dict(src, items=items))
+        with self.assertRaises(ValueError):
+            things.records(dict(src, source_license_url=things.POLICY))
+        with self.assertRaises(ValueError):
+            things.Publisher().get(things.NURSERIES + "/apply")
+
     @patch("mapsee_sync_things.MAX_BYTES", 256)
     def test_publisher_gzip_bounds_and_accounting(self):
         reader = things.Publisher()

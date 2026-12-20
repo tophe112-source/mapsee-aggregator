@@ -34,10 +34,29 @@ BOARD = AKISHIMA + "kurashi/sumai/1001857.html"
 BOARD_POLICY = AKISHIMA + "about/1006647.html"
 CARDS = {AKISHIMA + f"kurashi/sumai/1001689/1001744/{number}.html": number
          for number in ("1001745", "1001746")}
+MORETON = "https://www.moretonbay.qld.gov.au/"
+NURSERIES = MORETON + "Services/Environment/Community-Nurseries"
+NURSERIES_POLICY = MORETON + "Council/Governance/Copyright"
 UA = "MapseeAggregator/1.0 (+https://mapsee.me; events@mapsee.me) Things"
 LEASE = timedelta(hours=48)
 RENEW = timedelta(hours=24)
 MAX_BYTES = 2_000_000
+
+
+def voucher_status(body, doc):
+    """Check the whole council offer including eligibility, application and pickup sites."""
+    # The surrounding page includes a different telemetry script on every
+    # request. The council confirms a voucher, never individual plant stock.
+    start, end = b"<!--normalTemplateStart-->", b"<!--normalTemplateEnd-->"
+    if body.count(start) != 1 or body.count(end) != 1 or b"</html>" not in body:
+        return "deferred"
+    content, marker, tail = body.partition(start)[2].partition(end)
+    if not marker or b"</html>" not in tail:
+        return "deferred"
+    if (b"free native plant voucher" not in content
+            or hashlib.sha256(content).hexdigest() != doc["sha256"]):
+        return "changed"
+    return "verified"
 
 
 def card_stock(body, doc):
@@ -117,12 +136,13 @@ class Publisher:
 
     def get(self, url, timeout=8, allow_redirects=False, headers=None):
         host = urlsplit(url).netloc
-        if (not (url.startswith(CITY) or url in (BOARD, AKISHIMA + "robots.txt") or url in CARDS)
+        moreton = url in (NURSERIES, MORETON + "robots.txt")
+        if (not (url.startswith(CITY) or url in (BOARD, AKISHIMA + "robots.txt") or url in CARDS or moreton)
                 or host in self.blocked):
             raise ValueError("unapproved URL or publisher refused requests")
         self.requests += 1
         req = Request(url, headers={"User-Agent": UA, **(headers or {})})
-        if url == BOARD or url in CARDS:
+        if url == BOARD or url in CARDS or moreton:
             req.add_header(*ACCEPT_GZIP)
         try:
             with self.opener.open(req, timeout=timeout) as response:
@@ -189,6 +209,8 @@ class Publisher:
             return board_offers(body, doc)
         if url in CARDS:
             return card_stock(body, doc)
+        if url == NURSERIES:
+            return voucher_status(body, doc)
         if url.endswith(".pdf"):
             if not body.startswith(b"%PDF-") or b"%%EOF" not in body[-1024:]:
                 return "deferred"
@@ -213,7 +235,13 @@ def records(source):
             or not all(len(d["sha256"]) == 64 for d in docs)
             or not 1 <= len(source["items"]) <= 40):
         raise ValueError("check reviewed round and evidence")
-    if source["source_url"] in CARDS:
+    if source["source_url"] == NURSERIES:
+        if (len(docs) != 1 or source["source_license_url"] != NURSERIES_POLICY
+                or len(source["items"]) != 1 or source["currency"] != "AUD"
+                or source["items"][0]["id"] != "native-plant-voucher"
+                or source["items"][0]["price_cents"] != 0):
+            raise ValueError("check Moreton Bay voucher evidence")
+    elif source["source_url"] in CARDS:
         if (len(docs) != 1 or source["source_license_url"] != BOARD_POLICY
                 or len(docs[0]["rules_sha256"]) != 64 or len(source["items"]) != 1
                 or source["items"][0]["id"] != CARDS[source["source_url"]]
@@ -255,7 +283,8 @@ def records(source):
             kind="give" if price == 0 else "sell", price_cents=price, currency=source["currency"],
             title=item["title"], category=item["category"], condition=None,
             description=item["details"] + "\n" + source["notes"],
-            place_name=source["source_name"] + "（" + pickup["address"] + "）",
+            place_name=(pickup["address"] if source["source_url"] == NURSERIES
+                        else source["source_name"] + "（" + pickup["address"] + "）"),
             lat=pickup["lat"], lon=pickup["lon"])
     return result
 

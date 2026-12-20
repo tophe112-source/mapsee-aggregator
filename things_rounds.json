@@ -451,5 +451,177 @@
         "details": "横浜市泉区のマスコット「いっずん」のキッズTシャツ。税込1,400円。"
       }
     ]
+  },
+  {
+    "source_url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/kasen-gesuido/gesuido/koho/manholecard.html",
+    "source_name": "横浜市 駅観光案内所",
+    "source_license_url": "https://www.city.yokohama.lg.jp/aboutweb/sitepolicy.html",
+    "application_start": "2026-12-17T10:17:00+09:00",
+    "expires_at": "2026-12-28T08:00:00Z",
+    "edition": "yokohama-station-cards",
+    "currency": "JPY",
+    "notes": "10時〜17時、土日も配布。無料、本人が窓口で1枚受け取れます。すでに受け取った方はご遠慮ください。予約・郵送はできません。出発前に市の配布情報をご確認ください。\n横浜市のマンホールカード配布案内と下水道広報プラットホームの配布ルールをもとにMapseeが編集。",
+    "documents": [
+      {
+        "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/kasen-gesuido/gesuido/koho/manholecard.html",
+        "sha256": "a03112e9c46818e39277c9e346658bb8a79aaf78d32084e604d8659f96f47d6e",
+        "etag": "\"b273-66295569acb8a\""
+      },
+      {
+        "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/kasen-gesuido/gesuido/koho/designmanhole.html",
+        "sha256": "a465ccc827d43b111f80854aaa94a5dcf509ad1b9d3fc7517934aef8ce088fa5",
+        "etag": "\"ea0b-662ca251978be\""
+      }
+    ],
+    "items": [
+      {
+        "id": "a001",
+        "title": "横浜市 マンホールカード（ベイブリッジ柄）",
+        "price_cents": 0,
+        "category": "general",
+        "details": "横浜駅観光案内所で受け取れる横浜市のコレクションカード。",
+        "address": "横浜市西区南幸1-1-1 横浜駅西口 JR横浜タワー2階アトリウム",
+        "lat": 35.467,
+        "lon": 139.622
+      },
+      {
+        "id": "d001",
+        "title": "横浜市 マンホールカード（だいちゃん柄）",
+        "price_cents": 0,
+        "category": "general",
+        "details": "桜木町駅観光案内所で受け取れる横浜市のコレクションカード。",
+        "address": "横浜市中区桜木町1-1 JR桜木町駅南改札正面",
+        "lat": 35.451,
+        "lon": 139.631
+      }
+    ]
+  },
+  {
+    "source_name": "横浜市役所 市政刊行物・グッズ販売コーナー",
+    "lat": 35.45,
+    "lon": 139.634,
+    "address": "横浜市中区本町6-50-10 3階",
+    "currency": "JPY",
+    "expires_at": "2026-12-28T08:00:00Z",
+    "source_url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/gaiyo/shishiryo/shuppan/shi-2/hanpu_ichiran.html",
+    "source_license_url": "https://www.city.yokohama.lg.jp/aboutweb/sitepolicy.html",
+    "edition": "yokohama-history-publications",
+    "application_start": "2026-12-18T14:31:00+09:00",
+    "notes": "横浜市役所3階の市政刊行物・グッズ販売コーナーで購入できます。市史資料室での販売はありません。土日祝・12月29日〜1月3日は閉庁です。来庁前に売り場へ在庫と販売時間をご確認ください。\n横浜市「有償刊行物一覧」と横浜市史資料室の頒布価格一覧をもとにMapseeが編集。",
+    "documents": [
+      {
+        "url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/gaiyo/shishiryo/shuppan/shi-2/hanpu_ichiran.html",
+        "sha256": "ba92e98e06cf6b557d21f2c17921ee7342c8b0044de5cb838bc0527dcaf329eb",
+        "etag": "\"be09-662bad9eb2e9e\""
+      },
+      {
+        "url": "https://www.city.yokohama.lg.jp/city-info/gyosei-kansa/joho/shiminjoho/corner/yu2.html",
+        "sha256": "40d8f8beb3e1226c798a1f88b43768c057e620b0763d2402d715aa45ca0b50ea",
+        "etag": "\"203b0-662e1cfb6a362\""
+      },
+      {
+        "url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/gaiyo/shishiryo/shuppan/shi-2/hanpu_ichiran.files/0006_20230531.pdf",
+        "sha256": "4f82ed9aa0c2d6dd69bb60a46ce76e4ddd9e3388df4845b469eb00a8512c5633",
+        "etag": "\"22bea-5fcf7c615ea80\""
+      },
+      {
+        "url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/gaiyo/shishiryo/shuppan/shi-2/hanpu_ichiran.files/0009_20230531.pdf",
+        "sha256": "78825094fd4a912bf7e78d38f985b581bd697bd9ab8257f2df9b008bd6a6fa8c",
+        "etag": "\"229cf-5fcf7d0843440\""
+      }
+    ],
+    "items": [
+      {
+        "id": "journal-7",
+        "title": "市史研究よこはま 第7号",
+        "category": "books",
+        "price_cents": 70000,
+        "details": "横浜の郷土史に関する刊行物。1994年3月発行。税込700円。"
+      },
+      {
+        "id": "journal-8",
+        "title": "市史研究よこはま 第8号",
+        "category": "books",
+        "price_cents": 70000,
+        "details": "横浜の郷土史に関する刊行物。1995年3月発行。税込700円。"
+      },
+      {
+        "id": "journal-10",
+        "title": "市史研究よこはま 第10号",
+        "category": "books",
+        "price_cents": 70000,
+        "details": "横浜の郷土史に関する刊行物。1997年7月発行。税込700円。"
+      },
+      {
+        "id": "journal-11",
+        "title": "市史研究よこはま 第11号",
+        "category": "books",
+        "price_cents": 70000,
+        "details": "横浜の郷土史に関する刊行物。1999年2月発行。税込700円。"
+      },
+      {
+        "id": "journal-12",
+        "title": "市史研究よこはま 第12号",
+        "category": "books",
+        "price_cents": 75000,
+        "details": "横浜の郷土史に関する刊行物。2000年3月発行。税込750円。"
+      },
+      {
+        "id": "journal-13",
+        "title": "市史研究よこはま 第13号",
+        "category": "books",
+        "price_cents": 75000,
+        "details": "横浜の郷土史に関する刊行物。2001年3月発行。税込750円。"
+      },
+      {
+        "id": "journal-14",
+        "title": "市史研究よこはま 第14号",
+        "category": "books",
+        "price_cents": 80000,
+        "details": "横浜の郷土史に関する刊行物。2002年3月発行。税込800円。"
+      },
+      {
+        "id": "journal-15",
+        "title": "市史研究よこはま 第15号",
+        "category": "books",
+        "price_cents": 90000,
+        "details": "横浜の郷土史に関する刊行物。2003年3月発行。税込900円。"
+      },
+      {
+        "id": "directory-12",
+        "title": "横浜市史資料所在目録 第12集",
+        "category": "books",
+        "price_cents": 180000,
+        "details": "横浜の郷土史に関する刊行物。2003年3月発行。税込1,800円。"
+      }
+    ]
+  },
+  {
+    "source_name": "Moreton Bay City Council",
+    "source_url": "https://www.moretonbay.qld.gov.au/Services/Environment/Community-Nurseries",
+    "source_license_url": "https://www.moretonbay.qld.gov.au/Council/Governance/Copyright",
+    "application_start": "2026-12-21T03:00:00+10:00",
+    "expires_at": "2026-12-24T12:00:00+10:00",
+    "edition": "2026-27",
+    "currency": "AUD",
+    "notes": "Check stock with the nursery before travelling. Sizes and varieties depend on supply.\nAdapted by Mapsee from © Moreton Bay City Council 2024, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "documents": [
+      {
+        "url": "https://www.moretonbay.qld.gov.au/Services/Environment/Community-Nurseries",
+        "sha256": "efa1653ba489917de8aaf9c4751be412f96c331e041f2527996a854bfd9c24b2"
+      }
+    ],
+    "items": [
+      {
+        "id": "native-plant-voucher",
+        "title": "Free native plant voucher for Moreton Bay property owners",
+        "category": "garden",
+        "price_cents": 0,
+        "details": "Moreton Bay residential property owners can apply to the council for one voucher per financial year. Redeem it at a participating nursery for four tube plants, two medium plants or one large plant. Pine Rivers is one pickup option. It closes for the holidays at noon on 24 December.",
+        "address": "Pine Rivers Community Nursery, 15 Bunya Pine Court, Eatons Hill QLD",
+        "lat": -27.346,
+        "lon": 152.942
+      }
+    ]
   }
 ]

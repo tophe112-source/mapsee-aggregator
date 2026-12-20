@@ -1,5 +1,29 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **One Moreton Bay voucher covers four nurseries (December 20, 2026).**
+  Keep one ID for the financial year. Check the council's whole offer
+  between the two normalTemplate markers. Two full pages differed only
+  in a telemetry script. A changed offer pauses the listing. An incomplete
+  page cannot renew it. The December 24 noon AEST cutoff protects the
+  Pine Rivers holiday closure. Recheck January 5 before extending it.
+  This is a voucher for eligible owners, with no live plant counts.
+
+  Two free Yokohama station cards and nine ¥700–1,800 publications also
+  passed. The book prices matched the municipal catalog and the edition
+  tables. Check again before December 28 at 17:00 JST. Six conditional
+  reads gave six 304s and the Izumi catalog is shared. The complete
+  43-listing dry run used 22 publisher requests and 126,869 body bytes,
+  including robots, versus 15 requests and 29,874 bytes for 31 listings
+  that morning. The twelve additions replayed without writes and each
+  opened at 360 or 390 pixels with its source link and no contact button.
+
+- **Verify event artwork in the actual mobile page (December 20, 2026).**
+  Bogotá's three city images returned 580,527–875,864 bytes with a Mapsee
+  referrer but zero bytes in Chrome on the event pages. Omit them until
+  an authorized working flyer is available. The three Nearby windows
+  went from zero to 28 free performances across December 20–23. Keep the
+  seven nightly start times distinct. Replay found 28 identical rows.
+
 - **One Yokohama notice covers seven free pickup desks (December 19, 2026).**
   Keep the building number in each item's ID and its public address and
   coordinates together. Review the first edition again by Dec 23 JST before
