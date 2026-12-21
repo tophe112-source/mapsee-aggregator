@@ -82016,5 +82016,45 @@
     "geocode_suffix": ", Prévessin-Moëns",
     "limit": 300,
     "_metro": "Geneva, Switzerland"
+  },
+  {
+    "name": "Krumulus",
+    "category": "learning",
+    "_found": "osm:books -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/ubfnfpi235kvugdc76uht9usdo%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Berlin",
+    "limit": 300,
+    "_metro": "Berlin, Germany"
+  },
+  {
+    "name": "Deutsche Nationalbibliothek",
+    "category": "learning",
+    "_found": "osm:library -> ics",
+    "url": "https://www.dnb.de/DE/Kulturell/Veranstaltungskalender/BenutzungseinfuehrungF/20261222BenutzungseinfuehrungF_event.ics?view=dnbwebicsdownload",
+    "geocode_suffix": ", Frankfurt am Main",
+    "limit": 300,
+    "venue": {
+      "name": "Deutsche Nationalbibliothek",
+      "city": "Frankfurt am Main",
+      "postal_code": "60322",
+      "lat": 50.1312059,
+      "lon": 8.6832855,
+      "street_hint": "1 Adickesallee",
+      "aliases": [
+        "DNB"
+      ],
+      "pin_unnamed": false
+    },
+    "_metro": "Frankfurt, Germany",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "CVJM",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c_371872941df2450d7c473cb508b0d8a055055e6312a19ecd4d80a8a22de5bea9%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Frankfurt am Main",
+    "limit": 300,
+    "_metro": "Frankfurt, Germany"
   }
 ]

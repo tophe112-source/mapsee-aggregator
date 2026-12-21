@@ -51796,6 +51796,58 @@
         "lon": 139.7089254
       },
       "_metro": "Tokyo, Japan"
+    },
+    {
+      "name": "Rugbyclub de Oysters",
+      "category": "community",
+      "_found": "osm:club -> tribe+jsonld-event+ics",
+      "base_url": "https://oysters.nl",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Rugbyclub de Oysters",
+        "address": "2 Scheibaan",
+        "city": "Oisterwijk",
+        "postal_code": "5062TN",
+        "lat": 51.576201,
+        "lon": 5.2238736
+      },
+      "_metro": "Eindhoven, Netherlands"
+    },
+    {
+      "name": "Ale-Mania",
+      "category": "food",
+      "_found": "osm:brewery -> tribe+jsonld-event+ics",
+      "base_url": "https://www.alemaniabonn.de",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Ale-Mania",
+        "address": "10 Alaunbachweg",
+        "city": "Bonn",
+        "postal_code": "53229",
+        "country": "DE",
+        "lat": 50.7414306,
+        "lon": 7.1557548
+      },
+      "_metro": "Cologne, Germany"
+    },
+    {
+      "name": "Mondorfer Treff - Begegnungsstätte des VFSSN",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe+jsonld-event+ics",
+      "base_url": "https://senioren-in-niederkassel-foerdern.de",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Mondorfer Treff - Begegnungsstätte des VFSSN",
+        "city": "Niederkassel",
+        "postal_code": "53859",
+        "lat": 50.7739412,
+        "lon": 7.0775208,
+        "street_hint": "45 Meindorfer Straße"
+      },
+      "_metro": "Cologne, Germany"
     }
   ],
   "_not_included": {

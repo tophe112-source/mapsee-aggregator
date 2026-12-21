@@ -43471,6 +43471,30 @@
         "lon": 12.470118
       },
       "_metro": "Rome, Italy"
+    },
+    {
+      "name": "KulturMarktHalle",
+      "category": "community",
+      "_found": "osm:community_centre -> wix",
+      "listing": [
+        "https://www.kulturmarkthalle.berlin/programm"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "KulturMarktHalle",
+        "city": "Berlin",
+        "postal_code": "10409",
+        "country": "DE",
+        "lat": 52.5397596,
+        "lon": 13.4523794,
+        "street_hint": "93 Hanns-Eisler-Straße",
+        "aliases": [
+          "KMH"
+        ]
+      },
+      "_metro": "Berlin, Germany"
     }
   ],
   "_not_included": {
