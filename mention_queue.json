@@ -1828,7 +1828,7 @@
     "midsumma festival": {
       "dates": [],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "name": "Midsumma Festival",
       "ref_keys": [
         "024779cc1943",
@@ -1877,6 +1877,8 @@
         "6beca849186f",
         "6ddc3d7b48c5",
         "7064e1d7ca75",
+        "71f88ceed35a",
+        "7991231e6adb",
         "7f570c3b010c",
         "821284e296ed",
         "83739dddfea9",
@@ -1957,7 +1959,7 @@
       ],
       "sample": "Queer Archives and Thorne Harbour Health for a vibrant journey through St Kilda’s LGBTQIA+ history as part of Midsumma Festival! Guided by a fabulous local queer historian Nick Henderson, this immersive walking tour explores the landmarks, venues, and stories that shaped St Kilda’s queer",
       "state": "covered",
-      "times_seen": 91,
+      "times_seen": 93,
       "venue": null
     },
     "mister rogers week": {
