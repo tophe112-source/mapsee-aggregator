@@ -1,6 +1,6 @@
 {
  "civic": {
-  "country": "SE",
+  "country": "NZ",
   "offset": 2140,
   "offsets": {
    "AE": 13,
@@ -25,11 +25,11 @@
    "MY": 47,
    "NL": 360,
    "NO": 413,
-   "NZ": 0,
+   "NZ": 120,
    "PT": 480,
    "SE": 240,
    "SI": 292,
-   "US": 2719,
+   "US": 2730,
    "ZA": 400
   },
   "visited": [
@@ -248,9 +248,14 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 119,
-  "metro_key": "DE:Frankfurt",
-  "stuck": {}
+  "metro": 128,
+  "metro_key": "DE:Nuremberg",
+  "stuck": {
+   "DE:Nuremberg": {
+    "day": 20261222,
+    "n": 1
+   }
+  }
  },
  "osm|community_centre,library": {
   "metro": 225,
@@ -264,21 +269,21 @@
  },
  "socrata": {
   "art events": 0,
-  "community events": 400,
-  "events": 1300,
+  "community events": 0,
+  "events": 0,
   "farmers markets": 0,
   "festivals": 0,
   "fitness classes": 0,
   "library events": 0,
-  "library programs": 100,
-  "parks events": 0,
+  "library programs": 200,
+  "parks events": 100,
   "races permits": 0,
   "recreation classes": 0,
-  "recreation programs": 0,
+  "recreation programs": 100,
   "road races": 0,
-  "special events": 100,
-  "volunteer": 100,
-  "wellness programs": 100,
-  "youth programs": 0
+  "special events": 200,
+  "volunteer": 200,
+  "wellness programs": 200,
+  "youth programs": 100
  }
 }

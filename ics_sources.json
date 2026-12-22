@@ -82056,5 +82056,55 @@
     "geocode_suffix": ", Frankfurt am Main",
     "limit": 300,
     "_metro": "Frankfurt, Germany"
+  },
+  {
+    "name": "Shorewood — Main Calendar",
+    "category": "community",
+    "url": "https://www.ci.shorewood.mn.us/common/modules/iCalendar/iCalendar.aspx?catID=27&feed=calendar",
+    "geocode_suffix": ", Shorewood, Minnesota",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Main Calendar]",
+    "_metro": "Shorewood, Minnesota",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Charlestown — Main Calendar",
+    "category": "community",
+    "url": "https://www.cityofcharlestown.com/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+    "geocode_suffix": ", Charlestown, Indiana",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Main Calendar]",
+    "_metro": "Charlestown, Indiana",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Brevard — City Holidays",
+    "category": "community",
+    "url": "https://www.cityofbrevard.com/common/modules/iCalendar/iCalendar.aspx?catID=29&feed=calendar",
+    "geocode_suffix": ", Brevard, North Carolina",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[City Holidays]",
+    "_metro": "Brevard, North Carolina",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Brevard — Meet the Mayor",
+    "category": "community",
+    "url": "https://www.cityofbrevard.com/common/modules/iCalendar/iCalendar.aspx?catID=31&feed=calendar",
+    "geocode_suffix": ", Brevard, North Carolina",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Meet the Mayor]",
+    "_metro": "Brevard, North Carolina",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Brevard — Misc",
+    "category": "community",
+    "url": "https://www.cityofbrevard.com/common/modules/iCalendar/iCalendar.aspx?catID=32&feed=calendar",
+    "geocode_suffix": ", Brevard, North Carolina",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Misc]",
+    "_metro": "Brevard, North Carolina",
+    "crawl_delay": 10.0
   }
 ]

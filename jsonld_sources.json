@@ -43495,6 +43495,62 @@
         ]
       },
       "_metro": "Berlin, Germany"
+    },
+    {
+      "name": "Sankt Josef",
+      "category": "community",
+      "_found": "osm:place_of_worship -> jsonld-event",
+      "listing": [
+        "https://bistummainz.de/pfarrei/neu-isenburg-st-josef/aktuell/termine/veranstaltung/Gemeinsamer-Gottesdienst-an-Neujahr-2027-00002/?instancedate=1798819200000"
+      ],
+      "link_pattern": "https://bistummainz\\.de/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Sankt Josef",
+        "lat": 50.055907,
+        "lon": 8.6923527
+      },
+      "_metro": "Frankfurt, Germany"
+    },
+    {
+      "name": "Taube",
+      "category": "learning",
+      "_found": "osm:books -> jsonld-event",
+      "listing": [
+        "https://buchhandlung-taube.buchkatalog.de/content/Veranstaltungen"
+      ],
+      "link_pattern": "https://buchhandlung\\-taube\\.buchkatalog\\.de/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Taube",
+        "address": "2 Marktstraße",
+        "city": "Marbach am Neckar",
+        "postal_code": "71672",
+        "country": "DE",
+        "lat": 48.9399455,
+        "lon": 9.2588158
+      },
+      "_metro": "Stuttgart, Germany"
+    },
+    {
+      "name": "AWO Kreisverband Herne",
+      "category": "community",
+      "_found": "osm:social_facility -> jsonld-event",
+      "listing": [
+        "https://www.awo-ruhr-mitte.de/sozialunternehmen/termine/termin-details/offener-treff-fuer-seniorinnen:38530"
+      ],
+      "link_pattern": "https://www\\.awo\\-ruhr\\-mitte\\.de/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "AWO Kreisverband Herne",
+        "address": "14 Breddestraße",
+        "city": "Herne",
+        "postal_code": "44623",
+        "country": "DE",
+        "lat": 51.5373815,
+        "lon": 7.2306173
+      },
+      "_metro": "Dortmund, Germany"
     }
   ],
   "_not_included": {

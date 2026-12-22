@@ -51848,6 +51848,18 @@
         "street_hint": "45 Meindorfer Straße"
       },
       "_metro": "Cologne, Germany"
+    },
+    {
+      "name": "Pikeville (visitpikeville.com)",
+      "category": "community",
+      "_found": "civic:dmo -> tribe+jsonld-event+ics",
+      "base_url": "https://visitpikeville.com",
+      "within_days": 365,
+      "max_pages": 15,
+      "default_city": "Pikeville",
+      "default_region": "Kentucky",
+      "default_country": "US",
+      "_metro": "Pikeville, Kentucky"
     }
   ],
   "_not_included": {
