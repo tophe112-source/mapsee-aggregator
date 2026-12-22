@@ -82106,5 +82106,14 @@
     "_found": "civic:city -> civicplus[Misc]",
     "_metro": "Brevard, North Carolina",
     "crawl_delay": 10.0
+  },
+  {
+    "name": "DPSG Stamm St. Martin Urloffen",
+    "category": "community",
+    "_found": "osm:club -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/8c0b3d0836f2bdfc3429bf32453285fd89343146ae7c1dd5d2afa74038048996%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Strasbourg, France",
+    "limit": 300,
+    "_metro": "Strasbourg, France"
   }
 ]

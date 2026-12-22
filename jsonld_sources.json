@@ -43551,6 +43551,61 @@
         "lon": 7.2306173
       },
       "_metro": "Dortmund, Germany"
+    },
+    {
+      "name": "Jugendclub Orange e.V.",
+      "category": "music",
+      "_found": "osm:nightclub -> jsonld-event",
+      "listing": [
+        "https://jc-orange.de/events/weihnachten-im-orange"
+      ],
+      "link_pattern": "https://jc\\-orange\\.de/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Jugendclub Orange e.V.",
+        "address": "25 Sieglitzhofer Straße",
+        "city": "Erlangen",
+        "postal_code": "91054",
+        "country": "DE",
+        "lat": 49.6012385,
+        "lon": 11.0401899
+      },
+      "_metro": "Nuremberg, Germany"
+    },
+    {
+      "name": "SoFa Sozial- und Familienzentrum Stein",
+      "category": "community",
+      "_found": "osm:community_centre -> jsonld-event",
+      "listing": [
+        "https://sofa-stein.de/angebote/alle-angebote/m-event/Reha-Sport/?instancedate=1798044300000"
+      ],
+      "link_pattern": "https://sofa\\-stein\\.de/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "SoFa Sozial- und Familienzentrum Stein",
+        "lat": 49.4006697,
+        "lon": 11.0151231
+      },
+      "_metro": "Nuremberg, Germany"
+    },
+    {
+      "name": "Sport- und Sängerfreunde Laubendorf e.V.",
+      "category": "fitness",
+      "_found": "osm:sports_centre -> jsonld-event",
+      "listing": [
+        "https://www.sf-laubendorf.de/veranstaltung/mitgliedsantrag/"
+      ],
+      "link_pattern": "https://www\\.sf\\-laubendorf\\.de/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Sport- und Sängerfreunde Laubendorf e.V.",
+        "address": "13 Siedelbacher Straße",
+        "city": "Langenzenn",
+        "postal_code": "90579",
+        "lat": 49.4963618,
+        "lon": 10.7451001
+      },
+      "_metro": "Nuremberg, Germany"
     }
   ],
   "_not_included": {

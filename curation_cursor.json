@@ -248,14 +248,9 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 128,
-  "metro_key": "DE:Nuremberg",
-  "stuck": {
-   "DE:Nuremberg": {
-    "day": 20261222,
-    "n": 1
-   }
-  }
+  "metro": 137,
+  "metro_key": "FR:Lille",
+  "stuck": {}
  },
  "osm|community_centre,library": {
   "metro": 225,
