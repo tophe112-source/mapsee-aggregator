@@ -944,6 +944,7 @@ def tribe_rest_url(url):
 
 def tribe_ical_existence(s, url, note):
     """Verdict for a ?ical=1 export that did not give a calendar with events."""
+    from mapsee_ingest_tribe import tribe_json
     if not tribe_feed_is_sitewide(url):
         return Verdict(note, "fail")
     rest = tribe_rest_url(url)
@@ -960,7 +961,7 @@ def tribe_ical_existence(s, url, note):
     if r.status_code != 200:
         return Verdict(f"{note}; The Events Calendar REST answers {r.status_code}", "fail")
     try:
-        body = r.json()
+        body = tribe_json(r)
     except Exception:                                             # noqa: BLE001
         body = None
     evs = body.get("events") if isinstance(body, dict) else None
@@ -1272,6 +1273,7 @@ def _future_note(total, future, unit="events"):
 
 def verify_tribe(s, e):
     """The Events Calendar's own REST route, with the adapter's date window."""
+    from mapsee_ingest_tribe import tribe_json
     base = (e.get("base_url") or "").rstrip("/")
     if not base:
         return False, "no base_url"
@@ -1283,7 +1285,7 @@ def verify_tribe(s, e):
     if r.status_code != 200:
         return False, f"http {r.status_code}"
     try:
-        body = r.json()
+        body = tribe_json(r)
     except Exception:                                             # noqa: BLE001
         return False, "not json"
     evs = body.get("events") or []

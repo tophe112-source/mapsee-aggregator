@@ -7261,5 +7261,44 @@
     ],
     "_artwork": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/fotos-asi-fue-inauguracion-de-imaginaria-y-quelec-navidad-es-cultura",
     "_duration": "35–40 min estimate from https://revistasoyviajero.com/imaginaria-y-quelec-en-bogota-esta-noche-funciones-gratis-desde-las-seis-y-cuarenta-y-cinco/"
+  },
+  {
+    "name": "New Plymouth – TSB Festival of Lights 2026–27",
+    "title_prefix": "TSB Festival of Lights",
+    "category": "community",
+    "categories": [
+      "outdoors",
+      "kids"
+    ],
+    "url": "https://www.festivaloflights.nz/summer/",
+    "timezone": "Pacific/Auckland",
+    "season_start": "2026-12-23",
+    "season_end": "2027-01-24",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 42,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "NZD"
+    },
+    "blurb": "Follow the illuminated trail around the lake and through the trees. Start at the main gate on Fillis Street. Entry is free each night, even in the rain. Some paths are steep and some installations use flashing lights. A signal at 10:45 pm gives visitors 15 minutes to head out before the lights go off. Check the festival programme for separate performances. Photo by Charlotte Curd via TSB Festival of Lights.",
+    "_source": "https://www.festivaloflights.nz/summer/about/",
+    "_hours": "https://www.festivaloflights.nz/summer/plan-your-visit/frequently-asked-questions/",
+    "_measured": "2026-12-22. The festival runs 19 Dec–24 Jan. The official programme and FAQ agree on nightly hours, including Christmas. No public matches for the 33 remaining nights. The festival share photo loaded at 1200 × 627 in mobile Chrome.",
+    "sites": [
+      {
+        "name": "Pukekura Park",
+        "address": "Fillis Street",
+        "city": "New Plymouth",
+        "region": "Taranaki",
+        "country": "New Zealand",
+        "lat": -39.0623415,
+        "lon": 174.0786147,
+        "coords_exact": true,
+        "_coords": "The festival map and FAQ identify the main gate on Fillis Street. OpenStreetMap node 11364213739 marks the Sanders Gates there.",
+        "start": "20:30",
+        "end": "23:00",
+        "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
+      }
+    ]
   }
 ]

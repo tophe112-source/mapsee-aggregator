@@ -1,5 +1,26 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **An updated pickup schedule can pause an in-stock giveaway (December 22, 2026).**
+  Both Akishima card notices changed. The importer held both. Review of
+  the stock statements and holiday hours restored the same 2 IDs. Stop
+  the tourist desk listing December 27 at 15:00 JST and the museum desk
+  at 17:30. Naka's 9 current cards and 3 starting December 24 at 09:30 JST
+  share one notice and PDF. Check both editions when the ward updates
+  its page. The 15 new library and ecology items share the City Hall
+  price list with earlier books. Seven conditional checks returned 304,
+  103 bytes for robots, zero writes on replay across 26 reviewed offers.
+  The city publishes sales listings without live shelf quantities.
+
+- **Volunteer Park has two different January 7 free windows (December 22, 2026).**
+  The Conservatory closes at 4 pm. The Seattle Asian Art Museum confirms
+  5 pm even though the Trust's entry says 11 am. The January 9 work party
+  names Black Sun in an eventlist-excerpt. Keep those meeting instructions
+  and omit the navigation link. The adapter binds corrections to the full
+  event URL and review_digest of the title, times, location and public text.
+  Both collection URLs gave the same two keys on replay. Nearby went from
+  114 to 116. Pukekura Park went from 0 to 33 nightly walks through January
+  24 in New Zealand. All three organizer images loaded at 360 pixels.
+
 - **One Moreton Bay voucher covers four nurseries (December 20, 2026).**
   Keep one ID for the financial year. Check the council's whole offer
   between the two normalTemplate markers. Two full pages differed only

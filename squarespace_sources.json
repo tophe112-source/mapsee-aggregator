@@ -47,6 +47,45 @@
       "category": "community",
       "max_events": 200,
       "_venue_comment": "17 of 22 upcoming events ship the Squarespace default pin with an empty address; the 5 that are filled in give 'Volunteer Park, 1247 15th Avenue East, Seattle, WA, 98112' at 47.6303122,-122.31431. Those are the site's OWN values for the park, so the fallback below is the site's data rather than a guess - and it is correct for the whole calendar, because this is a single-park conservancy: the concerts, the fitness classes, the trail runs and the work parties all happen in Volunteer Park.",
+      "reviewed_events": {
+        "https://www.volunteerparktrust.org/events/free-first-thursday-at-seattle-asian-art-museum-a3lbr-m988p-a3ffb": {
+          "digest": "48f27148d65bca3c6cd4bef75e3dd78fe81916df9ca6657ba68a7774413b59aa",
+          "category": "arts",
+          "categories": [
+            "community",
+            "learning"
+          ],
+          "address": "1400 E Prospect St",
+          "lat": 47.63028,
+          "lon": -122.31418,
+          "admission": {
+            "price": 0,
+            "priceCurrency": "USD"
+          },
+          "end_ms": 1799370000000,
+          "blurb": "Visit the Seattle Asian Art Museum in Volunteer Park on January 7 from 10 am to 5 pm. Pick up a free ticket at the museum or reserve one online.",
+          "_source": "https://www.seattleartmuseum.org/whats-on/programs/free-first-Thursday",
+          "_measured": "The museum confirms 10 am to 5 pm PST on January 7, 2027. The Trust lists just the first hour. The nearby Conservatory has separate free admission until 4 pm. Museum location https://mapcarta.com/27779782."
+        },
+        "https://www.volunteerparktrust.org/events/2nd-saturday-december-2025-z6trz-kf3j7-k2567-wl9xc-rc4af-el7z4-w3wjx-tnjpl-da43s-g5a5f-mb8h6-bb44x-2azkh": {
+          "digest": "5ea80be51ed5bb91ad515c3ba388a2128a325fd514bf8e243998488a97d06821",
+          "category": "volunteer",
+          "categories": [
+            "community",
+            "outdoors",
+            "kids"
+          ],
+          "address": "1247 15th Ave E",
+          "lat": 47.62995,
+          "lon": -122.3152,
+          "admission": {
+            "price": 0,
+            "priceCurrency": "USD"
+          },
+          "blurb": "Meet by the Black Sun sculpture across from the Seattle Asian Art Museum at 10 am. Help neighbors weed and tidy the garden beds. Families are welcome and the Trust provides gloves and tools. Look for the green signboard if you arrive late.",
+          "_measured": "The Trust confirms free access, the January 9, 2027 work party from 10 am to noon PST and the Black Sun meeting point. OpenStreetMap node 772402830."
+        }
+      },
       "venue": {
         "name": "Volunteer Park",
         "address": "1247 15th Ave E",

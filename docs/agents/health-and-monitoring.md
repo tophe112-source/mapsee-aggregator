@@ -3,6 +3,15 @@
 > Part of mapsee-aggregator's agent notes — see `AGENTS.md` for the map. Read this file when the bug is about: the health check and `stats_snapshot_all`, `external_source`, a green run with no baseline, a source with no retry.
 > Every note below was measured before it was written; keep the numbers when you edit.
 
+- **Check current ingest before retiring a flagged feed (December 22, 2026).**
+  Of 446 non-JSON findings on December 20, 346 uniquely matched Tribe
+  sources delivered events on December 21 or 22, including 205 on both days.
+  Rockville failed both days. Its REST response declared UTF-8 and started
+  with a byte order mark. Parsing the same 220,620 bytes as JSON bytes
+  instead of already decoded text recovered 24 distinct candidates with
+  9 images. The verifier saw 10 upcoming events on its 39,767-byte page.
+  Both paths still reject HTML and make one request per page.
+
 - **A large feed finding must not prevent the alert, and a timeout is not permanent removal.**
   Source-health run `42495413069` on 2026-11-08 evaluated **262 findings** but
   GitHub rejected `createIssue`: **maximum 65,536 characters**. `health_issue.py`

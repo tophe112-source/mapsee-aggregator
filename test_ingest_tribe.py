@@ -33,7 +33,7 @@ import tempfile
 from copy import deepcopy
 from contextlib import redirect_stdout
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -43,6 +43,7 @@ _GEO_DIR = tempfile.mkdtemp(prefix="tribe-geo-")
 os.environ["GEOCODE_CACHE"] = os.path.join(_GEO_DIR, "geocode_cache.json")
 os.environ["GEOCODE_BUDGET_FILE"] = os.path.join(_GEO_DIR, "geocode_budget.json")
 
+import catalog_curate
 import mapsee_ingest_tribe as T
 from mapsee_supabase_sync import build_rows, to_row
 
@@ -917,6 +918,34 @@ check("an interrupted run's worker makes no further request", got == [] and sess
       session.params)
 check("...and says it was cut, so main keeps the cursor on it", got.cut == "interrupted before page 1",
       got.cut)
+
+
+def check_tribe_encoding():
+    # Rockville's response declares UTF-8 but also includes a byte order mark.
+    # Exercise requests' real charset handling without contacting the city.
+    session = Mock()
+    response = T.requests.Response()
+    response.status_code = 200
+    response.encoding = "UTF-8"
+    session.get.return_value = response
+    payload = json.dumps({"events": [row(title="Café ride")], "total_pages": 1},
+                         ensure_ascii=False).encode("utf-8")
+    with patch.object(catalog_curate, "_today_int", return_value=20260818):
+        for label, raw, valid in (("UTF-8", payload, True),
+                                  ("UTF-8 BOM", b"\xef\xbb\xbf" + payload, True),
+                                  ("BOM before HTML", b"\xef\xbb\xbf<html>", False)):
+            response._content = raw
+            session.get.reset_mock()
+            ok, note = catalog_curate.verify_tribe(session, SITE)
+            with redirect_stdout(io.StringIO()):
+                events = T.ingest_site(session, dict(SITE, crawl_delay=0))
+            check(f"Tribe audit and import agree on {label} in one read each",
+                  ok == valid and (valid or note == "not json")
+                  and [e.name for e in events] == (["Café ride"] if valid else [])
+                  and session.get.call_count == 2)
+
+
+check_tribe_encoding()
 
 
 # A page this cannot read ends the site and keeps the pages before it, as the

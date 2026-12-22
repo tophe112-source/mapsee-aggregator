@@ -231,9 +231,9 @@
     "documents": [
       {
         "url": "https://www.city.akishima.lg.jp/kurashi/sumai/1001689/1001744/1001745.html",
-        "sha256": "d9eb88d8e90b7e7f06a41287f6eca8adf96d2287ba87c23f97d4129efe0d47f7",
-        "etag": "\"9498-662ea9befd521\"",
-        "rules_sha256": "eaab914e6bddf0895e7c95139c2dc5819c8af472422940195498d3811da609d1"
+        "etag": "W/\"94f9-6633f4419536f\"",
+        "sha256": "85c949091efe34af799b5d04eeba44f745ff225426127770105516a318310a7f",
+        "rules_sha256": "434f98a33e6ce4259e31be2efe824a37f25cb6e657a6792bd0d0e3e0227b65cc"
       }
     ],
     "items": [
@@ -251,19 +251,19 @@
     "source_url": "https://www.city.akishima.lg.jp/kurashi/sumai/1001689/1001744/1001746.html",
     "source_license_url": "https://www.city.akishima.lg.jp/about/1006647.html",
     "application_start": "2026-12-18T10:00:00+09:00",
-    "expires_at": "2026-12-29T06:00:00Z",
+    "expires_at": "2026-12-27T06:00:00Z",
     "lat": 35.714,
     "address": "東京都昭島市代官山2-3-6",
-    "notes": "JR昭島駅北口の西側階段下。冬の配布は平日9時〜17時、土日祝10時〜15時。月曜と木曜は定休（祝日の場合は翌日）。12月29日は10時〜15時のみ。12月30日〜1月4日はお休みです。\n昭島市「くじらマンホールカード」（PDL 1.0）をもとにMapseeが編集。",
+    "notes": "JR昭島駅北口の西側階段下。12月23日・25日は9時〜17時、26日・27日は10時〜15時。24日・28日と12月30日〜1月4日はお休みです。29日は案内所に営業時間をご確認ください。\n昭島市「くじらマンホールカード」（PDL 1.0）をもとにMapseeが編集。",
     "lon": 139.361,
     "edition": "2018-04-28",
     "currency": "JPY",
     "documents": [
       {
         "url": "https://www.city.akishima.lg.jp/kurashi/sumai/1001689/1001744/1001746.html",
-        "sha256": "903aaf0f7a0f155e2ecf4caf67acc04591ad85443f604e91dbb80f97996d251a",
-        "etag": "\"93b0-662ea9bf00401\"",
-        "rules_sha256": "78f7f9c6cd4f33720738a7fed1605c568ee7e667cc8c1eef315374f2e07c33d6"
+        "etag": "W/\"93a4-6633f4419824f\"",
+        "sha256": "4cdc9be17b10e664f1acb95402ccf0ca9b9909f3f6b0899b0fb3f1f5466e7bc8",
+        "rules_sha256": "9819be63d6eab7953c1d6e55602e62873c4c1223f60b3296509e1b39fa9f2c91"
       }
     ],
     "items": [
@@ -315,7 +315,7 @@
     "source_url": "https://www.city.yokohama.lg.jp/naka/kurashi/machizukuri_kankyo/machizukuri/rekiken/rekikencard.html",
     "source_license_url": "https://www.city.yokohama.lg.jp/aboutweb/sitepolicy.html",
     "application_start": "2026-12-17T18:00:00+09:00",
-    "expires_at": "2026-12-23T12:00:00Z",
+    "expires_at": "2026-12-27T08:00:00Z",
     "edition": "2026-03-13",
     "currency": "JPY",
     "notes": "中区の歴史的な建物を紹介するカード（第1弾）。各施設で1人1枚、手渡しで無料配布。郵送・取り置きはありません。在庫がなくなり次第終了します。お出かけ前に区の案内と開館時間をご確認ください。\n横浜市中区「れきけんカード」の配布情報をもとにMapseeが編集。",
@@ -363,11 +363,31 @@
         "lon": 139.643
       },
       {
+        "id": "n04",
+        "title": "れきけんカード 04 横浜開港資料館旧館",
+        "category": "general",
+        "price_cents": 0,
+        "details": "資料館の敷地内にあるショップで配布。9時30分〜17時、16時30分までにお越しください。展示室の観覧は別料金です。",
+        "address": "横浜市中区日本大通3番地 横浜開港資料館 ミュージアムショップ＆カフェ PORTER’S LODGE",
+        "lat": 35.448,
+        "lon": 139.644
+      },
+      {
+        "id": "n05",
+        "title": "れきけんカード 05 横浜市開港記念会館",
+        "category": "general",
+        "price_cents": 0,
+        "details": "区の配布案内では9時〜20時。館内の一般見学ができる時間はこれより短いため、訪問前にご確認ください。",
+        "address": "横浜市中区本町1丁目6番地 横浜市開港記念会館1階 入口ロビー脇の事務室",
+        "lat": 35.447,
+        "lon": 139.641
+      },
+      {
         "id": "n07",
         "title": "れきけんカード 07 旧日本綿花横浜支店倉庫",
         "category": "general",
         "price_cents": 0,
-        "details": "別館の受付で9時〜21時、土日は17時まで。第1・3・5日曜と祝日は休館です。12月20日（日）はお休みです。",
+        "details": "別館の受付で9時〜21時、土日は17時まで。第1・3・5日曜と祝日は休館です。",
         "address": "横浜市中区日本大通35番地 中区役所別館1階 なか区民活動センター受付",
         "lat": 35.445,
         "lon": 139.642
@@ -621,6 +641,219 @@
         "address": "Pine Rivers Community Nursery, 15 Bunya Pine Court, Eatons Hill QLD",
         "lat": -27.346,
         "lon": 152.942
+      }
+    ]
+  },
+  {
+    "source_name": "横浜市役所 市政刊行物・グッズ販売コーナー",
+    "lat": 35.45,
+    "lon": 139.634,
+    "address": "横浜市中区本町6-50-10 3階",
+    "currency": "JPY",
+    "expires_at": "2026-12-28T08:00:00Z",
+    "source_license_url": "https://www.city.yokohama.lg.jp/aboutweb/sitepolicy.html",
+    "application_start": "2026-12-18T14:31:00+09:00",
+    "source_url": "https://www.city.yokohama.lg.jp/kurashi/kyodo-manabi/library/unei/publication/hanbai.html",
+    "edition": "yokohama-library-sales",
+    "documents": [
+      {
+        "url": "https://www.city.yokohama.lg.jp/kurashi/kyodo-manabi/library/unei/publication/hanbai.html",
+        "sha256": "2096c1e313c8ee24fd749f03f94cbad6241793a9883b37f98c724f4634900a48",
+        "etag": "\"b2f1-65f4045ca8b34\""
+      },
+      {
+        "url": "https://www.city.yokohama.lg.jp/city-info/gyosei-kansa/joho/shiminjoho/corner/yu2.html",
+        "sha256": "40d8f8beb3e1226c798a1f88b43768c057e620b0763d2402d715aa45ca0b50ea",
+        "etag": "\"203b0-662e1cfb6a362\""
+      }
+    ],
+    "items": [
+      {
+        "id": "memory-1",
+        "title": "横浜の絵はがき Yokohama’s Memory Vol.1",
+        "category": "general",
+        "price_cents": 50000,
+        "details": "幕末から明治初期の横浜をテーマにした市立図書館の絵はがき8枚組。"
+      },
+      {
+        "id": "memory-2",
+        "title": "横浜の絵はがき Yokohama’s Memory Vol.2",
+        "category": "general",
+        "price_cents": 50000,
+        "details": "関東大震災と復興期の横浜をテーマにした市立図書館の絵はがき8枚組。"
+      },
+      {
+        "id": "memory-3",
+        "title": "横浜の絵はがき Yokohama’s Memory Vol.3",
+        "category": "general",
+        "price_cents": 50000,
+        "details": "横浜の子どもたちをテーマにした市立図書館の絵はがき8枚組。"
+      },
+      {
+        "id": "memory-4",
+        "title": "横浜の絵はがき Yokohama’s Memory Vol.4",
+        "category": "general",
+        "price_cents": 50000,
+        "details": "開港翌年の横浜をテーマにした市立図書館の絵はがき8枚組。"
+      },
+      {
+        "id": "memory-5",
+        "title": "横浜の絵はがき Yokohama’s Memory Vol.5",
+        "category": "general",
+        "price_cents": 50000,
+        "details": "出版者の尾崎富五郎をテーマにした市立図書館の絵はがき8枚組。"
+      },
+      {
+        "id": "memory-6-7",
+        "title": "横浜の絵はがき Yokohama’s Memory Vol.6・7",
+        "category": "general",
+        "price_cents": 100000,
+        "details": "東海道の神奈川・保土ケ谷・戸塚をテーマにした市立図書館の絵はがき15枚組。"
+      },
+      {
+        "id": "memory-8",
+        "title": "横浜の絵はがき Yokohama’s Memory Vol.8",
+        "category": "general",
+        "price_cents": 50000,
+        "details": "伊勢佐木町のにぎわいをテーマにした市立図書館の絵はがき8枚組。"
+      },
+      {
+        "id": "culture",
+        "title": "横浜の本と文化",
+        "category": "books",
+        "price_cents": 500000,
+        "details": "横浜市立図書館の郷土資料。1994年発行、A4判、本文833ページ。"
+      },
+      {
+        "id": "culture-supplement",
+        "title": "横浜の本と文化 別冊",
+        "category": "books",
+        "price_cents": 200000,
+        "details": "横浜市立図書館の郷土資料。1994年発行、A4判、本文247ページ。"
+      },
+      {
+        "id": "honmoku",
+        "title": "本牧波瀾の100年",
+        "category": "books",
+        "price_cents": 130000,
+        "details": "横浜市立図書館の郷土資料。1998年発行、A4判、本文64ページ。"
+      }
+    ],
+    "notes": "横浜市役所3階の市政刊行物・グッズ販売コーナーで購入できます。土日祝と12月29日〜1月3日は閉庁です。出発前に売り場へ在庫と販売時間をご確認ください。\n横浜市立図書館「販売物一覧」と横浜市「有償刊行物一覧」をもとにMapseeが編集。"
+  },
+  {
+    "source_name": "横浜市役所 市政刊行物・グッズ販売コーナー",
+    "lat": 35.45,
+    "lon": 139.634,
+    "address": "横浜市中区本町6-50-10 3階",
+    "currency": "JPY",
+    "expires_at": "2026-12-28T08:00:00Z",
+    "source_license_url": "https://www.city.yokohama.lg.jp/aboutweb/sitepolicy.html",
+    "application_start": "2026-12-18T14:31:00+09:00",
+    "source_url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/kankyohozen/kansoku/science/naiyou/tayosei/books.html",
+    "edition": "yokohama-nature-guides",
+    "documents": [
+      {
+        "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/kankyohozen/kansoku/science/naiyou/tayosei/books.html",
+        "sha256": "3bb62ddc87a44daf50385d2ad2f65ae5526d762725114f57ebed2262c31a95cb",
+        "etag": "\"ad6f-65e2d3864ee5b\""
+      },
+      {
+        "url": "https://www.city.yokohama.lg.jp/city-info/gyosei-kansa/joho/shiminjoho/corner/yu2.html",
+        "sha256": "40d8f8beb3e1226c798a1f88b43768c057e620b0763d2402d715aa45ca0b50ea",
+        "etag": "\"203b0-662e1cfb6a362\""
+      }
+    ],
+    "items": [
+      {
+        "id": "river-6",
+        "title": "よこはまの海岸の生きものたち",
+        "category": "books",
+        "price_cents": 20000,
+        "details": "横浜市環境科学研究所の小冊子「川と海の生きもの」シリーズ第6巻。2002年3月発行。200円。"
+      },
+      {
+        "id": "river-7",
+        "title": "よこはまの水辺の植物たち",
+        "category": "books",
+        "price_cents": 30000,
+        "details": "横浜市環境科学研究所の小冊子「川と海の生きもの」シリーズ第7巻。2005年3月発行。300円。"
+      },
+      {
+        "id": "river-8",
+        "title": "生きもので調べよう よこはまの川",
+        "category": "books",
+        "price_cents": 30000,
+        "details": "横浜市環境科学研究所の小冊子「川と海の生きもの」シリーズ第8巻。2005年12月発行。300円。"
+      },
+      {
+        "id": "river-9",
+        "title": "よこはま 谷戸の水辺の生きものたち",
+        "category": "books",
+        "price_cents": 30000,
+        "details": "横浜市環境科学研究所の小冊子「川と海の生きもの」シリーズ第9巻。2008年3月発行。300円。"
+      },
+      {
+        "id": "wildlife-2023",
+        "title": "よこはまのいきものハンドブック",
+        "category": "books",
+        "price_cents": 50000,
+        "details": "横浜で見られる生きものを写真で紹介。2023年3月発行、A5判カラー47ページ。冊子は500円。市の案内ページから無料のPDF版も利用できます。"
+      }
+    ],
+    "notes": "横浜市役所3階の市政刊行物・グッズ販売コーナーで販売。土日祝と12月29日〜1月3日は閉庁です。来庁前に売り場へ在庫と販売時間をご確認ください。\n横浜市環境科学研究所「小冊子の発行等」と横浜市「有償刊行物一覧」をもとにMapseeが編集。"
+  },
+  {
+    "source_name": "横浜市中区 れきけんカード",
+    "source_url": "https://www.city.yokohama.lg.jp/naka/kurashi/machizukuri_kankyo/machizukuri/rekiken/rekikencard.html",
+    "source_license_url": "https://www.city.yokohama.lg.jp/aboutweb/sitepolicy.html",
+    "application_start": "2026-12-24T09:30:00+09:00",
+    "expires_at": "2026-12-28T08:00:00Z",
+    "edition": "2026-12-24",
+    "currency": "JPY",
+    "notes": "中区の歴史的な建物を紹介するカード（第2弾）。各施設で1人1枚、手渡しで無料配布。郵送・取り置きはありません。在庫がなくなり次第終了します。お出かけ前に区の案内と開館時間をご確認ください。\n横浜市中区「れきけんカード」の配布情報をもとにMapseeが編集。",
+    "documents": [
+      {
+        "url": "https://www.city.yokohama.lg.jp/naka/kurashi/machizukuri_kankyo/machizukuri/rekiken/rekikencard.html",
+        "sha256": "695d9c9f02d99d82bc596c474ddf4bad18ece76cdc700afe77edc76ba71ae277",
+        "etag": "\"df10-662c9f3f7368c\""
+      },
+      {
+        "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/naka/2026/1217rekiken.files/0009_20261216.pdf",
+        "sha256": "51302677c6d06f789ac90e309e4f7638ed7abbfe876f83a1c48062482eaa3bf1",
+        "etag": "\"98bc4-662b9d5624d6d\""
+      }
+    ],
+    "items": [
+      {
+        "id": "n16",
+        "title": "れきけんカード 16 山手111番館",
+        "category": "general",
+        "price_cents": 0,
+        "details": "12月24日から、開館日の9時30分〜17時に1階受付で受け取れます。",
+        "address": "横浜市中区山手町111番地 山手111番館1階受付",
+        "lat": 35.439,
+        "lon": 139.655
+      },
+      {
+        "id": "n17",
+        "title": "れきけんカード 17 山手234番館",
+        "category": "general",
+        "price_cents": 0,
+        "details": "12月24日から、開館日の9時30分〜17時に1階事務室で受け取れます。",
+        "address": "横浜市中区山手町234番地1 山手234番館1階事務室",
+        "lat": 35.438,
+        "lon": 139.652
+      },
+      {
+        "id": "n18",
+        "title": "れきけんカード 18 エリスマン邸",
+        "category": "general",
+        "price_cents": 0,
+        "details": "12月24日から、開館日の9時30分〜17時に1階受付で受け取れます。",
+        "address": "横浜市中区元町1丁目77番地4 エリスマン邸1階受付",
+        "lat": 35.438,
+        "lon": 139.651
       }
     ]
   }

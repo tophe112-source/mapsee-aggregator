@@ -84,6 +84,7 @@ def recovering(fail_first_n):
     calls = {"posts": 0}
 
     def post(url, headers=None, data=None, timeout=None):
+        calls["body"] = data
         calls["posts"] += 1
         if calls["posts"] <= fail_first_n:
             raise _real_requests.exceptions.ConnectTimeout("connect timed out")
@@ -121,7 +122,12 @@ def main():
     # ---- 2. THE RETRY ITSELF. A blip that clears on attempt 2 costs nothing.
     fake, calls = recovering(1)
     sys.modules["requests"] = fake
-    sent, skipped, lost = S.upsert([{"title": "one"}], "https://x.test", "k")
+    example = [{"title": "横浜 🌱", "description": "Café\n\ud800"}]
+    sent, skipped, lost = S.upsert(example, "https://x.test", "k")
+    body = calls["body"]
+    checks.append((isinstance(body, bytes) and json.loads(body) == example
+                   and len(body) < len(json.dumps(example)),
+                   "a compact UTF-8 retry preserves international text and escaped surrogates"))
     checks.append((sent == 1 and lost == 0 and calls["posts"] == 2,
                    f"a transport blip is RETRIED, not counted as a loss "
                    f"(sent={sent}, lost={lost}, posts={calls['posts']})"))

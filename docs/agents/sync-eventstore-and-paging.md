@@ -1,5 +1,13 @@
 # The sync, EventStore, upserts, paging, cursors, fingerprints and series
 
+- **Count UTF-8 bytes on event writes (December 22, 2026).** On 978 distinct
+  saved events in 22 mocked requests, compact UTF-8 took 1,230,377 bytes
+  versus 1,319,044 previously, down 6.7%. All decoded batches matched.
+  Median local serialization plus request preparation rose from 12.9 to
+  17.5 ms for the whole sample. This measures traffic into the database,
+  with no claim of lower metered egress. Keep the explicit bytes and
+  backslash replacement for feeds containing unpaired surrogates.
+
 - **An unchanged missing price is still missing (December 16, 2026).**
   Re-reading the Tokyo River Friends feed produced 7 empty detail objects
   on 7 previously unpriced events. Each would request an unnecessary detail

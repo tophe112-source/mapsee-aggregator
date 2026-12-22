@@ -2,7 +2,7 @@
 from datetime import datetime, timezone
 from unittest import TestCase, main
 
-from mapsee_ingest_squarespace import to_event
+from mapsee_ingest_squarespace import parse_articles, review_digest, to_event
 
 
 class MeetingPlaceTests(TestCase):
@@ -53,6 +53,40 @@ class MeetingPlaceTests(TestCase):
         self.assertEqual((event.latitude, event.longitude), (37.1, -122.1))
         self.assertEqual(event.address, "100 First St")
         self.assertFalse(event.coords_exact)
+
+    def test_review_follows_one_unchanged_listing_without_changing_identity(self):
+        site = {"venue": self.site["venue"]}
+        start = self.item["startDate"]
+        item = dict(self.item, endDate=start + 3600000, body="<p>Meet by the pond</p>",
+                    assetUrl="https://example.org/pond.jpg")
+        plain = to_event(item, site, "America/Los_Angeles", self.base)
+        site["reviewed_events"] = {plain.ticket_url: dict(
+            digest=review_digest(item), address="150 First St", lat=37.3, lon=-122.4,
+            end_ms=start + 7200000, category="volunteer", blurb="Meet by the pond.",
+            admission={"price": 0, "priceCurrency": "USD"})}
+        event = to_event(item, site, "America/Los_Angeles", self.base)
+        self.assertEqual(event.fingerprint, plain.fingerprint)
+        self.assertEqual(event.poster_image_url, plain.poster_image_url)
+        self.assertEqual((event.latitude, event.longitude), (37.3, -122.4))
+        self.assertEqual(event.end_local, "2099-01-10T12:00:00")
+        self.assertTrue(event.coords_exact and event.source_details["free"])
+        for delta in (dict(title="Cancelled"), dict(startDate=start + 1000), dict(location={}),
+                      dict(endDate=start + 1000), dict(body="Admission $20"), dict(fullUrl="/other")):
+            other = to_event(dict(item, **delta), site, "America/Los_Angeles", self.base)
+            self.assertFalse(other.coords_exact)
+            self.assertEqual(other.source_details, None if "fullUrl" in delta else {})
+            self.assertEqual(other.admission_checked, "fullUrl" not in delta)
+
+    def test_excerpt_keeps_meeting_instructions_without_navigation(self):
+        for field in ("description", "excerpt"):
+            page = f'''<article class="eventlist-event eventlist-event--upcoming">
+                <a href="/garden" class="eventlist-title-link">Garden Workday</a>
+                <a href="?dates=20990110T180000Z/20990110T200000Z">Calendar</a>
+                <div class="eventlist-{field}"><p>Meet at the pond.</p></div>
+                <a href="/garden" class="eventlist-button other">View Event</a></article>'''
+            item, = parse_articles(page, self.site["venue"])
+            event = to_event(item, {"venue": self.site["venue"]}, "America/Los_Angeles", self.base)
+            self.assertEqual(event.description, "Meet at the pond.")
 
 
 if __name__ == "__main__":

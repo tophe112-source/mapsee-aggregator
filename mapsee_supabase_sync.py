@@ -3206,8 +3206,11 @@ def upsert(rows: List[Dict[str, Any]], url: str, key: str) -> Tuple[int, int, in
                 if absent else batch)
 
     def _post(batch):
+        # Send compact JSON as bytes so Content-Length counts UTF-8 bytes.
+        # Preserve JSON escapes for stray unpaired surrogates from old feeds.
+        body = json.dumps(_strip(batch), ensure_ascii=False, separators=(",", ":"))
         return requests.post(endpoint, headers=headers,
-                             data=json.dumps(_strip(batch)), timeout=30)
+                             data=body.encode("utf-8", "backslashreplace"), timeout=30)
 
     def _drop_unknown(resp) -> bool:
         """True when a column was newly dropped and the caller should retry."""

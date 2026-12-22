@@ -40,6 +40,7 @@ worker its own Session.
 from __future__ import annotations
 
 import argparse
+import codecs
 import concurrent.futures as cf
 import html as html_mod
 import json
@@ -816,6 +817,16 @@ class SiteEvents(list):
     cut = ""
 
 
+def tribe_json(response):
+    """Read a Tribe REST page, including UTF-8 publishers that emit a BOM."""
+    # Rockville declares charset=UTF-8, so requests decodes the BOM into
+    # the text before parsing. The stdlib JSON reader detects it on bytes.
+    data = getattr(response, "content", None)
+    if isinstance(data, bytes) and data.startswith(codecs.BOM_UTF8):
+        return json.loads(data)
+    return response.json()
+
+
 def ingest_site(session, site: Dict[str, Any], admission_ids=frozenset(),
                 deadline: float = 0.0,
                 stop: Optional[threading.Event] = None,
@@ -913,7 +924,7 @@ def ingest_site(session, site: Dict[str, Any], admission_ids=frozenset(),
         if r.status_code != 200:
             _say(f"[tribe] {site.get('name')} p{page} HTTP {r.status_code}"); break
         try:
-            body = r.json()
+            body = tribe_json(r)
         except Exception as exc:
             _say(f"[tribe] {site.get('name')} p{page} bad JSON: {exc}"); break
         # A PAGE THIS CANNOT READ ENDS THE SITE, NOT THE PAGES BEFORE IT. Rows

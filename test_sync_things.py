@@ -314,11 +314,11 @@ class ThingsTest(unittest.TestCase):
         check(same, same)
         self.assertEqual((row["status"], self.calls), ("closed", ["GET"]))
 
-    def test_one_notice_seven_pickups_and_one_withdrawal(self):
+    def test_one_notice_multiple_pickups_and_one_withdrawal(self):
         self.source = copy.deepcopy(next(s for s in ROUNDS if s["edition"] == "2026-03-13"))
         now = things.instant(self.source["application_start"])
-        self.assertEqual(self.run_check(now=now)["add"], 7)
-        self.assertEqual(len({(r["lat"], r["lon"]) for r in self.rows.values()}), 7)
+        self.assertEqual(self.run_check(now=now)["add"], 9)
+        self.assertEqual(len({(r["lat"], r["lon"]) for r in self.rows.values()}), 9)
         for item, row in zip(self.source["items"], self.rows.values()):
             self.assertIn(item["address"], row["place_name"])
             self.assertEqual((row["lat"], row["lon"]), (item["lat"], item["lon"]))
@@ -329,10 +329,10 @@ class ThingsTest(unittest.TestCase):
         second["status"] = "reserved"
         now += timedelta(hours=1)
         counts = self.run_check("changed", now)
-        self.assertEqual((counts["close"], counts["hold"]), (1, 5))
+        self.assertEqual((counts["close"], counts["hold"]), (1, 7))
         self.assertEqual((first["status"], second["status"]), ("closed", "reserved"))
         self.assertTrue(all(things.instant(r["expires_at"]) == now for r in rest))
-        self.assertEqual(self.run_check(now=now + timedelta(minutes=1))["renew"], 5)
+        self.assertEqual(self.run_check(now=now + timedelta(minutes=1))["renew"], 7)
         self.assertEqual(self.run_check(now=things.instant(self.source["expires_at"])), {})
         item = self.source["items"][1]
         for key, value in (("address", ""), ("lon", 181), ("lat", None)):
@@ -340,6 +340,25 @@ class ThingsTest(unittest.TestCase):
                 things.records(self.source)
         with patch.dict(self.source, {"lat": 35}), self.assertRaises(ValueError):
             things.records(self.source)
+
+    @patch("mapsee_sync_things.time.sleep")
+    def test_second_edition_waits_for_release_and_shares_the_first_editions_checks(self, sleep):
+        first, second = [s for s in ROUNDS if s["source_url"].endswith("rekikencard.html")]
+        self.assertEqual(first["documents"], second["documents"])
+        self.assertTrue(set(things.records(first)).isdisjoint(things.records(second)))
+        start = things.instant("2026-12-24T00:30:00Z")
+        self.assertEqual(things.instant(second["application_start"]), start)
+        reader = things.Publisher()
+        reader.robots.check = Mock(return_value=dict(status="ok", allowed=True, crawl_delay=0))
+        reader.get = Mock(return_value=SimpleNamespace(status_code=304, content=b""))
+        self.source = second
+        self.assertEqual(things.sync([second], True, reader, self.db, start - timedelta(seconds=1)), 0)
+        self.assertEqual((reader.get.call_count, self.calls), (0, []))
+        self.assertEqual(things.sync([first, second], True, reader, self.db, start), 0)
+        self.assertEqual((reader.get.call_count, len(self.rows)), (2, 12))
+        self.calls.clear()
+        self.assertEqual(things.sync([first, second], True, reader, self.db, start), 0)
+        self.assertEqual((reader.get.call_count, self.calls), (4, ["GET", "GET"]))
 
     @patch("mapsee_sync_things.time.sleep")
     def test_shared_stock_check_expires_between_runs_and_keeps_desk_evidence(self, sleep):

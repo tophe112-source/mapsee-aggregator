@@ -84,6 +84,7 @@ than fit on one page will be short, and will say so in its kept/listed count.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html as html_mod
 import json
 import re
@@ -103,6 +104,7 @@ except ImportError:  # pragma: no cover
     ZoneInfo = None
 
 from mapsee_ingest import NormalizedEvent, EventStore, make_fingerprint, norm_categories
+from mapsee_admission import admission_description, normalize_admission_facts
 
 UA = "MapseeAggregator/1.0 (+https://mapsee.me; events@mapsee.me)"
 
@@ -193,7 +195,8 @@ _GCAL = re.compile(r'[?&]dates=(\d{8}T\d{6}Z)/(\d{8}T\d{6}Z)')
 _GCAL_ALLDAY = re.compile(r'[?&]dates=(\d{8})/(\d{8})')
 _ADDR_LI = re.compile(r'<li[^>]*eventlist-meta-address[^>]*>(.*?)</li>', re.S)
 _MAPLINK = re.compile(r'maps\.google\.com\?q=([^"]+)')
-_DESC = re.compile(r'<div class="eventlist-description">(.*)', re.S)
+_DESC = re.compile(r'<div class="eventlist-(?:description|excerpt)">(.*)', re.S)
+_BUTTON = re.compile(r'<a\b[^>]*\bclass="eventlist-button\b', re.I)
 _IMG = re.compile(r'data-image="([^"]+)"')
 _TZ = re.compile(r'"timeZone"\s*:\s*"([^"]+)"')
 
@@ -287,7 +290,7 @@ def parse_articles(html_text: str, venue_default: Optional[Dict[str, Any]],
         items.append({"title": title, "startDate": start_ms, "endDate": end_ms,
                       "location": loc, "fullUrl": href.group(1) if href else None,
                       "assetUrl": img.group(1) if img else None,
-                      "body": desc.group(1) if desc else None})
+                      "body": _BUTTON.split(desc.group(1), 1)[0] if desc else None})
     return items
 
 
@@ -336,6 +339,13 @@ def resolve_place(loc: Dict[str, Any], venue_default: Optional[Dict[str, Any]]) 
         return None
     return {"venue": venue, "address": address, "country": country,
             "lat": lat, "lon": lon, **parts}
+
+
+def review_digest(item):
+    """A change to the schedule, location or public text invalidates a manual correction."""
+    facts = [item.get("title"), item.get("startDate"), item.get("endDate"),
+             item.get("location"), _clean(item.get("excerpt") or item.get("body"))]
+    return hashlib.sha256(json.dumps(facts, sort_keys=True).encode()).hexdigest()
 
 
 def to_event(item: Dict[str, Any], site: Dict[str, Any], tzname: Optional[str],
@@ -391,6 +401,25 @@ def to_event(item: Dict[str, Any], site: Dict[str, Any], tzname: Optional[str],
         ticket_url=url or None,
     )
     nev.fingerprint = make_fingerprint(name, date_key, nev.venue_name, nev.city)
+    # Preserve the normal key and source URL. A reviewed meeting point or
+    # corrected closing time must never create a second copy of the event.
+    review = site.get("reviewed_events", {}).get(url)
+    if review:
+        nev.admission_checked = True
+        if review_digest(item) != review["digest"]:
+            # An explicit clear also refreshes this listing in --only-new
+            # runs. An omitted field would leave the old free offer live.
+            nev.source_details = {}
+            return nev
+        nev.latitude, nev.longitude = review["lat"], review["lon"]
+        nev.coords_exact = True
+        nev.address = review["address"]
+        if "end_ms" in review:
+            nev.end_local, nev.end_utc = _times(review["end_ms"], tzname)
+        nev.category = review["category"]
+        nev.categories = norm_categories(nev.category, review.get("categories", []), extras)
+        nev.source_details = normalize_admission_facts(review["admission"], url=url, context=review["blurb"])
+        nev.description = admission_description(review["blurb"], nev.source_details)
     return nev
 
 
