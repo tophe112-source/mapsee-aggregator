@@ -5,6 +5,7 @@ import io
 import json
 import os
 import re
+import shlex
 import shutil
 import subprocess
 import sys
@@ -951,15 +952,15 @@ class WorkflowContracts(unittest.TestCase):
 
         def sub(text):
             return re.sub(r'\$\{\{\s*(.*?)\s*\}\}', lambda m: str(context.get(m[1], '')), str(text))
-        real_date = shutil.which('date')
+        real_date = shlex.quote(Path(shutil.which('date')).as_posix())
         with tempfile.TemporaryDirectory() as tmp:
             stubs = Path(tmp, 'bin')
             stubs.mkdir()
-            (stubs / 'python').write_text('#!/bin/sh\necho "CALL $*"\n')
+            (stubs / 'python').write_text('#!/bin/sh\necho "CALL $*"\n', newline='\n')
             (stubs / 'date').write_text('#!/bin/sh\n'
                                         f'if [ "$*" = "-u +%u" ]; then echo {dow}; '
                                         f'elif [ "$*" = "-u +%H" ]; then echo {hour}; '
-                                        f'else exec {real_date} "$@"; fi\n')
+                                        f'else exec {real_date} "$@"; fi\n', newline='\n')
             for f in stubs.iterdir():
                 f.chmod(0o755)
             env = dict(os.environ, PATH=f"{stubs}{os.pathsep}{os.environ['PATH']}")
@@ -1136,7 +1137,7 @@ class WorkflowContracts(unittest.TestCase):
             with tempfile.TemporaryDirectory() as tmp:
                 stubs = Path(tmp, 'bin')
                 stubs.mkdir()
-                (stubs / 'python').write_text('#!/bin/sh\necho "CALL $*"\n')
+                (stubs / 'python').write_text('#!/bin/sh\necho "CALL $*"\n', newline='\n')
                 (stubs / 'python').chmod(0o755)
                 env = dict(os.environ, PATH=f"{stubs}{os.pathsep}{os.environ['PATH']}")
                 env.update({k: sub(v) for k, v in (step.get('env') or {}).items()})
@@ -1244,22 +1245,25 @@ class WorkflowContracts(unittest.TestCase):
 
         def sub(text):
             return re.sub(r'\$\{\{\s*(.*?)\s*\}\}', expr, str(text))
-        real_date = shutil.which('date')
+        real_date = shlex.quote(Path(shutil.which('date')).as_posix())
         with tempfile.TemporaryDirectory() as tmp:
             stubs = Path(tmp, 'bin')
             stubs.mkdir()
             (stubs / 'python').write_text(
                 '#!/bin/sh\necho "CALL $*"\n'
                 'if [ "$2" = verify ]; then echo "[]" > "${3%.json}.verified.json"; fi\n'
-                'if [ "$2" = merge ] && [ "$3" = "$MERGE_FAILURE" ]; then exit 23; fi\n')
+                'if [ "$2" = merge ] && [ "$3" = "$MERGE_FAILURE" ]; then exit 23; fi\n', newline='\n')
             (stubs / 'date').write_text('#!/bin/sh\n'
-                                        f'if [ "$*" = "-u +%u" ]; then echo {dow}; else exec {real_date} "$@"; fi\n')
+                                        f'if [ "$*" = "-u +%u" ]; then echo {dow}; else exec {real_date} "$@"; fi\n', newline='\n')
             for f in stubs.iterdir():
                 f.chmod(0o755)
             env = dict(os.environ, PATH=f"{stubs}{os.pathsep}{os.environ['PATH']}",
                        GITHUB_STEP_SUMMARY=str(Path(tmp, 'summary.md')), MERGE_FAILURE=merge_failure)
             env.update({k: sub(v) for k, v in (step.get('env') or {}).items()})
-            out = subprocess.run(['bash', '--noprofile', '--norc', '-eo', 'pipefail', '-c', sub(step['run'])],
+            # Actions runs a script file. Git Bash truncates this long step
+            # when passed as one -c argument on Windows.
+            Path(tmp, 'step.sh').write_text(sub(step['run']), encoding='utf-8', newline='\n')
+            out = subprocess.run(['bash', '--noprofile', '--norc', '-eo', 'pipefail', 'step.sh'],
                                  cwd=tmp, capture_output=True, text=True, env=env)
         calls = [line.split()[1:] for line in out.stdout.splitlines() if line.startswith('CALL')]
         found = []
