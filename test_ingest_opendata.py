@@ -10,6 +10,49 @@ import catalog_curate as curator
 
 
 class OpenDataTests(TestCase):
+    def test_chicago_recovers_the_complete_window_inside_three_attempts(self):
+        sources = json.loads(Path('opendata_sources.json').read_text(encoding='utf-8'))
+        chicago = next(s for s in sources if 'w22p-bfyb' in s['url'])
+        start = chicago['map']['start']
+        early, late = {start: '2030-01-01T15:00:00'}, {start: '2030-01-02T01:00:00'}
+        ok = Mock(status_code=200)
+        ok.json.return_value = [late, early]
+        for failure in (requests.ReadTimeout(), Mock(status_code=503)):
+            session, store = Mock(), Mock()
+            session.get.side_effect = [failure, ok]
+            with patch.object(ingest.time, 'sleep'), patch.object(
+                    ingest, 'row_to_event', side_effect=lambda row, *_: row):
+                self.assertEqual(ingest.ingest_socrata(store, session, chicago), 2)
+            ordered, fallback = [c.kwargs['params'] for c in session.get.call_args_list]
+            self.assertEqual(ordered['$order'], start)
+            self.assertEqual(fallback, {'$where': ordered['$where'], '$select': ordered['$select'],
+                                        '$limit': chicago['limit'] + 1})
+            self.assertEqual([c.args[0] for c in store.upsert.call_args_list], [early, late])
+
+    def test_chicago_never_syncs_a_truncated_or_failed_retry(self):
+        sources = json.loads(Path('opendata_sources.json').read_text(encoding='utf-8'))
+        chicago = next(s for s in sources if 'w22p-bfyb' in s['url'])
+        overflow = Mock(status_code=200)
+        overflow.json.return_value = [{}] * (chicago['limit'] + 1)
+        error = Mock(status_code=503)
+        error.raise_for_status.side_effect = requests.HTTPError('503')
+        for second in (overflow, error, requests.ReadTimeout()):
+            session, store = Mock(), Mock()
+            session.get.side_effect = [error, second, error]
+            with patch.object(ingest.time, 'sleep'), self.assertRaises(requests.HTTPError):
+                ingest.ingest_socrata(store, session, chicago)
+            first, _, last = session.get.call_args_list
+            self.assertEqual(first, last)
+            store.upsert.assert_not_called()
+
+    def test_malformed_success_is_a_failure(self):
+        session, store = Mock(), Mock()
+        session.get.return_value = Mock(status_code=200)
+        session.get.return_value.json.return_value = {'error': True}
+        with self.assertRaises(ValueError):
+            ingest.ingest_socrata(store, session, self.src)
+        store.upsert.assert_not_called()
+
     def test_chicago_requests_only_the_columns_it_imports(self):
         sources = json.loads(Path('opendata_sources.json').read_text(encoding='utf-8'))
         chicago = next(src for src in sources if 'w22p-bfyb' in src['url'])

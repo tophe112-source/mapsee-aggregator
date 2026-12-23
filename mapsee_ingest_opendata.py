@@ -389,20 +389,38 @@ def ingest_socrata(store: EventStore, session, src: Dict[str, Any]) -> int:
     headers = {}
     if src.get("app_token"):
         headers["X-App-Token"] = src["app_token"]
+    # Chicago timed out or returned 503 even with the bounded 21-day window.
+    # Try one different plan inside the original three attempts. A single
+    # non-null ISO timestamp is sortable locally only with the complete set.
+    local_sort = src.get("retry_local_sort") and params["$order"] == src["map"]["start"]
     # Retry transient transport/service failures, never schema errors or refusals.
     for attempt in range(3):
+        unordered = local_sort and attempt == 1
+        query = params
+        if unordered:
+            query = {**params, "$limit": params["$limit"] + 1}
+            del query["$order"]
         try:
-            resp = session.get(src["url"], params=params, headers=headers, timeout=_src_timeout(src))
-            if resp.status_code not in (429, 500, 502, 503, 504) or attempt == 2:
-                break
-            resp.close()
+            resp = session.get(src["url"], params=query, headers=headers, timeout=_src_timeout(src))
+            if resp.status_code in (429, 500, 502, 503, 504) and attempt < 2:
+                resp.close()
+            else:
+                resp.raise_for_status()
+                rows = resp.json()
+                if not isinstance(rows, list):
+                    raise ValueError("Expected a Socrata row list")
+                if not unordered:
+                    break
+                if len(rows) <= params["$limit"]:
+                    rows.sort(key=lambda row: row[params["$order"]])
+                    print(f"[opendata] {src['name']}: recovered {len(rows)} rows by local sort")
+                    break
+                # Never import an arbitrary prefix. Last try uses the original top N.
+                print(f"[opendata] {src['name']}: local sort overflow, retrying ordered query")
         except (requests.Timeout, requests.ConnectionError):
             if attempt == 2:
                 raise
         time.sleep(2 * (attempt + 1))
-    resp.raise_for_status()
-    rows = resp.json()
-    rows = rows if isinstance(rows, list) else []
     geocoder = make_venue_geocoder(session, src)
     n = 0
     for row in rows:
