@@ -15,6 +15,9 @@ Config per source (JSON list):
     category         optional fixed Mapsee category KEY
     attendance_note  optional publisher-verified attendance instruction, prepended
                      to each normalized description before the sync's prose cap
+    date_only_details optional reviewed hours and admission by UID. Applies to
+                     one exact occurrence whose DTSTART and DTEND are the same
+                     bare date. A changed feed or explicit time takes priority.
     geocode_suffix   appended to LOCATION for Photon lookups (", Seattle, WA")
     limit            max future events to keep (default 500)
     within_days      how far ahead an event may start and still be kept
@@ -1031,6 +1034,35 @@ def _where(src: Dict[str, Any], location: Optional[str]) -> str:
     return "venue" if _names_venue(venue, location) else "geocode"
 
 
+def _apply_date_only_details(event: NormalizedEvent, details: Dict[str, Any]) -> None:
+    """Keep the feed's identity and cancellation path when only the detail page gives hours."""
+    rule = details.get(event.source_id)
+    if not rule or (event.name, event.venue_name, event.ticket_url) != (
+            rule["title"], rule["location"], rule["url"]):
+        return
+    day = rule["date"]
+    if (event.start_local or "")[:10] != day:
+        return
+    # A revision on the same listing must also clear our previous free claim.
+    event.admission_checked = True
+    event.source_details = dict(event.source_details or {})
+    if (event.start_local != day or event.end_local != day
+            or event.description != rule["description"]):
+        return
+    local = day.replace("-", "") + "T"
+    zone = {"TZID": rule["tzid"]}
+    start, start_utc, _ = _parse_dt(local + rule["start"].replace(":", "") + "00", zone)
+    end, end_utc, _ = _parse_dt(local + rule["end"].replace(":", "") + "00", zone)
+    if not start_utc or not end_utc or end_utc <= start_utc:
+        return
+    event.start_local, event.start_utc = start, start_utc
+    event.end_local, event.end_utc = end, end_utc
+    event.description = rule["note"] + "\n\n" + event.description
+    if rule.get("free") is True:
+        event.source_details.update(free=True, offer={"price": "0", "currency": rule["currency"],
+                                                      "url": event.ticket_url})
+
+
 def _datetime_override(src: Dict[str, Any], title: str, location: Optional[str],
                        value: str, params: Dict[str, str]) -> Optional[Dict[str, str]]:
     """Match only a source's exact timed local-wall-clock correction rule."""
@@ -1526,6 +1558,8 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
                             if venue and isinstance(venue.get("organizer"), dict) else None),
         )
         nev.fingerprint = make_fingerprint(title, date_key, fingerprint_loc)
+        if not is_cancelled and src.get("date_only_details"):
+            _apply_date_only_details(nev, src["date_only_details"])
         # A configured calendar home is an info fallback, not an individual
         # event page to fetch repeatedly for optional source-detail enrichment.
         if details_reader and url and not is_cancelled:

@@ -3,6 +3,14 @@
 > Part of mapsee-aggregator's agent notes — see `AGENTS.md` for the map. Read this file when the bug is about: an offset that belongs to the server, a bare date, a sentinel date, `starts_at`'s first ten characters, two dates on one listing, a year on the wrong side.
 > Every note below was measured before it was written; keep the numbers when you edit.
 
+- **Capitol Heights publishes hours under Time Details (December 23, 2026).**
+  The [January 9 coat giveaway](https://www.capitolheightsmd.gov/calendar.aspx?EID=5162)
+  said all day in ICS. The page and registration form both said 2 to 4 pm
+  Eastern. The reviewed `date_only_details` rule changed 1 of 37 retained
+  events in a 758-entry feed without fetching an extra page at ingest.
+  Nearby returned one listing at 19:00–21:00 UTC. Replay wrote 0 rows.
+  A timed revision wins and STATUS:CANCELLED keeps the same fingerprint.
+
 - **OPENAGENDA'S OVERSEAS ROWS CARRY UTC INSTANTS, SO A CARIBBEAN OR INDIAN
   OCEAN TIME NEEDS NO ZONE OF ITS OWN (2026-11-15).** The ODS mirror's
   firstdate_begin reads `2026-11-16T12:00:00+00:00`.

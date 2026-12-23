@@ -30192,6 +30192,22 @@
     "category": "community",
     "url": "https://www.capitolheightsmd.gov/common/modules/iCalendar/iCalendar.aspx?catID=33&feed=calendar",
     "geocode_suffix": ", Capitol Heights, MD",
+    "date_only_details": {
+      "5162": {
+        "title": "5th Annual Winter Coat Giveaway",
+        "location": "Fairmount Heights Municipal Building - 6100 Jost Street Fairmount Heights MD 20743",
+        "url": "https://www.capitolheightsmd.gov/calendar.aspx?EID=5162",
+        "description": "Register: www.tinyurl.com/coatgiveawaych https://www.capitolheightsmd.gov/calendar.aspx?EID=5162",
+        "date": "2027-01-09",
+        "tzid": "America/New_York",
+        "start": "14:00",
+        "end": "16:00",
+        "free": true,
+        "currency": "USD",
+        "note": "Register with the town to receive free winter clothing or blankets at the Fairmount Heights Municipal Building. Donors can register on the same form. The town accepts new or gently used donations through January 6.",
+        "_evidence": "December 23, 2026. The town calendar's Time Details and registration form both say 2 to 4 pm on January 9. https://awidercircle.org/ward-8-hub-activities-resources/ confirms free distribution. The feed omits the hours."
+      }
+    },
     "limit": 100,
     "skip_title": "\\b(?:meetings?|committee|commitee|toastmasters|work session|public session)\\b",
     "_found": "civic:city -> civicplus[catID=33] (hand-curated 2026-10-10)",

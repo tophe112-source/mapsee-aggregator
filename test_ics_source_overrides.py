@@ -272,4 +272,50 @@ for title in ("Waterfront Park Firepit Socials", "Green Lake Litter Patrol",
               "Dia de los Muertos Celebration", "Family Movie Night"):
     assert not seattle_refuses(title), title
 
+# Capitol Heights' calendar and registration form agree on hours the ICS omits.
+town = next(s for s in config if "capitolheightsmd.gov" in s["url"])
+coat = """BEGIN:VCALENDAR
+BEGIN:VEVENT
+UID:5162
+SUMMARY:5th Annual Winter Coat Giveaway
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270109
+LOCATION:Fairmount Heights Municipal Building - 6100 Jost Street  Fairmount Heights MD 20743
+DESCRIPTION:Register: www.tinyurl.com/coatgiveawaych https://www.capitolheightsmd.gov/calendar.aspx?EID=5162
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=33
+END:VEVENT
+END:VCALENDAR
+"""
+
+
+def town_event(body, src=town, cancelled=False):
+    with patch.object(ICS, "_fetch_ics", return_value=(body, "200")), \
+         patch.object(ICS, "datetime", AuditClock), \
+         patch.object(ICS, "make_location_geocoder", side_effect=fake_geocoder):
+        store = Store()
+        store.cancel = lambda event, reason: store.rows.append(event) or "cancelled"
+        count = ICS.ingest_ics(store, None, src)
+        assert count == (0 if cancelled else 1)
+        event, = store.rows
+        return event
+
+
+giveaway = town_event(coat)
+plain = town_event(coat, dict(town, date_only_details={}))
+assert plain.start_local == "2027-01-09" and not plain.source_details
+assert giveaway.fingerprint == plain.fingerprint == "cbf4a7712f51cae43420030f54534f88f4180c84"
+assert (giveaway.start_utc, giveaway.end_utc) == ("2027-01-09T19:00:00Z", "2027-01-09T21:00:00Z")
+assert giveaway.source_details["free"] and giveaway.source_details["offer"]["price"] == "0"
+assert giveaway.admission_checked and "January 6" in giveaway.description
+for revised in (coat.replace("UID:5162", "UID:5172"), coat.replace("20270109", "20270110"),
+                coat.replace("Register:", "New price:"), coat.replace("Municipal Building", "Library"),
+                coat.replace("DTEND;VALUE=DATE:20270109", "DTEND;VALUE=DATE:20270111")):
+    changed = town_event(revised)
+    assert not changed.source_details and not changed.start_utc and "January 6" not in changed.description
+timed = town_event(coat.replace(";VALUE=DATE:20270109", ":20270109T220000Z", 1)
+                   .replace(";VALUE=DATE:20270109", ":20270109T230000Z"))
+assert timed.start_utc == "2027-01-09T22:00:00Z" and timed.source_details == {}
+off = town_event(coat.replace("UID:5162", "UID:5162\nSTATUS:CANCELLED"), cancelled=True)
+assert off.fingerprint == giveaway.fingerprint and off.source_details is None
+
 print("ICS source overrides passed")
