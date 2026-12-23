@@ -483,7 +483,7 @@ def collect(args):
         w_a = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(t))
         w_b = time.strftime("%Y-%m-%dT%H:%M:%SZ",
                             time.gmtime(min(t + step, now + args.days * 86400)))
-        base = ("events?select=id,title,description,claimed_by,starts_at" + LISTED
+        base = ("events?select=id,description,claimed_by,starts_at" + LISTED
                 + f"&order=starts_at.asc,id.asc&limit={PAGE}")
         lower, n = f"starts_at.gte.{w_a}", 0
         while True:
@@ -583,7 +583,7 @@ def collect_standing(args, seen_ids):
     lo, hi = slice_bounds(k, n)
     scanned, skipped = 0, []
     try:
-        for page in standing_pages(sb, select="id,title,description,claimed_by,starts_at",
+        for page in standing_pages(sb, select="id,description,claimed_by,starts_at",
                                    scope=LISTED.replace("&hidden_at=is.null", "") + UNCLAIMED,
                                    lo=lo, hi=hi):
             for row in page:
@@ -804,6 +804,18 @@ def read_far(far, not_before: float):
             if m and _url_key(m.group(1)) == _url_key(url):
                 keep[row["id"]] = (row, url)
     return keep
+
+
+def report_titles(ids):
+    """Only the printed sample needs titles. Its lookup cannot change a verdict."""
+    if not ids:
+        return {}
+    try:
+        rows = sb(f"events?select=id,title&id=in.({','.join(ids)}){LISTED}{UNCLAIMED}")
+        return {r["id"]: r["title"] for r in rows}
+    except Exception as exc:
+        print(f"  sample titles unavailable ({type(exc).__name__}), showing IDs", file=sys.stderr)
+        return {}
 
 
 def hide(ids, stamp: str):
@@ -1034,9 +1046,12 @@ def main():
     far = {rid: (row, url) for rid, (row, url) in far.items() if applies(row, url)}
 
     print(f"\n  CALLED OFF at the source ({len(off)} listings, {len(affected)} rows):")
-    for rid, (row, verdict, u) in list(affected.items())[:30]:
+    sample = list(affected)[:30]
+    titles = report_titles(sample)
+    for rid in sample:
+        row, verdict, u = affected[rid]
         print(f"    {verdict:<10} {str(row.get('starts_at'))[:10]}  "
-              f"{(row.get('title') or '?')[:46]:<48} {u[:58]}")
+              f"{(titles.get(rid) or rid)[:46]:<48} {u[:58]}")
     if len(affected) > 30:
         print(f"    … and {len(affected) - 30} more")
     if far_ids:

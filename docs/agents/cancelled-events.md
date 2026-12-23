@@ -3,6 +3,15 @@
 > Part of mapsee-aggregator's agent notes — see `AGENTS.md` for the map. Read this file when the bug is about: an event on the map that is not happening, a source that says cancelled and a row that does not, what counts as evidence before a row comes off the map.
 > Every note below was measured before it was written; keep the numbers when you edit.
 
+- **Read titles for the 30 printed rows only (December 23, 2026).**
+  Three 500-row pages went from 472,597 to 448,125 compressed bytes
+  with identical IDs, starts and descriptions. The largest report sample
+  added 1,465 bytes in one request, giving 4.9% less transfer overall.
+  These are measurements of response bodies. A failed lookup prints IDs
+  and leaves all verdicts and write guards intact. The test hides 31
+  qualifying rows even when the title request times out. No affected
+  rows means no extra request. Far-row verification still reads titles.
+
 - **Only Meetup needs the original description after URL grouping (December 20, 2026).**
   Keep that text for the check against concurrent edits when marking a
   specific occurrence cancelled. Other probes only need the extracted URL,

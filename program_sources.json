@@ -7300,5 +7300,568 @@
         "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
       }
     ]
+  },
+  {
+    "name": "New Plymouth – The Pilot and the Bird 2026–27",
+    "title_prefix": "The Pilot and the Bird",
+    "category": "arts",
+    "categories": [
+      "kids"
+    ],
+    "url": "https://www.festivaloflights.nz/event-page/?event=E32237D3710",
+    "timezone": "Pacific/Auckland",
+    "season_start": "2026-12-30",
+    "season_end": "2026-12-30",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 42,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "NZD"
+    },
+    "blurb": "Lisa Lü and Matmanamat tell the story of two unlikely companions through circus tricks and physical comedy. Bring the family for this outdoor show. Free admission at the TSB Festival of Lights. Check the event page for weather updates. Festival photo by Charlotte Curd.",
+    "sites": [
+      {
+        "name": "Fred Parker Lawn, Pukekura Park",
+        "address": "Fillis Street",
+        "city": "New Plymouth",
+        "region": "Taranaki",
+        "country": "New Zealand",
+        "lat": -39.0648145,
+        "lon": 174.0804824,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/893429307",
+        "season_start": "2026-12-30",
+        "season_end": "2026-12-30",
+        "start": "20:30",
+        "end": "21:15",
+        "url": "https://www.festivaloflights.nz/event-page/?event=E32237D3710",
+        "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
+      }
+    ]
+  },
+  {
+    "name": "New Plymouth – NYE Kids Colourpop Disco 2026–27",
+    "title_prefix": "NYE Kids Colourpop Disco",
+    "category": "kids",
+    "categories": [
+      "music"
+    ],
+    "url": "https://www.festivaloflights.nz/event-page/?event=E32263D3723",
+    "timezone": "Pacific/Auckland",
+    "season_start": "2026-12-31",
+    "season_end": "2026-12-31",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 42,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "NZD"
+    },
+    "blurb": "Dance along with Collab45NZ and 2PinK. A children's countdown at 8 pm lets younger visitors celebrate before bedtime. Free admission at the TSB Festival of Lights. Check the event page for weather updates. Festival photo by Charlotte Curd.",
+    "sites": [
+      {
+        "name": "Fred Parker Lawn, Pukekura Park",
+        "address": "Fillis Street",
+        "city": "New Plymouth",
+        "region": "Taranaki",
+        "country": "New Zealand",
+        "lat": -39.0648145,
+        "lon": 174.0804824,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/893429307",
+        "season_start": "2026-12-31",
+        "season_end": "2026-12-31",
+        "start": "19:00",
+        "end": "20:30",
+        "url": "https://www.festivaloflights.nz/event-page/?event=E32263D3723",
+        "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
+      }
+    ]
+  },
+  {
+    "name": "New Plymouth – Park Choir 2026–27",
+    "title_prefix": "Park Choir",
+    "category": "music",
+    "categories": [
+      "community"
+    ],
+    "url": "https://www.festivaloflights.nz/event-page/?event=E32258D3721",
+    "timezone": "Pacific/Auckland",
+    "season_start": "2026-12-31",
+    "season_end": "2027-01-06",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 42,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "NZD"
+    },
+    "blurb": "Join Cameron McHugh for a half-hour singalong. Choose a high, middle or low part and learn a song together. Beginners are welcome. Free admission at the TSB Festival of Lights. Check the event page for weather updates. Festival photo by Charlotte Curd.",
+    "sites": [
+      {
+        "name": "Hatchery Lawn, Pukekura Park",
+        "address": "Fillis Street",
+        "city": "New Plymouth",
+        "region": "Taranaki",
+        "country": "New Zealand",
+        "lat": -39.0642209,
+        "lon": 174.0780536,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/860911173",
+        "season_start": "2026-12-31",
+        "season_end": "2026-12-31",
+        "start": "19:00",
+        "end": "19:30",
+        "url": "https://www.festivaloflights.nz/event-page/?event=E32258D3721",
+        "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg",
+        "notes": "If rain threatens, check the event page after 5 pm for a possible move to TSB Showplace, 92–100 Devon Street West."
+      },
+      {
+        "name": "Hatchery Lawn, Pukekura Park",
+        "address": "Fillis Street",
+        "city": "New Plymouth",
+        "region": "Taranaki",
+        "country": "New Zealand",
+        "lat": -39.0642209,
+        "lon": 174.0780536,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/860911173",
+        "season_start": "2027-01-06",
+        "season_end": "2027-01-06",
+        "start": "19:00",
+        "end": "19:30",
+        "url": "https://www.festivaloflights.nz/event-page/?event=E32259D3722",
+        "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
+      }
+    ]
+  },
+  {
+    "name": "New Plymouth – Run the Lights 2026–27",
+    "title_prefix": "Run the Lights",
+    "category": "fitness",
+    "categories": [
+      "community",
+      "outdoors"
+    ],
+    "url": "https://www.festivaloflights.nz/event-page/?event=E32265D3724",
+    "timezone": "Pacific/Auckland",
+    "season_start": "2027-01-03",
+    "season_end": "2027-01-03",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 42,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "NZD"
+    },
+    "blurb": "Meet Egmont Honey Run Club for a lap of the park with the lights switched on early. Start and finish on Fred Parker Lawn, then stay for a DJ set by Lioness. Free admission at the TSB Festival of Lights. Check the event page for weather updates. Festival photo by Charlotte Curd.",
+    "sites": [
+      {
+        "name": "Fred Parker Lawn, Pukekura Park",
+        "address": "Fillis Street",
+        "city": "New Plymouth",
+        "region": "Taranaki",
+        "country": "New Zealand",
+        "lat": -39.0648145,
+        "lon": 174.0804824,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/893429307",
+        "season_start": "2027-01-03",
+        "season_end": "2027-01-03",
+        "start": "18:00",
+        "end": "19:30",
+        "url": "https://www.festivaloflights.nz/event-page/?event=E32265D3724",
+        "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
+      }
+    ]
+  },
+  {
+    "name": "New Plymouth – Rainbow Rosalind 2026–27",
+    "title_prefix": "Rainbow Rosalind",
+    "category": "music",
+    "categories": [
+      "kids"
+    ],
+    "url": "https://www.festivaloflights.nz/event-page/?event=E32271D3727",
+    "timezone": "Pacific/Auckland",
+    "season_start": "2027-01-07",
+    "season_end": "2027-01-07",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 42,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "NZD"
+    },
+    "blurb": "Dance and sing along with Rainbow Rosalind and her fairy friends. Families can meet the performers after the show. Free admission at the TSB Festival of Lights. Check the event page for weather updates. Festival photo by Charlotte Curd.",
+    "sites": [
+      {
+        "name": "Fred Parker Lawn, Pukekura Park",
+        "address": "Fillis Street",
+        "city": "New Plymouth",
+        "region": "Taranaki",
+        "country": "New Zealand",
+        "lat": -39.0648145,
+        "lon": 174.0804824,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/893429307",
+        "season_start": "2027-01-07",
+        "season_end": "2027-01-07",
+        "start": "19:00",
+        "end": "19:45",
+        "url": "https://www.festivaloflights.nz/event-page/?event=E32271D3727",
+        "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
+      }
+    ]
+  },
+  {
+    "name": "New Plymouth – Neon Chalk Art 2026–27",
+    "title_prefix": "Neon Chalk Art",
+    "category": "arts",
+    "categories": [
+      "community",
+      "kids"
+    ],
+    "url": "https://www.festivaloflights.nz/event-page/?event=E32277D3730",
+    "timezone": "Pacific/Auckland",
+    "season_start": "2027-01-08",
+    "season_end": "2027-01-08",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 42,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "NZD"
+    },
+    "blurb": "Drop in at the Festival Hub beside Bellringer Pavilion, just inside the Fillis Street entrance. Pick up some chalk and help artist Hayley Elliott-Kernot finish a community artwork. Free admission at the TSB Festival of Lights. Check the event page for weather updates. Festival photo by Charlotte Curd.",
+    "sites": [
+      {
+        "name": "Festival Hub, Pukekura Park",
+        "address": "Fillis Street",
+        "city": "New Plymouth",
+        "region": "Taranaki",
+        "country": "New Zealand",
+        "lat": -39.0623415,
+        "lon": 174.0786147,
+        "coords_exact": false,
+        "_coords": "Main gate on Fillis Street, beside the Festival Hub. See https://www.festivaloflights.nz/summer/plan-your-visit/festival-hub/",
+        "season_start": "2027-01-08",
+        "season_end": "2027-01-08",
+        "start": "19:00",
+        "end": "21:00",
+        "url": "https://www.festivaloflights.nz/event-page/?event=E32277D3730",
+        "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
+      }
+    ]
+  },
+  {
+    "name": "New Plymouth – Pubble Interactive Puzzle Adventure 2026–27",
+    "title_prefix": "Pubble Interactive Puzzle Adventure",
+    "category": "community",
+    "categories": [
+      "kids"
+    ],
+    "url": "https://www.festivaloflights.nz/event-page/?event=E32233D3707",
+    "timezone": "Pacific/Auckland",
+    "season_start": "2027-01-13",
+    "season_end": "2027-01-13",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 42,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "NZD"
+    },
+    "blurb": "Team up with family or friends to solve picture puzzles, memory challenges and logic clues on the lawn. All ages can play. Free admission at the TSB Festival of Lights. Check the event page for weather updates. Festival photo by Charlotte Curd.",
+    "sites": [
+      {
+        "name": "Hatchery Lawn, Pukekura Park",
+        "address": "Fillis Street",
+        "city": "New Plymouth",
+        "region": "Taranaki",
+        "country": "New Zealand",
+        "lat": -39.0642209,
+        "lon": 174.0780536,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/860911173",
+        "season_start": "2027-01-13",
+        "season_end": "2027-01-13",
+        "start": "18:00",
+        "end": "20:00",
+        "url": "https://www.festivaloflights.nz/event-page/?event=E32233D3707",
+        "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
+      }
+    ]
+  },
+  {
+    "name": "New Plymouth – The Ice Cream Is Melting 2026–27",
+    "title_prefix": "The Ice Cream Is Melting",
+    "category": "arts",
+    "categories": [
+      "kids"
+    ],
+    "url": "https://www.festivaloflights.nz/event-page/?event=E32279D3731",
+    "timezone": "Pacific/Auckland",
+    "season_start": "2027-01-14",
+    "season_end": "2027-01-16",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 42,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "NZD"
+    },
+    "blurb": "Watch the Dust Palace use aerial silks and juggling to tell a story about two siblings trying to get their ice creams home on a hot day. The festival listing links to an illustrated storybook for young visitors. Free admission at the TSB Festival of Lights. Check the event page for weather updates. Festival photo by Charlotte Curd.",
+    "sites": [
+      {
+        "name": "Hatchery Lawn, Pukekura Park",
+        "address": "Fillis Street",
+        "city": "New Plymouth",
+        "region": "Taranaki",
+        "country": "New Zealand",
+        "lat": -39.0642209,
+        "lon": 174.0780536,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/860911173",
+        "season_start": "2027-01-14",
+        "season_end": "2027-01-14",
+        "start": "19:00",
+        "end": "19:45",
+        "url": "https://www.festivaloflights.nz/event-page/?event=E32279D3731",
+        "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
+      },
+      {
+        "name": "Hatchery Lawn, Pukekura Park",
+        "address": "Fillis Street",
+        "city": "New Plymouth",
+        "region": "Taranaki",
+        "country": "New Zealand",
+        "lat": -39.0642209,
+        "lon": 174.0780536,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/860911173",
+        "season_start": "2027-01-15",
+        "season_end": "2027-01-15",
+        "start": "19:00",
+        "end": "19:45",
+        "url": "https://www.festivaloflights.nz/event-page/?event=E32280D3732",
+        "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
+      },
+      {
+        "name": "Hatchery Lawn, Pukekura Park",
+        "address": "Fillis Street",
+        "city": "New Plymouth",
+        "region": "Taranaki",
+        "country": "New Zealand",
+        "lat": -39.0642209,
+        "lon": 174.0780536,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/860911173",
+        "season_start": "2027-01-16",
+        "season_end": "2027-01-16",
+        "start": "19:00",
+        "end": "19:45",
+        "url": "https://www.festivaloflights.nz/event-page/?event=E32281D3733",
+        "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
+      }
+    ]
+  },
+  {
+    "name": "New Plymouth – The Dust Palace Circus Workshop 2026–27",
+    "title_prefix": "The Dust Palace Circus Workshop",
+    "category": "arts",
+    "categories": [
+      "community"
+    ],
+    "url": "https://www.festivaloflights.nz/event-page/?event=E32288D3736",
+    "timezone": "Pacific/Auckland",
+    "season_start": "2027-01-15",
+    "season_end": "2027-01-15",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 42,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "NZD"
+    },
+    "blurb": "Try juggling and aerial skills with the Dust Palace circus troupe. Look for their portable rig on Fred Parker Lawn. Free admission at the TSB Festival of Lights. Check the event page for weather updates. Festival photo by Charlotte Curd.",
+    "sites": [
+      {
+        "name": "Fred Parker Lawn, Pukekura Park",
+        "address": "Fillis Street",
+        "city": "New Plymouth",
+        "region": "Taranaki",
+        "country": "New Zealand",
+        "lat": -39.0648145,
+        "lon": 174.0804824,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/893429307",
+        "season_start": "2027-01-15",
+        "season_end": "2027-01-15",
+        "start": "15:00",
+        "end": "17:00",
+        "url": "https://www.festivaloflights.nz/event-page/?event=E32288D3736",
+        "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
+      }
+    ]
+  },
+  {
+    "name": "New Plymouth – Afro Connection Dance Workshop with Live Drumming 2026–27",
+    "title_prefix": "Afro Connection Dance Workshop with Live Drumming",
+    "category": "community",
+    "categories": [
+      "music",
+      "kids"
+    ],
+    "url": "https://www.festivaloflights.nz/event-page/?event=E32294D3739",
+    "timezone": "Pacific/Auckland",
+    "season_start": "2027-01-16",
+    "season_end": "2027-01-17",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 42,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "NZD"
+    },
+    "blurb": "Learn dance steps with Camila Chicon to the sound of live West African rhythms. Families and first-time dancers are welcome. Free admission at the TSB Festival of Lights. Check the event page for weather updates. Festival photo by Charlotte Curd.",
+    "sites": [
+      {
+        "name": "Fred Parker Lawn, Pukekura Park",
+        "address": "Fillis Street",
+        "city": "New Plymouth",
+        "region": "Taranaki",
+        "country": "New Zealand",
+        "lat": -39.0648145,
+        "lon": 174.0804824,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/893429307",
+        "season_start": "2027-01-16",
+        "season_end": "2027-01-16",
+        "start": "19:00",
+        "end": "20:00",
+        "url": "https://www.festivaloflights.nz/event-page/?event=E32294D3739",
+        "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
+      },
+      {
+        "name": "Fred Parker Lawn, Pukekura Park",
+        "address": "Fillis Street",
+        "city": "New Plymouth",
+        "region": "Taranaki",
+        "country": "New Zealand",
+        "lat": -39.0648145,
+        "lon": 174.0804824,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/893429307",
+        "season_start": "2027-01-17",
+        "season_end": "2027-01-17",
+        "start": "19:00",
+        "end": "20:00",
+        "url": "https://www.festivaloflights.nz/event-page/?event=E32295D3740",
+        "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
+      }
+    ]
+  },
+  {
+    "name": "New Plymouth – The Climbing Wall 2026–27",
+    "title_prefix": "The Climbing Wall",
+    "category": "outdoors",
+    "categories": [
+      "kids",
+      "fitness"
+    ],
+    "url": "https://www.festivaloflights.nz/event-page/?event=E32299D3743",
+    "timezone": "Pacific/Auckland",
+    "season_start": "2027-01-20",
+    "season_end": "2027-01-22",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 42,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "NZD"
+    },
+    "blurb": "Try the rotating climbing wall with your family. The wall changes angle as you climb. Beginners are welcome. Free admission at the TSB Festival of Lights. Check the event page for weather updates. Festival photo by Charlotte Curd.",
+    "sites": [
+      {
+        "name": "Fred Parker Lawn, Pukekura Park",
+        "address": "Fillis Street",
+        "city": "New Plymouth",
+        "region": "Taranaki",
+        "country": "New Zealand",
+        "lat": -39.0648145,
+        "lon": 174.0804824,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/893429307",
+        "season_start": "2027-01-20",
+        "season_end": "2027-01-20",
+        "start": "19:00",
+        "end": "22:30",
+        "url": "https://www.festivaloflights.nz/event-page/?event=E32299D3743",
+        "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
+      },
+      {
+        "name": "Fred Parker Lawn, Pukekura Park",
+        "address": "Fillis Street",
+        "city": "New Plymouth",
+        "region": "Taranaki",
+        "country": "New Zealand",
+        "lat": -39.0648145,
+        "lon": 174.0804824,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/893429307",
+        "season_start": "2027-01-21",
+        "season_end": "2027-01-21",
+        "start": "19:00",
+        "end": "22:30",
+        "url": "https://www.festivaloflights.nz/event-page/?event=E32300D3744",
+        "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
+      },
+      {
+        "name": "Fred Parker Lawn, Pukekura Park",
+        "address": "Fillis Street",
+        "city": "New Plymouth",
+        "region": "Taranaki",
+        "country": "New Zealand",
+        "lat": -39.0648145,
+        "lon": 174.0804824,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/893429307",
+        "season_start": "2027-01-22",
+        "season_end": "2027-01-22",
+        "start": "19:00",
+        "end": "22:30",
+        "url": "https://www.festivaloflights.nz/event-page/?event=E32301D3745",
+        "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
+      }
+    ]
+  },
+  {
+    "name": "New Plymouth – Roam Under Foam 2026–27",
+    "title_prefix": "Roam Under Foam",
+    "category": "kids",
+    "categories": [
+      "outdoors"
+    ],
+    "url": "https://www.festivaloflights.nz/event-page/?event=E32303D3746",
+    "timezone": "Pacific/Auckland",
+    "season_start": "2027-01-24",
+    "season_end": "2027-01-24",
+    "days": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+    "horizon_days": 42,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "NZD"
+    },
+    "blurb": "Join the foam play session on Fred Parker Lawn. Recommended for ages five and up. Bring goggles for sensitive eyes and dry clothes for afterwards. Free admission at the TSB Festival of Lights. Check the event page for weather updates. Festival photo by Charlotte Curd.",
+    "sites": [
+      {
+        "name": "Fred Parker Lawn, Pukekura Park",
+        "address": "Fillis Street",
+        "city": "New Plymouth",
+        "region": "Taranaki",
+        "country": "New Zealand",
+        "lat": -39.0648145,
+        "lon": 174.0804824,
+        "coords_exact": true,
+        "_coords": "https://www.openstreetmap.org/way/893429307",
+        "season_start": "2027-01-24",
+        "season_end": "2027-01-24",
+        "start": "18:00",
+        "end": "20:00",
+        "url": "https://www.festivaloflights.nz/event-page/?event=E32303D3746",
+        "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
+      }
+    ]
   }
 ]

@@ -826,6 +826,26 @@
     ],
     "items": [
       {
+        "id": "n13",
+        "title": "れきけんカード 13 横浜情報文化センター",
+        "category": "general",
+        "price_cents": 0,
+        "details": "旧横浜商工奨励館のカード。12月24日から平日9時〜17時に1階防災センター窓口で配布。土日祝と12月29日〜1月3日はお休みです。",
+        "address": "横浜市中区日本大通11番地 横浜情報文化センター1階 防災センター窓口",
+        "lat": 35.446,
+        "lon": 139.643
+      },
+      {
+        "id": "n14",
+        "title": "れきけんカード 14 旧横浜市庁舎行政棟",
+        "category": "general",
+        "price_cents": 0,
+        "details": "12月24日から9時〜17時に旧庁舎を利用したホテルの1階フロントで受け取れます。",
+        "address": "横浜市中区港町1丁目1番地1 OMO7横浜 1階ホテルフロント",
+        "lat": 35.444,
+        "lon": 139.638
+      },
+      {
         "id": "n16",
         "title": "れきけんカード 16 山手111番館",
         "category": "general",
@@ -856,5 +876,155 @@
         "lon": 139.651
       }
     ]
+  },
+  {
+    "source_name": "横浜市旭区役所 地域振興課",
+    "source_url": "https://www.city.yokohama.lg.jp/asahi/shokai/gaiyo/mascot/asahikunmanhorukado.html",
+    "source_license_url": "https://www.city.yokohama.lg.jp/aboutweb/sitepolicy.html",
+    "edition": "2017-04-03",
+    "currency": "JPY",
+    "application_start": "2017-04-03T08:45:00+09:00",
+    "expires_at": "2026-12-28T08:00:00Z",
+    "lat": 35.475,
+    "lon": 139.545,
+    "address": "横浜市旭区鶴ケ峰一丁目4-12 本館2階22番窓口",
+    "notes": "本人が窓口で1枚受け取れます。無料、郵送不可。土日祝と12月29日〜1月3日は配布しません。お出かけ前に区の案内で在庫をご確認ください。\n横浜市旭区「あさひくんマンホールカード」の配布案内と下水道広報プラットホームの配布ルールをもとにMapseeが編集。",
+    "documents": [
+      {
+        "url": "https://www.city.yokohama.lg.jp/asahi/shokai/gaiyo/mascot/asahikunmanhorukado.html",
+        "sha256": "28c1addb1e8fa99ff9e06a493de7f5076abe29dbf486b1009ff080557a8ae4be",
+        "etag": "\"a9c4-6600902821e2a\""
+      },
+      {
+        "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/kasen-gesuido/gesuido/koho/manholecard.html",
+        "sha256": "a03112e9c46818e39277c9e346658bb8a79aaf78d32084e604d8659f96f47d6e",
+        "etag": "\"b273-66295569acb8a\""
+      },
+      {
+        "url": "https://www.city.yokohama.lg.jp/asahi/madoguchi-shisetsu/kuyakusho/annai/access-parking.html",
+        "sha256": "8217fde911ea33b2f645248edd40a46ec2359c93517abf401c7ce1d6a11a5e75",
+        "etag": "\"dc24-65e2d1dd2841d\""
+      }
+    ],
+    "items": [
+      {
+        "id": "b001",
+        "title": "横浜市 マンホールカード（あさひくん）",
+        "category": "general",
+        "price_cents": 0,
+        "details": "旭区役所本館2階22番窓口で平日8時45分〜17時に配布しています。"
+      }
+    ]
+  },
+  {
+    "source_name": "横浜市役所 市政刊行物・グッズ販売コーナー",
+    "lat": 35.45,
+    "lon": 139.634,
+    "address": "横浜市中区本町6-50-10 3階",
+    "currency": "JPY",
+    "expires_at": "2026-12-28T08:00:00Z",
+    "source_license_url": "https://www.city.yokohama.lg.jp/aboutweb/sitepolicy.html",
+    "application_start": "2026-12-18T14:31:00+09:00",
+    "source_url": "https://www.city.yokohama.lg.jp/city-info/gyosei-kansa/joho/shiminjoho/corner/yu2.html",
+    "edition": "yokohama-port-transit-goods",
+    "documents": [
+      {
+        "url": "https://www.city.yokohama.lg.jp/city-info/gyosei-kansa/joho/shiminjoho/corner/yu2.html",
+        "sha256": "40d8f8beb3e1226c798a1f88b43768c057e620b0763d2402d715aa45ca0b50ea",
+        "etag": "\"203b0-662e1cfb6a362\""
+      },
+      {
+        "url": "https://www.city.yokohama.lg.jp/city-info/gyosei-kansa/joho/shiminjoho/corner/yusho.html",
+        "sha256": "b211e7d76a0795fbc5044c5e15642001d0d90195c5c075c46b264d520d679437",
+        "etag": "\"aaab-65e2d268ac670\""
+      }
+    ],
+    "items": [
+      {
+        "id": "port-tie-pin",
+        "title": "横浜港 ネクタイピン",
+        "category": "clothing",
+        "price_cents": 92000,
+        "details": "紺とエンジの2色があります。"
+      },
+      {
+        "id": "port-pin",
+        "title": "横浜港 ピンバッジ",
+        "category": "general",
+        "price_cents": 33000,
+        "details": "紺とエンジの2色があります。"
+      },
+      {
+        "id": "port-bandanna",
+        "title": "横浜港 バンダナ",
+        "category": "clothing",
+        "price_cents": 86000,
+        "details": "横浜港振興協会のバンダナです。"
+      },
+      {
+        "id": "port-pen",
+        "title": "横浜港 3色ボールペン",
+        "category": "general",
+        "price_cents": 21000,
+        "details": "横浜港振興協会の3色ペンです。"
+      },
+      {
+        "id": "port-mini-towel",
+        "title": "横浜港 ミニタオル",
+        "category": "home",
+        "price_cents": 66000,
+        "details": "横浜港振興協会のミニタオルです。"
+      },
+      {
+        "id": "port-folder",
+        "title": "横浜港 クリアファイル",
+        "category": "general",
+        "price_cents": 31000,
+        "details": "横浜港振興協会のクリアファイルです。"
+      },
+      {
+        "id": "port-notebook",
+        "title": "横浜港 おふねノート",
+        "category": "general",
+        "price_cents": 15000,
+        "details": "横浜港振興協会のノートです。"
+      },
+      {
+        "id": "port-sticker",
+        "title": "横浜港 シンボルマークステッカー",
+        "category": "general",
+        "price_cents": 11000,
+        "details": "横浜港振興協会のステッカーです。"
+      },
+      {
+        "id": "port-eco-bag",
+        "title": "横浜港 エコバッグ",
+        "category": "general",
+        "price_cents": 130000,
+        "details": "横浜港振興協会のエコバッグです。"
+      },
+      {
+        "id": "transit-folder",
+        "title": "横浜市営交通 クリアファイル",
+        "category": "general",
+        "price_cents": 33000,
+        "details": "地下鉄4000形やグリーンライン、トロリーバス、市電系統図などの柄があります。"
+      },
+      {
+        "id": "transit-keyring",
+        "title": "横浜市営交通 ラバーキーホルダー",
+        "category": "general",
+        "price_cents": 66000,
+        "details": "地下鉄4000形、グリーンライン、市電、あかいくつ、ベイサイドブルーの5種類があります。"
+      },
+      {
+        "id": "transit-pen",
+        "title": "横浜市営交通 ボールペン",
+        "category": "general",
+        "price_cents": 44000,
+        "details": "グリーンライン、ブルーライン、あかいくつ、ベイサイドブルーの4種類があります。"
+      }
+    ],
+    "notes": "横浜市役所3階の市政刊行物・グッズ販売コーナーでの店頭販売のみ。土日祝と12月29日〜1月3日は閉庁です。種類ごとの在庫や販売時間は、出発前に売り場へご確認ください。\n横浜市「有償刊行物一覧」と「市政刊行物・グッズ販売コーナー」をもとにMapseeが編集。"
   }
 ]

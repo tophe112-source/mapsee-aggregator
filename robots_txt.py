@@ -234,9 +234,10 @@ class Robots:
     "crawl_delay": float or None, "robots": the robots.txt URL}.
     """
 
-    def __init__(self, session, timeout: float = 15.0):
+    def __init__(self, session, timeout: float = 15.0, *, max_bytes: int = MAX_BYTES):
         self.session = session
         self.timeout = timeout
+        self.max_bytes = max(MAX_BYTES, max_bytes)
         self._files: Dict[str, Dict[str, Any]] = {}
         self.retried = self.recovered = 0
 
@@ -247,7 +248,7 @@ class Robots:
         url = origin + "/robots.txt"
         try:
             r = self.session.get(url, timeout=self.timeout, allow_redirects=True)
-            body = r.content[:MAX_BYTES].decode("utf-8", "replace")
+            body = r.content[:self.max_bytes].decode("utf-8", "replace")
             code = r.status_code
         except Exception as exc:                                  # noqa: BLE001
             got = {"status": "unreachable", "note": type(exc).__name__, "robots": url}
@@ -286,7 +287,7 @@ class Robots:
                 return s
 
         def one(origin):
-            return origin, Robots(make_session(), self.timeout)._load(origin)
+            return origin, Robots(make_session(), self.timeout, max_bytes=self.max_bytes)._load(origin)
 
         with cf.ThreadPoolExecutor(max(1, workers)) as ex:
             for origin, got in ex.map(one, origins):
@@ -300,7 +301,7 @@ class Robots:
         # they would get.
         again = [o for o in origins if self._files[o]["status"] in ("challenge", "unreachable")]
         self.retried, self.recovered = len(again), 0
-        quiet = Robots(make_session(), self.timeout)
+        quiet = Robots(make_session(), self.timeout, max_bytes=self.max_bytes)
         for origin in again:
             got = quiet._load(origin)
             if got["status"] not in ("challenge", "unreachable"):

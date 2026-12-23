@@ -1,5 +1,28 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Things reads the entire bounded council robots file (December 23, 2026).**
+  Moreton Bay sent 659,317 bytes, 65,179 compressed. Cutting at 512,000
+  shortened a project restriction to `/Serv` and lost 1,654 later rules.
+  All 8,567 rules together allowed the nursery page. The voucher passed
+  without a change to its noon December 24 cutoff. Things rejects any
+  file over 2 MB before parsing. The other readers retain their limit.
+
+  Yokohama's port and transit counter lists 12 types at ¥110–1,300.
+  The × column means no mail orders. Check both the price list and the
+  sales desk page. Share the price request with the library listings.
+  With the free Asahi card, the 13 additions took the public total from
+  56 to 69. All 13 opened at 360 or 390 pixels. The next 5 Naka cards
+  share 2 checks with the first 9 and wait until 09:30 JST December 24.
+
+- **Volunteer Park changed its work party page (December 23, 2026).**
+  The January 9 link gave 404. Both versions of the calendar showed
+  February 13 in its place. Hide the stale listing without asserting a
+  cancellation. The existing February ID retained its poster and gained
+  free admission and the Black Sun meeting point. In New Plymouth the
+  18 individual performances and activities brought Nearby from 37 to 55
+  distinct rows. All 18 have separate program URLs and share the official
+  festival photo. Check rain announcements for Park Choir on December 31.
+
 - **An updated pickup schedule can pause an in-stock giveaway (December 22, 2026).**
   Both Akishima card notices changed. The importer held both. Review of
   the stock statements and holiday hours restored the same 2 IDs. Stop

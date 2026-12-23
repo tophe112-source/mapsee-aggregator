@@ -342,6 +342,33 @@ class ThingsTest(unittest.TestCase):
             things.records(self.source)
 
     @patch("mapsee_sync_things.time.sleep")
+    def test_city_counter_shares_prices_but_keeps_withdrawals_scoped(self, sleep):
+        sources = {s["edition"]: s for s in ROUNDS}
+        books = sources["yokohama-library-sales"]
+        self.source = copy.deepcopy(sources["yokohama-port-transit-goods"])
+        now = things.instant("2026-12-23T17:00:00Z")
+        reader = things.Publisher()
+        reader.robots.check = Mock(return_value=dict(status="ok", allowed=True, crawl_delay=0))
+        reader.get = Mock(return_value=SimpleNamespace(status_code=304, content=b""))
+        checked = {}
+        self.assertEqual(reader.probe(books["documents"], checked), "verified")
+        evidence = reader.probe(self.source["documents"], checked)
+        self.assertEqual(reader.get.call_count, 3)
+        self.assertEqual(self.run_check(evidence, now)["add"], 12)
+        self.assertTrue(set(self.rows).isdisjoint(things.records(books)))
+        self.run_check(evidence, now)
+        self.assertEqual(self.calls, ["GET"])
+        # A failed check leaves prices and deadlines alone. Explicit,
+        # reviewed withdrawals still apply to only their original IDs.
+        snapshot = copy.deepcopy(self.rows)
+        self.run_check("deferred", now + timedelta(hours=25))
+        self.assertEqual(self.rows, snapshot)
+        self.source["items"][0]["state"] = "sold"
+        self.source["items"][1]["state"] = "removed"
+        self.assertEqual(self.run_check("deferred", now + timedelta(hours=25))["close"], 2)
+        self.assertEqual([u for u, r in self.rows.items() if r["status"] == "closed"], list(snapshot)[:2])
+
+    @patch("mapsee_sync_things.time.sleep")
     def test_second_edition_waits_for_release_and_shares_the_first_editions_checks(self, sleep):
         first, second = [s for s in ROUNDS if s["source_url"].endswith("rekikencard.html")]
         self.assertEqual(first["documents"], second["documents"])
@@ -355,7 +382,7 @@ class ThingsTest(unittest.TestCase):
         self.assertEqual(things.sync([second], True, reader, self.db, start - timedelta(seconds=1)), 0)
         self.assertEqual((reader.get.call_count, self.calls), (0, []))
         self.assertEqual(things.sync([first, second], True, reader, self.db, start), 0)
-        self.assertEqual((reader.get.call_count, len(self.rows)), (2, 12))
+        self.assertEqual((reader.get.call_count, len(self.rows)), (2, 14))
         self.calls.clear()
         self.assertEqual(things.sync([first, second], True, reader, self.db, start), 0)
         self.assertEqual((reader.get.call_count, self.calls), (4, ["GET", "GET"]))
@@ -430,6 +457,18 @@ class ThingsTest(unittest.TestCase):
         self.assertEqual(self.run_check(probe(), now)["close"], 1)
         self.assertEqual(self.run_check("verified", now)["renew"], 0)
         self.assertEqual(listing["status"], "closed")
+
+    def test_complete_council_rules_include_refusals_after_500_kib(self):
+        prefix = b"User-agent: *\n#"
+        rule = b"\nDisallow: /Serv"
+        body = prefix + b"x" * (512_000 - len(prefix + rule)) + rule
+        body += b"ices/Projects/Construction\nDisallow: /Services/Restricted\n"
+        reader = things.Publisher()
+        reader.get = Mock(return_value=SimpleNamespace(status_code=200, content=body))
+        self.assertTrue(reader.robots.check(things.NURSERIES)["allowed"])
+        for path in ("Services/Projects/Construction", "Services/Restricted"):
+            self.assertFalse(reader.robots.check(things.MORETON + path)["allowed"])
+        self.assertEqual(reader.get.call_count, 1)
 
     def test_voucher_cannot_become_a_shop_or_crawl_the_application(self):
         src = next(s for s in ROUNDS if s["source_url"] == things.NURSERIES)

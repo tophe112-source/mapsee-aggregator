@@ -195,6 +195,8 @@ check("scanned counts the claimed row and the row with no link as read", scanned
 check("no window was skipped", skipped, [])
 check("discard the blurb after grouping ordinary links",
       any("description" in r for group in by_url.values() for r in group), False)
+check("collect leaves the display titles out of bulk pages",
+      any("title" in r for group in by_url.values() for r in group), False)
 meetup_link = "https://WWW.Meetup.com/en-US/club/events/123/"
 original = row(57, 1, meetup_link)
 PRUNE._group_row(by_url, dict(original))
@@ -455,9 +457,27 @@ patches = [p for m, p, _b, _pr in db.calls if m == "PATCH"]
 check("every hide carries the collect's filters and both claimed columns",
       bool(patches) and all(PRUNE.LISTED in p and "claimed_by=is.null" in p and "claimed_at=is.null" in p
                             for p in patches), True)
-reads = [p for m, p, _b, _pr in db.calls if m == "GET" and "id=in." in p]
+lookups = [p for m, p, _b, _pr in db.calls if m == "GET" and "select=id,title&" in p]
+check("one small sample lookup keeps titles in the report",
+      len(lookups) == 1 and PRUNE.LISTED + PRUNE.UNCLAIMED in lookups[0] and "row 100" in out, True)
+reads = [p for m, p, _b, _pr in db.calls if m == "GET" and "id=in." in p and p not in lookups]
 check("the far ids are read back first, under the same filters, not yet started",
       bool(reads) and all(PRUNE.LISTED in p and "starts_at=gte." in p for p in reads), True)
+with patch.object(PRUNE, "sb") as empty_lookup:
+    check("nothing affected costs no title lookup", (PRUNE.report_titles([]), empty_lookup.called), ({}, False))
+
+
+def no_titles(path, method="GET", body=None, prefer=""):
+    if "select=id,title&" in path:
+        raise TimeoutError("report unavailable")
+    return sample_db(path, method, body, prefer)
+
+
+sample_db = FakeDB([row(i, 1, A) for i in range(31)])
+code_sample, report = run(no_titles, "--days", "2", "--apply")
+check("missing titles fall back to IDs without losing hides outside the sample",
+      (code_sample, uid(0) in report, uid(30) in report,
+       sum(bool(r["hidden_at"]) for r in sample_db.rows.values())), (0, True, False, 31))
 check("the near run leaves the file as it found it", json.load(open(path, encoding="utf-8")), written)
 
 print()

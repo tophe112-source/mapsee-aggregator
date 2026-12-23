@@ -129,7 +129,10 @@ class NoRedirect(HTTPRedirectHandler):
 class Publisher:
     """One robots check per host. No redirects, private headers or page crawling."""
     def __init__(self):
-        self.robots = Robots(self, timeout=8)
+        # Moreton Bay serves 659,317 bytes of rules. At 500 KiB an unrelated
+        # project rule was cut to /Serv. Parse the whole bounded response,
+        # including any later refusals. get() rejects larger files outright.
+        self.robots = Robots(self, timeout=8, max_bytes=MAX_BYTES)
         self.opener = build_opener(NoRedirect())
         self.requests = self.bytes = self.unchanged = 0
         self.blocked = set()
