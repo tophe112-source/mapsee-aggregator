@@ -11534,6 +11534,21 @@
         "lon": 4.3535074
       },
       "_metro": "Antwerp, Belgium"
+    },
+    {
+      "name": "St. Mary's Anglican",
+      "category": "community",
+      "_found": "osm:place_of_worship -> squarespace",
+      "collection": "https://www.stmaryskerrisdale.ca/calendar-1",
+      "max_events": 200,
+      "venue": {
+        "name": "St. Mary's Anglican",
+        "address": "2490 West 37th Avenue",
+        "city": "Vancouver",
+        "lat": 49.2381808,
+        "lon": -123.1622053
+      },
+      "_metro": "Vancouver, Canada"
     }
   ],
   "_not_included": {

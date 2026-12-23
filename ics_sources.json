@@ -82115,5 +82115,14 @@
     "geocode_suffix": ", Strasbourg, France",
     "limit": 300,
     "_metro": "Strasbourg, France"
+  },
+  {
+    "name": "Saint John The Apostle Anglican Church",
+    "category": "community",
+    "_found": "osm:place_of_worship -> ics",
+    "url": "https://www.stja.ca/events.ics",
+    "geocode_suffix": ", Vancouver, Canada",
+    "limit": 300,
+    "_metro": "Vancouver, Canada"
   }
 ]

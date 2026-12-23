@@ -76,9 +76,10 @@
     "arizona sci-tech festival": {
       "dates": [],
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-23",
       "name": "Arizona Sci-Tech Festival",
       "ref_keys": [
+        "ee6386fe918f",
         "f1df5a5c7581"
       ],
       "referrers": [
@@ -87,11 +88,17 @@
           "start": "2027-02-20",
           "title": "Hamilton Family STEAM Day",
           "url": "https://chandler.bibliocommons.com/events/6b132bb6ad4af600f89a1806"
+        },
+        {
+          "source": "bibliocommons",
+          "start": "2027-02-27",
+          "title": "Hamilton Family STEAM Day",
+          "url": "https://chandler.bibliocommons.com/events/6b132bb6ad4af600f89a1806"
         }
       ],
       "sample": "February is the month to explore all things STEAM, as part of the Arizona Sci-Tech Festival. Hamilton Library is partnering with STEM Clubs at Hamilton High School for a great afternoon of discovery! Families are invited to stop by the Hamilton library between 2 to 3 pm to explore different stations",
       "state": "pending",
-      "times_seen": 1,
+      "times_seen": 2,
       "venue": null
     },
     "ashland festival of lights parade": {
@@ -1123,6 +1130,27 @@
       "times_seen": 2,
       "venue": null
     },
+    "harlem week": {
+      "dates": [],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "name": "Harlem Week",
+      "ref_keys": [
+        "687acd50234a"
+      ],
+      "referrers": [
+        {
+          "source": "ics:belleville-area-district-library-(belleville,-mi)",
+          "start": "2027-02-10",
+          "title": "That's My Land: A Look at the History of Black Towns and Settlements",
+          "url": "https://belleville.libcal.com/event/17770786"
+        }
+      ],
+      "sample": "Chamber of Commerce (Atlanta, GA), served as Keynote Speaker at Founder's Day in Mound Bayou, MS, and presented at Harlem Week (New York City), Flagler College, and many other venues. He also produced Business in the Black, a documentary that toured over 40 U.S. cities, Windsor and Toronto,",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
     "head on photo festival": {
       "dates": [],
       "first_seen": "2026-11-08",
@@ -1832,6 +1860,29 @@
       "times_seen": 4,
       "venue": null
     },
+    "miami international piano festival": {
+      "dates": [
+        "2027-01-05/2027-01-10"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "name": "Miami International Piano Festival",
+      "ref_keys": [
+        "9db854ccbdd4"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-01-05",
+          "title": "Josu De Solaun in Recital – Piano Masters in Miami Beach",
+          "url": "https://www.miamipianofestacademy.com/concerts/josu-de-solaun-miami-beach-2027"
+        }
+      ],
+      "sample": "Part of Piano Masters in Miami Beach, a series of free recitals presented by the Miami International Piano Festival at the Miami Beach Woman’s Club (2401 Pine Tree Dr): Jan 5–10 at 7:00 PM, and the Students’ Recitals on Jan 11 at 4:00 PM and 7:00 PM.",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
     "midland's neighboring week": {
       "dates": [],
       "first_seen": "2026-12-10",
@@ -1856,7 +1907,7 @@
     "midsumma festival": {
       "dates": [],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "name": "Midsumma Festival",
       "ref_keys": [
         "024779cc1943",
@@ -1910,6 +1961,7 @@
         "7991231e6adb",
         "7f570c3b010c",
         "821284e296ed",
+        "8358fdb109e2",
         "83739dddfea9",
         "86f75af462a8",
         "91fef218002f",
@@ -1988,19 +2040,26 @@
       ],
       "sample": "Queer Archives and Thorne Harbour Health for a vibrant journey through St Kilda’s LGBTQIA+ history as part of Midsumma Festival! Guided by a fabulous local queer historian Nick Henderson, this immersive walking tour explores the landmarks, venues, and stories that shaped St Kilda’s queer",
       "state": "covered",
-      "times_seen": 94,
+      "times_seen": 95,
       "venue": null
     },
     "mister rogers week": {
       "dates": [],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
       "name": "Mister Rogers Week",
       "ref_keys": [
         "8422e6a07518",
-        "c91bb2e90f86"
+        "c91bb2e90f86",
+        "f02bb0166755"
       ],
       "referrers": [
+        {
+          "source": "ics:phoenix-public-library---ocotillo-(phoenix)",
+          "start": "2027-03-16",
+          "title": "Afternoons at Ocotillo: X & O Builders Club with LEGOs",
+          "url": "https://calendar.phoenixpubliclibrary.org/event/18076528"
+        },
         {
           "source": "ics:phoenix-public-library---south-mountain-(phoenix)",
           "start": "2027-03-16",
@@ -2016,7 +2075,7 @@
       ],
       "sample": "Join us for a very special Music & Movement during Mister Rogers Week! In addition to singing, reading and building our literacy skills, we will be celebrating our feelings and how we can deal with and express our emotions. Fred Rogers was an American television host, author, and producer of Mister",
       "state": "covered",
-      "times_seen": 2,
+      "times_seen": 3,
       "venue": null
     },
     "more than a festival": {

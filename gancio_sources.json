@@ -1337,6 +1337,46 @@
       "within_days": 180,
       "max": 500,
       "_found": "discover gancio:fedidb 2026-12-16"
+    },
+    {
+      "name": "Firefly Notts",
+      "base_url": "https://fireflynotts.cc",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-23"
+    },
+    {
+      "name": "Agenda militant du Loiret",
+      "base_url": "https://agendamilitantloiret.emancipe.org",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-23"
+    },
+    {
+      "name": "Tucson Timeline",
+      "base_url": "https://tucsontimeline.info",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-23"
+    },
+    {
+      "name": "Albuquerque Bike Calendar",
+      "base_url": "https://abq.bikecal.org",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-23"
+    },
+    {
+      "name": "burque.fun: stuff happening in albuquerque",
+      "base_url": "https://burque.fun",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-23"
     }
   ],
   "_tried_and_dead": {
