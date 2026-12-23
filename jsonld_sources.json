@@ -43606,6 +43606,25 @@
         "lon": 10.7451001
       },
       "_metro": "Nuremberg, Germany"
+    },
+    {
+      "name": "St Augustine's Church",
+      "category": "community",
+      "_found": "osm:place_of_worship -> jsonld-event+ics",
+      "listing": [
+        "https://www.st-augustines.org.uk/upcoming-events/"
+      ],
+      "link_pattern": "https://www\\.st\\-augustines\\.org\\.uk/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "St Augustine's Church",
+        "address": "Southborough Lane",
+        "city": "Bromley",
+        "postal_code": "BR2 8AT",
+        "lat": 51.3904619,
+        "lon": 0.051846
+      },
+      "_metro": "London, United Kingdom"
     }
   ],
   "_not_included": {

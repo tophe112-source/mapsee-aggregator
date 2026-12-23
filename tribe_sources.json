@@ -51872,6 +51872,23 @@
       "default_region": null,
       "default_country": "BE",
       "_metro": "Zandhoven, Belgium"
+    },
+    {
+      "name": "Chapel Royal",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe+jsonld-event+ics",
+      "base_url": "https://chapelroyal.church",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Chapel Royal",
+        "address": "164 North Street",
+        "city": "Brighton",
+        "postal_code": "BN1 1EA",
+        "lat": 50.822556,
+        "lon": -0.1393948
+      },
+      "_metro": "Brighton, United Kingdom"
     }
   ],
   "_not_included": {

@@ -248,14 +248,9 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 151,
-  "metro_key": "CA:Halifax",
-  "stuck": {
-   "CA:Halifax": {
-    "day": 20261223,
-    "n": 1
-   }
-  }
+  "metro": 180,
+  "metro_key": "US:Los Angeles",
+  "stuck": {}
  },
  "osm|community_centre,library": {
   "metro": 225,

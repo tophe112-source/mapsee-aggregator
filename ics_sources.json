@@ -82124,5 +82124,41 @@
     "geocode_suffix": ", Vancouver, Canada",
     "limit": 300,
     "_metro": "Vancouver, Canada"
+  },
+  {
+    "name": "Christ Church",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/church.admin%40ccorpington.org/public/basic.ics",
+    "geocode_suffix": ", Orpington",
+    "limit": 300,
+    "_metro": "London, United Kingdom"
+  },
+  {
+    "name": "Edinburgh Palette",
+    "category": "arts",
+    "_found": "osm:arts_centre -> events-manager",
+    "url": "https://www.scot-art.co.uk/whatson/?ical=1",
+    "geocode_suffix": ", Edinburgh",
+    "limit": 300,
+    "_metro": "Edinburgh, United Kingdom"
+  },
+  {
+    "name": "All Nations Christian Fellowship",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/7ccbd6ce6689f6801f514bacc31671d10727d8960d876f6a1326b13d9d74bb7e%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Edinburgh",
+    "limit": 300,
+    "_metro": "Edinburgh, United Kingdom"
+  },
+  {
+    "name": "Five Leaves Bookshop",
+    "category": "learning",
+    "_found": "osm:books -> events-manager",
+    "url": "https://fiveleavesbookshop.co.uk/events/?ical=1",
+    "geocode_suffix": ", Nottingham",
+    "limit": 300,
+    "_metro": "Nottingham, United Kingdom"
   }
 ]

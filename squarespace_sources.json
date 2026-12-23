@@ -11549,6 +11549,21 @@
         "lon": -123.1622053
       },
       "_metro": "Vancouver, Canada"
+    },
+    {
+      "name": "Burdall's Yard",
+      "category": "theater",
+      "_found": "osm:theatre -> squarespace",
+      "collection": "https://www.blocbath.co.uk/whats-on",
+      "max_events": 200,
+      "venue": {
+        "name": "Burdall's Yard",
+        "address": "7a Anglo Terrace",
+        "postal_code": "BA1 5NH",
+        "lat": 51.3905668,
+        "lon": -2.3560454
+      },
+      "_metro": "Bristol, United Kingdom"
     }
   ],
   "_not_included": {
