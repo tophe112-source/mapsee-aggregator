@@ -1,4 +1,4 @@
-"""Sync reviewed municipal giveaways and sales to Things. Stdlib, dry by default.
+"""Sync reviewed public giveaways and sales to Things. Stdlib, dry by default.
 
 Source files are evidence, never input text for listings. A changed application
 notice, inventory or rules sheet removes the round from view pending review.
@@ -9,6 +9,7 @@ Only the reviewed offers can renew. Never publish new rows automatically.
 import argparse
 import gzip
 import hashlib
+import html
 import io
 import json
 import os
@@ -37,10 +38,33 @@ CARDS = {AKISHIMA + f"kurashi/sumai/1001689/1001744/{number}.html": number
 MORETON = "https://www.moretonbay.qld.gov.au/"
 NURSERIES = MORETON + "Services/Environment/Community-Nurseries"
 NURSERIES_POLICY = MORETON + "Council/Governance/Copyright"
+PARKS = "https://www.nps.gov/"
+PARK_POLICY = PARKS + "aboutus/disclaimer.htm"
+PARK_PICKUPS = {
+    PARKS + "klse/learn/kidsyouth/junior-ranger.htm": (
+        "klse", PARKS + "thingstodo/klondike-gold-rush-junior-ranger-program.htm",
+        PARKS + "klse/planyourvisit/fees.htm"),
+    PARKS + "thingstodo/junior-ranger-booklet-free.htm": (
+        "gree", PARKS + "gree/planyourvisit/fees.htm"),
+}
+PARK_PAGES = set(PARK_PICKUPS).union(*(pages[1:] for pages in PARK_PICKUPS.values()))
 UA = "MapseeAggregator/1.0 (+https://mapsee.me; events@mapsee.me) Things"
 LEASE = timedelta(hours=48)
 RENEW = timedelta(hours=24)
 MAX_BYTES = 2_000_000
+
+
+def park_digest(body):
+    """Check the reviewed pickup or fee notice, excluding navigation and analytics."""
+    start = b'<div id="main" role="main" class="MainContent">'
+    if body.count(start) != 1 or body.count(b"Last updated:") != 1:
+        return None
+    main, _, footer = body.partition(start)[2].partition(b"Last updated:")
+    if b"</html>" not in footer or main.count(b"<h1") != 1:
+        return None
+    text = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", main.decode("utf-8"))
+    text = " ".join(html.unescape(re.sub(r"<[^>]*>", " ", text)).split())
+    return hashlib.sha256(text.encode()).hexdigest() if text else None
 
 
 def voucher_status(body, doc):
@@ -140,12 +164,13 @@ class Publisher:
     def get(self, url, timeout=8, allow_redirects=False, headers=None):
         host = urlsplit(url).netloc
         moreton = url in (NURSERIES, MORETON + "robots.txt")
-        if (not (url.startswith(CITY) or url in (BOARD, AKISHIMA + "robots.txt") or url in CARDS or moreton)
+        park = url in PARK_PAGES or url == PARKS + "robots.txt"
+        if (not (url.startswith(CITY) or url in (BOARD, AKISHIMA + "robots.txt") or url in CARDS or moreton or park)
                 or host in self.blocked):
             raise ValueError("unapproved URL or publisher refused requests")
         self.requests += 1
         req = Request(url, headers={"User-Agent": UA, **(headers or {})})
-        if url == BOARD or url in CARDS or moreton:
+        if url == BOARD or url in CARDS or moreton or park:
             req.add_header(*ACCEPT_GZIP)
         try:
             with self.opener.open(req, timeout=timeout) as response:
@@ -204,6 +229,10 @@ class Publisher:
             self.unchanged += 1
             return "verified"
         if response.status_code in (404, 410):
+            # A removed park page pauses pickup until the same program
+            # is verified again. It isn't evidence of a completed sale.
+            if url in PARK_PAGES:
+                return "changed"
             return "gone"
         body = response.content
         if response.status_code != 200:
@@ -214,6 +243,11 @@ class Publisher:
             return card_stock(body, doc)
         if url == NURSERIES:
             return voucher_status(body, doc)
+        if url in PARK_PAGES:
+            digest = park_digest(body)
+            if not digest:
+                return "deferred"
+            return "verified" if digest == doc["notice_sha256"] else "changed"
         if url.endswith(".pdf"):
             if not body.startswith(b"%PDF-") or b"%%EOF" not in body[-1024:]:
                 return "deferred"
@@ -238,7 +272,14 @@ def records(source):
             or not all(len(d["sha256"]) == 64 for d in docs)
             or not 1 <= len(source["items"]) <= 40):
         raise ValueError("check reviewed round and evidence")
-    if source["source_url"] == NURSERIES:
+    if source["source_url"] in PARK_PICKUPS:
+        code, *extra = PARK_PICKUPS[source["source_url"]]
+        if ([d["url"] for d in docs[1:]] != extra or source["source_license_url"] != PARK_POLICY
+                or any(len(d["notice_sha256"]) != 64 for d in docs)
+                or len(source["items"]) != 1 or source["currency"] != "USD"
+                or source["items"][0]["id"] != code or source["items"][0]["price_cents"] != 0):
+            raise ValueError("check free park booklet and admission evidence")
+    elif source["source_url"] == NURSERIES:
         if (len(docs) != 1 or source["source_license_url"] != NURSERIES_POLICY
                 or len(source["items"]) != 1 or source["currency"] != "AUD"
                 or source["items"][0]["id"] != "native-plant-voucher"
@@ -286,7 +327,7 @@ def records(source):
             kind="give" if price == 0 else "sell", price_cents=price, currency=source["currency"],
             title=item["title"], category=item["category"], condition=None,
             description=item["details"] + "\n" + source["notes"],
-            place_name=(pickup["address"] if source["source_url"] == NURSERIES
+            place_name=(pickup["address"] if source["source_url"] == NURSERIES or source["source_url"] in PARK_PICKUPS
                         else source["source_name"] + "（" + pickup["address"] + "）"),
             lat=pickup["lat"], lon=pickup["lon"])
     return result

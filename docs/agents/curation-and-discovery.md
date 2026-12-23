@@ -1,5 +1,20 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Seattle and DC clothing swaps and park pickups (December 23, 2026).**
+  All 3 January swaps appeared once in Nearby with matching posters at
+  360 px. The Alexandria craft swap and Seattle Fabric Fix-It had 5 public
+  copies between them. Checking the library UID and repair organizer's
+  ticket link left 2 current listings. Klondike and Greenbelt give away
+  Junior Ranger booklets at public desks. Their 5 pickup and fee pages
+  plus robots took 43,377 compressed body bytes per check and 0 writes on
+  replay. A changed notice or 404/410 pauses pickup. An outage leaves the
+  48-hour expiry in place. The parks publish no live shelf counts.
+  [Trash Nothing](https://trashnothing.com/developer) has groups in
+  both areas. Confirm app registration and reuse permission before import.
+  Its [API](https://trashnothing.com/api/v1.4/trashnothing-openapi.yaml)
+  can recheck 10 IDs together. The global change feed has only 50
+  changes per page, so prefer local batches for a small inventory.
+
 - **Things reads the entire bounded council robots file (December 23, 2026).**
   Moreton Bay sent 659,317 bytes, 65,179 compressed. Cutting at 512,000
   shortened a project restriction to `/Serv` and lost 1,654 later rules.

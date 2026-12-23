@@ -1026,5 +1026,78 @@
       }
     ],
     "notes": "横浜市役所3階の市政刊行物・グッズ販売コーナーでの店頭販売のみ。土日祝と12月29日〜1月3日は閉庁です。種類ごとの在庫や販売時間は、出発前に売り場へご確認ください。\n横浜市「有償刊行物一覧」と「市政刊行物・グッズ販売コーナー」をもとにMapseeが編集。"
+  },
+  {
+    "source_name": "National Park Service",
+    "source_url": "https://www.nps.gov/klse/learn/kidsyouth/junior-ranger.htm",
+    "source_license_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+    "edition": "junior-ranger",
+    "currency": "USD",
+    "application_start": "2026-12-23T23:00:00Z",
+    "expires_at": "2027-01-31T23:59:00-08:00",
+    "lat": 47.599,
+    "lon": -122.332,
+    "address": "Klondike Gold Rush visitor center, 319 Second Ave S, Seattle, WA",
+    "notes": "Free in-person pickup during staffed hours. Closed December 25. Check holiday hours and booklet supply with the park before traveling.\nSource — National Park Service. Summarized by Mapsee.",
+    "documents": [
+      {
+        "url": "https://www.nps.gov/klse/learn/kidsyouth/junior-ranger.htm",
+        "sha256": "63c653d8acd97c1287f0505a36fa7bee4c6f1400f975a2ebf6572792e9dba39c",
+        "notice_sha256": "2ed65f929b13d6aa34758ba3a2d5b3dec6a3994ce41593d3e322899296f3926a"
+      },
+      {
+        "url": "https://www.nps.gov/thingstodo/klondike-gold-rush-junior-ranger-program.htm",
+        "sha256": "3108607765579c62e3c874e510369f5776a1589891c5ff4ae13683a87355c164",
+        "notice_sha256": "cfae317c08326da752e3b6bc6b11b2b8513d8e1ab601daa40e7be8dca87a93de"
+      },
+      {
+        "url": "https://www.nps.gov/klse/planyourvisit/fees.htm",
+        "sha256": "c01e6e2978a307b378d06ac83c8b2c7ebba22adf35dd9606f46724fad5a7ca7b",
+        "notice_sha256": "c98588862dfa0b835526bfbd41f26845d1be90b91bc64e1fef6baea4142d1036"
+      }
+    ],
+    "items": [
+      {
+        "id": "klse",
+        "title": "Klondike Gold Rush Junior Ranger booklet",
+        "category": "kids",
+        "price_cents": 0,
+        "details": "Ask at the information desk in the former Cadillac Hotel. The park offers activity booklets for ages 4–8 and 9–16. Complete the activities to earn a badge."
+      }
+    ]
+  },
+  {
+    "source_name": "National Park Service",
+    "source_url": "https://www.nps.gov/thingstodo/junior-ranger-booklet-free.htm",
+    "source_license_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+    "edition": "junior-ranger",
+    "currency": "USD",
+    "application_start": "2026-12-23T23:00:00Z",
+    "expires_at": "2027-01-31T23:59:00-05:00",
+    "lat": 38.979,
+    "lon": -76.898,
+    "address": "Greenbelt Park Ranger Station, by the campground entrance, Greenbelt, MD",
+    "notes": "Free in-person pickup during staffed hours. Closed December 25. Check holiday hours and booklet supply with the park before traveling.\nSource — National Park Service. Summarized by Mapsee.",
+    "documents": [
+      {
+        "url": "https://www.nps.gov/thingstodo/junior-ranger-booklet-free.htm",
+        "sha256": "8fd2900b4afc357516a99962e1fee9942ff07b2f44f8394736a93962fcc3c149",
+        "notice_sha256": "ab53ad52bab7a6a2936cd803729639ecfd2de89741814299e197cc902f52a649"
+      },
+      {
+        "url": "https://www.nps.gov/gree/planyourvisit/fees.htm",
+        "sha256": "c72ec86438986da6e3064ef82b65c0a54d36018d6b3196133bcada7e521e71d8",
+        "notice_sha256": "8f01b0ecd244089be268d0a5992d75f4d0b6121b7dfaefd9f9fafda8402e6836"
+      }
+    ],
+    "items": [
+      {
+        "id": "gree",
+        "title": "Greenbelt Park Junior Ranger booklet",
+        "category": "kids",
+        "price_cents": 0,
+        "details": "Ask at the ranger station by the campground, about two miles inside the park. The park lists this activity for ages five and up. Complete the booklet to earn a badge or patch."
+      }
+    ]
   }
 ]

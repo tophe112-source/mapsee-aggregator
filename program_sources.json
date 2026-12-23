@@ -7863,5 +7863,113 @@
         "poster_image_url": "https://www.festivaloflights.nz/media/zihop0qi/charlotte_curd_hires_af6i9992_d2-1200x627.jpg"
       }
     ]
+  },
+  {
+    "name": "Seattle – Plus Size Clothing Swap and Live Block Printing 2027-01-17",
+    "title_prefix": "Plus Size Clothing Swap and Live Block Printing",
+    "category": "community",
+    "categories": [
+      "market"
+    ],
+    "url": "https://www.eventbrite.com/e/plus-size-clothing-swap-and-live-block-printing-free-tickets-2006594585421",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-17",
+    "season_end": "2027-01-17",
+    "days": "Sunday",
+    "horizon_days": 45,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Drop in to swap up to 10 clean, undamaged garments in sizes 16+, 40 inches and up, or XL+. All genders welcome. Leave shoes and accessories at home. Happitat will also print designs on clothing. Both activities are free, with no RSVP needed. The lower hall has step-free access.",
+    "sites": [
+      {
+        "name": "Sunset Hill Community Hall",
+        "address": "3003 NW 66th St",
+        "city": "Seattle",
+        "region": "WA",
+        "postal_code": "98117",
+        "country": "US",
+        "lat": 47.6763772,
+        "lon": -122.3960223,
+        "coords_exact": true,
+        "_coords": "Event page location",
+        "start": "14:00",
+        "end": "16:00",
+        "poster_image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199642179%2F255153818099%2F1%2Foriginal.20261211-203325?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1ec04bf7e835ef79049bf51724c4f8e5"
+      }
+    ]
+  },
+  {
+    "name": "Washington – La Petite Swap 2027-01-03",
+    "title_prefix": "La Petite Swap",
+    "category": "community",
+    "categories": [
+      "market"
+    ],
+    "url": "https://www.rhizomedc.org/new-events/2027/1/3/la-petite-swap",
+    "timezone": "America/New_York",
+    "season_start": "2027-01-03",
+    "season_end": "2027-01-03",
+    "days": "Sunday",
+    "horizon_days": 45,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "A clothing swap for people 5 ft 4 in and under. Bring five clean, dry pieces and take five. Shoes and accessories are welcome. Skip promotional shirts, worn underwear and socks. Admission is free, donations optional. RSVP on the organizer’s page.",
+    "sites": [
+      {
+        "name": "Rhizome DC",
+        "address": "6950 Maple St NW",
+        "city": "Washington",
+        "region": "DC",
+        "postal_code": "20012",
+        "country": "US",
+        "lat": 38.974702690174,
+        "lon": -77.01505740732,
+        "coords_exact": true,
+        "_coords": "US Census Geocoder address match for the venue street address",
+        "start": "11:00",
+        "end": "13:00",
+        "poster_image_url": "https://images.squarespace-cdn.com/content/v1/54f7644de4b0b5b2f2b652f0/a918339f-e821-4334-a383-8e1155d28c2b/1-+800-+LA+-+PETITE+-+SWAP+-+2.png"
+      }
+    ]
+  },
+  {
+    "name": "Washington – Happy Daze Clothing Swap 2027-01-24",
+    "title_prefix": "Happy Daze Clothing Swap",
+    "category": "community",
+    "categories": [
+      "market"
+    ],
+    "url": "https://unionmarketdc.com/event/happy-daze-clothing-swap/",
+    "timezone": "America/New_York",
+    "season_start": "2027-01-24",
+    "season_end": "2027-01-24",
+    "days": "Sunday",
+    "horizon_days": 45,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Bring up to 25 gently used garments to trade at this free clothing swap. The organizers will donate unclaimed pieces to So What Else for local families.",
+    "sites": [
+      {
+        "name": "Dock5 at Union Market",
+        "address": "1309 5th St NE",
+        "city": "Washington",
+        "region": "DC",
+        "postal_code": "20002",
+        "country": "US",
+        "lat": 38.908785373738,
+        "lon": -76.997896164169,
+        "coords_exact": true,
+        "_coords": "US Census Geocoder address match for the venue street address",
+        "start": "12:00",
+        "end": "14:00",
+        "poster_image_url": "https://unionmarketdc.com/wp-content/uploads/2026/11/Happy-Daze.png"
+      }
+    ]
   }
 ]

@@ -458,6 +458,59 @@ class ThingsTest(unittest.TestCase):
         self.assertEqual(self.run_check("verified", now)["renew"], 0)
         self.assertEqual(listing["status"], "closed")
 
+    @patch("mapsee_sync_things.time.sleep")
+    def test_park_pickup_and_admission_must_still_match(self, sleep):
+        self.source = copy.deepcopy(next(s for s in ROUNDS if s["items"][0]["id"] == "gree"))
+        now = things.instant(self.source["application_start"])
+        docs = self.source["documents"]
+        reader = things.Publisher()
+        reader.robots.check = Mock(return_value=dict(status="ok", allowed=True, crawl_delay=0))
+        template = (b'<html><div id="main" role="main" class="MainContent">'
+                    b'<h1>Park</h1>%s<p>Last updated: Dec 23</p></div></html>')
+        pickup, fees = [template % text for text in (b"Free booklet at station", b"Free entry")]
+        for doc, body in zip(docs, (pickup, fees)):
+            doc["notice_sha256"] = things.park_digest(body)
+
+        def probe(first=pickup, second=fees, status=200):
+            reader.get = Mock(side_effect=[SimpleNamespace(content=first, status_code=200),
+                                           SimpleNamespace(content=second, status_code=status)])
+            return reader.probe(docs)
+
+        self.assertEqual(self.run_check(probe(), now)["add"], 1)
+        listing, = self.rows.values()
+        self.assertEqual((listing["price_cents"], listing["kind"]), (0, "give"))
+        self.assertEqual(self.run_check(probe(b"<!--nav-->" + pickup), now)["add"], 0)
+        self.assertEqual(self.calls, ["GET"])
+        for verdict in (probe(first=pickup[:-8]), probe(first=pickup + pickup), probe(status=503)):
+            self.assertEqual(verdict, "deferred")
+            self.assertEqual(self.run_check(verdict, now + timedelta(hours=30)), {})
+            self.assertEqual(self.calls, [])
+            self.assertEqual(things.instant(listing["expires_at"]), now + things.LEASE)
+        for verdict in (probe(first=template % b"Out of stock"), probe(second=template % b"Entry $5"),
+                        probe(status=404), probe(status=410)):
+            self.assertEqual(verdict, "changed")
+            self.assertEqual(self.run_check(verdict, now)["hold"], 1)
+            self.assertEqual(listing["status"], "available")
+            self.assertEqual(things.instant(listing["expires_at"]), now)
+            self.assertEqual(self.run_check(probe(), now)["renew"], 1)
+        listing["status"] = "sold"
+        self.assertEqual(self.run_check(probe(), now + timedelta(hours=30))["renew"], 0)
+        self.assertEqual(self.calls, ["GET"])
+
+    def test_park_pickups_require_exact_evidence_and_free_price(self):
+        sources = [s for s in ROUNDS if s["source_url"] in things.PARK_PICKUPS]
+        self.assertEqual({s["source_url"] for s in sources}, set(things.PARK_PICKUPS))
+        for src in sources:
+            for change in (lambda s: s["documents"].pop(),
+                           lambda s: s["items"][0].update(price_cents=100),
+                           lambda s: s["documents"][-1].update(url=things.PARK_POLICY)):
+                draft = copy.deepcopy(src)
+                change(draft)
+                with self.assertRaises(ValueError):
+                    things.records(draft)
+        with self.assertRaises(ValueError):
+            things.Publisher().get(things.PARKS + "other.htm")
+
     def test_complete_council_rules_include_refusals_after_500_kib(self):
         prefix = b"User-agent: *\n#"
         rule = b"\nDisallow: /Serv"
