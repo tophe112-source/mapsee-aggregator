@@ -1,5 +1,25 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Seattle seeds, Greenbelt repairs and John Marshall exchanges (December 24, 2026).**
+  Tilth returned 16 events. Only the January 23 seed swap had an unconditional
+  zero price. Census moved it 167 m from the farm's own directions. Preserve
+  venue 524 only while the published coordinates match. Greenbelt's 5 repair
+  dates say Suite 301 and 10 am Eastern, despite the Suite 108 office footer
+  and GMT export. LibCal campus 3445 contained 495 events. The next month
+  yielded 60 public group or drop-in sessions, including 23 open dates each
+  for puzzles and seeds. The branch closes at 5 pm December 31. Retain
+  publisher IDs for cancellations. Nearby had all 66 additions once, the
+  final sync made 0 writes and 0 address lookups. Check June repairs in May.
+
+- **Yokohama's second edition opened (December 24, 2026).** Both editions
+  use the same city notice and PDF. The new notice confirmed the first 9
+  still available and the next 5 released. The same HTML took 59,465 bytes
+  plain or 15,066 compressed, with identical SHA-256 after decoding. Pair
+  the gzip ETag with its encoding. The identity ETag sent with gzip got a
+  full 200, the matched one got 304. Rechecking both editions read 0 body
+  bytes. Klondike's 3 reviewed notices also matched locally after a hosted
+  hold. Check the next hosted result for any specific changed notice.
+
 - **Seattle and DC clothing swaps and park pickups (December 23, 2026).**
   All 3 January swaps appeared once in Nearby with matching posters at
   360 px. The Alexandria craft swap and Seattle Fabric Fix-It had 5 public

@@ -322,8 +322,9 @@
     "documents": [
       {
         "url": "https://www.city.yokohama.lg.jp/naka/kurashi/machizukuri_kankyo/machizukuri/rekiken/rekikencard.html",
-        "sha256": "695d9c9f02d99d82bc596c474ddf4bad18ece76cdc700afe77edc76ba71ae277",
-        "etag": "\"df10-662c9f3f7368c\""
+        "sha256": "f16b411b2e65d6abfcaae4be78b1ba85c1739683faaf8851451b5504f1a6179e",
+        "encoding": "gzip",
+        "etag": "\"e849-6635517d9a11a-gzip\""
       },
       {
         "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/naka/2026/1217rekiken.files/0009_20261216.pdf",
@@ -815,8 +816,9 @@
     "documents": [
       {
         "url": "https://www.city.yokohama.lg.jp/naka/kurashi/machizukuri_kankyo/machizukuri/rekiken/rekikencard.html",
-        "sha256": "695d9c9f02d99d82bc596c474ddf4bad18ece76cdc700afe77edc76ba71ae277",
-        "etag": "\"df10-662c9f3f7368c\""
+        "sha256": "f16b411b2e65d6abfcaae4be78b1ba85c1739683faaf8851451b5504f1a6179e",
+        "encoding": "gzip",
+        "etag": "\"e849-6635517d9a11a-gzip\""
       },
       {
         "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/naka/2026/1217rekiken.files/0009_20261216.pdf",

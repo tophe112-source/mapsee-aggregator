@@ -82260,5 +82260,102 @@
       "pin_unnamed": false
     },
     "_metro": "San Francisco, United States"
+  },
+  {
+    "name": "Fairfax County Public Library - John Marshall Library (DC metro)",
+    "url": "https://librarycalendar.fairfaxcounty.gov/ical_subscribe.php?src=p&cid=6524&cam=3445",
+    "category": "learning",
+    "geocode_suffix": ", Alexandria, VA",
+    "within_days": 30,
+    "limit": 140,
+    "skip_title": "\\b(?:one[- ](?:on|to)[- ]one|1[- ]on[- ]1)\\b|display case|conversion station|digitization|^Paws 2 Read",
+    "venue": {
+      "name": "John Marshall Library",
+      "address": "6209 Rose Hill Drive",
+      "city": "Alexandria",
+      "region": "VA",
+      "postal_code": "22310",
+      "country": "US",
+      "lat": 38.782535894906,
+      "lon": -77.119172979681,
+      "coords_exact": true
+    },
+    "location_overrides": [
+      {
+        "location": "John Marshall Conference Room 2, John Marshall Library",
+        "venue": {
+          "name": "John Marshall Library",
+          "address": "6209 Rose Hill Drive",
+          "city": "Alexandria",
+          "region": "VA",
+          "postal_code": "22310",
+          "country": "US",
+          "lat": 38.782535894906,
+          "lon": -77.119172979681,
+          "coords_exact": true
+        }
+      },
+      {
+        "location": "John Marshall Meeting Room 1, John Marshall Meeting Room 2, John Marshall Library",
+        "venue": {
+          "name": "John Marshall Library",
+          "address": "6209 Rose Hill Drive",
+          "city": "Alexandria",
+          "region": "VA",
+          "postal_code": "22310",
+          "country": "US",
+          "lat": 38.782535894906,
+          "lon": -77.119172979681,
+          "coords_exact": true
+        }
+      }
+    ],
+    "drop_in_hours": {
+      "location": "John Marshall Library",
+      "titles": {
+        "Free Jigsaw Puzzle Exchange!": {
+          "free": true
+        },
+        "John Marshall Seed Library": {}
+      },
+      "tzid": "America/New_York",
+      "through": "2027-06-30",
+      "week": [
+        [
+          "10:00",
+          "21:00"
+        ],
+        [
+          "10:00",
+          "21:00"
+        ],
+        [
+          "10:00",
+          "18:00"
+        ],
+        [
+          "10:00",
+          "18:00"
+        ],
+        [
+          "10:00",
+          "18:00"
+        ],
+        [
+          "10:00",
+          "18:00"
+        ],
+        null
+      ],
+      "exceptions": {
+        "2026-12-31": [
+          "10:00",
+          "17:00"
+        ]
+      }
+    },
+    "url_home": "https://librarycalendar.fairfaxcounty.gov/calendar?cid=6524&cm=3445",
+    "_metro": "Washington, DC",
+    "_note": "The branch links campus 3445. On 2026-12-24 all 495 entries named the branch. Census matched 6209 Rose Hill Drive. Limit the two near-daily exchanges to a rolling month and omit individual reading appointments. Hours from https://www.fairfaxcounty.gov/library/branches/john-marshall and https://www.fairfaxcounty.gov/library/branches/library-closing-dates. The feed omits closed dates."
   }
 ]

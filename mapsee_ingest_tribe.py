@@ -739,6 +739,10 @@ def to_event(ev: Dict[str, Any], site: Dict[str, Any]) -> Optional[NormalizedEve
     filled_from_block = lat is None or lon is None
     if filled_from_block:
         lat, lon = _f(vd.get("lat")), _f(vd.get("lon"))
+    # A street interpolation may land well outside the venue. Preserve a
+    # reviewed directions pin only while both the venue ID and point match.
+    exact = (bool(vd.get("coords_exact")) if filled_from_block else
+             bool(v.get("id")) and site.get("exact_venue_points", {}).get(str(v["id"])) == [lat, lon])
     # The plugin's own taxonomy, folded in alongside the configured default so a
     # site that files things usefully (a running club tagging "volunteer") lands
     # on more than one lens. norm_categories drops anything outside mapsee's
@@ -782,8 +786,7 @@ def to_event(ev: Dict[str, Any], site: Dict[str, Any]) -> Optional[NormalizedEve
         timezone=ev.get("timezone") or None,
         venue_name=_clean(v.get("venue")) or site.get("venue_name") or vd.get("name"),
         latitude=lat, longitude=lon,
-        coords_exact=bool(filled_from_block and vd.get("coords_exact")
-                          and lat is not None and lon is not None),
+        coords_exact=exact and lat is not None and lon is not None,
         address=_clean(v.get("address")) or vd.get("address"),
         city=_clean(v.get("city")) or site.get("default_city") or vd.get("city"),
         region=(_clean(v.get("state") or v.get("stateprovince") or v.get("province"))

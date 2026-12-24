@@ -51889,6 +51889,21 @@
         "lon": -0.1393948
       },
       "_metro": "Brighton, United Kingdom"
+    },
+    {
+      "name": "Tilth Alliance (Seattle)",
+      "base_url": "https://tilthalliance.org",
+      "exact_venue_points": {
+        "524": [47.5256322, -122.2619801]
+      },
+      "category": "community",
+      "timezone": "America/Los_Angeles",
+      "currency": "USD",
+      "free_only": true,
+      "prefer_event_url": true,
+      "within_days": 90,
+      "crawl_delay": 2,
+      "_note": "December 24, 2026. One page, 16 programs. Community Seed Swap is explicitly free. Exclude sliding-scale classes and paid camps. Venue and image from the organizer. The calendar permits the public REST route."
     }
   ],
   "_not_included": {

@@ -7971,5 +7971,119 @@
         "poster_image_url": "https://unionmarketdc.com/wp-content/uploads/2026/11/Happy-Daze.png"
       }
     ]
+  },
+  {
+    "name": "Greenbelt MakerSpace Repair Cafes (January to May 2027)",
+    "title_prefix": "Greenbelt MakerSpace Repair Café",
+    "category": "community",
+    "categories": [
+      "learning"
+    ],
+    "url": "https://www.greenbeltmakers.org/events/repair-cafes/",
+    "timezone": "America/New_York",
+    "season_start": "2027-01-16",
+    "season_end": "2027-05-15",
+    "days": "Saturday",
+    "nth": 3,
+    "horizon_days": 150,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Bring a broken household item to Suite 301 and learn how to fix it with a volunteer. The team works on clothing, small appliances, electronics, toys and more. Bring matching materials or spare parts if you have them. Free admission for everyone. Repairs depend on the tools and skills available.",
+    "sites": [
+      {
+        "name": "The Granite Building",
+        "address": "115 Centerway, Suite 301",
+        "city": "Greenbelt",
+        "region": "MD",
+        "country": "United States",
+        "lat": 39.000851162974,
+        "lon": -76.876819734168,
+        "coords_exact": true,
+        "months": [
+          1
+        ],
+        "start": "10:00",
+        "end": "12:00",
+        "url": "https://www.greenbeltmakers.org/mc-events/repair-cafe/?mc_id=192",
+        "poster_image_url": "https://www.greenbeltmakers.org/wp-content/uploads/2026/06/repair_cafe_default.jpg",
+        "_coords": "US Census Geocoder address match at 115 Centerway, Greenbelt"
+      },
+      {
+        "name": "The Granite Building",
+        "address": "115 Centerway, Suite 301",
+        "city": "Greenbelt",
+        "region": "MD",
+        "country": "United States",
+        "lat": 39.000851162974,
+        "lon": -76.876819734168,
+        "coords_exact": true,
+        "months": [
+          2
+        ],
+        "start": "10:00",
+        "end": "12:00",
+        "url": "https://www.greenbeltmakers.org/mc-events/repair-cafe/?mc_id=193",
+        "poster_image_url": "https://www.greenbeltmakers.org/wp-content/uploads/2026/06/repair_cafe_default.jpg",
+        "_coords": "US Census Geocoder address match at 115 Centerway, Greenbelt"
+      },
+      {
+        "name": "The Granite Building",
+        "address": "115 Centerway, Suite 301",
+        "city": "Greenbelt",
+        "region": "MD",
+        "country": "United States",
+        "lat": 39.000851162974,
+        "lon": -76.876819734168,
+        "coords_exact": true,
+        "months": [
+          3
+        ],
+        "start": "10:00",
+        "end": "12:00",
+        "url": "https://www.greenbeltmakers.org/mc-events/repair-cafe/?mc_id=194",
+        "poster_image_url": "https://www.greenbeltmakers.org/wp-content/uploads/2026/06/repair_cafe_default.jpg",
+        "_coords": "US Census Geocoder address match at 115 Centerway, Greenbelt"
+      },
+      {
+        "name": "The Granite Building",
+        "address": "115 Centerway, Suite 301",
+        "city": "Greenbelt",
+        "region": "MD",
+        "country": "United States",
+        "lat": 39.000851162974,
+        "lon": -76.876819734168,
+        "coords_exact": true,
+        "months": [
+          4
+        ],
+        "start": "10:00",
+        "end": "12:00",
+        "url": "https://www.greenbeltmakers.org/mc-events/repair-cafe/?mc_id=195",
+        "poster_image_url": "https://www.greenbeltmakers.org/wp-content/uploads/2026/06/repair_cafe_default.jpg",
+        "_coords": "US Census Geocoder address match at 115 Centerway, Greenbelt"
+      },
+      {
+        "name": "The Granite Building",
+        "address": "115 Centerway, Suite 301",
+        "city": "Greenbelt",
+        "region": "MD",
+        "country": "United States",
+        "lat": 39.000851162974,
+        "lon": -76.876819734168,
+        "coords_exact": true,
+        "months": [
+          5
+        ],
+        "start": "10:00",
+        "end": "12:00",
+        "url": "https://www.greenbeltmakers.org/mc-events/repair-cafe/?mc_id=196",
+        "poster_image_url": "https://www.greenbeltmakers.org/wp-content/uploads/2026/06/repair_cafe_default.jpg",
+        "_coords": "US Census Geocoder address match at 115 Centerway, Greenbelt"
+      }
+    ],
+    "_note": "The five event pages and the public calendar confirm local 10 am to noon in Suite 301. The generic footer lists office Suite 108 and the export labels the wall clock GMT. Use the advertised room and Eastern hours. Census address match. Check the next posted dates in May.",
+    "free_for": "everyone"
   }
 ]

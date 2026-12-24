@@ -18,6 +18,8 @@ Config per source (JSON list):
     date_only_details optional reviewed hours and admission by UID. Applies to
                      one exact occurrence whose DTSTART and DTEND are the same
                      bare date. A changed feed or explicit time takes priority.
+    drop_in_hours    optional verified hours for named one-day drop-ins. Uses
+                     only dates the branch actually lists, including exceptions.
     geocode_suffix   appended to LOCATION for Photon lookups (", Seattle, WA")
     limit            max future events to keep (default 500)
     within_days      how far ahead an event may start and still be kept
@@ -1049,18 +1051,41 @@ def _apply_date_only_details(event: NormalizedEvent, details: Dict[str, Any]) ->
     if (event.start_local != day or event.end_local != day
             or event.description != rule["description"]):
         return
-    local = day.replace("-", "") + "T"
-    zone = {"TZID": rule["tzid"]}
-    start, start_utc, _ = _parse_dt(local + rule["start"].replace(":", "") + "00", zone)
-    end, end_utc, _ = _parse_dt(local + rule["end"].replace(":", "") + "00", zone)
-    if not start_utc or not end_utc or end_utc <= start_utc:
+    if not _set_hours(event, day, rule["tzid"], rule["start"], rule["end"]):
         return
-    event.start_local, event.start_utc = start, start_utc
-    event.end_local, event.end_utc = end, end_utc
     event.description = rule["note"] + "\n\n" + event.description
     if rule.get("free") is True:
         event.source_details.update(free=True, offer={"price": "0", "currency": rule["currency"],
                                                       "url": event.ticket_url})
+
+
+def _set_hours(event, day, tzid, opening, closing):
+    local = day.replace("-", "") + "T"
+    zone = {"TZID": tzid}
+    start, start_utc, _ = _parse_dt(local + opening.replace(":", "") + "00", zone)
+    end, end_utc, _ = _parse_dt(local + closing.replace(":", "") + "00", zone)
+    if not start_utc or not end_utc or end_utc <= start_utc:
+        return False
+    event.start_local, event.start_utc = start, start_utc
+    event.end_local, event.end_utc = end, end_utc
+    return True
+
+
+def _apply_drop_in_hours(event: NormalizedEvent, rule: Dict[str, Any]) -> None:
+    """A one-day LibCal entry can mean 'during branch hours'. Never invent a date."""
+    day = event.start_local or ""
+    if (event.venue_name != rule["location"] or event.name not in rule["titles"]
+            or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day) or day > rule["through"]):
+        return
+    date = datetime.fromisoformat(day)
+    if event.end_local != (date + timedelta(days=1)).date().isoformat():
+        return
+    hours = rule.get("exceptions", {}).get(day, rule["week"][date.weekday()])
+    if not hours or not _set_hours(event, day, rule["tzid"], *hours):
+        return
+    if rule["titles"][event.name].get("free") is True:
+        event.admission_checked = True
+        event.source_details = dict(event.source_details or {}, free=True)
 
 
 def _datetime_override(src: Dict[str, Any], title: str, location: Optional[str],
@@ -1560,6 +1585,8 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
         nev.fingerprint = make_fingerprint(title, date_key, fingerprint_loc)
         if not is_cancelled and src.get("date_only_details"):
             _apply_date_only_details(nev, src["date_only_details"])
+        if not is_cancelled and src.get("drop_in_hours"):
+            _apply_drop_in_hours(nev, src["drop_in_hours"])
         # A configured calendar home is an info fallback, not an individual
         # event page to fetch repeatedly for optional source-detail enrichment.
         if details_reader and url and not is_cancelled:

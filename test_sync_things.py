@@ -383,9 +383,32 @@ class ThingsTest(unittest.TestCase):
         self.assertEqual((reader.get.call_count, self.calls), (0, []))
         self.assertEqual(things.sync([first, second], True, reader, self.db, start), 0)
         self.assertEqual((reader.get.call_count, len(self.rows)), (2, 14))
+        page, pdf = reader.get.call_args_list
+        self.assertEqual(page.kwargs["headers"], {
+            "If-None-Match": first["documents"][0]["etag"], **dict([things.ACCEPT_GZIP])})
+        self.assertEqual(pdf.kwargs["headers"], {"If-None-Match": first["documents"][1]["etag"]})
         self.calls.clear()
         self.assertEqual(things.sync([first, second], True, reader, self.db, start), 0)
         self.assertEqual((reader.get.call_count, self.calls), (4, ["GET", "GET"]))
+
+    @patch("mapsee_sync_things.time.sleep")
+    def test_compressed_ward_notice_still_checks_the_full_content(self, sleep):
+        doc = dict(next(s for s in ROUNDS if s["edition"] == "2026-12-24")["documents"][0])
+        reader = things.Publisher()
+        reader.robots.check = Mock(return_value=dict(status="ok", allowed=True, crawl_delay=0))
+        page = b'<html><main id="tmp_main">Free cards available</main></html>'
+        doc["sha256"] = hashlib.sha256(page).hexdigest()
+        for body, verdict in ((page, "verified"), (page.replace(b"available", b"ended"), "changed"),
+                              (page[:-8], "deferred")):
+            response = io.BytesIO(gzip.compress(body))
+            response.headers = {"Content-Encoding": "gzip"}
+            response.status = 200
+            reader.opener = Mock()
+            reader.opener.open.return_value = response
+            self.assertEqual(reader.probe([doc]), verdict)
+            req = reader.opener.open.call_args.args[0]
+            self.assertEqual(req.get_header("Accept-encoding"), "gzip")
+            self.assertEqual(req.get_header("If-none-match"), doc["etag"])
 
     @patch("mapsee_sync_things.time.sleep")
     def test_shared_stock_check_expires_between_runs_and_keeps_desk_evidence(self, sleep):

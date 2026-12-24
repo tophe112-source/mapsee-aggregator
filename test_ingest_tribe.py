@@ -93,6 +93,13 @@ ev = T.to_event(row(), SITE)
 check("a dict venue is read", ev is not None and ev.city == "Boulder", ev and ev.city)
 check("a dict venue's coordinates are read",
       ev is not None and ev.latitude == 40.0284, ev and ev.latitude)
+reviewed = dict(SITE, exact_venue_points={"524": [40.0284, -105.2266]})
+check("a reviewed directions point survives address interpolation",
+      T.to_event(row(venue=dict(VENUE, id=524)), reviewed).coords_exact)
+for label, venue in [("another venue", dict(VENUE, id=525)), ("no ID", VENUE),
+                     ("revised point", dict(VENUE, id=524, geo_lat="40.029")),
+                     ("no point", dict(VENUE, id=524, geo_lat=""))]:
+    check(label + " cannot borrow the reviewed point", not T.to_event(row(venue=venue), reviewed).coords_exact)
 
 # Admission is a separate exact-facts channel. Only an explicit universal zero
 # adds free prose for 0227; absence stays absent, and source links remain intact.

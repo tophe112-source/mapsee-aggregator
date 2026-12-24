@@ -318,4 +318,47 @@ assert timed.start_utc == "2027-01-09T22:00:00Z" and timed.source_details == {}
 off = town_event(coat.replace("UID:5162", "UID:5162\nSTATUS:CANCELLED"), cancelled=True)
 assert off.fingerprint == giveaway.fingerprint and off.source_details is None
 
+# LibCal lists every open date with an exclusive next-day DTEND. The same
+# branch also publishes timed workshops. Never manufacture missing days.
+branch = next(s for s in config if s["url"].endswith("cid=6524&cam=3445"))
+
+
+class WinterClock(datetime):
+    @classmethod
+    def now(cls, tz=None):
+        now = datetime(2026, 12, 24, 17, tzinfo=timezone.utc)
+        return now.astimezone(tz) if tz else now.replace(tzinfo=None)
+
+
+def drop_in(start="20261231", end="20270101", title="Free Jigsaw Puzzle Exchange!",
+            location="John Marshall Library", timed=False, cancelled=False):
+    suffix = "" if timed else ";VALUE=DATE"
+    body = "\n".join(("BEGIN:VCALENDAR", "BEGIN:VEVENT", "UID:LibCal-6524-18106280",
+                      "SUMMARY:" + title, "LOCATION:" + location,
+                      f"DTSTART{suffix}:{start}", f"DTEND{suffix}:{end}",
+                      "STATUS:CANCELLED" if cancelled else "STATUS:CONFIRMED",
+                      "URL:https://librarycalendar.fairfaxcounty.gov/event/18106280",
+                      "END:VEVENT", "END:VCALENDAR", ""))
+    with patch.object(ICS, "_fetch_ics", return_value=(body, "200")), \
+         patch.object(ICS, "datetime", WinterClock), \
+         patch.object(ICS, "make_location_geocoder", side_effect=fake_geocoder):
+        store = Store()
+        store.cancel = lambda event, reason: store.rows.append(event) or "cancelled"
+        assert ICS.ingest_ics(store, None, branch) == (0 if cancelled else 1)
+        event, = store.rows
+        return event
+
+
+eve = drop_in()
+assert (eve.start_utc, eve.end_utc) == ("2026-12-31T15:00:00Z", "2026-12-31T22:00:00Z")
+assert eve.source_details == {"free": True} and eve.coords_exact
+assert drop_in("20270104", "20270105").end_utc == "2027-01-05T02:00:00Z"
+seeds = drop_in("20270102", "20270103", title="John Marshall Seed Library")
+assert seeds.end_utc == "2027-01-02T23:00:00Z" and seeds.source_details is None
+assert drop_in(cancelled=True).fingerprint == eve.fingerprint
+assert drop_in("20261231T163000Z", "20261231T173000Z", timed=True).end_utc == "2026-12-31T17:30:00Z"
+for other in (drop_in(title="Exhibition"), drop_in(location="Other Branch"),
+              drop_in(end="20270102"), drop_in("20270103", "20270104")):
+    assert other.start_utc is None and not other.source_details
+
 print("ICS source overrides passed")

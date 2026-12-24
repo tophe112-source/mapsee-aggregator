@@ -222,6 +222,10 @@ class Publisher:
         headers = {}
         if doc.get("etag"):
             headers["If-None-Match"] = doc["etag"]
+            # The ward gives the compressed and identity representations
+            # different ETags. Send the encoding reviewed with this validator.
+            if doc.get("encoding") == "gzip":
+                headers.update([ACCEPT_GZIP])
         elif doc.get("last_modified"):
             headers["If-Modified-Since"] = doc["last_modified"]
         response = self.get(url, headers=headers)
@@ -247,7 +251,10 @@ class Publisher:
             digest = park_digest(body)
             if not digest:
                 return "deferred"
-            return "verified" if digest == doc["notice_sha256"] else "changed"
+            if digest != doc["notice_sha256"]:
+                print("Park notice differs", url, digest)
+                return "changed"
+            return "verified"
         if url.endswith(".pdf"):
             if not body.startswith(b"%PDF-") or b"%%EOF" not in body[-1024:]:
                 return "deferred"
