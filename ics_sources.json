@@ -82176,5 +82176,89 @@
     "geocode_suffix": ", Nottingham",
     "limit": 300,
     "_metro": "Nottingham, United Kingdom"
+  },
+  {
+    "name": "Lake Dallas — Library Events",
+    "category": "learning",
+    "url": "https://www.lakedallas.com/common/modules/iCalendar/iCalendar.aspx?catID=28&feed=calendar",
+    "geocode_suffix": ", Lake Dallas, Texas",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Library Events]",
+    "_metro": "Lake Dallas, Texas",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Lake Dallas — Holidays & Closings",
+    "category": "community",
+    "url": "https://www.lakedallas.com/common/modules/iCalendar/iCalendar.aspx?catID=22&feed=calendar",
+    "geocode_suffix": ", Lake Dallas, Texas",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Holidays & Closings]",
+    "_metro": "Lake Dallas, Texas",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Ludington — Events Calendar",
+    "category": "community",
+    "url": "https://www.ludington.mi.us/common/modules/iCalendar/iCalendar.aspx?catID=25&feed=calendar",
+    "geocode_suffix": ", Ludington, Michigan",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Events Calendar]",
+    "_metro": "Ludington, Michigan",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "River Oaks — Community Center",
+    "category": "community",
+    "url": "https://www.riveroakstx.com/common/modules/iCalendar/iCalendar.aspx?catID=23&feed=calendar",
+    "geocode_suffix": ", River Oaks, Texas",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Community Center]",
+    "_metro": "River Oaks, Texas",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Nuestra Huerta",
+    "category": "outdoors",
+    "_found": "osm:garden -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c_ceed970d0866f8a8b1539e22589808626c1fba6085667335d76d0df742d480fb%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Mission Hills, CA",
+    "limit": 300,
+    "_metro": "Los Angeles, United States"
+  },
+  {
+    "name": "Peace Lutheran Church",
+    "category": "community",
+    "_found": "osm:place_of_worship -> ics",
+    "url": "https://www.welcometopeace.com/gencal.cfm?event_category=All&target=apple",
+    "geocode_suffix": ", Pasadena, TX",
+    "limit": 300,
+    "_metro": "Houston, United States"
+  },
+  {
+    "name": "Saint Thomas More Catholic Church",
+    "category": "community",
+    "_found": "osm:place_of_worship -> ics",
+    "url": "https://stthomasmoredc.org/icalendar0.ics",
+    "geocode_suffix": ", Washington DC, United States",
+    "limit": 300,
+    "_metro": "Washington DC, United States",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Peninsula Hospital Health Sciences Library",
+    "category": "learning",
+    "_found": "osm:library -> ics",
+    "url": "https://www.sutterhealth.org/healthcare-professionals/cme/-/media/Project/SutterHealth/SutterHealth/Files/health-professionals/cme/ics/shvgr-jan6-pain-from-head-to-fingertips-the-role-of-the-pectoralis-minor.ics",
+    "geocode_suffix": ", CA",
+    "limit": 300,
+    "venue": {
+      "name": "Peninsula Hospital Health Sciences Library",
+      "region": "CA",
+      "lat": 37.5920286,
+      "lon": -122.3831222,
+      "pin_unnamed": false
+    },
+    "_metro": "San Francisco, United States"
   }
 ]

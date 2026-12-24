@@ -434,6 +434,27 @@
       "times_seen": 4,
       "venue": null
     },
+    "chandler innovation fair": {
+      "dates": [],
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "name": "Chandler Innovation Fair",
+      "ref_keys": [
+        "d3de039de7e2"
+      ],
+      "referrers": [
+        {
+          "source": "bibliocommons",
+          "start": "2027-02-20",
+          "title": "Makery Open House",
+          "url": "https://chandler.bibliocommons.com/events/6b2b0fe6f344b94fcbe38845"
+        }
+      ],
+      "sample": "3, and a fully-equipped recording studio? Curious about how to access the equipment? Attend this open house during the Chandler Innovation Fair to see the equipment first-hand and learn how you can access the Makery Lab and the Makery Studio.",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
     "chillout festival": {
       "dates": [],
       "first_seen": "2026-11-14",
@@ -1238,12 +1259,13 @@
     "indian fair": {
       "dates": [],
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-24",
       "name": "Indian Fair",
       "ref_keys": [
         "0bcd47d76c3d",
         "124c46e39552",
         "131908d93219",
+        "37d91b660dc1",
         "76077f75e018",
         "906aa06e75ce",
         "c78cfc43c213"
@@ -1282,7 +1304,7 @@
       ],
       "sample": "Their award-winning rugs—full size and miniature—have been recognized at the Heard Museum’s annual Indian Fair + Market and the Santa Fe Indian Market, the largest and most prestigious art market for Native works in the world. Barbara Teller Ornelas has shared her work internationally through a",
       "state": "pending",
-      "times_seen": 6,
+      "times_seen": 7,
       "venue": null
     },
     "international fly fishing film festival": {
@@ -3207,10 +3229,11 @@
     "stratford festival": {
       "dates": [],
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-24",
       "name": "Stratford Festival",
       "ref_keys": [
         "6ba715d4ca71",
+        "85aeb20f14dd",
         "c0d93509075f",
         "d16d7adbc782"
       ],
@@ -3232,11 +3255,17 @@
           "start": "2027-03-16",
           "title": "Shakespeare Lectures: Dr. Philippa Sheppard on The Merchant of Venice and Playing Shylock",
           "url": "https://tpl.bibliocommons.com/events/6afdbb000ad4ed003a040bcc"
+        },
+        {
+          "source": "bibliocommons",
+          "start": "2027-03-23",
+          "title": "Shakespeare Lectures: Prof. Jane Freeman on Wolf Hall and Bring Up The Bodies",
+          "url": "https://tpl.bibliocommons.com/events/6afdbada0ad4ed003a040bc8"
         }
       ],
       "sample": "Misha Teramura will examine Shakespeare’s Hamlet as part of this year’s Shakespeare Lectures in collaboration with the Stratford Festival. No registration is required.",
       "state": "pending",
-      "times_seen": 3,
+      "times_seen": 4,
       "venue": null
     },
     "sun valley music festival": {
@@ -3404,6 +3433,27 @@
       ],
       "sample": "As part of UCB’s New York Comedy Festival programming of 2026, they will perform their best sketches of this year so far! WRITERS: JR Atkinson, Henry Block (The Onion), Rel Francis, Orly Lewittes, and Charlotte Polk ACTORS: Allisha Edwards (ASSSSKETCH Actor ’26, Ars Nova Resident Artist ’25, SNL Men",
       "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
+    "valentine's week": {
+      "dates": [],
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "name": "Valentine’s Week",
+      "ref_keys": [
+        "bde4e525e711"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-02-16",
+          "title": "Milwaukee Catholic Home // French Jazz with Robin Pluer",
+          "url": "https://trinityseniorservices.org/event/french-jazz-with-robin-pluer/"
+        }
+      ],
+      "sample": "Celebrate Valentine’s Week with Milwaukee vocalist Robin Pluer. Gather with neighbors for a performance of French jazz and chanson that brings a little Paris to our community.",
+      "state": "covered",
       "times_seen": 1,
       "venue": null
     },
@@ -3580,6 +3630,27 @@
         }
       ],
       "sample": "CAM is pleased to partner with the 35th Annual Whitaker St. Louis International Film Festival to present a gallery talk and film screening event that explores the world of contemporary art through a cinematic lens. In collaboration with the Goethe-Institut St. Louis, the event explores connections b",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
+    "windsor shad festival": {
+      "dates": [],
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "name": "Windsor Shad Festival",
+      "ref_keys": [
+        "0399e975c3c1"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-04-22",
+          "title": "Shad Derby Trivia Contest",
+          "url": "https://www.windsorhistoricalsociety.org/event/shad-derby-trivia-contest-4/"
+        }
+      ],
+      "sample": "Part of the 2027 Windsor Shad Festival. $10 per person or $50 for a team of up to 6 Register here",
       "state": "pending",
       "times_seen": 1,
       "venue": null

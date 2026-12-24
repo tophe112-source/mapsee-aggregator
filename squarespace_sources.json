@@ -11564,6 +11564,23 @@
         "lon": -2.3560454
       },
       "_metro": "Bristol, United Kingdom"
+    },
+    {
+      "name": "Commune",
+      "category": "music",
+      "_found": "osm:nightclub -> squarespace",
+      "collection": "https://www.communeatl.com/calendar",
+      "max_events": 200,
+      "venue": {
+        "name": "Commune",
+        "address": "6 Olive Street",
+        "city": "Avondale Estates",
+        "region": "GA",
+        "postal_code": "30002",
+        "lat": 33.7760335,
+        "lon": -84.2735634
+      },
+      "_metro": "Atlanta, United States"
     }
   ],
   "_not_included": {
