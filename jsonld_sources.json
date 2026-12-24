@@ -43625,6 +43625,27 @@
         "lon": 0.051846
       },
       "_metro": "London, United Kingdom"
+    },
+    {
+      "name": "Saint Catherine of Siena Catholic Church",
+      "category": "community",
+      "_found": "osm:place_of_worship -> wix",
+      "listing": [
+        "https://www.saintcatherine.us/event-list"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Saint Catherine of Siena Catholic Church",
+        "address": "4200 Federal Boulevard",
+        "city": "Denver",
+        "region": "CO",
+        "postal_code": "80211",
+        "lat": 39.7743904,
+        "lon": -105.0246509
+      },
+      "_metro": "Denver, United States"
     }
   ],
   "_not_included": {

@@ -82357,5 +82357,14 @@
     "url_home": "https://librarycalendar.fairfaxcounty.gov/calendar?cid=6524&cm=3445",
     "_metro": "Washington, DC",
     "_note": "The branch links campus 3445. On 2026-12-24 all 495 entries named the branch. Census matched 6209 Rose Hill Drive. Limit the two near-daily exchanges to a rolling month and omit individual reading appointments. Hours from https://www.fairfaxcounty.gov/library/branches/john-marshall and https://www.fairfaxcounty.gov/library/branches/library-closing-dates. The feed omits closed dates."
+  },
+  {
+    "name": "NorCal Resist",
+    "category": "community",
+    "_found": "osm:ngo -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c_182554b64da4c175a456432c76c4287b3aef3af1110a8abf58792ef0a36a9a44%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Sacramento, United States",
+    "limit": 300,
+    "_metro": "Sacramento, United States"
   }
 ]
