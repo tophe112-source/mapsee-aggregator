@@ -1,5 +1,13 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Mount Rainier Seed Swap Festival (December 25, 2026).** The invitation
+  drops a zero from the street number. Both the calendar location and park
+  directory give 4701 31st Place. January 7 is the visitor RSVP deadline.
+  December 24 was for exhibitors. Nearby went from 3 to 4 events on January
+  30 after adding the festival. A second sync wrote 0. Look up imported
+  rows by both external_source and external_id. Filtering only by external_id
+  returned HTTP 500 while the paired lookup returned 1 row.
+
 - **Seattle children's books and Kings Park programs (December 25, 2026).**
   Victory Heights' January 16 poster rendered at 332 px on a 360 px screen.
   Kings Park's 500 LibCal entries yielded 37 group programs in 30 days.

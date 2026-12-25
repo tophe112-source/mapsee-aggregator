@@ -8182,5 +8182,41 @@
       }
     ],
     "_note": "Only the five remaining opening dates published by the Friends on LibCal event 18100700. The calendar export lists only November 28. Closed Sunday. No price or inventory inferred."
+  },
+  {
+    "name": "Mount Rainier Seed Swap Festival 2027",
+    "title_prefix": "Seed Swap Festival",
+    "category": "community",
+    "categories": [
+      "market",
+      "outdoors"
+    ],
+    "url": "https://www.chesapeakenetwork.org/event/saturday-01-30-2027-seed-swap-festival-mount-rainier-md/",
+    "timezone": "America/New_York",
+    "season_start": "2027-01-30",
+    "season_end": "2027-01-30",
+    "days": "Saturday",
+    "horizon_days": 60,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Register by January 7 using the visitor RSVP link on the event page. Share seeds, meet local gardeners and learn about native plants at the fourth annual festival. The separate exhibitor deadline has passed.",
+    "sites": [
+      {
+        "name": "Mount Rainier Nature Center",
+        "address": "4701 31st Place",
+        "city": "Mount Rainier",
+        "region": "MD",
+        "postal_code": "20712",
+        "country": "US",
+        "lat": 38.9481297,
+        "lon": -76.9650712,
+        "coords_exact": true,
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "_note": "2026-12-25. The public event location and https://www.pgparks.com/facilities/mount-rainier-nature-center agree on 4701 despite a dropped zero in the invitation text. Use the county marker. The January 7 visitor RSVP is distinct from December 24 exhibitor registration. Recheck after January 7. No inventory inferred."
   }
 ]
