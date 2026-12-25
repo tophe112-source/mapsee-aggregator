@@ -250,7 +250,12 @@
  "osm": {
   "metro": 228,
   "metro_key": "US:Fairbanks",
-  "stuck": {}
+  "stuck": {
+   "US:Fairbanks": {
+    "day": 20261225,
+    "n": 1
+   }
+  }
  },
  "osm|community_centre,library": {
   "metro": 225,
