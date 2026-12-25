@@ -8085,5 +8085,102 @@
     ],
     "_note": "The five event pages and the public calendar confirm local 10 am to noon in Suite 301. The generic footer lists office Suite 108 and the export labels the wall clock GMT. Use the advertised room and Eastern hours. Census address match. Check the next posted dates in May.",
     "free_for": "everyone"
+  },
+  {
+    "name": "Seattle - Snowball Social 2027",
+    "title_prefix": "Snowball Social Children’s Book Swap",
+    "category": "community",
+    "categories": [
+      "market",
+      "kids"
+    ],
+    "url": "https://www.victoryheightscoop.com/calendar/snowball-social",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-16",
+    "season_end": "2027-01-16",
+    "days": "Saturday",
+    "horizon_days": 45,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Trade or donate gently used books for preschool and early elementary readers. You can pick out books even if you come empty-handed. Stay for hot cocoa, a craft and circle time. Free and open to everyone.",
+    "sites": [
+      {
+        "name": "Victory Heights Cooperative Preschool",
+        "address": "1747 NE 106th Street",
+        "city": "Seattle",
+        "region": "WA",
+        "postal_code": "98125",
+        "country": "US",
+        "lat": 47.7061325,
+        "lon": -122.3080966,
+        "coords_exact": true,
+        "start": "15:00",
+        "end": "17:00",
+        "poster_image_url": "https://images.squarespace-cdn.com/content/v1/6473b8240e7f3d59c3c1a80f/1796802674626-XTV9TZGW1HC7L8GOJYDA/Snowball%2BSocial%2B2027.png"
+      }
+    ],
+    "_note": "The school calendar and 2027 flyer confirm the time, location and open admission. Pin from the school’s event page."
+  },
+  {
+    "name": "Friends of Kings Park Library holiday sale 2026",
+    "title_prefix": "Holiday Book and Puzzle Sale",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "url": "https://librarycalendar.fairfaxcounty.gov/event/18100700",
+    "timezone": "America/New_York",
+    "season_start": "2026-12-26",
+    "season_end": "2026-12-31",
+    "days": "Monday Tuesday Wednesday Thursday Saturday",
+    "horizon_days": 14,
+    "blurb": "Browse puzzles and holiday books for children and adults during library hours. Proceeds support Kings Park Library. Selection varies. The library closes at 5 pm on December 31.",
+    "sites": [
+      {
+        "name": "Kings Park Library",
+        "address": "9000 Burke Lake Road",
+        "city": "Burke",
+        "region": "VA",
+        "postal_code": "22015",
+        "country": "US",
+        "lat": 38.8074812,
+        "lon": -77.2565112,
+        "coords_exact": true,
+        "days": "Monday Tuesday",
+        "start": "10:00",
+        "end": "21:00"
+      },
+      {
+        "name": "Kings Park Library",
+        "address": "9000 Burke Lake Road",
+        "city": "Burke",
+        "region": "VA",
+        "postal_code": "22015",
+        "country": "US",
+        "lat": 38.8074812,
+        "lon": -77.2565112,
+        "coords_exact": true,
+        "days": "Wednesday Saturday",
+        "start": "10:00",
+        "end": "18:00"
+      },
+      {
+        "name": "Kings Park Library",
+        "address": "9000 Burke Lake Road",
+        "city": "Burke",
+        "region": "VA",
+        "postal_code": "22015",
+        "country": "US",
+        "lat": 38.8074812,
+        "lon": -77.2565112,
+        "coords_exact": true,
+        "days": "Thursday",
+        "start": "10:00",
+        "end": "17:00"
+      }
+    ],
+    "_note": "Only the five remaining opening dates published by the Friends on LibCal event 18100700. The calendar export lists only November 28. Closed Sunday. No price or inventory inferred."
   }
 ]

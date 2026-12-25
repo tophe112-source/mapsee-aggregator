@@ -20,6 +20,8 @@ Config per source (JSON list):
                      bare date. A changed feed or explicit time takes priority.
     drop_in_hours    optional verified hours for named one-day drop-ins. Uses
                      only dates the branch actually lists, including exceptions.
+    free_programs    optional exact title -> required description phrase for
+                     timed programs covered by the publisher's free admission policy
     geocode_suffix   appended to LOCATION for Photon lookups (", Seattle, WA")
     limit            max future events to keep (default 500)
     within_days      how far ahead an event may start and still be kept
@@ -1088,6 +1090,27 @@ def _apply_drop_in_hours(event: NormalizedEvent, rule: Dict[str, Any]) -> None:
         event.source_details = dict(event.source_details or {}, free=True)
 
 
+def _program_admission(event: NormalizedEvent, programs: Dict[str, str], at_venue: bool) -> None:
+    """Check the reviewed audience in the feed, without a detail request.
+
+    A library can also host book sales, fundraisers and third-party events.
+    Don't extend its program policy to the venue or retain it on a revision
+    that loses the reviewed wording or introduces a price or restriction.
+    """
+    # Even a renamed program may have a previous claim under the same UID.
+    # Leave unpriced details unset so the store only clears its own claim.
+    event.admission_checked = True
+    cue = programs.get(event.name)
+    if not cue:
+        return
+    desc = event.description or ""
+    if (at_venue and event.start_utc and cue in desc
+            and not re.search(r"[$€£]|\b(?:usd|dollars?|fees?|paid|pay|payment|costs?|charge|purchase|"
+                              r"donations?|members?|memberships?|cardholders?|residents?|fundraiser|sale|"
+                              r"tickets?|dues|not free|no longer free|free (?:only|with|for))\b", desc, re.I)):
+        event.source_details = dict(event.source_details or {}, free=True)
+
+
 def _datetime_override(src: Dict[str, Any], title: str, location: Optional[str],
                        value: str, params: Dict[str, str]) -> Optional[Dict[str, str]]:
     """Match only a source's exact timed local-wall-clock correction rule."""
@@ -1311,6 +1334,7 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
     now_key = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     horizon_days = int(src.get("within_days") or HORIZON_DAYS)
     horizon_key = (datetime.now(timezone.utc) + timedelta(days=horizon_days)).strftime("%Y-%m-%d")
+    adjust_times = bool(src.get("datetime_overrides"))
     limit = src.get("limit", 500)
     kept = start_kept
     # A VEVENT with no LOCATION and no GEO cannot be pinned, so it is dropped -
@@ -1426,12 +1450,13 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
         if is_civic and (CIVIC_TITLE_RX.search(title) or CIVIC_HOLIDAY_RX.match(title.strip())) and not is_cancelled:
             governance += 1
             continue
+        # Only calendars with clock corrections need the cleaned LOCATION
+        # before the date filter. Reuse it for the end time and placement.
         start_value, start_params = _wall_clock(src, *ev["DTSTART"])
+        if adjust_times:
+            loc = _location(ev)
+            start_params = _datetime_override(src, title, loc, start_value, start_params) or start_params
         start_local, start_utc, date_key = _parse_dt(start_value, start_params)
-        adjusted_params = _datetime_override(src, title, _location(ev), start_value, start_params)
-        if adjusted_params is not None:
-            adjusted_local, adjusted_utc, _ = _parse_dt(start_value, adjusted_params)
-            start_local, start_utc = adjusted_local, adjusted_utc
         if not date_key or date_key < now_key:
             if date_key:
                 past += 1                             # counted; see the report below
@@ -1442,12 +1467,14 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
         if date_key > horizon_key and not is_cancelled:
             beyond += 1                               # counted; see the report below
             continue
+        if not adjust_times:
+            loc = _location(ev)
         end_local = end_utc = None
         if "DTEND" in ev:
             end_value, end_params = _wall_clock(src, *ev["DTEND"])
-            adjusted_params = _datetime_override(src, title, _location(ev), end_value, end_params)
-            end_local, end_utc, _ = _parse_dt(end_value, adjusted_params or end_params)
-        loc = _location(ev)
+            if adjust_times:
+                end_params = _datetime_override(src, title, loc, end_value, end_params) or end_params
+            end_local, end_utc, _ = _parse_dt(end_value, end_params)
         lines = _location_lines(ev)                   # [] unless the LOCATION has several lines
         # An online session is on no map, whatever GEO its branch stamped on it:
         # see ONLINE_LOC_RX. Before GEO is read, because Communico gives these
@@ -1583,6 +1610,9 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
                             if venue and isinstance(venue.get("organizer"), dict) else None),
         )
         nev.fingerprint = make_fingerprint(title, date_key, fingerprint_loc)
+        if not is_cancelled and src.get("free_programs"):
+            at_branch = bool(had_source_location and venue and venue == src.get("venue"))
+            _program_admission(nev, src["free_programs"], at_branch)
         if not is_cancelled and src.get("date_only_details"):
             _apply_date_only_details(nev, src["date_only_details"])
         if not is_cancelled and src.get("drop_in_hours"):

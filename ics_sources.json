@@ -82414,5 +82414,78 @@
     "geocode_suffix": ", Austin, United States",
     "limit": 300,
     "_metro": "Austin, United States"
+  },
+  {
+    "name": "Fairfax County Public Library - Kings Park Library (DC metro)",
+    "url": "https://librarycalendar.fairfaxcounty.gov/ical_subscribe.php?src=p&cid=6524&cam=3446",
+    "category": "learning",
+    "geocode_suffix": ", Burke, VA",
+    "within_days": 30,
+    "limit": 120,
+    "skip_title": "\\b(?:one[- ](?:on|to)[- ]one|1[- ]on[- ]1)\\b|display case|conversion station|digitization|board meeting|advisory board open enrollment|^Small Group English Conversation Session$",
+    "venue": {
+      "name": "Kings Park Library",
+      "address": "9000 Burke Lake Road",
+      "city": "Burke",
+      "region": "VA",
+      "postal_code": "22015",
+      "country": "US",
+      "lat": 38.8074812,
+      "lon": -77.2565112,
+      "coords_exact": true
+    },
+    "location_overrides": [
+      {
+        "location": "Kings Park Conference Room, Kings Park Library",
+        "venue": {
+          "name": "Kings Park Library",
+          "address": "9000 Burke Lake Road",
+          "city": "Burke",
+          "region": "VA",
+          "postal_code": "22015",
+          "country": "US",
+          "lat": 38.8074812,
+          "lon": -77.2565112,
+          "coords_exact": true
+        }
+      },
+      {
+        "location": "Kings Park Meeting Room, Kings Park Library",
+        "venue": {
+          "name": "Kings Park Library",
+          "address": "9000 Burke Lake Road",
+          "city": "Burke",
+          "region": "VA",
+          "postal_code": "22015",
+          "country": "US",
+          "lat": 38.8074812,
+          "lon": -77.2565112,
+          "coords_exact": true
+        }
+      }
+    ],
+    "url_home": "https://librarycalendar.fairfaxcounty.gov/calendar?cid=6524&cm=3446",
+    "_metro": "Washington, DC",
+    "_note": "2026-12-25. https://www.fairfaxcounty.gov/library/branches/kings-park links campus 3446. All 500 listings use the branch or two named rooms. Census matched the street but its point is 101 m east of the library marker. Keep the branch pin. Keep the large conversation groups and omit pairs of three- to four-person appointment slots that share a daily fingerprint. The holiday sale has one November start in the export. Its five remaining open dates are in program_sources.json. FCPL states that adult and children’s programs are free at https://research.fairfaxcounty.gov/adult/events and https://research.fairfaxcounty.gov/early-literacy/Virtual-Programs-and-Activities. Require the reviewed audience or explicit free class wording. Registration can still apply.",
+    "free_programs": {
+      "Baby Steps": "Ages: Birth to 18 months",
+      "Board Game Break": "with other adults",
+      "Chair Yoga": "This free class is made possible",
+      "Chess Club": "Ages 7-13 with adult",
+      "Coding with BeeBots": "Ages 5-12",
+      "Evening Book Club": "Open to adults",
+      "Genres Book Club": "Open to adults",
+      "Junior Geologists Lab": "Ages 6-12 with Adult",
+      "Large Group English Conversation": "For Adults.",
+      "Lifelong Learning Series": "Open to adults",
+      "Mini-Makers - Do you want to build a snowman?": "School age kids",
+      "Preschool Storytime": "Ages: 3-5",
+      "Sensory Storytime": "Children with sensory needs",
+      "Spanish Conversation Group": "Open to adults",
+      "Tangled Tuesdays : Drop-In Knitting and Crochet": "Adults.",
+      "Tech Help Clinic": "Open to adults",
+      "Tots and Twos!": "Ages 18-36 months",
+      "Winter BINGO!": "School age kids"
+    }
   }
 ]

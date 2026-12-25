@@ -1,5 +1,6 @@
 """Source-specific ICS location and timezone corrections."""
 import json
+import tempfile
 from pathlib import Path
 from datetime import datetime, timezone
 from unittest.mock import patch
@@ -152,7 +153,10 @@ def ingest_wall(src):
     return {row.source_id: row for row in s.rows}
 
 
-plain = ingest_wall({"name": "wall plain", "url": "https://example.test/wall.ics"})
+with patch.object(ICS, "_location", wraps=ICS._location) as locations, \
+     patch.object(ICS, "_datetime_override", side_effect=AssertionError("no clock rules")):
+    plain = ingest_wall({"name": "wall plain", "url": "https://example.test/wall.ics"})
+    assert locations.call_count == 4
 wall = ingest_wall({"name": "wall flagged", "url": "https://example.test/wall.ics",
                     "utc_is_wall_clock": True})
 assert (plain["wall-tzid-utc"].start_utc, plain["wall-z"].start_utc) == (
@@ -360,5 +364,43 @@ assert drop_in("20261231T163000Z", "20261231T173000Z", timed=True).end_utc == "2
 for other in (drop_in(title="Exhibition"), drop_in(location="Other Branch"),
               drop_in(end="20270102"), drop_in("20270103", "20270104")):
     assert other.start_utc is None and not other.source_details
+
+# A branch program can be free even if the same feed advertises sales.
+# Revisions still use the publisher's UID and can retract the admission claim.
+kings = next(s for s in config if s["url"].endswith("cid=6524&cam=3446"))
+
+
+def program(title="Chess Club", desc="Ages 7-13 with adult.", location="Kings Park Library", cancelled=False):
+    body = "\n".join(("BEGIN:VCALENDAR", "BEGIN:VEVENT", "UID:LibCal-6524-17716592",
+                      "SUMMARY:" + title, "DESCRIPTION:" + desc, "LOCATION:" + location,
+                      "DTSTART:20270114T213000Z", "DTEND:20270114T223000Z",
+                      "STATUS:CANCELLED" if cancelled else "STATUS:CONFIRMED",
+                      "END:VEVENT", "END:VCALENDAR", ""))
+    with patch.object(ICS, "_fetch_ics", return_value=(body, "200")), \
+         patch.object(ICS, "datetime", WinterClock), \
+         patch.object(ICS, "make_location_geocoder", return_value=lambda loc: (38.8, -77.3)):
+        store = Store()
+        store.cancel = lambda event, reason: store.rows.append(event) or "cancelled"
+        assert ICS.ingest_ics(store, None, kings) == (0 if cancelled else 1)
+        event, = store.rows
+        return event
+
+
+chess = program()
+assert chess.admission_checked and chess.source_details == {"free": True}
+assert program(location="Kings Park Meeting Room, Kings Park Library").source_details == {"free": True}
+assert program(title="Book Sale").source_details is None
+assert not program(location="Another library").source_details
+for cue in ("New format.", "Ages 7-13 with adult. $5", "Ages 7-13 with adult. Members only."):
+    revision = program(desc=cue)
+    assert revision.admission_checked and revision.source_details is None
+    assert revision.fingerprint == chess.fingerprint
+    with tempfile.TemporaryDirectory() as folder:
+        actual = ICS.EventStore(str(Path(folder) / "programs.json"))
+        actual.upsert(chess)
+        actual.upsert(revision)
+        assert actual.records[chess.fingerprint]["source_details"] == {}
+cancelled = program(cancelled=True)
+assert cancelled.fingerprint == chess.fingerprint and not cancelled.admission_checked
 
 print("ICS source overrides passed")

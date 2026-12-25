@@ -1,5 +1,21 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Seattle children's books and Kings Park programs (December 25, 2026).**
+  Victory Heights' January 16 poster rendered at 332 px on a 360 px screen.
+  Kings Park's 500 LibCal entries yielded 37 group programs in 30 days.
+  FCPL explicitly covers adults and children. Require both the reviewed
+  title and audience wording at the branch before labeling a program free.
+  That covered 30 sessions. Keep the separate 5 remaining book sale dates
+  unpriced. Only November 28 appears in the export, but the event page
+  gives hours through December 31. The branch pin is 101 m from Census.
+  Nearby returned all 43 additions once. A repeat sync wrote 0 rows.
+  On 995 Kings Park and John Marshall entries, deferring LOCATION cleanup
+  until after date filtering on calendars without clock rules cut calls
+  from 909 to 99. With admission settings held constant all 97 outputs
+  matched. Median local CPU fell from 56.25 to 50 ms per pair of feeds
+  across 12 alternating batches of 5. This measures parsing and ingestion
+  without downloads or database writes.
+
 - **Seattle seeds, Greenbelt repairs and John Marshall exchanges (December 24, 2026).**
   Tilth returned 16 events. Only the January 23 seed swap had an unconditional
   zero price. Census moved it 167 m from the farm's own directions. Preserve
