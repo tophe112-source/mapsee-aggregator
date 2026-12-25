@@ -43646,6 +43646,27 @@
         "lon": -105.0246509
       },
       "_metro": "Denver, United States"
+    },
+    {
+      "name": "Blue Hills Baptist Church",
+      "category": "community",
+      "_found": "osm:place_of_worship -> wix",
+      "listing": [
+        "https://www.bluehillschurch.com/events"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/events-1/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Blue Hills Baptist Church",
+        "address": "1805 North Blue Mills Road",
+        "city": "Independence",
+        "region": "MO",
+        "postal_code": "64058",
+        "lat": 39.1351442,
+        "lon": -94.3397515
+      },
+      "_metro": "Kansas City, United States"
     }
   ],
   "_not_included": {

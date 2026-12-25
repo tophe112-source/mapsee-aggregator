@@ -241,6 +241,29 @@
       "times_seen": 1,
       "venue": null
     },
+    "bc heritage week": {
+      "dates": [
+        "2027-02-13/2027-02-21"
+      ],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "name": "BC Heritage Week",
+      "ref_keys": [
+        "51ddf702ca1a"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-02-13",
+          "title": "Family Day Weekend",
+          "url": "https://stevestonheritage.ca/event/family-day-weekend-3/"
+        }
+      ],
+      "sample": "This year, Family Day February 15, 2027 takes place during BC Heritage Week (February 13 to 21, 2027). This year’s Heritage Week theme is “Made by Hand”, a perfect fit for a visit to Britannia Shipyards, where visitors can learn about and explore the many stories about our local boatbuilding",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
     "bealtaine festival": {
       "dates": [],
       "first_seen": "2026-11-10",
@@ -1254,6 +1277,34 @@
       "sample": "Eventbrite or call the library.Explore the sounds of Thailand in this joyful, immersive family workshop, part of the ImaginAsia Children's Program.BrisAsia Festival presents this joyful, interactive family workshop, part of the ImaginAsia Children's Program. Children will discover traditional",
       "state": "pending",
       "times_seen": 1,
+      "venue": null
+    },
+    "independent venue week": {
+      "dates": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "name": "Independent Venue Week",
+      "ref_keys": [
+        "32067dd64061",
+        "399089859498"
+      ],
+      "referrers": [
+        {
+          "source": "squarespace",
+          "start": "2027-01-27",
+          "title": "Mad Apple Circus + Reuben Lovett",
+          "url": "https://www.blocbath.co.uk/whats-on/mad-apple-circus"
+        },
+        {
+          "source": "squarespace",
+          "start": "2027-01-29",
+          "title": "Night Swimming",
+          "url": "https://www.blocbath.co.uk/whats-on/night-swimming"
+        }
+      ],
+      "sample": "Circus for a night of infectious horn riffs, rapid-fire rap flows, and powerful female vocals, performing as part of Independent Venue Week.",
+      "state": "pending",
+      "times_seen": 2,
       "venue": null
     },
     "indian fair": {
@@ -3387,6 +3438,27 @@
       "times_seen": 1,
       "venue": null
     },
+    "tucson festival of books": {
+      "dates": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "name": "Tucson Festival of Books",
+      "ref_keys": [
+        "17ebc1cc9052"
+      ],
+      "referrers": [
+        {
+          "source": "bibliocommons",
+          "start": "2027-01-21",
+          "title": "Teen Advisory Board (TAB)",
+          "url": "https://pima.bibliocommons.com/events/6b2c5e87c3c08a00336e4bb9"
+        }
+      ],
+      "sample": "Come share your ideas, meet other teens, get creative, and explore an exciting opportunity to be part of the Tucson Festival of Books! Join us at Kirk-Bear Canyon Library! New participants are encouraged to register online.",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
     "tucson jazz festival": {
       "dates": [],
       "first_seen": "2026-11-28",
@@ -3631,6 +3703,27 @@
       ],
       "sample": "CAM is pleased to partner with the 35th Annual Whitaker St. Louis International Film Festival to present a gallery talk and film screening event that explores the world of contemporary art through a cinematic lens. In collaboration with the Goethe-Institut St. Louis, the event explores connections b",
       "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
+    "wiarton willie festival": {
+      "dates": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "name": "Wiarton Willie Festival",
+      "ref_keys": [
+        "c44ffb88f57a"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-02-02",
+          "title": "Wiarton Willie Prediction Morning",
+          "url": "https://southbrucepeninsula.com/event/wiarton-willie-prediction-morning/"
+        }
+      ],
+      "sample": "time to celebrate a beloved South Bruce Peninsula tradition! Join us on Tuesday, February 2, 2027, for the 70th Annual Wiarton Willie Festival as we gather to wake up Wiarton Willie and discover his much-anticipated Groundhog Day prediction! The morning festivities kick off bright and early at 7:00",
+      "state": "covered",
       "times_seen": 1,
       "venue": null
     },

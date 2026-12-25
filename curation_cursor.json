@@ -1,11 +1,11 @@
 {
  "civic": {
-  "country": "CH",
+  "country": "AU",
   "offset": 2140,
   "offsets": {
    "AE": 13,
    "AT": 480,
-   "AU": 204,
+   "AU": 0,
    "BE": 436,
    "CA": 249,
    "CH": 800,
@@ -29,7 +29,7 @@
    "PT": 480,
    "SE": 240,
    "SI": 292,
-   "US": 2741,
+   "US": 2764,
    "ZA": 400
   },
   "visited": [
@@ -248,8 +248,8 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 205,
-  "metro_key": "US:Kansas City",
+  "metro": 228,
+  "metro_key": "US:Fairbanks",
   "stuck": {}
  },
  "osm|community_centre,library": {
@@ -264,21 +264,21 @@
  },
  "socrata": {
   "art events": 0,
-  "community events": 200,
-  "events": 200,
+  "community events": 300,
+  "events": 300,
   "farmers markets": 0,
   "festivals": 0,
   "fitness classes": 0,
   "library events": 0,
-  "library programs": 100,
-  "parks events": 100,
+  "library programs": 200,
+  "parks events": 0,
   "races permits": 0,
   "recreation classes": 0,
-  "recreation programs": 300,
+  "recreation programs": 400,
   "road races": 0,
-  "special events": 100,
-  "volunteer": 100,
-  "wellness programs": 400,
-  "youth programs": 100
+  "special events": 200,
+  "volunteer": 200,
+  "wellness programs": 500,
+  "youth programs": 200
  }
 }

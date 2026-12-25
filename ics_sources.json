@@ -82366,5 +82366,53 @@
     "geocode_suffix": ", Sacramento, United States",
     "limit": 300,
     "_metro": "Sacramento, United States"
+  },
+  {
+    "name": "Hubbard",
+    "category": "community",
+    "_found": "civic:city -> events-manager",
+    "url": "https://cityofhubbard-oh.gov/calendar/?ical=1",
+    "geocode_suffix": ", Hubbard, Ohio",
+    "limit": 300,
+    "_metro": "Hubbard, Ohio"
+  },
+  {
+    "name": "Clinton — Sanitation Route Calendar",
+    "category": "community",
+    "url": "https://www.cityofclintonsc.com/common/modules/iCalendar/iCalendar.aspx?catID=25&feed=calendar",
+    "geocode_suffix": ", Clinton, South Carolina",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Sanitation Route Calendar]",
+    "_metro": "Clinton, South Carolina",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Clinton — City of Clinton Administrative Calendar",
+    "category": "community",
+    "url": "https://www.cityofclintonsc.com/common/modules/iCalendar/iCalendar.aspx?catID=22&feed=calendar",
+    "geocode_suffix": ", Clinton, South Carolina",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[City of Clinton Administrative Calendar]",
+    "_metro": "Clinton, South Carolina",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Quincy — Recreation",
+    "category": "community",
+    "url": "https://www.quincywashington.us/common/modules/iCalendar/iCalendar.aspx?catID=23&feed=calendar",
+    "geocode_suffix": ", Quincy, Washington",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Recreation]",
+    "_metro": "Quincy, Washington",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Faith Presbyterian Church",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/shpc.org_t1mign21hptttkr91f9od8k8fk%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Austin, United States",
+    "limit": 300,
+    "_metro": "Austin, United States"
   }
 ]

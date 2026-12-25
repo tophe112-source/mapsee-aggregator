@@ -51894,7 +51894,10 @@
       "name": "Tilth Alliance (Seattle)",
       "base_url": "https://tilthalliance.org",
       "exact_venue_points": {
-        "524": [47.5256322, -122.2619801]
+        "524": [
+          47.5256322,
+          -122.2619801
+        ]
       },
       "category": "community",
       "timezone": "America/Los_Angeles",
@@ -51904,6 +51907,18 @@
       "within_days": 90,
       "crawl_delay": 2,
       "_note": "December 24, 2026. One page, 16 programs. Community Seed Swap is explicitly free. Exclude sliding-scale classes and paid camps. Venue and image from the organizer. The calendar permits the public REST route."
+    },
+    {
+      "name": "Santa Clara",
+      "category": "community",
+      "_found": "civic:city -> tribe+ics",
+      "base_url": "https://www.santaclarautah.gov",
+      "within_days": 365,
+      "max_pages": 15,
+      "default_city": "Santa Clara",
+      "default_region": "Utah",
+      "default_country": "US",
+      "_metro": "Santa Clara, Utah"
     }
   ],
   "_not_included": {
