@@ -51919,6 +51919,18 @@
       "default_region": "Utah",
       "default_country": "US",
       "_metro": "Santa Clara, Utah"
+    },
+    {
+      "name": "Hastings",
+      "category": "community",
+      "_found": "civic:city -> tribe+jsonld-event+ics",
+      "base_url": "https://www.hastingsmi.gov",
+      "within_days": 365,
+      "max_pages": 15,
+      "default_city": "Hastings",
+      "default_region": "Michigan",
+      "default_country": "US",
+      "_metro": "Hastings, Michigan"
     }
   ],
   "_not_included": {

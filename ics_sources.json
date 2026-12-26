@@ -82487,5 +82487,38 @@
       "Tots and Twos!": "Ages 18-36 months",
       "Winter BINGO!": "School age kids"
     }
+  },
+  {
+    "name": "Old Town",
+    "category": "community",
+    "_found": "civic:city -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/2f8h5m7oc21lqhpv369u9kmal8%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Old Town, Maine",
+    "limit": 300,
+    "_metro": "Old Town, Maine"
+  },
+  {
+    "name": "Heart of Longmont United Methodist Church",
+    "category": "community",
+    "_found": "osm:place_of_worship -> ics",
+    "url": "https://www.heartoflongmont.org/events.ics",
+    "geocode_suffix": ", Longmont, CO",
+    "limit": 300,
+    "_metro": "Boulder, United States"
+  },
+  {
+    "name": "LGBT+HUSET",
+    "category": "community",
+    "_found": "osm:community_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/mail%40lgbthuset.dk/public/basic.ics",
+    "geocode_suffix": ", Aarhus, Denmark",
+    "limit": 300,
+    "venue": {
+      "name": "LGBT+HUSET",
+      "lat": 56.1571366,
+      "lon": 10.212593,
+      "pin_unnamed": false
+    },
+    "_metro": "Aarhus, Denmark"
   }
 ]

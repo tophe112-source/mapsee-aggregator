@@ -1,6 +1,6 @@
 {
  "civic": {
-  "country": "AU",
+  "country": "NL",
   "offset": 2140,
   "offsets": {
    "AE": 13,
@@ -23,13 +23,13 @@
    "LT": 0,
    "MX": 360,
    "MY": 47,
-   "NL": 360,
+   "NL": 480,
    "NO": 413,
    "NZ": 120,
    "PT": 480,
    "SE": 240,
    "SI": 292,
-   "US": 2764,
+   "US": 2790,
    "ZA": 400
   },
   "visited": [
@@ -248,14 +248,9 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 228,
-  "metro_key": "US:Fairbanks",
-  "stuck": {
-   "US:Fairbanks": {
-    "day": 20261225,
-    "n": 1
-   }
-  }
+  "metro": 7,
+  "metro_key": "AE:Dubai",
+  "stuck": {}
  },
  "osm|community_centre,library": {
   "metro": 225,
@@ -269,21 +264,21 @@
  },
  "socrata": {
   "art events": 0,
-  "community events": 300,
-  "events": 300,
+  "community events": 400,
+  "events": 400,
   "farmers markets": 0,
   "festivals": 0,
   "fitness classes": 0,
   "library events": 0,
-  "library programs": 200,
-  "parks events": 0,
+  "library programs": 0,
+  "parks events": 100,
   "races permits": 0,
   "recreation classes": 0,
-  "recreation programs": 400,
+  "recreation programs": 0,
   "road races": 0,
-  "special events": 200,
-  "volunteer": 200,
-  "wellness programs": 500,
-  "youth programs": 200
+  "special events": 0,
+  "volunteer": 300,
+  "wellness programs": 0,
+  "youth programs": 0
  }
 }
