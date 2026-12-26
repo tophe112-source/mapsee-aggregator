@@ -250,7 +250,12 @@
  "osm": {
   "metro": 7,
   "metro_key": "AE:Dubai",
-  "stuck": {}
+  "stuck": {
+   "AE:Dubai": {
+    "day": 20261226,
+    "n": 1
+   }
+  }
  },
  "osm|community_centre,library": {
   "metro": 225,
