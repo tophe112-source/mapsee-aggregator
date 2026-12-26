@@ -1,5 +1,19 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Free pickups and secondhand stock (December 26, 2026).** Seattle added
+  2 pickup notices and DC added 6 within 30 miles. The Seattle ranger desk
+  lists 4 free eligibility programs alongside paid passes. Keep the free
+  options together and verify eligibility at the desk. The two Frederick
+  Douglass items have separate IDs. A shared National Capital Parks notice
+  covered 5 desks. The batch used 15 document requests plus robots, 148,600
+  compressed body bytes and 0 repeat writes. These are pickup notices
+  without shelf counts. Pause on changed evidence. The Fort Totten station
+  page offered free mulch while [Helping Hand](https://dpw.dc.gov/helpinghand)
+  still reported a shortage. Wait for confirmed restocking. Nextdoor's
+  [marketplace search](https://developer.nextdoor.com/reference/search-fsf-items)
+  requires platform approval and covers only 7 days. Aging out cannot
+  establish that an item was sold.
+
 - **Book swaps and ranger pickups (December 26, 2026).** One Lost The Plot
   collection fetch gave 12 upcoming cards. Match title, venue and the whole
   map address for the 5 swaps across 4 cities. Keep the cancellation prefix

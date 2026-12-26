@@ -1140,5 +1140,275 @@
         "details": "Choose a booklet for ages 3–6 or explore the civil rights history of Glen Echo Park. All ages can participate. Ask a ranger about earning a badge after completing the activities."
       }
     ]
+  },
+  {
+    "source_name": "National Park Service",
+    "source_url": "https://www.nps.gov/klse/planyourvisit/walking-tours.htm",
+    "source_license_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+    "edition": "walking-map",
+    "currency": "USD",
+    "application_start": "2026-12-26T20:00:00Z",
+    "expires_at": "2027-01-31T23:59:00-08:00",
+    "lat": 47.599,
+    "lon": -122.332,
+    "address": "Klondike Gold Rush visitor center, 319 Second Ave S, Seattle, WA",
+    "notes": "Free in-person pickup. Check current hours and supplies with the park before visiting.\nSource — National Park Service. Summarized by Mapsee.",
+    "documents": [
+      {
+        "url": "https://www.nps.gov/klse/planyourvisit/walking-tours.htm",
+        "sha256": "49dce978dd80c41d3d8ff48e60a4e121852c555c6953f75f505eb77ee7fc74e3",
+        "notice_sha256": "c86432360e37818a9db1a740d549ab10d684fc023b470b80bcaaa1cba7880818"
+      },
+      {
+        "url": "https://www.nps.gov/thingstodo/trail-to-treasure-walking-tour.htm",
+        "sha256": "f99bf2c9035be89de3d9a58ec0d06946862b1c433553804a8569efc0f2402be0",
+        "notice_sha256": "ec0b821605b19cdcdf2794e9cce8fad682dd04d8e162560c24041c927859505b"
+      },
+      {
+        "url": "https://www.nps.gov/klse/planyourvisit/fees.htm",
+        "sha256": "c01e6e2978a307b378d06ac83c8b2c7ebba22adf35dd9606f46724fad5a7ca7b",
+        "notice_sha256": "c98588862dfa0b835526bfbd41f26845d1be90b91bc64e1fef6baea4142d1036"
+      }
+    ],
+    "items": [
+      {
+        "id": "klse-map",
+        "title": "Trail to Treasure walking map of Pioneer Square",
+        "category": "books",
+        "price_cents": 0,
+        "details": "Pick up a paper map at the Klondike Gold Rush visitor center in the former Cadillac Hotel. Follow the historic route through Pioneer Square at your own pace."
+      }
+    ]
+  },
+  {
+    "source_name": "National Park Service",
+    "source_url": "https://www.nps.gov/thingstodo/nace-junior-ranger.htm",
+    "source_license_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+    "edition": "junior-ranger",
+    "currency": "USD",
+    "application_start": "2026-12-26T20:00:00Z",
+    "expires_at": "2027-01-31T23:59:00-05:00",
+    "lat": 38.713,
+    "lon": -77.033,
+    "address": "Fort Washington Park Visitor Center, 13551 Fort Washington Road, Fort Washington, MD",
+    "notes": "Free in-person pickup. Check current hours and supplies with the park before visiting.\nSource — National Park Service. Summarized by Mapsee.",
+    "documents": [
+      {
+        "url": "https://www.nps.gov/thingstodo/nace-junior-ranger.htm",
+        "sha256": "8f11460becc234cfaa0736a73afc7f99416411769d69c484af5db085daf3cf06",
+        "notice_sha256": "9c486563f77fc53c3216b5242ee35bcde7eaa211e97871ded55e590ff12691f8"
+      },
+      {
+        "url": "https://www.nps.gov/fowa/planyourvisit/fees.htm",
+        "sha256": "e7b2a8eda2d942a6c060c2255d3d7e25dbf018ea8094c076963dee0b189a1586",
+        "notice_sha256": "bac9c22f54349a6a378e9df7c6af16b1326bfd5c43fd536723868504d9816ac6"
+      }
+    ],
+    "items": [
+      {
+        "id": "fowa",
+        "title": "Fort Washington Park Junior Ranger booklet",
+        "category": "kids",
+        "price_cents": 0,
+        "details": "Ask at the visitor center for the activity booklet. Complete the activities and show a ranger your work to earn a badge."
+      }
+    ]
+  },
+  {
+    "source_name": "National Park Service",
+    "source_url": "https://www.nps.gov/keaq/planyourvisit/ranger-programs.htm",
+    "source_license_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+    "edition": "junior-ranger",
+    "currency": "USD",
+    "application_start": "2026-12-26T20:00:00Z",
+    "expires_at": "2027-01-31T23:59:00-05:00",
+    "lat": 38.913,
+    "lon": -76.942,
+    "address": "Kenilworth Aquatic Gardens Visitor Center, 1550 Anacostia Ave NE, Washington, DC",
+    "notes": "Free in-person pickup. Check current hours and supplies with the park before visiting.\nSource — National Park Service. Summarized by Mapsee.",
+    "documents": [
+      {
+        "url": "https://www.nps.gov/keaq/planyourvisit/ranger-programs.htm",
+        "sha256": "181056eeaee373f66dd30d08d443b22cdde2979696a0708e2e9b7d70a48a413e",
+        "notice_sha256": "960464ca91d6293d7329120bb8c3dff4c73f6634f6982ba5bc19dd7db95905dd"
+      },
+      {
+        "url": "https://www.nps.gov/thingstodo/nace-junior-ranger.htm",
+        "sha256": "8f11460becc234cfaa0736a73afc7f99416411769d69c484af5db085daf3cf06",
+        "notice_sha256": "9c486563f77fc53c3216b5242ee35bcde7eaa211e97871ded55e590ff12691f8"
+      },
+      {
+        "url": "https://www.nps.gov/keaq/planyourvisit/fees.htm",
+        "sha256": "5c3dbd060c8d3e58370483392e7a4658f55f7e0149269cb10eb2b60cb6b3bb70",
+        "notice_sha256": "d76f5a3d785963100f2c02458ba09709e754532e3f915504184bd1525a8b393d"
+      }
+    ],
+    "items": [
+      {
+        "id": "keaq",
+        "title": "Kenilworth Aquatic Gardens Junior Ranger booklet",
+        "category": "kids",
+        "price_cents": 0,
+        "details": "Pick up a booklet at the garden visitor center. Explore pond habitats with puzzles and a scavenger hunt. Return it to a ranger for your badge."
+      }
+    ]
+  },
+  {
+    "source_name": "National Park Service",
+    "source_url": "https://www.nps.gov/mamc/learn/kidsyouth/beajuniorranger.htm",
+    "source_license_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+    "edition": "junior-ranger",
+    "currency": "USD",
+    "application_start": "2026-12-26T20:00:00Z",
+    "expires_at": "2027-01-31T23:59:00-05:00",
+    "lat": 38.908,
+    "lon": -77.031,
+    "address": "Mary McLeod Bethune Council House, 1318 Vermont Ave NW, Washington, DC",
+    "notes": "Free in-person pickup. Check current hours and supplies with the park before visiting.\nSource — National Park Service. Summarized by Mapsee.",
+    "documents": [
+      {
+        "url": "https://www.nps.gov/mamc/learn/kidsyouth/beajuniorranger.htm",
+        "sha256": "dd54914620707210a00579a4f5ed3ab98d8c55ad963fe98a7b70bb36a06e53af",
+        "notice_sha256": "72e48b17e70e109f04301fc1d19176d3e03533bd39e00fd76fb194800247467b"
+      },
+      {
+        "url": "https://www.nps.gov/thingstodo/nace-junior-ranger.htm",
+        "sha256": "8f11460becc234cfaa0736a73afc7f99416411769d69c484af5db085daf3cf06",
+        "notice_sha256": "9c486563f77fc53c3216b5242ee35bcde7eaa211e97871ded55e590ff12691f8"
+      },
+      {
+        "url": "https://www.nps.gov/mamc/planyourvisit/fees.htm",
+        "sha256": "03534912684602ef12c51143d3b0899af6b1c2fe89720e8128bb0d4598e858ae",
+        "notice_sha256": "56f90a174d262b72db68eef3bfbf1b09d8efe474001353a81526cae0bd0309f2"
+      }
+    ],
+    "items": [
+      {
+        "id": "mamc",
+        "title": "Mary McLeod Bethune Council House Junior Ranger book",
+        "category": "kids",
+        "price_cents": 0,
+        "details": "Ask for the activity book at the Council House. The park offers a badge and certificate by mail after you send in the completed book."
+      }
+    ]
+  },
+  {
+    "source_name": "National Park Service",
+    "source_url": "https://www.nps.gov/oxhi/learn/kidsyouth/beajuniorranger.htm",
+    "source_license_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+    "edition": "junior-ranger",
+    "currency": "USD",
+    "application_start": "2026-12-26T20:00:00Z",
+    "expires_at": "2027-01-31T23:59:00-05:00",
+    "lat": 38.802,
+    "lon": -77.008,
+    "address": "Oxon Cove Park Visitor Center, Oxon Hill Farm, Bald Eagle Road entrance, Oxon Hill, MD",
+    "notes": "Free in-person pickup. Check current hours and supplies with the park before visiting.\nSource — National Park Service. Summarized by Mapsee.",
+    "documents": [
+      {
+        "url": "https://www.nps.gov/oxhi/learn/kidsyouth/beajuniorranger.htm",
+        "sha256": "1045f1b4db7fc2301d5a16d1e6b95a91beabb400efae77804f4688a46db6531d",
+        "notice_sha256": "2dbc17d2882c0d7c6ef6f0d6946d7796f8210f81161de3e13f3c81a475b01308"
+      },
+      {
+        "url": "https://www.nps.gov/thingstodo/nace-junior-ranger.htm",
+        "sha256": "8f11460becc234cfaa0736a73afc7f99416411769d69c484af5db085daf3cf06",
+        "notice_sha256": "9c486563f77fc53c3216b5242ee35bcde7eaa211e97871ded55e590ff12691f8"
+      },
+      {
+        "url": "https://www.nps.gov/oxhi/planyourvisit/fees.htm",
+        "sha256": "471534829ebbc274638177f1f0389329ab0c79abc7ab5877ecce6df3a42ab4b8",
+        "notice_sha256": "7b0a6315959156266ecaa9b6b969e53c59c7c519975407073efaa37f0d8e7804"
+      }
+    ],
+    "items": [
+      {
+        "id": "oxhi",
+        "title": "Oxon Hill Farm Junior Ranger activity books",
+        "category": "kids",
+        "price_cents": 0,
+        "details": "Choose a book for ages 3–6 or 6 and up. The visitor center is about a fifth of a mile from the parking lot. Show your completed book to a ranger for a badge, patch and certificate."
+      }
+    ]
+  },
+  {
+    "source_name": "National Park Service",
+    "source_url": "https://www.nps.gov/frdo/learn/kidsyouth/index.htm",
+    "source_license_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+    "edition": "junior-ranger",
+    "currency": "USD",
+    "application_start": "2026-12-26T20:00:00Z",
+    "expires_at": "2027-01-31T23:59:00-05:00",
+    "lat": 38.864,
+    "lon": -76.985,
+    "address": "Frederick Douglass Visitor Center, 1411 W St SE, Washington, DC",
+    "notes": "Free in-person pickup. Check current hours and supplies with the park before visiting.\nSource — National Park Service. Summarized by Mapsee.",
+    "documents": [
+      {
+        "url": "https://www.nps.gov/frdo/learn/kidsyouth/index.htm",
+        "sha256": "375341b570022f0e784bf8730d525e576952409f90f6c77f197b8898f0d9e2a7",
+        "notice_sha256": "1015e30dd990012a1190573b48f844fe93237d5552b2288d9e4d01b373893e57"
+      },
+      {
+        "url": "https://www.nps.gov/thingstodo/nace-junior-ranger.htm",
+        "sha256": "8f11460becc234cfaa0736a73afc7f99416411769d69c484af5db085daf3cf06",
+        "notice_sha256": "9c486563f77fc53c3216b5242ee35bcde7eaa211e97871ded55e590ff12691f8"
+      },
+      {
+        "url": "https://www.nps.gov/frdo/planyourvisit/fees.htm",
+        "sha256": "9076a87927c8873d6e44cf99efe46b50edc91ef4a5bb81f581f59daa4707e0ef",
+        "notice_sha256": "5edbb947eb04d44145d4fc28f55c224b9bd3f90cec6d037d6d034cb2daada186"
+      },
+      {
+        "url": "https://www.nps.gov/ande/learn/kidsyouth/tradingcards.htm",
+        "sha256": "ee9a36b66ecea9340b2a1d0841d3547d2b54198bb0505ff40dc9764e1b0e106a",
+        "notice_sha256": "10dd8923076b2f076cb150bb50bc6430374201bfda61c0cd632572f98ada379b"
+      }
+    ],
+    "items": [
+      {
+        "id": "frdo",
+        "title": "Frederick Douglass Junior Ranger booklet",
+        "category": "kids",
+        "price_cents": 0,
+        "details": "Ask at the visitor center at the bottom of Cedar Hill. Complete eight activities for a badge. You can visit the desk without a house tour ticket."
+      },
+      {
+        "id": "frdo-cards",
+        "title": "Civil War to Civil Rights trading cards at Cedar Hill",
+        "category": "general",
+        "price_cents": 0,
+        "details": "Ask a ranger at the Frederick Douglass visitor center which cards are available. The series includes Frederick Douglass, Blanche K. Bruce and The North Star. You can visit the desk without a house tour ticket."
+      }
+    ]
+  },
+  {
+    "source_name": "National Park Service",
+    "source_url": "https://www.nps.gov/places/outdoor-recreation-information-center.htm",
+    "source_license_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+    "edition": "free-passes",
+    "currency": "USD",
+    "application_start": "2026-12-26T20:00:00Z",
+    "expires_at": "2027-01-31T23:59:00-08:00",
+    "lat": 47.62,
+    "lon": -122.33,
+    "address": "Ranger Desk, REI Seattle Flagship, 222 Yale Ave N, Seattle, WA",
+    "notes": "Free in-person pickup. Check current hours and supplies with the park before visiting.\nSource — National Park Service. Summarized by Mapsee.",
+    "documents": [
+      {
+        "url": "https://www.nps.gov/places/outdoor-recreation-information-center.htm",
+        "sha256": "6eda688be6c961f44dd62e29567c8f6ba46a1f6ddb43e32c6a81742a6e90aa6d",
+        "notice_sha256": "13091adfdb703b3cd572c993bf840d70163505b6b13e950b0bf50faac03655ee"
+      }
+    ],
+    "items": [
+      {
+        "id": "seattle-passes",
+        "title": "Free national park passes for eligible visitors",
+        "category": "general",
+        "price_cents": 0,
+        "details": "The ranger desk issues free passes to eligible U.S. service members and dependents, veterans, Gold Star families, and U.S. citizens or permanent residents with a qualifying permanent disability. Bring proof of eligibility to the desk. For the fourth-grade pass, bring the child and a printed Every Kid Outdoors voucher. Eligible 10-year-old homeschoolers can also participate. Other passes may cost money."
+      }
+    ]
   }
 ]

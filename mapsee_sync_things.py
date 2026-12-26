@@ -40,16 +40,38 @@ NURSERIES = MORETON + "Services/Environment/Community-Nurseries"
 NURSERIES_POLICY = MORETON + "Council/Governance/Copyright"
 PARKS = "https://www.nps.gov/"
 PARK_POLICY = PARKS + "aboutus/disclaimer.htm"
+# One notice confirms no activity fee and names the participating desks.
+# Each park's own fee and pickup notices still have to match. Publisher
+# checks identical documents only once, even across different parks.
+CAPITAL_RANGERS = PARKS + "thingstodo/nace-junior-ranger.htm"
 PARK_PICKUPS = {
     PARKS + "klse/learn/kidsyouth/junior-ranger.htm": (
-        "klse", PARKS + "thingstodo/klondike-gold-rush-junior-ranger-program.htm",
+        ("klse",), PARKS + "thingstodo/klondike-gold-rush-junior-ranger-program.htm",
         PARKS + "klse/planyourvisit/fees.htm"),
+    PARKS + "klse/planyourvisit/walking-tours.htm": (
+        ("klse-map",), PARKS + "thingstodo/trail-to-treasure-walking-tour.htm",
+        PARKS + "klse/planyourvisit/fees.htm"),
+    # This desk lists paid passes too. Only the four eligibility-based
+    # free programs are summarized, together in one pickup notice.
+    PARKS + "places/outdoor-recreation-information-center.htm": (("seattle-passes",),),
     PARKS + "thingstodo/junior-ranger-booklet-free.htm": (
-        "gree", PARKS + "gree/planyourvisit/fees.htm"),
+        ("gree",), PARKS + "gree/planyourvisit/fees.htm"),
     # The booklet belongs to Glen Echo, but its weekday counter is in Virginia.
     PARKS + "glec/learn/kidsyouth/beajuniorranger.htm": (
-        "glec", PARKS + "gwmp/learn/management/staffandoffices.htm",
+        ("glec",), PARKS + "gwmp/learn/management/staffandoffices.htm",
         PARKS + "gwmp/planyourvisit/fees.htm"),
+    CAPITAL_RANGERS: (("fowa",), PARKS + "fowa/planyourvisit/fees.htm"),
+    PARKS + "keaq/planyourvisit/ranger-programs.htm": (
+        ("keaq",), CAPITAL_RANGERS, PARKS + "keaq/planyourvisit/fees.htm"),
+    PARKS + "mamc/learn/kidsyouth/beajuniorranger.htm": (
+        ("mamc",), CAPITAL_RANGERS, PARKS + "mamc/planyourvisit/fees.htm"),
+    PARKS + "oxhi/learn/kidsyouth/beajuniorranger.htm": (
+        ("oxhi",), CAPITAL_RANGERS, PARKS + "oxhi/planyourvisit/fees.htm"),
+    # Frederick Douglass lists both programs. The series notice confirms
+    # the Civil War to Civil Rights cards are free at participating sites.
+    PARKS + "frdo/learn/kidsyouth/index.htm": (
+        ("frdo", "frdo-cards"), CAPITAL_RANGERS, PARKS + "frdo/planyourvisit/fees.htm",
+        PARKS + "ande/learn/kidsyouth/tradingcards.htm"),
 }
 PARK_PAGES = set(PARK_PICKUPS).union(*(pages[1:] for pages in PARK_PICKUPS.values()))
 UA = "MapseeAggregator/1.0 (+https://mapsee.me; events@mapsee.me) Things"
@@ -284,12 +306,12 @@ def records(source):
             or not 1 <= len(source["items"]) <= 40):
         raise ValueError("check reviewed round and evidence")
     if source["source_url"] in PARK_PICKUPS:
-        code, *extra = PARK_PICKUPS[source["source_url"]]
+        codes, *extra = PARK_PICKUPS[source["source_url"]]
         if ([d["url"] for d in docs[1:]] != extra or source["source_license_url"] != PARK_POLICY
                 or any(len(d["notice_sha256"]) != 64 for d in docs)
-                or len(source["items"]) != 1 or source["currency"] != "USD"
-                or source["items"][0]["id"] != code or source["items"][0]["price_cents"] != 0):
-            raise ValueError("check free park booklet and admission evidence")
+                or source["currency"] != "USD" or tuple(i["id"] for i in source["items"]) != codes
+                or any(i["price_cents"] != 0 for i in source["items"])):
+            raise ValueError("check free park pickups and admission evidence")
     elif source["source_url"] == NURSERIES:
         if (len(docs) != 1 or source["source_license_url"] != NURSERIES_POLICY
                 or len(source["items"]) != 1 or source["currency"] != "AUD"

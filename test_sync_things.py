@@ -534,6 +534,45 @@ class ThingsTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             things.Publisher().get(things.PARKS + "other.htm")
 
+    def test_same_desk_different_items_keep_separate_lifecycles(self):
+        self.source = copy.deepcopy(next(s for s in ROUNDS if s["items"][0]["id"] == "frdo"))
+        now = things.instant(self.source["application_start"])
+        self.assertEqual(self.run_check(now=now)["add"], 2)
+        booklet, cards = things.records(self.source)
+        self.assertNotEqual(booklet, cards)
+        self.assertFalse(any(self.run_check(now=now).values()))
+        for change in ({"id": "another-card"}, {"price_cents": 1}):
+            draft = copy.deepcopy(self.source)
+            draft["items"][1].update(change)
+            with self.assertRaises(ValueError):
+                things.records(draft)
+        # A reviewed withdrawal wins even if the other offer cannot be checked.
+        self.source["items"][1]["state"] = "removed"
+        previous = self.rows[booklet].copy()
+        self.assertEqual(self.run_check("deferred", now)["close"], 1)
+        self.assertEqual(self.rows[booklet], previous)
+        self.assertEqual(self.rows[cards]["status"], "closed")
+        self.source["items"][1].pop("state")
+        self.assertEqual(self.run_check("verified", now + timedelta(hours=30))["renew"], 1)
+        self.assertEqual(self.rows[cards]["status"], "closed")
+
+    def test_shared_park_evidence_checked_once_per_run(self):
+        groups = [s["documents"] for s in ROUNDS if any(
+            d["url"] == things.CAPITAL_RANGERS for d in s["documents"])]
+        self.assertGreaterEqual(len(groups), 5)
+        reader = things.Publisher()
+        for status in ("verified", "changed", "deferred"):
+            checked = {}
+            def probe(doc):
+                return status if doc["url"] == things.CAPITAL_RANGERS else "verified"
+            with patch.object(reader, "_probe_document", side_effect=probe) as fetch:
+                for docs in groups:
+                    self.assertEqual(reader.probe(docs, checked), status)
+                urls = [call.args[0]["url"] for call in fetch.call_args_list]
+                self.assertEqual(urls.count(things.CAPITAL_RANGERS), 1)
+                if status == "verified":
+                    self.assertCountEqual(urls, {d["url"] for docs in groups for d in docs})
+
     def test_all_public_pickups_fit_the_database_grid(self):
         for src in ROUNDS:
             things.records(src)
