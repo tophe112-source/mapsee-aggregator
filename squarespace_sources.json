@@ -11581,6 +11581,75 @@
         "lon": -84.2735634
       },
       "_metro": "Atlanta, United States"
+    },
+    {
+      "name": "Lost The Plot Books - Seattle area book swaps",
+      "collection": "https://www.losttheplotbooks.com/mobile-schedule",
+      "category": "community",
+      "timezone": "America/Los_Angeles",
+      "meeting_places": {
+        "Books, Brews, & Tattoos @ Scuttlebutt Brewing Taproom": {
+          "source_venue": "Scuttlebutt Brewing - Taproom",
+          "source_map_address": "3314 Cedar Street Everett, WA, 98201 United States",
+          "name": "Scuttlebutt Brewing - Taproom",
+          "address": "3314 Cedar Street",
+          "city": "Everett",
+          "region": "WA",
+          "postal_code": "98201",
+          "country": "US",
+          "lat": 47.973894591972,
+          "lon": -122.194038499059
+        },
+        "Book Swap & Sip @ Goose Ridge Tasting Room": {
+          "source_venue": "Goose Ridge Woodinville Tasting Room",
+          "source_map_address": "14450 Redmond - Woodinville Road Northeast Woodinville, Washington, 98072 United States",
+          "name": "Goose Ridge Woodinville Tasting Room",
+          "address": "14450 Redmond - Woodinville Road Northeast",
+          "city": "Woodinville",
+          "region": "WA",
+          "postal_code": "98072",
+          "country": "US",
+          "lat": 47.7322201,
+          "lon": -122.1405493
+        },
+        "Book Swap & Sip @ Butter Notes Cafe": {
+          "source_venue": "Butter Notes Cafe",
+          "source_map_address": "902 North Broadway Everett, Washington, 98201 United States",
+          "name": "Butter Notes Cafe",
+          "address": "902 North Broadway",
+          "city": "Everett",
+          "region": "WA",
+          "postal_code": "98201",
+          "country": "US",
+          "lat": 48.0055587,
+          "lon": -122.1985139
+        },
+        "Books, Brews, & Tattoos @ Peace of Mind Brewing": {
+          "source_venue": "Peace of Mind Brewing",
+          "source_map_address": "18411 Highway 99 Lynnwood, WA, 98037 United States",
+          "name": "Peace of Mind Brewing",
+          "address": "18411 Highway 99",
+          "city": "Lynnwood",
+          "region": "WA",
+          "postal_code": "98037",
+          "country": "US",
+          "lat": 47.832598635801,
+          "lon": -122.305123490253
+        },
+        "Book Swap & Sip @ Trailhead Taps and Bottles": {
+          "source_venue": "Trailhead Taps and Bottles",
+          "source_map_address": "2067 Northwest Talus Drive Issaquah, Washington, 98027 United States",
+          "name": "Trailhead Taps and Bottles",
+          "address": "2067 Northwest Talus Drive",
+          "city": "Issaquah",
+          "region": "WA",
+          "postal_code": "98027",
+          "country": "US",
+          "lat": 47.5327882,
+          "lon": -122.0694691
+        }
+      },
+      "_note": "2026-12-26. Five verified mobile stops on the public schedule. Match the venue and complete map label, including city. Census street matches for Scuttlebutt and Peace of Mind replace placeholder New York pins. Use the organizer's venue markers for Goose Ridge, Butter Notes and Trailhead. January participants can bring 1-3 gently used books. Free RSVP alone does not establish free admission. Recheck new stops before adding them."
     }
   ],
   "_not_included": {

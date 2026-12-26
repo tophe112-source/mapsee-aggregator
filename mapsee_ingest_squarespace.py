@@ -74,7 +74,8 @@ unplaceable event is worse than no event.
 
 A multi-venue calendar can use `meeting_places` to admit named events only when
 their published venues and streets match the configured meeting points. The
-city in `venue` still tells the parser where to split the published address.
+city in `venue` tells the parser where to split the published address. For a
+tour across cities, `source_map_address` matches the entire map label verbatim.
 
 PAGINATION. Squarespace paginates event lists with `?month=`, which robots.txt
 also disallows, so this reads the single page it is given. That page leads with
@@ -103,7 +104,7 @@ try:
 except ImportError:  # pragma: no cover
     ZoneInfo = None
 
-from mapsee_ingest import NormalizedEvent, EventStore, make_fingerprint, norm_categories
+from mapsee_ingest import NormalizedEvent, EventStore, make_fingerprint, norm_categories, strip_notice
 from mapsee_admission import admission_description, normalize_admission_facts
 
 UA = "MapseeAggregator/1.0 (+https://mapsee.me; events@mapsee.me)"
@@ -265,14 +266,19 @@ def parse_articles(html_text: str, venue_default: Optional[Dict[str, Any]],
                    upcoming_only: bool = True) -> List[Dict[str, Any]]:
     """Every event on the collection page, in the shape `to_event` expects."""
     items: List[Dict[str, Any]] = []
-    for art in _ARTICLE.findall(html_text):
-        if upcoming_only and not _UPCOMING.search(art):
+    # Collections can carry years of past cards. Don't allocate a copy of
+    # every article before we know which ones are upcoming.
+    for match in _ARTICLE.finditer(html_text):
+        if upcoming_only and not _UPCOMING.search(html_text, match.start(), match.end()):
             continue
-        title = _clean((_TITLE.search(art) or [None, ""])[1] if _TITLE.search(art) else "")
+        art = match.group()
+        heading = _TITLE.search(art)
+        title = _clean(heading[1]) if heading else None
         start_ms, end_ms = _gcal_ms(art)
         if not title or start_ms is None:
             continue
         loc: Dict[str, Any] = {}
+        map_address = None
         li = _ADDR_LI.search(art)
         if li:
             block = li.group(1)
@@ -283,12 +289,14 @@ def parse_articles(html_text: str, venue_default: Optional[Dict[str, Any]],
             if title_text:
                 loc["addressTitle"] = title_text
             if link:
-                loc.update(_split_maplink(html_mod.unescape(link.group(1)), venue_default))
+                map_address = html_mod.unescape(link.group(1)).strip()
+                loc.update(_split_maplink(map_address, venue_default))
         href = _HREF.search(art)
         img = _IMG.search(art)
         desc = _DESC.search(art)
         items.append({"title": title, "startDate": start_ms, "endDate": end_ms,
-                      "location": loc, "fullUrl": href.group(1) if href else None,
+                      "location": loc, "mapAddress": map_address,
+                      "fullUrl": href.group(1) if href else None,
                       "assetUrl": img.group(1) if img else None,
                       "body": _BUTTON.split(desc.group(1), 1)[0] if desc else None})
     return items
@@ -363,9 +371,15 @@ def to_event(item: Dict[str, Any], site: Dict[str, Any], tzname: Optional[str],
     if meeting_places is not None:
         # An opt-in allowlist for a multi-venue calendar. Match the event and
         # its published venue and street before assigning the meeting point.
-        meeting = meeting_places.get(name)
-        if (not meeting or location.get("addressTitle") != meeting["source_venue"]
-                or location.get("addressLine1") != meeting["source_address"]):
+        # Match the original title for a cancellation, keeping the notice
+        # itself intact so EventStore can retire the exact occurrence.
+        meeting = meeting_places.get(strip_notice(name) or name)
+        if not meeting or location.get("addressTitle") != meeting["source_venue"]:
+            return None
+        if "source_map_address" in meeting:
+            if not item.get("mapAddress") or item["mapAddress"] != meeting["source_map_address"]:
+                return None
+        elif location.get("addressLine1") != meeting["source_address"]:
             return None
         location = {}
     place = resolve_place(location, meeting or site.get("venue"))
@@ -446,7 +460,7 @@ def ingest_site(store: EventStore, session, site: Dict[str, Any]) -> int:
     tzname = site.get("timezone") or (tz_m.group(1) if tz_m else None)
     rows = parse_articles(body, site.get("venue"))
     if not rows:
-        n_any = len(_ARTICLE.findall(body))
+        n_any = sum(1 for _ in _ARTICLE.finditer(body))
         print(f"[squarespace] !! {name}: no upcoming events parsed from the page "
               f"({n_any} event articles found in {len(body)} bytes). If the site has "
               f"events, either they are all past or this is not a collection page.")

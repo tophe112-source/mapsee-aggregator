@@ -1101,5 +1101,44 @@
         "details": "Ask at the ranger station by the campground, about two miles inside the park. The park lists this activity for ages five and up. Complete the booklet to earn a badge or patch."
       }
     ]
+  },
+  {
+    "source_name": "National Park Service",
+    "source_url": "https://www.nps.gov/glec/learn/kidsyouth/beajuniorranger.htm",
+    "source_license_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+    "edition": "junior-ranger",
+    "currency": "USD",
+    "application_start": "2026-12-26T17:00:00Z",
+    "expires_at": "2027-01-31T23:59:00-05:00",
+    "lat": 38.961,
+    "lon": -77.146,
+    "address": "Turkey Run Park, Parkway Headquarters, 700 George Washington Memorial Parkway, McLean, VA",
+    "notes": "Free at the information desk on weekdays, 8:15 am–4:15 pm Eastern. Check holiday hours and supply before you go. This pickup is in Virginia, across the river from Glen Echo Park.\nSource — National Park Service. Summarized by Mapsee.",
+    "documents": [
+      {
+        "url": "https://www.nps.gov/glec/learn/kidsyouth/beajuniorranger.htm",
+        "sha256": "2dda428923f0dfb8ab5e288df33aa89ed6ce764cd6d523155630f14b41471f0e",
+        "notice_sha256": "4c904c5c8482e8f6e765857856cda5328664a1d23a0fa464040a9beaf9656233"
+      },
+      {
+        "url": "https://www.nps.gov/gwmp/learn/management/staffandoffices.htm",
+        "sha256": "cb90f62d573a313d0a6e74ff1ed321cc57016664927cb2f693792271dba5abc1",
+        "notice_sha256": "4bc5d76fa8002090193a2268c1fadc59a9416a117a306f102f757bcd5029bde6"
+      },
+      {
+        "url": "https://www.nps.gov/gwmp/planyourvisit/fees.htm",
+        "sha256": "863dc9bc7d27e39ab04b9e152be71b07312dab30260921ac00b28bbfd5d5a39d",
+        "notice_sha256": "db6a4294cf95c88e76e5815bf6d652070e7d5657e1525ac426662f2f40952b0c"
+      }
+    ],
+    "items": [
+      {
+        "id": "glec",
+        "title": "Glen Echo Park Junior Ranger booklets",
+        "category": "kids",
+        "price_cents": 0,
+        "details": "Choose a booklet for ages 3–6 or explore the civil rights history of Glen Echo Park. All ages can participate. Ask a ranger about earning a badge after completing the activities."
+      }
+    ]
   }
 ]

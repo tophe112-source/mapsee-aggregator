@@ -46,6 +46,10 @@ PARK_PICKUPS = {
         PARKS + "klse/planyourvisit/fees.htm"),
     PARKS + "thingstodo/junior-ranger-booklet-free.htm": (
         "gree", PARKS + "gree/planyourvisit/fees.htm"),
+    # The booklet belongs to Glen Echo, but its weekday counter is in Virginia.
+    PARKS + "glec/learn/kidsyouth/beajuniorranger.htm": (
+        "glec", PARKS + "gwmp/learn/management/staffandoffices.htm",
+        PARKS + "gwmp/planyourvisit/fees.htm"),
 }
 PARK_PAGES = set(PARK_PICKUPS).union(*(pages[1:] for pages in PARK_PICKUPS.values()))
 UA = "MapseeAggregator/1.0 (+https://mapsee.me; events@mapsee.me) Things"
@@ -330,6 +334,10 @@ def records(source):
                 or type(pickup["lat"]) not in (float, int) or not -90 <= pickup["lat"] <= 90
                 or type(pickup["lon"]) not in (float, int) or not -180 <= pickup["lon"] <= 180):
             raise ValueError("check reviewed pickup location")
+        # Match the public Things grid (migration 0246) before any HTTP
+        # calls. Keep the reviewed pickup counter in the address.
+        if any(pickup[k] != round(pickup[k], 3) for k in ("lat", "lon")):
+            raise ValueError("review pickup coordinates on the three-decimal Things grid")
         result[uid] = dict(
             kind="give" if price == 0 else "sell", price_cents=price, currency=source["currency"],
             title=item["title"], category=item["category"], condition=None,

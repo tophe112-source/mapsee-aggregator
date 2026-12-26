@@ -1,5 +1,16 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Book swaps and ranger pickups (December 26, 2026).** One Lost The Plot
+  collection fetch gave 12 upcoming cards. Match title, venue and the whole
+  map address for the 5 swaps across 4 cities. Keep the cancellation prefix
+  on the event itself. Iterating past cards without copying them cut peak
+  Python parser allocations from 556,099 to 44,015 bytes there and 468,082
+  to 34,870 on Volunteer Park Trust. All 74 cards matched the previous
+  parse on shared fields. Glen Echo's 10 and 11 a.m. programs meet in
+  Maryland, but the weekday booklet desk is in McLean, Virginia. A full
+  precision Things pin returned 400. Check the 3-decimal grid before sync.
+  Nearby returned all 9 events once and the second sync wrote 0.
+
 - **Mount Rainier Seed Swap Festival (December 25, 2026).** The invitation
   drops a zero from the street number. Both the calendar location and park
   directory give 4701 31st Place. January 7 is the visitor RSVP deadline.

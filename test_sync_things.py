@@ -534,6 +534,15 @@ class ThingsTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             things.Publisher().get(things.PARKS + "other.htm")
 
+    def test_all_public_pickups_fit_the_database_grid(self):
+        for src in ROUNDS:
+            things.records(src)
+        src = copy.deepcopy(next(s for s in ROUNDS if s["items"][0]["id"] == "glec"))
+        self.assertEqual((src["lat"], src["lon"]), (38.961, -77.146))
+        for field, value in (("lat", 38.9611426), ("lon", -77.1463997)):
+            with self.assertRaisesRegex(ValueError, "three-decimal"):
+                things.records(dict(src, **{field: value}))
+
     def test_complete_council_rules_include_refusals_after_500_kib(self):
         prefix = b"User-agent: *\n#"
         rule = b"\nDisallow: /Serv"

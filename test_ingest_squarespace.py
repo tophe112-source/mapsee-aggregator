@@ -2,6 +2,7 @@
 from datetime import datetime, timezone
 from unittest import TestCase, main
 
+from mapsee_ingest import notice_fingerprint, strip_notice
 from mapsee_ingest_squarespace import parse_articles, review_digest, to_event
 
 
@@ -36,6 +37,34 @@ class MeetingPlaceTests(TestCase):
         self.assertEqual(event.address, "200 Second St")
         self.assertTrue(event.coords_exact)
         self.assertEqual(event.ticket_url, self.base + "/events/garden-workday")
+
+    def test_touring_calendar_requires_complete_map_label_and_preserves_cancellations(self):
+        self.site.pop("venue")
+        address = "100 First St Example City, California, 94000 United States"
+        meeting = self.site["meeting_places"]["Garden Workday"]
+        meeting.pop("source_address")
+        meeting["source_map_address"] = address
+        card = f"""
+            <article class="eventlist-event eventlist-event--upcoming">
+            <a href="/garden" class="eventlist-title-link">Garden Workday</a>
+            <a href="?dates=20990110T180000Z/20990110T200000Z">Calendar</a>
+            <li class="eventlist-meta-address">Community Garden
+              <a href="https://maps.google.com?q={address}">(map)</a></li>
+            </article>"""
+        past = card.replace("--upcoming", "--past")
+        items = parse_articles(past + card, None)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(len(parse_articles(past + card, None, upcoming_only=False)), 2)
+        live = to_event(items[0], self.site, "America/Los_Angeles", self.base)
+        self.assertEqual((live.city, live.latitude, live.longitude), ("Example City", 37.2, -122.2))
+        for old, new in [(address, ""), ("100 First", "101 First"),
+                         ("Example City", "Other City"), ("Community Garden", "Other Garden"),
+                         ("Garden Workday", "Other Workday")]:
+            item, = parse_articles(card.replace(old, new), None)
+            self.assertIsNone(to_event(item, self.site, "America/Los_Angeles", self.base))
+        notice, = parse_articles(card.replace("Garden Workday", "Cancelled - Garden Workday"), None)
+        off = to_event(notice, self.site, "America/Los_Angeles", self.base)
+        self.assertEqual(notice_fingerprint(off, strip_notice(off.name)), live.fingerprint)
 
     def test_changed_or_unlisted_events_do_not_inherit_a_pin(self):
         for item in (

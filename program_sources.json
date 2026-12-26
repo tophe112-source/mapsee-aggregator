@@ -8218,5 +8218,73 @@
       }
     ],
     "_note": "2026-12-25. The public event location and https://www.pgparks.com/facilities/mount-rainier-nature-center agree on 4701 despite a dropped zero in the invitation text. Use the county marker. The January 7 visitor RSVP is distinct from December 24 exhibitor registration. Recheck after January 7. No inventory inferred."
+  },
+  {
+    "name": "Glen Echo Park Civil Rights and History Tour",
+    "title_prefix": "Glen Echo Park Civil Rights and History Tour",
+    "category": "learning",
+    "url": "https://www.nps.gov/glec/planyourvisit/ranger-led-programs-and-activities.htm",
+    "timezone": "America/New_York",
+    "season_start": "2027-01-02",
+    "season_end": "2027-02-06",
+    "days": "Saturday",
+    "nth": 1,
+    "horizon_days": 60,
+    "free_for": "everyone",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Free admission for everyone. Meet a park ranger at the carousel for a guided walk about the civil rights protests and the history of Glen Echo Park. The park publishes only the start time.",
+    "sites": [
+      {
+        "name": "Dentzel Carousel",
+        "address": "7300 MacArthur Boulevard",
+        "city": "Glen Echo",
+        "region": "MD",
+        "postal_code": "20812",
+        "country": "United States",
+        "_coords": "https://www.openstreetmap.org/way/150868822",
+        "lat": 38.9662,
+        "lon": -77.138789,
+        "coords_exact": true,
+        "start": "10:00"
+      }
+    ],
+    "_note": "2026-12-26. NPS lists separate first Saturday programs at 10 and 11 a.m. with no end times. Match the meeting point to OpenStreetMap way 150868822. Recheck park alerts and the ranger schedule before extending beyond February."
+  },
+  {
+    "name": "Glen Echo Park Junior Ranger Swearing-In",
+    "title_prefix": "Glen Echo Park Junior Ranger Swearing-In",
+    "category": "kids",
+    "url": "https://www.nps.gov/glec/learn/kidsyouth/beajuniorranger.htm",
+    "timezone": "America/New_York",
+    "season_start": "2027-01-02",
+    "season_end": "2027-02-06",
+    "days": "Saturday",
+    "nth": 1,
+    "horizon_days": 60,
+    "free_for": "everyone",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Free admission for everyone. Bring a completed Glen Echo Park, Clara Barton or Theodore Roosevelt Island Junior Ranger booklet to earn a badge and take the oath. You can also pick up a booklet to start. All ages welcome. The park publishes only the start time.",
+    "sites": [
+      {
+        "name": "Candy Corner Ranger Station",
+        "address": "7300 MacArthur Boulevard",
+        "city": "Glen Echo",
+        "region": "MD",
+        "postal_code": "20812",
+        "country": "United States",
+        "_coords": "https://www.openstreetmap.org/way/545134731",
+        "lat": 38.96656649,
+        "lon": -77.13835373,
+        "coords_exact": true,
+        "start": "11:00"
+      }
+    ],
+    "_note": "2026-12-26. NPS lists separate first Saturday programs at 10 and 11 a.m. with no end times. Match the meeting point to OpenStreetMap way 545134731. Recheck park alerts and the ranger schedule before extending beyond February."
   }
 ]
