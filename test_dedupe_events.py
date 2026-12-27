@@ -1473,6 +1473,48 @@ check("a failed read leaves the rows as derived (None: the sync warns, the night
 check("the state read asks for the row's id in the same request", "id" in SY.ID_FIELD)
 
 
+def small_sync_scope():
+    ids = [f"12345678-1234-1234-1234-{i:012x}" for i in range(101)]
+    target = ids[0]
+    common = dict(duplicate_of=target, external_source="mapsee", hidden_at=NOW.isoformat(),
+                  ends_at=NOW.isoformat(), category="music", categories=None)
+    # A full page tied on the same kept row. Only the next page adds a category.
+    copies = [dict(common, id=f"c{i:04d}") for i in range(1000)]
+    copies += [dict(common, **TEXT_X1[0], category="theater"),
+               dict(common, **misled[0], category="fitness")]
+    copies += [dict(c, id="z" + c["id"], duplicate_of=ids[1]) for c in copies[:1000]]
+    fake = FakeRest(copies)
+    row = dict(kept_row, categories=None)
+    detail = {"fp-kept": {"id": target}}
+    n = SY.merge_copy_categories(fake, "https://db.example", "k", [row], detail, NOW)
+    check("small sync reads only its own copies on both pages, then checks links before merging",
+          n == 1 and row["categories"] == ["theater"] and len(fake.calls) == 3
+          and all(f"duplicate_of=in.({target})" in url for _, url, _ in fake.calls[:2])
+          and "id.gt.c0999" in fake.calls[1][1] and "id=in.(x1,x2)" in fake.calls[2][1])
+    failed = FakeRest(copies, hook=lambda m, u, i: Resp(503, {}) if i == 2 else None)
+    row = dict(kept_row, categories=None)
+    check("a failed second page never applies a partial union",
+          SY.merge_copy_categories(failed, "https://db.example", "k", [row], detail, NOW) is None
+          and row["categories"] is None and len(failed.calls) == 2)
+
+    def query(keys, snapshot=None):
+        db = FakeRest([])
+        rows = [{"external_id": k} for k in keys]
+        SY.merge_copy_categories(db, "https://db.example", "k", rows,
+                                 {k: {"id": k} for k in keys}, NOW, snapshot=snapshot)
+        return db.calls[0][1]
+
+    hundred = query(ids[:100] + [target])
+    check("up to 100 distinct stored UUIDs fit one bounded filter",
+          "duplicate_of=in.(" + ",".join(ids[:100]) + ")" in hundred and len(hundred) < 6000)
+    check("large syncs, unexpected IDs and shared refresh snapshots still scan all copies",
+          all("duplicate_of=not.is.null" in url and "duplicate_of=in." not in url
+              for url in (query(ids), query([target, "invalid"]), query([target], snapshot={}))))
+
+
+small_sync_scope()
+
+
 class Stored:
     def __init__(self, row):
         self.row = row

@@ -3570,13 +3570,20 @@ def _missing_column(response) -> bool:
                                        or "does not exist" in str(body.get("message", "")))
 
 
-def read_hidden_copies(session, url: str, key: str, now: datetime):
+def read_hidden_copies(session, url: str, key: str, now: datetime, kept_ids=None):
     """{kept row's id: [{id, category, categories}]} for every row the collapser
     hid (duplicate_of set, still hidden) that ended no more than a day ago.
+    Scope small, single-batch imports to the kept rows they can actually change.
     One keyset over 0236's partial index (duplicate_of is not null), in
     duplicate_of order, 1,000 a page. {} when the column does not exist yet
     (before 0236: nothing has been hidden); None when the read failed."""
-    base = (url.rstrip("/") + "/rest/v1/events?external_source=eq.mapsee&duplicate_of=not.is.null"
+    # Keep one bounded filter (3,699 bytes for 100 UUIDs). Never split a
+    # larger import into many reads, or narrow a snapshot needed by later batches.
+    scope = "not.is.null"
+    if kept_ids and len(kept_ids) <= 100 and all(
+            re.fullmatch(r"[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}", rid) for rid in kept_ids):
+        scope = f"in.({','.join(kept_ids)})"
+    base = (url.rstrip("/") + f"/rest/v1/events?external_source=eq.mapsee&duplicate_of={scope}"
             "&hidden_at=not.is.null&ends_at=gte."
             + urllib.parse.quote((now - timedelta(days=1)).strftime("%Y-%m-%dT%H:%M:%SZ"), safe="")
             + "&select=id,duplicate_of,category,categories&order=duplicate_of.asc,id.asc&limit=1000")
@@ -3674,7 +3681,7 @@ def merge_copy_categories(session, url: str, key: str, rows: List[Dict[str, Any]
     # optional run-local snapshot also latches a failed scan for this run only;
     # the next sync retries it, matching the ordinary one-call behavior.
     if snapshot is None:
-        copies = read_hidden_copies(session, url, key, now)
+        copies = read_hidden_copies(session, url, key, now, kept_ids=ids.keys())
     else:
         if 'copies' not in snapshot:
             snapshot['copies'] = read_hidden_copies(session, url, key, now)
