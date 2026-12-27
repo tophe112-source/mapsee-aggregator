@@ -82547,5 +82547,99 @@
     "geocode_suffix": ", Gdańsk",
     "limit": 300,
     "_metro": "Gdansk, Poland"
+  },
+  {
+    "name": "Sant'Agostino Casa d'Aste",
+    "category": "arts",
+    "_found": "osm:gallery -> ics",
+    "url": "https://calendar.google.com/calendar/ical/uduv3o37423cmbgmm1rgpt5qbk%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Torino",
+    "limit": 300,
+    "_metro": "Turin, Italy"
+  },
+  {
+    "name": "聖オルバン教会",
+    "category": "community",
+    "_found": "osm:place_of_worship -> ics",
+    "url": "https://www.saintalbans.jp/gencal.cfm?event_category=All&target=apple",
+    "geocode_suffix": ", 港区, 東京都",
+    "limit": 300,
+    "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "まちライブラリー@南町田グランベリーパーク",
+    "category": "learning",
+    "_found": "osm:library -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/o314dldoqnn8tmd0n1vtg2kenc%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Tokyo, Japan",
+    "limit": 300,
+    "venue": {
+      "name": "まちライブラリー@南町田グランベリーパーク",
+      "postal_code": "194-0004",
+      "lat": 35.5099415,
+      "lon": 139.469365,
+      "pin_unnamed": false
+    },
+    "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "連雀コミュニティ・センター",
+    "category": "community",
+    "_found": "osm:community_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/c2v2sti15u9skos9i92un49p74%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", 三鷹市, 東京都",
+    "limit": 300,
+    "venue": {
+      "name": "連雀コミュニティ・センター",
+      "city": "三鷹市",
+      "region": "東京都",
+      "postal_code": "181-0013",
+      "lat": 35.6925253,
+      "lon": 139.5609554,
+      "aliases": [
+        "Renjyaku Community Center"
+      ],
+      "pin_unnamed": false
+    },
+    "_metro": "Tokyo, Japan"
+  },
+  {
+    "name": "福田美術館",
+    "category": "arts",
+    "_found": "osm:museum -> my-calendar",
+    "url": "https://fukuda-art-museum.jp/?feed=my-calendar-ics",
+    "geocode_suffix": ", Kyoto, Japan",
+    "limit": 300,
+    "_metro": "Kyoto, Japan"
+  },
+  {
+    "name": "神戸市立博物館",
+    "category": "arts",
+    "_found": "osm:museum -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/6bd189a999b1430cf2f0f98c09f54739bed8b5a1d2fd97019645ae79117d82c6%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Kobe, Japan",
+    "limit": 300,
+    "_metro": "Kobe, Japan"
+  },
+  {
+    "name": "Celeiro Comunidade Cristã",
+    "category": "community",
+    "_found": "osm:community_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/jqc8l7ulu85n8s4jkefhp7kfog%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Curitiba, Brazil",
+    "limit": 300,
+    "venue": {
+      "name": "Celeiro Comunidade Cristã",
+      "postal_code": "83704300",
+      "lat": -25.5753209,
+      "lon": -49.4127607,
+      "street_hint": "328 Rua João Chorosnick",
+      "aliases": [
+        "Barn Church comunyt",
+        "Granero Iglesia cistiana"
+      ],
+      "pin_unnamed": false
+    },
+    "_metro": "Curitiba, Brazil"
   }
 ]

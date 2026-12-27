@@ -51967,6 +51967,37 @@
       "default_region": null,
       "default_country": "GB",
       "_metro": "Burntwood, United Kingdom"
+    },
+    {
+      "name": "L'Arcobalenodanza",
+      "category": "fitness",
+      "_found": "osm:dance -> tribe+jsonld-event+ics",
+      "base_url": "https://arcobalenodanza.it",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "L'Arcobalenodanza",
+        "address": "6 Via Andrea Solari",
+        "city": "Milano",
+        "postal_code": "20144",
+        "lat": 45.4561616,
+        "lon": 9.1649546
+      },
+      "_metro": "Milan, Italy"
+    },
+    {
+      "name": "Montesenario",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe+jsonld-event+ics",
+      "base_url": "https://www.montesenario.it",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Montesenario",
+        "lat": 43.8950046,
+        "lon": 11.333246
+      },
+      "_metro": "Florence, Italy"
     }
   ],
   "_not_included": {

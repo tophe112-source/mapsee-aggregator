@@ -43703,6 +43703,71 @@
         "street_hint": "7 Krogstraat"
       },
       "_metro": "Brussels, Belgium"
+    },
+    {
+      "name": "Teatro dell'Antella",
+      "category": "theater",
+      "_found": "osm:theatre -> jsonld-event",
+      "listing": [
+        "https://www.archetipoac.it/cartellone/"
+      ],
+      "link_pattern": "https://www\\.archetipoac\\.it/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Teatro dell'Antella",
+        "address": "10 Via di Montisoni",
+        "city": "Bagno a Ripoli",
+        "postal_code": "50012",
+        "lat": 43.7261823,
+        "lon": 11.323627
+      },
+      "_metro": "Florence, Italy"
+    },
+    {
+      "name": "ノールームフォースクエアーズ",
+      "category": "music",
+      "_found": "osm:nightclub -> wix",
+      "listing": [
+        "https://www.nrfsbar.com/live-schedule"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/events/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "ノールームフォースクエアーズ",
+        "lat": 35.6591265,
+        "lon": 139.6675633
+      },
+      "_metro": "Tokyo, Japan"
+    },
+    {
+      "name": "Biblioteca Estadual do Ceará",
+      "category": "learning",
+      "_found": "osm:library -> modern-events+jsonld-event",
+      "listing": [
+        "https://bece.cultura.ce.gov.br/programacao/"
+      ],
+      "link_pattern": "https://bece\\.cultura\\.ce\\.gov\\.br/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Biblioteca Estadual do Ceará",
+        "city": "Fortaleza",
+        "postal_code": "60010-000",
+        "lat": -3.7228323,
+        "lon": -38.5206342,
+        "street_hint": "255 Avenida Presidente Castelo Branco",
+        "aliases": [
+          "Biblioteca Pública Governador Menezes Pimentel",
+          "BECE",
+          "Staatsbibliothek Ceará",
+          "Ceará State Library",
+          "Biblioteca Estatal de Ceará",
+          "Bibliothèque de l'État du Ceará",
+          "Biblioteca Statale del Ceará",
+          "Staatsbibliotheek van Ceará"
+        ]
+      },
+      "_metro": "Fortaleza, Brazil"
     }
   ],
   "_not_included": {
