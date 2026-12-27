@@ -1,5 +1,15 @@
 # The sync, EventStore, upserts, paging, cursors, fingerprints and series
 
+- **Small syncs only need copies of their own events (December 26, 2026).**
+  In Actions run 51952726285 the recital, SCMS and waterfront syncs had
+  2, 13 and 12 stored events. The later dedupe step saw 7,021 hidden copies
+  of 6,691 kept events. Replaying those sizes offline with one matching
+  music copy per selected event cut the three lookups from 24 GETs to 3,
+  21,063 rows to 27 and 2,885,655 compact JSON response bytes to 3,702.
+  All three sets of output rows matched. Keep the full scan for more than
+  100 IDs and for snapshots shared across batches. Even one kept event
+  can have enough copies to need a second page.
+
 - **Count UTF-8 bytes on event writes (December 22, 2026).** On 978 distinct
   saved events in 22 mocked requests, compact UTF-8 took 1,230,377 bytes
   versus 1,319,044 previously, down 6.7%. All decoded batches matched.
