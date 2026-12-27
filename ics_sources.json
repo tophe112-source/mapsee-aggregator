@@ -82641,5 +82641,114 @@
       "pin_unnamed": false
     },
     "_metro": "Curitiba, Brazil"
+  },
+  {
+    "name": "Fairfax County Public Library - Herndon Fortnightly Library (DC metro)",
+    "url": "https://librarycalendar.fairfaxcounty.gov/ical_subscribe.php?src=p&cid=6524&cam=3444",
+    "category": "learning",
+    "geocode_suffix": ", Herndon, VA",
+    "within_days": 30,
+    "limit": 120,
+    "skip_title": "\\b(?:one[- ](?:on|to)[- ]one|1[- ]on[- ]1)\\b|display case|conversion station|digitization|board meeting|advisory board open enrollment|^Small Group English Conversation Session$|\\bclass cancelle?d\\b|^Read to the Dogs!$|^PLA Recycling$|^YA Book Box|Scavenger Hunt|^Maker Lab Drop-in Hours$",
+    "venue": {
+      "name": "Herndon Fortnightly Library",
+      "address": "768 Center Street",
+      "city": "Herndon",
+      "region": "VA",
+      "postal_code": "20170",
+      "country": "US",
+      "lat": 38.9718487,
+      "lon": -77.387075,
+      "coords_exact": true
+    },
+    "location_overrides": [
+      {
+        "location": "Herndon Fortnightly Conference Room, Herndon Fortnightly Library",
+        "venue": {
+          "name": "Herndon Fortnightly Library",
+          "address": "768 Center Street",
+          "city": "Herndon",
+          "region": "VA",
+          "postal_code": "20170",
+          "country": "US",
+          "lat": 38.9718487,
+          "lon": -77.387075,
+          "coords_exact": true
+        }
+      },
+      {
+        "location": "Herndon Fortnightly Lobby, Herndon Fortnightly Library",
+        "venue": {
+          "name": "Herndon Fortnightly Library",
+          "address": "768 Center Street",
+          "city": "Herndon",
+          "region": "VA",
+          "postal_code": "20170",
+          "country": "US",
+          "lat": 38.9718487,
+          "lon": -77.387075,
+          "coords_exact": true
+        }
+      },
+      {
+        "location": "Herndon Fortnightly Maker Lab, Herndon Fortnightly Library",
+        "venue": {
+          "name": "Herndon Fortnightly Library",
+          "address": "768 Center Street",
+          "city": "Herndon",
+          "region": "VA",
+          "postal_code": "20170",
+          "country": "US",
+          "lat": 38.9718487,
+          "lon": -77.387075,
+          "coords_exact": true
+        }
+      },
+      {
+        "location": "Herndon Fortnightly Meeting Room, Herndon Fortnightly Library",
+        "venue": {
+          "name": "Herndon Fortnightly Library",
+          "address": "768 Center Street",
+          "city": "Herndon",
+          "region": "VA",
+          "postal_code": "20170",
+          "country": "US",
+          "lat": 38.9718487,
+          "lon": -77.387075,
+          "coords_exact": true
+        }
+      }
+    ],
+    "url_home": "https://librarycalendar.fairfaxcounty.gov/calendar?cid=6524&cm=3444",
+    "_metro": "Washington, DC",
+    "_note": "2026-12-27. Branch page links campus 3444. All 500 entries name the branch or one of four rooms. Omit dated cancellation notices, four same-day bookable dog-reading slots and display-only activities. PLA recycling runs during Maker Lab drop-ins. Skip generic open lab hours that overlap named programs. Keep the repair clinic and other public events. FCPL program policies https://research.fairfaxcounty.gov/adult/events and https://research.fairfaxcounty.gov/early-literacy/Virtual-Programs-and-Activities plus the January 9 Repair Cafe flyer. Use the reviewed title and audience, not building-wide free admission. Check registration per listing.",
+    "free_programs": {
+      "Bubble Dance Party": "For ages 0-5 with caregiver",
+      "Baby & Me Storytime at Herndon Library": "babies in arms",
+      "Intermediate Conversation and Vocabulary at Herndon Library": "English Language Learners and a volunteer tutor",
+      "Tuesday Tech Help": "For Adults",
+      "Winter Fun with TAB!": "For ages 5-12 with an adult",
+      "American Culture at Herndon Library": "For Adults with some English knowledge",
+      "Fire Safety Bingo for Kids": "Ages 6-12 with adult",
+      "English Grammar at Herndon Library": "grammar class is for beginners",
+      "Hooked on Crochet Drop-In": "Adults of all skill levels welcome",
+      "Toddlers & Twos Storytime at Herndon Library": "early literacy storytime geared towards toddlers",
+      "Storytime Yoga at Herndon Library": "Age 3-7 with an adult",
+      "ELL Newspaper Reading and Discussion Group": "Adults.",
+      "Sensory Connection Storytime at Herndon Library": "babies and toddlers",
+      "English Small Group Conversation at Herndon Library": "English Language Learners and a volunteer tutor",
+      "Library Playdate at Herndon Library": "Children from 0-5",
+      "Repair Cafe": "The Fairfax County Repair Café are volunteer repair experts",
+      "Robotics with RISE!": "For Ages 8-12 with adult",
+      "Bedtime Stories at Herndon Library": "bedtime stories and songs together",
+      "Artsplay with Wolf Trap!": "Ages 3-5 years with adult",
+      "Saturday Stories: Celebrating Dr. King and His Legacy": "Dr. King and other African American heroes",
+      "Mini Makers: Miniature Model Workshop": "Ages 10 (with adult)",
+      "Fires and Fables: Speculative Fiction Book Club at Herndon Library": "for adults to discuss fantasy",
+      "Beginner Watercolor Workshop": "For Adults and Teens",
+      "Herndon Fiction Addiction Book Club": "Book Club for adults",
+      "Artist Playground": "Kids 6-12 with an adult",
+      "Maker Monday: Lego Club": "Ages 5-12 with an adult"
+    }
   }
 ]

@@ -105,6 +105,7 @@ Run:  python mapsee_prune_cancelled.py                    # dry run, the default
 import argparse
 import collections
 import gzip
+import heapq
 import io
 import json
 import os
@@ -598,24 +599,36 @@ def collect_standing(args, seen_ids):
     return scanned, rows_by_url, skipped
 
 
-def probe_order(rows_by_url, standing_urls=()):
+def _first_start(rows):
+    return min(str(r.get("starts_at") or "9") for r in rows)
+
+
+def probe_order(rows_by_url, standing_urls=(), limit=None, dated_first=None):
     """The probe queue: dated URLs soonest first, and the URLs only the
     standing slice brought (standing_urls) given one place in every
     STANDING_EVERY from the front, oldest stored start first, until they run
-    out. -> (order, first_start)."""
-    first_start = {u: min(str(r.get("starts_at") or "9") for r in rows)
-                   for u, rows in rows_by_url.items()}
-    key = lambda u: (first_start[u], u)                                  # noqa: E731
-    standing = sorted((u for u in rows_by_url if u in standing_urls), key=key)
-    dated = sorted((u for u in rows_by_url if u not in standing_urls), key=key)
-    order, si, di = [], 0, 0
-    while si < len(standing) or di < len(dated):
+    out. Return the queue and first starts for the selected URLs only."""
+    dated_first = dated_first or {}
+    limit = len(rows_by_url) if limit is None else max(0, limit)
+
+    # Either group can fill the budget if the other runs out. Keep at most
+    # that many candidates per group, preserving the URL tie-break.
+    def earliest(urls):
+        return heapq.nsmallest(limit, (
+            (dated_first.get(u) or _first_start(rows_by_url[u]), u) for u in urls))
+
+    standing = earliest(u for u in standing_urls if u in rows_by_url)
+    dated = earliest(u for u in rows_by_url if u not in standing_urls)
+    order, first_start, si, di = [], {}, 0, 0
+    while len(order) < limit and (si < len(standing) or di < len(dated)):
         if si < len(standing) and (len(order) % STANDING_EVERY == 0 or di >= len(dated)):
-            order.append(standing[si])
+            start, url = standing[si]
             si += 1
         else:
-            order.append(dated[di])
+            start, url = dated[di]
             di += 1
+        order.append(url)
+        first_start[url] = start
     return order, first_start
 
 
@@ -943,13 +956,18 @@ def main():
         index, note = load_url_index(args.url_index, began)
         print(note)
     # The standing slice AFTER the index is written: its rows never enter it.
-    standing_urls = set()
+    standing_urls, dated_first = set(), {}
     if args.standing_slice:
         seen = {r.get("id") for rows in rows_by_url.values() for r in rows}
         n_std, std_by_url, std_skipped = collect_standing(args, seen)
+        del seen
         for u, rows in std_by_url.items():
             if u not in rows_by_url:
                 standing_urls.add(u)
+            else:
+                # A shared URL still verifies both sets of rows, but the
+                # standing row's old anchor must not jump the dated queue.
+                dated_first[u] = _first_start(rows_by_url[u])
             rows_by_url[u].extend(rows)
         k, n = args.standing_slice
         print(f"  standing slice {k}/{n}: {n_std} row(s) read · "
@@ -957,6 +975,7 @@ def main():
         if std_skipped:
             print(f"  INCOMPLETE: the standing slice {k}/{n} was not read to its end")
             incomplete = True
+        del std_by_url
     # What the collect cost the database's edge, in bytes: the windows and the
     # slice are every large read this run makes (the far read and the hides are
     # a few ids each). "0 gzipped" means the server ignored Accept-Encoding.
@@ -981,14 +1000,13 @@ def main():
     #
     # The standing slice's own URLs take one place in every STANDING_EVERY from
     # the front (probe_order), so neither half spends the other's budget.
-    order, first_start = probe_order(rows_by_url, standing_urls)
-    if len(order) > args.max_checks:
-        dated_kept = [u for u in order[:args.max_checks] if u not in standing_urls]
+    order, first_start = probe_order(rows_by_url, standing_urls, args.max_checks, dated_first)
+    if len(order) < len(rows_by_url):
+        dated_kept = [u for u in order if u not in standing_urls]
         through = first_start[dated_kept[-1]][:10] if dated_kept else "-"
-        print(f"  CAPPED: probing the {args.max_checks} soonest of {len(order)} URLs "
+        print(f"  CAPPED: probing the {len(order)} soonest of {len(rows_by_url)} URLs "
               f"(through {through}); the remaining "
-              f"{len(order) - args.max_checks} are further out and wait for a later run")
-        order = order[:args.max_checks]
+              f"{len(rows_by_url) - len(order)} wait for a later run")
 
     robots = robots_txt.Robots(_RobotsSession())      # one robots.txt per host per run
     confirmed_starts = {}

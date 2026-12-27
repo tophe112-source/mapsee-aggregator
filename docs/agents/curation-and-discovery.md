@@ -1,5 +1,25 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Seattle and DC swaps and repair (December 27, 2026).** One Herndon
+  Fortnightly Library export supplied 75 public dates from 500 entries.
+  Match the local date before treating a dated FCPL class cancellation
+  as a notice. The sample contained 2 French class notices and another
+  cancelled discussion group. Nearby gained exactly 75 rows at the branch.
+  With 10 other dates the import added 85, required 0 geocodes and wrote
+  0 on replay. Count the 2 days of Tết separately. Keep the Woodinville
+  January 10 book swap under review. The organizer dropped 1 of 12 dates,
+  both event and RSVP returned 404, and the venue still advertised it.
+  The US GSA feed gave 6 active Seattle-area lots and 0 near DC, with a
+  304 on recheck. Bids and reserves cannot supply a Things sale price.
+
+- **Cancellation queue budget (December 27, 2026).** With 614,893 simulated
+  URLs and 5,776 standing entries, retaining the earliest candidates per
+  group reproduced the same 4,000 picks as the full sort. Peak Python
+  allocations in queue selection fell from 64,557,448 to 900,656 bytes
+  under tracemalloc. The fixture used distinct URLs. When a URL serves
+  both kinds, rank it by its earliest dated start before merging the older
+  standing anchors. One request still verifies all its rows.
+
 - **Free pickups and secondhand stock (December 26, 2026).** Seattle added
   2 pickup notices and DC added 6 within 30 miles. The Seattle ranger desk
   lists 4 free eligibility programs alongside paid passes. Keep the free

@@ -4199,10 +4199,10 @@
         "city": "Seattle",
         "region": "WA",
         "country": "United States",
-        "lat": 47.62847190136,
-        "lon": -122.314485424315,
+        "lat": 47.63028,
+        "lon": -122.31418,
         "coords_exact": true,
-        "_coords": "https://mapsee.me/e/009ca78d-98d8-4036-b6e5-e84a6152c469",
+        "_coords": "https://www.openstreetmap.org/way/36839785",
         "start": "10:00",
         "end": "17:00",
         "poster_image_url": "https://www.parentmap.com/wp-content/uploads/2026/09/8c4e65da7180457abf84b3d9a04b81c0.800.jpg"
@@ -8286,5 +8286,327 @@
       }
     ],
     "_note": "2026-12-26. NPS lists separate first Saturday programs at 10 and 11 a.m. with no end times. Match the meeting point to OpenStreetMap way 545134731. Recheck park alerts and the ranger schedule before extending beyond February."
+  },
+  {
+    "name": "Seattle - New Year Fat Clothing Swap (2027-01-09)",
+    "title_prefix": "New Year Fat Clothing Swap",
+    "category": "community",
+    "categories": [
+      "market"
+    ],
+    "url": "https://www.dayjoystudio.com/store/p/kids-club-friend-miuseum-b8j7m-fbse2",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-09",
+    "season_end": "2027-01-09",
+    "days": "Saturday",
+    "horizon_days": 60,
+    "blurb": "A free clothing swap for all genders, sizes XL to 6X. Bring clothes to share or come empty-handed. RSVP through Day Joy Studio.",
+    "sites": [
+      {
+        "name": "Day Joy Studio",
+        "address": "6850 35th Ave NE, Suite 5",
+        "city": "Seattle",
+        "region": "WA",
+        "postal_code": "98115",
+        "country": "US",
+        "lat": 47.678086034291,
+        "lon": -122.290255590316,
+        "coords_exact": true,
+        "start": "15:00",
+        "end": "19:00",
+        "poster_image_url": "https://images.squarespace-cdn.com/content/v1/696fdf5cdacd0f61661ccbf0/906b7fc9-c9c5-437c-af63-c8916bd0f02e/Your%2Bparagraph%2Btext.png"
+      }
+    ],
+    "_note": "The studio’s calendar and flyer agree on January 9, 3 to 7 pm. Census address match. Do not infer stock from the invitation.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Elkridge - Craft Supply Swap (2027-01-23)",
+    "title_prefix": "Craft Supply Swap",
+    "category": "community",
+    "categories": [
+      "arts",
+      "market"
+    ],
+    "url": "https://livegreenhoward.com/event/craft-supply-swap-2/",
+    "timezone": "America/New_York",
+    "season_start": "2027-01-23",
+    "season_end": "2027-01-23",
+    "days": "Saturday",
+    "horizon_days": 60,
+    "blurb": "Pick out secondhand craft supplies or share extras in good condition. You can participate without bringing anything. The branch accepts donations for two weeks before the swap.",
+    "sites": [
+      {
+        "name": "Elkridge Branch Library",
+        "address": "6540 Washington Blvd",
+        "city": "Elkridge",
+        "region": "MD",
+        "postal_code": "21075",
+        "country": "US",
+        "lat": 39.201596670089,
+        "lon": -76.734864243175,
+        "coords_exact": true,
+        "start": "13:00",
+        "end": "16:00"
+      }
+    ],
+    "_note": "Howard County confirms the branch, date and drop-in hours. Census address match. No donation required. Admission price not specified."
+  },
+  {
+    "name": "Kirkland - Junk in the Trunk Community Garage Sale (2027-05-01)",
+    "title_prefix": "Junk in the Trunk Community Garage Sale",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "url": "https://www.kirklandwa.gov/Whats-Happening/Community-Events/Parks-and-Community-Services/Junk-in-the-Trunk",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-05-01",
+    "season_end": "2027-05-01",
+    "days": "Saturday",
+    "horizon_days": 130,
+    "blurb": "Browse secondhand goods in the park parking lot, rain or shine. Admission is free for shoppers. Sellers must apply separately through the city.",
+    "sites": [
+      {
+        "name": "Juanita Beach Park",
+        "address": "9703 NE Juanita Dr",
+        "city": "Kirkland",
+        "region": "WA",
+        "postal_code": "98034",
+        "country": "US",
+        "lat": 47.7046205,
+        "lon": -122.2147696,
+        "coords_exact": true,
+        "start": "10:00",
+        "end": "14:00",
+        "poster_image_url": "https://www.kirklandwa.gov/files/sharedassets/public/v/1/parks-amp-comm-services/events/event-archive/junk-in-the-trunk-2027.png"
+      }
+    ],
+    "_note": "City map pin and 2027 flyer from https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Community-Building-Events. Vendor applications January 30 through April 17 at 5 pm. No item availability implied.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Kirkland - Lunar New Year (2027-01-30)",
+    "title_prefix": "Lunar New Year",
+    "category": "community",
+    "categories": [
+      "arts",
+      "kids"
+    ],
+    "url": "https://www.kirklandwa.gov/Whats-Happening/Community-Events/Parks-and-Community-Services/Lunar-New-Year",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-30",
+    "season_end": "2027-01-30",
+    "days": "Saturday",
+    "horizon_days": 60,
+    "blurb": "Make crafts and explore Lunar New Year traditions at the community center. Performances take place next door at the Kirkland Teen Union Building. Free for all ages. Parking at the center is limited.",
+    "sites": [
+      {
+        "name": "Peter Kirk Community Center",
+        "address": "352 Kirkland Ave",
+        "city": "Kirkland",
+        "region": "WA",
+        "postal_code": "98033",
+        "country": "US",
+        "lat": 47.67621,
+        "lon": -122.201035,
+        "coords_exact": true,
+        "start": "13:30",
+        "end": "16:30",
+        "poster_image_url": "https://www.kirklandwa.gov/files/sharedassets/public/v/1/parks-amp-comm-services/events/lunar-2027-grab.png"
+      }
+    ],
+    "_note": "City event page, location and 2027 flyer. The adjacent performance space is part of the same event.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Seattle - Lunar New Year Community Celebration (2027-01-30)",
+    "title_prefix": "Lunar New Year Community Celebration",
+    "category": "arts",
+    "categories": [
+      "community",
+      "kids"
+    ],
+    "url": "https://www.seattleartmuseum.org/whats-on/events/lunar-new-year-community-celebration-jan-30-27",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-30",
+    "season_end": "2027-01-30",
+    "days": "Saturday",
+    "horizon_days": 60,
+    "blurb": "Join a free celebration in Volunteer Park with lion dancing, storytelling and drop-in art activities. Check the museum page for RSVP details.",
+    "sites": [
+      {
+        "name": "Seattle Asian Art Museum",
+        "address": "1400 E Prospect St",
+        "city": "Seattle",
+        "region": "WA",
+        "postal_code": "98112",
+        "country": "US",
+        "lat": 47.63028,
+        "lon": -122.31418,
+        "coords_exact": true,
+        "start": "11:00",
+        "end": "16:00"
+      }
+    ],
+    "_note": "Time and admission from https://www.mygoldscene.com/culture-calendar/saam-lunar-new-year-community-celebration-2027. Same building as Free First Thursday. No gallery photography.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Seattle - Tết in Seattle – Vietnamese Lunar New Year (2027-01-30)",
+    "title_prefix": "Tết in Seattle – Vietnamese Lunar New Year",
+    "category": "community",
+    "categories": [
+      "arts",
+      "kids"
+    ],
+    "url": "https://www.seattlecenter.com/events/featured-events/festal/tet-in-seattle/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-30",
+    "season_end": "2027-01-31",
+    "days": "Saturday, Sunday",
+    "horizon_days": 60,
+    "blurb": "Celebrate Vietnamese Lunar New Year with music, lion dances and an áo dài fashion show. The free festival spans the Armory Food & Event Hall and Fisher Pavilion.",
+    "sites": [
+      {
+        "name": "Seattle Center Armory",
+        "address": "305 Harrison St",
+        "city": "Seattle",
+        "region": "WA",
+        "postal_code": "98109",
+        "country": "US",
+        "lat": 47.621479,
+        "lon": -122.350862,
+        "coords_exact": true,
+        "start": "11:00",
+        "end": "18:00",
+        "poster_image_url": "https://images.squarespace-cdn.com/content/v1/64f6cb81d429225735c52215/279c5d7b-f76a-482f-bf2a-5b353a366f88/2027+save+the+date+-+website.png"
+      }
+    ],
+    "_note": "Seattle Center confirms both dates, venues and admission. Hours from https://www.mygoldscene.com/culture-calendar/tet-in-seattle-festal-2027 and ParentMap. Artwork from https://www.tetinseattle.org/. Armory way 231764919.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Carnation - Eastside Audubon Bird Outing (2027-01-16)",
+    "title_prefix": "Eastside Audubon Bird Outing",
+    "category": "outdoors",
+    "categories": [
+      "community",
+      "learning"
+    ],
+    "url": "https://www.eastsideaudubon.org/calendar/2027/1/16/birding-at-tolt-macdonald",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-16",
+    "season_end": "2027-01-16",
+    "days": "Saturday",
+    "horizon_days": 60,
+    "blurb": "Look for birds along the Tolt and Snoqualmie rivers on a leisurely walk of less than three miles. Beginners welcome. Children 10 and older can join with a parent or guardian. Free, no registration or parking pass required. Check the outing page for winter closures.",
+    "sites": [
+      {
+        "name": "Tolt-MacDonald Park",
+        "address": "31020 NE 40th St",
+        "city": "Carnation",
+        "region": "WA",
+        "postal_code": "98014",
+        "country": "US",
+        "lat": 47.643896,
+        "lon": -121.92222,
+        "coords_exact": true,
+        "start": "08:00",
+        "end": "11:00"
+      }
+    ],
+    "_note": "Eastside Audubon supplies the meeting coordinates and separate dated pages. The start changes in February.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Carnation - Eastside Audubon Bird Outing (2027-02-20)",
+    "title_prefix": "Eastside Audubon Bird Outing",
+    "category": "outdoors",
+    "categories": [
+      "community",
+      "learning"
+    ],
+    "url": "https://www.eastsideaudubon.org/calendar/2027/2/20/birding-tolt-macdonald",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-02-20",
+    "season_end": "2027-02-20",
+    "days": "Saturday",
+    "horizon_days": 60,
+    "blurb": "Look for birds along the Tolt and Snoqualmie rivers on a leisurely walk of less than three miles. Beginners welcome. Children 10 and older can join with a parent or guardian. Free, no registration or parking pass required. Check the outing page for winter closures.",
+    "sites": [
+      {
+        "name": "Tolt-MacDonald Park",
+        "address": "31020 NE 40th St",
+        "city": "Carnation",
+        "region": "WA",
+        "postal_code": "98014",
+        "country": "US",
+        "lat": 47.643896,
+        "lon": -121.92222,
+        "coords_exact": true,
+        "start": "07:45",
+        "end": "10:45"
+      }
+    ],
+    "_note": "Eastside Audubon supplies the meeting coordinates and separate dated pages. The start changes in February.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Issaquah - Eastside Audubon Bird Walk (2027-01-18)",
+    "title_prefix": "Eastside Audubon Bird Walk",
+    "category": "outdoors",
+    "categories": [
+      "community",
+      "learning"
+    ],
+    "url": "https://www.eastsideaudubon.org/calendar/2027/1/18/bird-walk-lake-sammamish-park",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-18",
+    "season_end": "2027-01-18",
+    "days": "Monday",
+    "horizon_days": 60,
+    "blurb": "Meet by the entrance to the Tibbitts Beach parking lot, the first lot on the left off NW Sammamish Road. The walk is free and requires no registration. January 18 is a Discover Pass free day. Check the outing page for weather updates.",
+    "sites": [
+      {
+        "name": "Lake Sammamish State Park",
+        "address": "2000 NW Sammamish Rd",
+        "city": "Issaquah",
+        "region": "WA",
+        "postal_code": "98027",
+        "country": "US",
+        "lat": 47.55503761987595,
+        "lon": -122.0680202532973,
+        "coords_exact": true,
+        "start": "08:00",
+        "end": "11:00"
+      }
+    ],
+    "_note": "Eastside Audubon meeting coordinates. Date-specific parking exception confirmed by https://parks.wa.gov/news/2026/mark-your-calendars-discover-pass-free-days-2027.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
   }
 ]

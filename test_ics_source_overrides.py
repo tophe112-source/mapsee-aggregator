@@ -403,4 +403,24 @@ for cue in ("New format.", "Ages 7-13 with adult. $5", "Ages 7-13 with adult. Me
 cancelled = program(cancelled=True)
 assert cancelled.fingerprint == chess.fingerprint and not cancelled.admission_checked
 
+# Herndon publishes some cancellations in SUMMARY alone. Only a matching
+# local date can turn a live class into a tombstone, even on replay.
+herndon = next(s for s in config if s["url"].endswith("cid=6524&cam=3444"))
+with tempfile.TemporaryDirectory() as folder, patch.object(ICS, "datetime", WinterClock):
+    actual = ICS.EventStore(str(Path(folder) / "classes.json"))
+    for prefix in ("", "", "DEC 21 CLASS CANCELLED-", "DEC 28 CLASS CANCELLED-"):
+        body = "\n".join(("BEGIN:VCALENDAR", "BEGIN:VEVENT", "UID:LibCal-6524-class",
+                          "SUMMARY:" + prefix + "Intermediate French Conversation",
+                          "LOCATION:Herndon Fortnightly Library", "DTSTART:20261228T213000Z",
+                          "DTEND:20261228T223000Z", "END:VEVENT", "END:VCALENDAR", ""))
+        with patch.object(ICS, "_fetch_ics", return_value=(body, "200")), \
+             patch.object(ICS, "make_location_geocoder", side_effect=fake_geocoder):
+            ICS.ingest_ics(actual, None, herndon)
+        if not prefix:
+            fingerprint, = actual.records
+        if prefix.startswith("DEC 28"):
+            assert not actual.records and fingerprint in actual.tombstones
+        else:
+            assert list(actual.records) == [fingerprint] and not actual.tombstones
+
 print("ICS source overrides passed")

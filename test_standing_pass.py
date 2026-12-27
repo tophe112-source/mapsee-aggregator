@@ -750,6 +750,25 @@ try:
     order, _ = PC.probe_order(by_url, {f"https://s.test/{n}" for n in range(4)})
     check("A6: probe_order alternates slice URLs and the soonest dated URLs, from the front",
           [u.split("//")[1][0] for u in order], list("sdsdsdsd"))
+    for count in (0, 1, 4):
+        standing = {f"https://s.test/{n}" for n in range(count)}
+        full, starts = PC.probe_order(by_url, standing)
+        for cap in (0, 1, 3, 6, 12):
+            picked, dates = PC.probe_order(by_url, standing, cap)
+            check(f"A6: cap {cap} preserves the prefix and ranks with {count} standing URLs",
+                  (picked, dates), (full[:cap], {u: starts[u] for u in full[:cap]}))
+    # One dated URL is also on an old standing row. Its dated start is
+    # tomorrow, so today's URL gets the one dated slot in this run.
+    shared = "https://tix.test/shared"
+    soon = "https://tix.test/soon"
+    mixed = [ev(uid("71"), desc=f"Tickets / info: {shared}", starts=NOW + 86400),
+             ev(uid("72"), desc=f"Tickets / info: {shared}", standing=True),
+             ev(uid("73"), desc=f"Tickets / info: {soon}", starts=NOW + 3600)]
+    _, probed, code, _ = prune_run(mixed, "--days", "2", "--standing-slice", "0/1", "--max-checks", "1")
+    check("A6: a shared URL cannot use the standing anchor to outrank today's listing",
+          (code, probed), (0, [soon]))
+    _, probed, code, _ = prune_run(mixed, "--days", "2", "--standing-slice", "0/1")
+    check("A6: a full pass still checks both URLs once", (code, probed), (0, [soon, shared]))
     order, _ = PC.probe_order(by_url, set())
     check("A6: without a slice the queue is the soonest-first queue it always was",
           order, sorted(by_url, key=lambda u: (min(r["starts_at"] for r in by_url[u]), u)))

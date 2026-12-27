@@ -1500,6 +1500,21 @@ check("a different or missing UID, or a changed publisher location, bypasses the
       and ICS._location_override(gated_source, garden) is None
       and ICS._location_override(gated_source, garden + " East", "grove-exact-pin") is None)
 
+french = "DEC 28 CLASS CANCELLED-Intermediate French Conversation"
+dates = [{"SUMMARY": (french, {}), "DTSTART": (start, {})}
+         for start in ("20261229T003000Z", "20270104T213000Z", "bad")]
+ICS._fairfax_notices(dates)
+check("FCPL cancellation names the original class only on the advertised local date",
+      ICS.strip_notice(ICS._summary(dates[0])) == "Intermediate French Conversation"
+      and all(ICS._summary(ev) == french for ev in dates[1:]))
+editor = "a { text-decoration: none; } tr th, tr td { border: 1px solid; } tr th { color: red; } "
+check("FCPL editor CSS does not consume the preview or expose volunteer addresses",
+      ICS._fairfax_description(editor * 2 + "Repair Cafe. Questions? Email helper@example.org.")
+      == "Repair Cafe. Questions? see the library event page.")
+check("FCPL preserves normal text, room names, prices and code snippets",
+      ICS._fairfax_description("Learn CSS @ Herndon: a { color: red; } $5")
+      == "Learn CSS @ Herndon: a { color: red; } $5")
+
 if fails:
     raise SystemExit(f"{len(fails)} ICS test(s) failed: {', '.join(fails)}")
 print("all ICS tests passed")

@@ -1090,6 +1090,31 @@ def _apply_drop_in_hours(event: NormalizedEvent, rule: Dict[str, Any]) -> None:
         event.source_details = dict(event.source_details or {}, free=True)
 
 
+def _fairfax_notices(events):
+    """Normalize FCPL's dated cancellation prefix before capped-feed matching."""
+    for ev in events:
+        raw, params = ev.get("SUMMARY", ("", {}))
+        match = re.fullmatch(r"([A-Z]{3}) (\d{1,2}) CLASS CANCELLE?D\s*[-–]\s*(.+)", raw, re.I)
+        if not match or ZoneInfo is None:
+            continue
+        try:
+            start = datetime.strptime(ev["DTSTART"][0], "%Y%m%dT%H%M%SZ")
+            local = start.replace(tzinfo=timezone.utc).astimezone(ZoneInfo("America/New_York"))
+        except (KeyError, ValueError):
+            continue
+        # A reminder in a later week's title cannot cancel that session.
+        if (local.strftime("%b").upper() == match[1].upper() and local.day == int(match[2])):
+            ev["SUMMARY"] = ("CANCELLED - " + match[3], params)
+
+
+def _fairfax_description(text: str) -> str:
+    """LibCal emits the editor stylesheet as plain text on some FCPL listings."""
+    text = re.sub(r"^(?:(?:a|tr th, tr td|tr th) \{ [^{}]{1,180} \}\s*)+", "", text)
+    # Keep the organizer's contact details on the linked event page.
+    return re.sub(r"(?i)\b(?:e-?mail\s+)?[\w.+%-]+@[\w.-]+\.\w+\b",
+                  "see the library event page", text)
+
+
 def _program_admission(event: NormalizedEvent, programs: Dict[str, str], at_venue: bool) -> None:
     """Check the reviewed audience in the feed, without a detail request.
 
@@ -1291,10 +1316,13 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
     if src.get("details") == "ramart":
         from mapsee_event_details import ramart_reader
         details_reader = ramart_reader(session)
+    is_fairfax = urlparse(src["url"]).hostname == "librarycalendar.fairfaxcounty.gov"
     got = _fetch_ics(session, src["url"], days=src.get("within_days"))
     text, how = got[0], got[1]
     legacy_enc = got[2] if len(got) > 2 else None      # tests patch in the older (text, how)
     events = parse_ics(text)
+    if is_fairfax:
+        _fairfax_notices(events)
     skip_title = None
     if src.get("skip_title"):
         try:
@@ -1570,6 +1598,8 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
         if desc:                                      # ICS descriptions are often HTML-ish — keep them short + plain
             desc = re.sub(r"<[^>]+>", " ", desc)
             desc = re.sub(r"\s+", " ", desc).strip() or None
+            if desc and is_fairfax:
+                desc = _fairfax_description(desc) or None
         attendance_note = src.get("attendance_note")
         if isinstance(attendance_note, str) and attendance_note.strip():
             # The sync caps prose at 800 characters. A publisher's short,
