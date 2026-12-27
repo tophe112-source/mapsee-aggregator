@@ -3,6 +3,13 @@
 > Part of mapsee-aggregator's agent notes — see `AGENTS.md` for the map. Read this file when the bug is about: the health check and `stats_snapshot_all`, `external_source`, a green run with no baseline, a source with no retry.
 > Every note below was measured before it was written; keep the numbers when you edit.
 
+- **Database health needs two snapshot kinds (December 27, 2026 UTC).**
+  Filtering `stats_snapshot_all()` by `cron:probeDb` and `cron:roll_recurring`
+  reduced a paired public response from 11 rows to 2 and from 3,241 decoded
+  bytes to 718. Both heartbeat rows matched. Seven offline cases kept the
+  same verdicts, reports and exit codes. The source health check separately
+  needs its source totals and the other cron rows.
+
 - **Check current ingest before retiring a flagged feed (December 22, 2026).**
   Of 446 non-JSON findings on December 20, 346 uniquely matched Tribe
   sources delivered events on December 21 or 22, including 205 on both days.
