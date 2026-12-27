@@ -43667,6 +43667,42 @@
         "lon": -94.3397515
       },
       "_metro": "Kansas City, United States"
+    },
+    {
+      "name": "CPAS de Saint-Gilles - OCMW Sint-Gillis",
+      "category": "community",
+      "_found": "osm:social_facility -> jsonld-event",
+      "listing": [
+        "https://www.cpas1060.be/le-cpas/agenda/seance-info-culture/"
+      ],
+      "link_pattern": "https://www\\.cpas1060\\.be/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "CPAS de Saint-Gilles - OCMW Sint-Gillis",
+        "lat": 50.8287978,
+        "lon": 4.3362779
+      },
+      "_metro": "Brussels, Belgium"
+    },
+    {
+      "name": "Jeugdhuis Knødde",
+      "category": "community",
+      "_found": "osm:community_centre -> wix",
+      "listing": [
+        "https://www.jeugdhuisknodde.com/evenementen"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Jeugdhuis Knødde",
+        "city": "Meise",
+        "postal_code": "1860",
+        "lat": 50.9344137,
+        "lon": 4.3261521,
+        "street_hint": "7 Krogstraat"
+      },
+      "_metro": "Brussels, Belgium"
     }
   ],
   "_not_included": {

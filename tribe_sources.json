@@ -51931,6 +51931,42 @@
       "default_region": "Michigan",
       "default_country": "US",
       "_metro": "Hastings, Michigan"
+    },
+    {
+      "name": "Lichfield",
+      "category": "community",
+      "_found": "civic:city -> tribe+jsonld-event+ics",
+      "base_url": "https://lichfield.gov.uk",
+      "within_days": 365,
+      "max_pages": 15,
+      "default_city": "Lichfield",
+      "default_region": null,
+      "default_country": "GB",
+      "_metro": "Lichfield, United Kingdom"
+    },
+    {
+      "name": "Kendal",
+      "category": "community",
+      "_found": "civic:city -> tribe+jsonld-event+ics",
+      "base_url": "https://www.kendaltowncouncil.gov.uk",
+      "within_days": 365,
+      "max_pages": 15,
+      "default_city": "Kendal",
+      "default_region": null,
+      "default_country": "GB",
+      "_metro": "Kendal, United Kingdom"
+    },
+    {
+      "name": "Burntwood",
+      "category": "community",
+      "_found": "civic:city -> tribe",
+      "base_url": "https://www.burntwood-tc.gov.uk",
+      "within_days": 365,
+      "max_pages": 15,
+      "default_city": "Burntwood",
+      "default_region": null,
+      "default_country": "GB",
+      "_metro": "Burntwood, United Kingdom"
     }
   ],
   "_not_included": {

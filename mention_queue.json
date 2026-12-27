@@ -593,7 +593,7 @@
     "copenhagen jazz festival": {
       "dates": [],
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "name": "Copenhagen Jazz Festival",
       "ref_keys": [
         "0255d511df19",
@@ -615,6 +615,7 @@
         "b87276c51737",
         "c5dca9c8d372",
         "c73731b84ac4",
+        "cd8c35cd7afd",
         "cef0c8d537f6",
         "df62ffac9db0",
         "e8962bcc0cc2",
@@ -658,7 +659,7 @@
       ],
       "sample": "Our Sunday services are also an integral part of the annual Copenhagen Jazz Festival. We welcome everyone equally, regardless of nationality, denomination, gender or sexuality. Pastor: Maria Fihl Music Morten Kjær – vokal Claus Waidtløw – tenorsax Olivier Antunes – piano 8 November 2026 1 pm – 2 pm ",
       "state": "pending",
-      "times_seen": 27,
+      "times_seen": 28,
       "venue": null
     },
     "coventry village's winter wonder holiday fest": {

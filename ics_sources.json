@@ -82520,5 +82520,32 @@
       "pin_unnamed": false
     },
     "_metro": "Aarhus, Denmark"
+  },
+  {
+    "name": "Kaukaharjukeskus",
+    "category": "community",
+    "_found": "osm:social_facility -> event-organiser",
+    "url": "https://sointusenioripalvelut.fi/?feed=eo-events",
+    "geocode_suffix": ", Tampere, Finland",
+    "limit": 300,
+    "_metro": "Tampere, Finland"
+  },
+  {
+    "name": "Betaniakyrkan",
+    "category": "community",
+    "_found": "osm:place_of_worship -> event-organiser",
+    "url": "https://www.betaniakyrkan.com/?feed=eo-events",
+    "geocode_suffix": ", Malmo, Sweden",
+    "limit": 300,
+    "_metro": "Malmo, Sweden"
+  },
+  {
+    "name": "Kościół pw. Świętego Wojciecha",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/157e500a00ee5a670a32e92460ea79aa79d96b3c95baab40d7433c153458e761%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Gdańsk",
+    "limit": 300,
+    "_metro": "Gdansk, Poland"
   }
 ]
