@@ -73,7 +73,7 @@ def fetch_rows(url: str, key: str, post=None, sleep=time.sleep):
     """The snapshot rows, or a string saying why they could not be read."""
     import requests
     post = post or requests.post
-    endpoint = url.rstrip("/") + "/rest/v1/rpc/stats_snapshot_all"
+    endpoint = url.rstrip("/") + f"/rest/v1/rpc/stats_snapshot_all?kind=in.({PROBE_KIND},{ROLLER_KIND})"
     headers = {"apikey": key, "Authorization": f"Bearer {key}", "Content-Type": "application/json"}
     last = ""
     for attempt in range(ATTEMPTS):
@@ -103,8 +103,7 @@ def verdict(rows, now=None, max_age_min=MAX_AGE_MIN_DEFAULT) -> dict:
         return {"state": "down", "exit": EXIT_UNHEALTHY,
                 "title": "Database: the stats snapshot could not be read",
                 "lines": [f"`stats_snapshot_all()` did not answer after {ATTEMPTS} tries: {rows}.",
-                          "That read is three rows from a tiny table; when it fails, the database "
-                          "(or PostgREST in front of it) is not answering."]}
+                          "The database or its PostgREST gateway did not return the requested heartbeats."]}
     by_kind = {r.get("kind"): r for r in rows if isinstance(r, dict)}
     probe = by_kind.get(PROBE_KIND)
     if not probe:

@@ -73,7 +73,7 @@ v = h.verdict([ROLLER], NOW)
 check("no probe row at all is missing, exit 2, naming the Worker task", v["state"] == "missing" and v["exit"] == 2 and "probeDb" in v["lines"][0], v)
 
 v = h.verdict("ReadTimeout", NOW)
-check("an unreadable snapshot is down, exit 1 (three rows of a tiny table did not come back)",
+check("an unreadable snapshot is down, exit 1",
       v["state"] == "down" and v["exit"] == 1 and "ReadTimeout" in v["lines"][0], v)
 
 v = h.verdict([{"kind": h.PROBE_KIND, "payload": {"ok": True}, "computed_at": "not a time"}], NOW)
@@ -103,12 +103,17 @@ def scripted(script):
     return post, calls
 
 
-post, calls = scripted([R(503, "down"), ConnectionError, R(200, [{"kind": "x"}])])
+heartbeats = [ROLLER, probe(2)]
+post, calls = scripted([R(503, "down"), ConnectionError, R(200, heartbeats)])
 slept = []
 rows = h.fetch_rows("https://x.supabase.co/", "k", post=post, sleep=slept.append)
 check("a 5xx and a transport error are retried with a widening gap, then the rows come back",
-      rows == [{"kind": "x"}] and len(calls) == 3 and slept == [2, 4], (rows, len(calls), slept))
-check("...against stats_snapshot_all", calls[0].endswith("/rest/v1/rpc/stats_snapshot_all"), calls[0])
+      rows == heartbeats and len(calls) == 3 and slept == [2, 4], (rows, len(calls), slept))
+check("every attempt requests only the probe and roller from stats_snapshot_all",
+      calls == ["https://x.supabase.co/rest/v1/rpc/stats_snapshot_all?kind=in.(cron:probeDb,cron:roll_recurring)"] * 3,
+      calls)
+check("the two heartbeats give the same verdict as the complete snapshot",
+      h.verdict(rows, NOW) == h.verdict([{"kind": "overview"}, *heartbeats, {"kind": "sources"}], NOW))
 post, calls = scripted([R(503, "down"), R(503, "down"), R(503, "still down")])
 rows = h.fetch_rows("https://x.supabase.co", "k", post=post, sleep=lambda s: None)
 check("three 5xx in a row come back as the reason, not as rows", isinstance(rows, str) and "503" in rows, rows)
