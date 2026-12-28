@@ -248,8 +248,8 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 119,
-  "metro_key": "DE:Frankfurt",
+  "metro": 159,
+  "metro_key": "AU:Canberra",
   "stuck": {}
  },
  "osm|community_centre,library": {
