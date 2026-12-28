@@ -35779,6 +35779,25 @@
   },
   {
     "name": "DC Public Library - Francis A. Gregory, Lamond-Riggs/Lillian J. Huff, Shepherd Park (Juanita E. Thornton), Chevy Chase, Takoma Park (Washington, DC)",
+    "drop_in_hours": {
+      "location": "Takoma Park Neighborhood Library -",
+      "titles": {
+        "A Puzzling Swap!": {}
+      },
+      "tzid": "America/New_York",
+      "midnight_to_2359": true,
+      "through": "2027-12-07",
+      "week": [
+        null,
+        ["09:00", "20:00"],
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "_note": "https://www.dclibrary.org/plan-visit/takoma-park-library shows the January 5 swap as All Day and opens Tuesdays 9 am to 8 pm. The 12 listed 2027 dates span 00:00 to 23:59 in branch time. Check the schedule again before extending."
+    },
     "url": "https://dclibrary.libnet.info/feeds?data=eyJmZWVkVHlwZSI6ImljYWwiLCJmaWx0ZXJzIjp7ImxvY2F0aW9uIjpbIjIzMTIiLCIyMzE0IiwiMjMyMyIsIjIzMDgiLCIyMzI2Il0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjkwfX0=",
     "category": "learning",
     "geocode_suffix": ", Washington, DC",
@@ -82856,5 +82875,211 @@
       "pin_unnamed": false
     },
     "_metro": "Amsterdam, Netherlands"
+  },
+  {
+    "name": "Fairfax County Public Library - Dolley Madison Library (DC metro)",
+    "url": "https://librarycalendar.fairfaxcounty.gov/ical_subscribe.php?src=p&cid=6524&cam=3440",
+    "category": "learning",
+    "geocode_suffix": ", McLean, VA",
+    "within_days": 30,
+    "limit": 120,
+    "skip_title": "\\b(?:one[- ](?:on|to)[- ]one|1[- ]on[- ]1)\\b|display case|conversion station|digitization|board meeting|advisory board open enrollment|^Small Group English Conversation Session$|^Tech Tutoring$|^Read to the Dog with PAL$|^Art Supply Swap Donation$",
+    "venue": {
+      "name": "Dolley Madison Library",
+      "address": "1244 Oak Ridge Ave",
+      "city": "McLean",
+      "region": "VA",
+      "postal_code": "22101",
+      "country": "US",
+      "lat": 38.939921847867,
+      "lon": -77.184598445892,
+      "coords_exact": true
+    },
+    "location_overrides": [
+      {
+        "location": "Dolley Madison Conference Room, Dolley Madison Library",
+        "venue": {
+          "name": "Dolley Madison Library",
+          "address": "1244 Oak Ridge Ave",
+          "city": "McLean",
+          "region": "VA",
+          "postal_code": "22101",
+          "country": "US",
+          "lat": 38.939921847867,
+          "lon": -77.184598445892,
+          "coords_exact": true
+        }
+      },
+      {
+        "location": "Dolley Madison Meeting Room 1, Dolley Madison Library",
+        "venue": {
+          "name": "Dolley Madison Library",
+          "address": "1244 Oak Ridge Ave",
+          "city": "McLean",
+          "region": "VA",
+          "postal_code": "22101",
+          "country": "US",
+          "lat": 38.939921847867,
+          "lon": -77.184598445892,
+          "coords_exact": true
+        }
+      },
+      {
+        "location": "Dolley Madison Meeting Room 1, Dolley Madison Meeting Room 2, Dolley Madison Library",
+        "venue": {
+          "name": "Dolley Madison Library",
+          "address": "1244 Oak Ridge Ave",
+          "city": "McLean",
+          "region": "VA",
+          "postal_code": "22101",
+          "country": "US",
+          "lat": 38.939921847867,
+          "lon": -77.184598445892,
+          "coords_exact": true
+        }
+      },
+      {
+        "location": "Dolley Madison Meeting Room 2, Dolley Madison Library",
+        "venue": {
+          "name": "Dolley Madison Library",
+          "address": "1244 Oak Ridge Ave",
+          "city": "McLean",
+          "region": "VA",
+          "postal_code": "22101",
+          "country": "US",
+          "lat": 38.939921847867,
+          "lon": -77.184598445892,
+          "coords_exact": true
+        }
+      }
+    ],
+    "url_home": "https://librarycalendar.fairfaxcounty.gov/calendar?cid=6524&cm=3440",
+    "_metro": "Washington, DC",
+    "_note": "2026-12-28. https://www.fairfaxcounty.gov/library/branches/dolley-madison provides campus 3440 and the building pin. All 302 entries name the branch or one of four room combinations. Skip one-on-one tech appointments, four dog-reading slots sharing a fingerprint and the January 11 donation notice for a six-day window. January 23 Art Supply Swap is the public exchange. Adult and children’s event policies https://research.fairfaxcounty.gov/adult/events and https://research.fairfaxcounty.gov/early-literacy/Virtual-Programs-and-Activities. Check title and audience. Registration varies.",
+    "free_programs": {
+      "Baby Lap Sit": "Birth - 18 months",
+      "Coding Club": "For School Age Children",
+      "Mahjong Social Play": "For Adults",
+      "Stuffed Animal Storytime!": "winter family storytime",
+      "Stem Club": "Ages 7-12",
+      "Conversational English": "Adults",
+      "Sparks Creative Writing Workshop": "a free workshop for students grades 6-12",
+      "The Next Chapter: Downsizing or Aging in Place?": "A Free Educational Seminar for Older Adults",
+      "The Chess Group": "All Ages",
+      "Felt Flower Workshop: Lavender": "For Adults",
+      "Comic Bookaneers Book Club": "Ages 9-17",
+      "Mandarin Bilingual Storytime": "All Ages storytime with caregiver",
+      "K-Club": "This program is for grades K-3",
+      "Art Supply Swap": "No registration. For adults."
+    }
+  },
+  {
+    "name": "University of Washington Miller Library - Seattle area seed and plant swaps and walks",
+    "url": "https://millerlibrary.libcal.com/ical_subscribe.php?src=p&cid=21891",
+    "category": "community",
+    "within_days": 90,
+    "limit": 40,
+    "reviewed_events": {
+      "LibCal-21891-18321998": {
+        "location": "In-Person, Western Washington",
+        "title": "Green Elephant Plant Swap",
+        "address_match": "11526 162nd Ave NE, Redmond, WA",
+        "venue": {
+          "name": "Episcopal Church of the Holy Cross",
+          "address": "11526 162nd Ave NE",
+          "city": "Redmond",
+          "postal_code": "98052",
+          "region": "WA",
+          "country": "US",
+          "lat": 47.703233,
+          "lon": -122.1224135,
+          "coords_exact": true,
+          "_coords": "https://www.holycrossredmond.org/"
+        },
+        "blurb": "Trade plants or browse the free sharing table. No sales. Come at 10 am for the widest choice. You can participate without a plant to trade."
+      },
+      "LibCal-21891-18323931": {
+        "location": "In-Person, Western Washington",
+        "title": "Community Seed Swap",
+        "address_match": "6532 Phinney Ave. N., Seattle, WA 98103",
+        "venue": {
+          "name": "Phinney Neighborhood Center",
+          "address": "6532 Phinney Ave N",
+          "city": "Seattle",
+          "postal_code": "98103",
+          "region": "WA",
+          "country": "US",
+          "lat": 47.676602753874,
+          "lon": -122.354275961852,
+          "coords_exact": true,
+          "_coords": "Census address match agrees with three listings at the center."
+        },
+        "blurb": "Bring garden seeds, extra packets, cuttings or plant divisions. Beginners are welcome even without seeds to trade. Check the seed guidelines before bringing homegrown varieties."
+      },
+      "LibCal-21891-18322714": {
+        "location": "In-Person, Western Washington",
+        "title": "South King Tool Library Seed Swap",
+        "address_match": "1700 S 340th St, Federal Way, WA",
+        "venue": {
+          "name": "South King Tool Library",
+          "address": "1700 S 340th St",
+          "city": "Federal Way",
+          "postal_code": "98003",
+          "region": "WA",
+          "country": "US",
+          "lat": 47.297502,
+          "lon": -122.3120559,
+          "coords_exact": true,
+          "_coords": "https://www.southkingtools.org/swaps confirms the venue pin and free community meetup."
+        },
+        "blurb": "Meet other gardeners and exchange seeds or choose new varieties for your garden. The library appreciates an RSVP but also welcomes walk-ins."
+      },
+      "LibCal-21891-18187906": {
+        "location": "In-Person, Western Washington",
+        "title": "Kent Seed Swap & Garden Social",
+        "address_match": "5311 S 237th Pl, Kent, WA",
+        "venue": {
+          "name": "Neely-Soames Historic Homestead",
+          "address": "5311 S 237th Pl",
+          "city": "Kent",
+          "region": "WA",
+          "postal_code": "98032",
+          "country": "US",
+          "lat": 47.38882272323464,
+          "lon": -122.26792934131905,
+          "coords_exact": true,
+          "_coords": "https://www.openstreetmap.org/way/638871072"
+        },
+        "blurb": "Meet inside the historic house to trade seeds and learn how to start seedlings in soil blocks with King County Master Gardeners. Bring labeled extras if you have them. New gardeners and people without seeds to share are welcome.",
+        "poster_image_url": "https://cdn.stayhappening.com/events10/banners/97467491e98c4291c6da12b7b6e25b0aecf000e5b5bf818537387d2c38c13a62-rimg-w742-h960-dc080808-gmir?v=1796209956",
+        "poster_date": "2027-01-30"
+      },
+      "LibCal-21891-18321198": {
+        "location": "In-Person, Western Washington",
+        "title": "UW Botanic Gardens: First Thursday Walking Tour",
+        "address_match": "2300 Arboretum Drive E, Seattle, WA",
+        "venue": {
+          "city": "Seattle",
+          "region": "WA",
+          "country": "US",
+          "coords_exact": true,
+          "name": "Graham Visitors Center",
+          "address": "2300 Arboretum Drive E",
+          "postal_code": "98112",
+          "lat": 47.63984695912808,
+          "lon": -122.29446158293443,
+          "_coords": "https://www.openstreetmap.org/way/159928323"
+        },
+        "blurb": "Meet at the Graham Visitors Center for a guided walk exploring seasonal plants. Geared toward adults, with minors welcome. No registration needed in January. Space is limited to 50 people. Groups larger than six should arrange a separate tour."
+      }
+    },
+    "free_programs": {
+      "Community Seed Swap": "Free. Bring your garden-saved seeds",
+      "South King Tool Library Seed Swap": "Free seeds.",
+      "Kent Seed Swap & Garden Social": "Free. Seed swap",
+      "UW Botanic Gardens: First Thursday Walking Tour": "Our free educational tour"
+    },
+    "_metro": "Seattle, WA",
+    "_note": "2026-12-28. One regional calendar supplies 106 entries, including events in Oregon. Require an exact UID, title, region and meeting address. Keep contact details at the source. The Rainier Beach January 23 swap is already listed by Tilth. Recheck the roster before extending past winter. WSU Extension King County dated flyer on the public event listing confirms free entry, time, date, indoor meeting point and street. Kent confirms this is a public site at https://www.kentwa.gov/departments/kent-parks/parks-places/parks-trails/neely-soames-homestead. List only the event. The specific seed inventory is unknown. Flyer from https://stayhappening.com/e/2027-fourth-annual-seed-swap-and-garden-social-E2IT061SJKB. The Arboretum Foundation confirms first Thursdays January to November. UW gives the 50-person cap and requires advance registration February to June at https://botanicgardens.uw.edu/washington-park-arboretum/activities/free-public-tours/. Secret Seattle confirms the January restart. The UW feed does not list free tours. Keep this edition to January."
   }
 ]

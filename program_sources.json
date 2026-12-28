@@ -8608,5 +8608,541 @@
       "price": 0,
       "priceCurrency": "USD"
     }
+  },
+  {
+    "timezone": "America/Los_Angeles",
+    "horizon_days": 45,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "name": "Seattle - Clothing Swap 2027 (2027-01-30)",
+    "title_prefix": "Clothing Swap 2027",
+    "category": "community",
+    "categories": [
+      "market"
+    ],
+    "url": "https://www.prairieunderground.com/event/clothing-swap-2027/",
+    "season_start": "2027-01-30",
+    "season_end": "2027-01-30",
+    "days": "Saturday",
+    "blurb": "Trade clean clothes, shoes, bags, hats or scarves in good condition. Leave intimates at home. No reselling. Drop-off and sorting begin at 12:30 pm. RSVP through the organizer for one of 75 spots. There are no fitting rooms.",
+    "sites": [
+      {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "coords_exact": true,
+        "name": "Prairie Underground Warehouse",
+        "address": "940 S Harney St",
+        "postal_code": "98108",
+        "lat": 47.5485557,
+        "lon": -122.3193747,
+        "start": "13:00",
+        "end": "16:00",
+        "poster_image_url": "https://www.prairieunderground.com/wp-content/uploads/2026/12/2027-SWAP-AD-1080x1080-v01.png"
+      }
+    ],
+    "_note": "Prairie Underground calendar ID 117397, year-specific flyer and RSVP link. https://www.eventbrite.com/e/clothing-swap-2027-tickets-2007726006532 confirms a zero-dollar ticket and the warehouse coordinates. No item stock is inferred."
+  },
+  {
+    "timezone": "America/Los_Angeles",
+    "horizon_days": 60,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "name": "Kirkland - Eastside Audubon Bird Walk (2027-01-06)",
+    "title_prefix": "Eastside Audubon Bird Walk",
+    "category": "outdoors",
+    "categories": [
+      "learning",
+      "community"
+    ],
+    "url": "https://www.eastsideaudubon.org/calendar/2026/2/4/bird-walk-at-juanita-bay-park-wcjfz-ep5j2-bcm2c-zgezn-826lk-5cy52-wxn8h-7wydc-pxc82-a46f7-txrhj-7faa9",
+    "season_start": "2027-01-06",
+    "season_end": "2027-01-06",
+    "days": "Wednesday",
+    "blurb": "Meet at the upper end of the Juanita Bay Park parking lot. Bring binoculars for an easy two-mile bird walk. All skill levels welcome. Children must be with an adult. No registration required. Check the outing page for winter weather updates.",
+    "sites": [
+      {
+        "name": "Juanita Bay Park",
+        "address": "2201 Market St",
+        "city": "Kirkland",
+        "postal_code": "98033",
+        "lat": 47.695337882879876,
+        "lon": -122.21068560766527,
+        "_coords": "The organizer specifies the parking lot at 2201 Market St. https://www.openstreetmap.org/way/481169113 locates that lot. The map links on the two walk pages land well west of it.",
+        "start": "07:20",
+        "end": "11:00",
+        "country": "US",
+        "region": "WA",
+        "coords_exact": true
+      }
+    ],
+    "_note": "Read the 2027 dates and times on the individual pages. The publisher kept a 2026 URL prefix. Eastside Audubon confirms free admission and no registration for this bird walk at https://www.eastsideaudubon.org/juanita-bay-bird-walk. The separate photo walks require registration."
+  },
+  {
+    "timezone": "America/Los_Angeles",
+    "horizon_days": 60,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "name": "Kirkland - Wildlife Photo Walk with Kenmore Camera and Eastside Audubon (2027-01-21)",
+    "title_prefix": "Wildlife Photo Walk with Kenmore Camera and Eastside Audubon",
+    "category": "outdoors",
+    "categories": [
+      "learning",
+      "community"
+    ],
+    "url": "https://www.eastsideaudubon.org/calendar/2026/2/4/bird-walk-at-juanita-bay-park-wcjfz-ep5j2-bcm2c-mfb6a-pgawx-eryk9-jf888-7236h-m9n8j-xhgbp-wbyy5-34ae5",
+    "season_start": "2027-01-21",
+    "season_end": "2027-01-21",
+    "days": "Thursday",
+    "blurb": "Meet at the upper end of the Juanita Bay Park parking lot. Bring your camera for a wildlife photography walk. All skill levels welcome. Children must be with an adult. Register in advance through the Kenmore Camera link on the outing page. Check for weather updates before leaving.",
+    "sites": [
+      {
+        "name": "Juanita Bay Park",
+        "address": "2201 Market St",
+        "city": "Kirkland",
+        "postal_code": "98033",
+        "lat": 47.695337882879876,
+        "lon": -122.21068560766527,
+        "_coords": "The organizer specifies the parking lot at 2201 Market St. https://www.openstreetmap.org/way/481169113 locates that lot. The map links on the two walk pages land well west of it.",
+        "poster_image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1174896291%2F181428473114%2F1%2Foriginal.20260114-220012?w=1880&auto=format%2Ccompress&q=75&sharp=10&s=5e996b7ac87d113d329e8cce60a2e690",
+        "start": "07:20",
+        "end": "09:30",
+        "country": "US",
+        "region": "WA",
+        "coords_exact": true
+      }
+    ],
+    "_note": "Read the 2027 dates and times on the individual pages. The publisher kept a 2026 URL prefix. Free with required registration. The Kenmore Camera signup page provides the artwork for this monthly series."
+  },
+  {
+    "timezone": "America/Los_Angeles",
+    "horizon_days": 60,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "name": "Redmond - Eastside Audubon Bird Walk (2027-01-27)",
+    "title_prefix": "Eastside Audubon Bird Walk",
+    "category": "outdoors",
+    "categories": [
+      "learning",
+      "community"
+    ],
+    "url": "https://www.eastsideaudubon.org/calendar/2027/1/27/bird-walk-at-marymoor-park",
+    "season_start": "2027-01-27",
+    "season_end": "2027-01-27",
+    "days": "Wednesday",
+    "blurb": "Meet in the Park Office and Clise Mansion lot, first right from the west entrance. Bring binoculars and waterproof shoes. This beginner-friendly walk crosses the off-leash dog area. Children 10 and older may join with a parent or guardian. No registration required. Parking costs $1 per vehicle.",
+    "sites": [
+      {
+        "name": "Marymoor Park",
+        "address": "16325 NE Marymoor Way",
+        "city": "Redmond",
+        "postal_code": "98052",
+        "lat": 47.662355,
+        "lon": -122.122099,
+        "_coords": "Organizer meeting coordinates for the lot by Clise Mansion.",
+        "start": "08:00",
+        "end": "11:00",
+        "country": "US",
+        "region": "WA",
+        "coords_exact": true
+      }
+    ],
+    "_note": "The outing is free. King County confirms the separate parking fee at https://kingcounty.gov/en/dept/dnrp/nature-recreation/parks-recreation/king-county-parks/parks/marymoor/parking-passes."
+  },
+  {
+    "timezone": "America/Los_Angeles",
+    "horizon_days": 60,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "name": "Kirkland - Eastside Audubon Bird Walk (2027-02-03)",
+    "title_prefix": "Eastside Audubon Bird Walk",
+    "category": "outdoors",
+    "categories": [
+      "learning",
+      "community"
+    ],
+    "url": "https://www.eastsideaudubon.org/calendar/2026/2/4/bird-walk-at-juanita-bay-park-wcjfz-ep5j2-bcm2c-zgezn-826lk-5cy52-wxn8h-7wydc-pxc82-a46f7-txrhj-7faa9-cslj6",
+    "season_start": "2027-02-03",
+    "season_end": "2027-02-03",
+    "days": "Wednesday",
+    "blurb": "Meet at the upper end of the Juanita Bay Park parking lot. Bring binoculars for an easy two-mile bird walk. All skill levels welcome. Children must be with an adult. No registration required. Check the outing page for winter weather updates.",
+    "sites": [
+      {
+        "name": "Juanita Bay Park",
+        "address": "2201 Market St",
+        "city": "Kirkland",
+        "postal_code": "98033",
+        "lat": 47.695337882879876,
+        "lon": -122.21068560766527,
+        "_coords": "The organizer specifies the parking lot at 2201 Market St. https://www.openstreetmap.org/way/481169113 locates that lot. The map links on the two walk pages land well west of it.",
+        "start": "07:20",
+        "end": "11:00",
+        "country": "US",
+        "region": "WA",
+        "coords_exact": true
+      }
+    ],
+    "_note": "Read the 2027 dates and times on the individual pages. The publisher kept a 2026 URL prefix. Eastside Audubon confirms free admission and no registration for this bird walk at https://www.eastsideaudubon.org/juanita-bay-bird-walk. The separate photo walks require registration."
+  },
+  {
+    "timezone": "America/Los_Angeles",
+    "horizon_days": 60,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "name": "Kirkland - Wildlife Photo Walk with Kenmore Camera and Eastside Audubon (2027-02-18)",
+    "title_prefix": "Wildlife Photo Walk with Kenmore Camera and Eastside Audubon",
+    "category": "outdoors",
+    "categories": [
+      "learning",
+      "community"
+    ],
+    "url": "https://www.eastsideaudubon.org/calendar/2026/2/4/bird-walk-at-juanita-bay-park-wcjfz-ep5j2-bcm2c-mfb6a-pgawx-eryk9-jf888-7236h-m9n8j-xhgbp-wbyy5-34ae5-mk9gf",
+    "season_start": "2027-02-18",
+    "season_end": "2027-02-18",
+    "days": "Thursday",
+    "blurb": "Meet at the upper end of the Juanita Bay Park parking lot. Bring your camera for a wildlife photography walk. All skill levels welcome. Children must be with an adult. Register in advance through the Kenmore Camera link on the outing page. Check for weather updates before leaving.",
+    "sites": [
+      {
+        "name": "Juanita Bay Park",
+        "address": "2201 Market St",
+        "city": "Kirkland",
+        "postal_code": "98033",
+        "lat": 47.695337882879876,
+        "lon": -122.21068560766527,
+        "_coords": "The organizer specifies the parking lot at 2201 Market St. https://www.openstreetmap.org/way/481169113 locates that lot. The map links on the two walk pages land well west of it.",
+        "poster_image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1174896291%2F181428473114%2F1%2Foriginal.20260114-220012?w=1880&auto=format%2Ccompress&q=75&sharp=10&s=5e996b7ac87d113d329e8cce60a2e690",
+        "start": "07:20",
+        "end": "09:30",
+        "country": "US",
+        "region": "WA",
+        "coords_exact": true
+      }
+    ],
+    "_note": "Read the 2027 dates and times on the individual pages. The publisher kept a 2026 URL prefix. Free with required registration. The Kenmore Camera signup page provides the artwork for this monthly series."
+  },
+  {
+    "name": "Seattle - Volunteer Park family art sessions (January and February 2027)",
+    "title_prefix": "Free Family Saturday Artmaking",
+    "category": "arts",
+    "categories": [
+      "kids",
+      "community"
+    ],
+    "url": "https://weekhere.com/seattle/events/family-events/free-family-saturday-artmaking-saam",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-16",
+    "season_end": "2027-02-20",
+    "days": "Saturday",
+    "nth": 3,
+    "horizon_days": 60,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "free_for": "everyone",
+    "blurb": "Free admission for everyone. Children and their grown-ups can drop in between 10:30 am and noon to make art with a teaching artist. Supplies are provided.",
+    "sites": [
+      {
+        "name": "Seattle Asian Art Museum",
+        "address": "1400 E Prospect St",
+        "city": "Seattle",
+        "region": "WA",
+        "postal_code": "98112",
+        "country": "United States",
+        "lat": 47.63028,
+        "lon": -122.31418,
+        "coords_exact": true,
+        "start": "10:30",
+        "end": "12:00",
+        "_coords": "https://www.openstreetmap.org/way/36839785"
+      }
+    ],
+    "_note": "One WeekHere listing confirms both 90-minute workshops. Link back to the individual source per https://weekhere.com/seattle/terms section 4. Distinct from all-day museum admission. No reuse of museum artwork."
+  },
+  {
+    "name": "Seattle - Coffee and Book Swap with Gals That Brunch (2027-01-09)",
+    "title_prefix": "Coffee and Book Swap with Gals That Brunch",
+    "category": "community",
+    "categories": [
+      "market"
+    ],
+    "url": "https://www.galsthatbrunch.com/brunches2024/january-coffee-and-book-swap-in-seattle",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-09",
+    "season_end": "2027-01-09",
+    "days": "Saturday",
+    "horizon_days": 60,
+    "blurb": "Bring a book you enjoyed to trade with other readers. Reserve a free spot through Gals That Brunch. The organizer lists an 11 am start and gives no end time.",
+    "sites": [
+      {
+        "name": "Jewel Box Cafe",
+        "address": "321 NE Thornton Pl",
+        "city": "Seattle",
+        "region": "WA",
+        "postal_code": "98125",
+        "country": "US",
+        "lat": 47.702358313595,
+        "lon": -122.325578019497,
+        "coords_exact": true,
+        "start": "11:00"
+      }
+    ],
+    "_note": "Organizer lists $0 and 11 am on January 9 with limited reservations and no end time. Census address match confirmed by https://jewelboxcafe.com/. The photo is a latte from another venue.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Rockville - Trinket Trade (2027-01-10)",
+    "title_prefix": "Trinket Trade",
+    "category": "community",
+    "categories": [
+      "market"
+    ],
+    "url": "https://visitmontgomery.com/events/trinket-trade/",
+    "timezone": "America/New_York",
+    "season_start": "2027-01-10",
+    "season_end": "2027-01-10",
+    "days": "Sunday",
+    "horizon_days": 60,
+    "blurb": "Bring duplicate blind-box figures or other small collectibles to trade with neighbors. All ages welcome. No sales.",
+    "sites": [
+      {
+        "name": "Clear Skies Meadery",
+        "address": "15201 Display Ct",
+        "city": "Rockville",
+        "region": "MD",
+        "postal_code": "20850",
+        "country": "US",
+        "lat": 39.104458,
+        "lon": -77.14688,
+        "coords_exact": true,
+        "start": "12:00",
+        "end": "14:00"
+      }
+    ],
+    "_note": "Date, address and time confirmed by the county tourism calendar and its January 10 flyer. No admission price given. The city map and county license DBW986418 confirm the existing venue pin. See https://explorerockville.org/places/clear-skies-meadery/. No artwork licensed for commercial reuse."
+  },
+  {
+    "name": "Seattle - Jigsaw Puzzle Swap (2027-01-17)",
+    "title_prefix": "Jigsaw Puzzle Swap",
+    "category": "community",
+    "categories": [
+      "market"
+    ],
+    "url": "https://www.ravennarefills.com/event-details/ravenna-refills-puzzle-swap-2027-01-17-12-00",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-17",
+    "season_end": "2027-01-17",
+    "days": "Sunday",
+    "horizon_days": 60,
+    "blurb": "Bring one or two complete jigsaw puzzles for adults. Trade them or leave them for another puzzler. Admission is free.",
+    "sites": [
+      {
+        "name": "Ravenna Refills",
+        "address": "6505 16th Ave NE",
+        "city": "Seattle",
+        "region": "WA",
+        "postal_code": "98115",
+        "country": "US",
+        "lat": 47.675860359571,
+        "lon": -122.310945697953,
+        "coords_exact": true,
+        "start": "12:00",
+        "end": "14:00"
+      }
+    ],
+    "_note": "The January 17 calendar entry at https://www.greaterseattleonthecheap.com/events/view-all/6/ and the shop both list noon to 2 pm. Census address match. No organizer images or text reused.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Falls Church - Community Mending Circle (winter 2027)",
+    "title_prefix": "Community Mending Circle",
+    "category": "community",
+    "categories": [
+      "arts",
+      "learning"
+    ],
+    "url": "https://www.communitymendingcircle.org/",
+    "timezone": "America/New_York",
+    "season_start": "2027-01-19",
+    "season_end": "2027-03-16",
+    "days": "Tuesday",
+    "horizon_days": 84,
+    "blurb": "Bring a garment or textile to mend and any special supplies you need. Work on your own project alongside other menders. Basic sewing supplies are available. Adults and youth ages 10 and up with an adult are welcome. Please avoid scented products.",
+    "sites": [
+      {
+        "name": "Mary Riley Styles Public Library",
+        "address": "120 N. Virginia Ave",
+        "city": "Falls Church",
+        "region": "VA",
+        "postal_code": "22046",
+        "country": "US",
+        "lat": 38.8858606,
+        "lon": -77.1746367,
+        "coords_exact": true,
+        "start": "18:00",
+        "end": "19:30",
+        "_coords": "https://www.openstreetmap.org/way/203159048",
+        "season_start": "2027-01-19",
+        "season_end": "2027-01-19"
+      },
+      {
+        "name": "Mary Riley Styles Public Library",
+        "address": "120 N. Virginia Ave",
+        "city": "Falls Church",
+        "region": "VA",
+        "postal_code": "22046",
+        "country": "US",
+        "lat": 38.8858606,
+        "lon": -77.1746367,
+        "coords_exact": true,
+        "start": "18:00",
+        "end": "19:30",
+        "_coords": "https://www.openstreetmap.org/way/203159048",
+        "season_start": "2027-02-16",
+        "season_end": "2027-02-16"
+      },
+      {
+        "name": "Mary Riley Styles Public Library",
+        "address": "120 N. Virginia Ave",
+        "city": "Falls Church",
+        "region": "VA",
+        "postal_code": "22046",
+        "country": "US",
+        "lat": 38.8858606,
+        "lon": -77.1746367,
+        "coords_exact": true,
+        "start": "18:00",
+        "end": "19:30",
+        "_coords": "https://www.openstreetmap.org/way/203159048",
+        "season_start": "2027-03-16",
+        "season_end": "2027-03-16"
+      }
+    ],
+    "_note": "Organizer confirms three library reservations, each Tuesday from 6 to 7:30 pm. Do not project other meetings from the general pattern. Admission unspecified. Same building as the Falls Church civic feed, within 4 m of OSM way 203159048."
+  },
+  {
+    "name": "Seattle - Ballard Menders (January 6 and 13, 2027)",
+    "title_prefix": "Ballard Menders Free Sewing Repairs",
+    "category": "community",
+    "categories": [
+      "learning"
+    ],
+    "url": "https://www.sustainableballard.org/ballard-menders/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-06",
+    "season_end": "2027-01-13",
+    "days": "Wednesday",
+    "horizon_days": 30,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Drop in for help repairing a torn garment, hem or bag. Volunteers provide basic materials and can show you how to mend it. Up to two items per week and four per month. No tailoring or large projects.",
+    "sites": [
+      {
+        "name": "St. Paul’s United Church of Christ",
+        "address": "6512 12th Ave NW",
+        "city": "Seattle",
+        "region": "WA",
+        "postal_code": "98117",
+        "country": "US",
+        "lat": 47.676159093405,
+        "lon": -122.371862084459,
+        "coords_exact": true,
+        "start": "18:00",
+        "end": "20:00"
+      }
+    ],
+    "_note": "The December 7 notice at https://www.sustainableballard.org/menders-needed/ names the two January Wednesday evenings. The project page confirms free repairs. Church address from https://stpucc.org/ with Census match. Do not extend to unconfirmed dates."
+  },
+  {
+    "name": "Seattle - Kubota Garden public tour (2027-01-23)",
+    "title_prefix": "Guided Garden Walk",
+    "category": "outdoors",
+    "categories": [
+      "learning",
+      "community"
+    ],
+    "url": "https://www.kubotagarden.org/event-details/public-tour-january-2027-01-23-10-00",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-23",
+    "season_end": "2027-01-23",
+    "days": "Saturday",
+    "horizon_days": 70,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Reserve a free spot with the garden and meet at the entry plaza. The guided walk covers about 1.5 miles of gravel paths with changes in grade. Groups of eight or more should request a private tour.",
+    "sites": [
+      {
+        "name": "Kubota Garden",
+        "address": "9817 55th Ave S",
+        "city": "Seattle",
+        "region": "WA",
+        "postal_code": "98118",
+        "country": "US",
+        "lat": 47.5134676,
+        "lon": -122.2658737,
+        "coords_exact": true,
+        "start": "10:00",
+        "end": "12:00"
+      }
+    ],
+    "_note": "Garden registration page confirms the location, hours and 40-person capacity. Donations optional. The regional calendar also lists this date. Use the direct booking link only."
+  },
+  {
+    "name": "Seattle - Kubota Garden public tour (2027-02-27)",
+    "title_prefix": "Guided Garden Walk",
+    "category": "outdoors",
+    "categories": [
+      "learning",
+      "community"
+    ],
+    "url": "https://www.kubotagarden.org/event-details/public-tour-february-2027-02-27-10-00",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-02-27",
+    "season_end": "2027-02-27",
+    "days": "Saturday",
+    "horizon_days": 70,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Reserve a free spot with the garden and meet at the entry plaza. The guided walk covers about 1.5 miles of gravel paths with changes in grade. Groups of eight or more should request a private tour.",
+    "sites": [
+      {
+        "name": "Kubota Garden",
+        "address": "9817 55th Ave S",
+        "city": "Seattle",
+        "region": "WA",
+        "postal_code": "98118",
+        "country": "US",
+        "lat": 47.5134676,
+        "lon": -122.2658737,
+        "coords_exact": true,
+        "start": "10:00",
+        "end": "12:00"
+      }
+    ],
+    "_note": "Garden registration page confirms the location, hours and 40-person capacity. Donations optional. The regional calendar also lists this date. Use the direct booking link only."
   }
 ]

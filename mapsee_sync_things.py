@@ -393,7 +393,33 @@ def ids(keys):
     return "in.(" + ",".join(keys) + ")"
 
 
-def reconcile(source, evidence, now, apply=False, db=rest):
+STATE_COLUMNS = "id,status,hidden_at,expires_at,source_checked_at"
+LISTING_COLUMNS = STATE_COLUMNS + ",kind,price_cents,currency,title,category,condition,description,place_name,lat,lon"
+
+
+def _park_snapshot(pickups, db):
+    """Share one read of verified park pickups. Writes remain scoped to each notice."""
+    if len(pickups) < 2:
+        return {}
+    expected = {uid: src["source_url"] for src, _, items in pickups for uid in items}
+    if len(expected) > 40 or len(expected) != sum(len(items) for _, _, items in pickups):
+        return {}
+    name = pickups[0][0]["source_name"]
+    if any(src["source_name"] != name for src, _, _ in pickups):
+        return {}
+    try:
+        rows = db("GET", dict(owner_id="is.null", source_name="eq." + name,
+                              source_license_url="eq." + PARK_POLICY, id=ids(expected),
+                              select=LISTING_COLUMNS + ",source_url"))
+        return {row["id"]: row for row in rows
+                if row["source_url"] == expected[row["id"]]}
+    except Exception as exc:
+        # A failed batch or a missing ID still gets the usual per-source read.
+        print("Things park snapshot unavailable, reading individually", type(exc).__name__)
+        return {}
+
+
+def reconcile(source, evidence, now, apply=False, db=rest, *, snapshot=None):
     """Only mutate this edition's imported IDs. Never unhide or reopen a closed row."""
     rows = records(source)
     states = {}
@@ -419,10 +445,11 @@ def reconcile(source, evidence, now, apply=False, db=rest):
     origin = {k: source[k] for k in ("source_url", "source_name", "source_license_url")}
     scope = {k: "eq." + value for k, value in origin.items()}
     scope["owner_id"] = "is.null"
-    columns = "id,status,hidden_at,expires_at,source_checked_at"
-    if evidence == "verified":
-        columns += ",kind,price_cents,currency,title,category,condition,description,place_name,lat,lon"
-    old = {r["id"]: r for r in db("GET", dict(scope, id=ids(rows), select=columns))}
+    if snapshot and evidence == "verified" and rows.keys() <= snapshot.keys():
+        old = snapshot
+    else:
+        columns = LISTING_COLUMNS if evidence == "verified" else STATE_COLUMNS
+        old = {r["id"]: r for r in db("GET", dict(scope, id=ids(rows), select=columns))}
     stamp = now.isoformat()
     renewal = dict(source_checked_at=stamp, updated_at=stamp, expires_at=until.isoformat())
     add, close, hold, renew, edits = [], [], [], [], []
@@ -471,13 +498,14 @@ def sync(sources, apply=False, publisher=None, db=rest, now=None):
     reader = publisher or Publisher()
     failures = 0
     checked = {}
+    pickups = []
     for source in sources:
         check_at = now or datetime.now(timezone.utc)
         if not instant(source["application_start"]) <= check_at < instant(source["expires_at"]):
             continue  # the public queries already enforce expires_at, even offline
         label = source["source_url"] + " " + source["edition"]
         try:
-            records(source)
+            items = records(source)
             try:
                 evidence = reader.probe(source["documents"], checked)
             except Exception as exc:
@@ -492,11 +520,25 @@ def sync(sources, apply=False, publisher=None, db=rest, now=None):
                         print("::warning::Things offers changed", label)
                 elif evidence != "verified":
                     print("::warning::Things source needs review", label, evidence)
+            # Never delay a withdrawal, a hold or a reviewed sale for a batch.
+            if (evidence == "verified" and source["source_url"] in PARK_PICKUPS
+                    and all(items.values())):
+                pickups.append((source, check_at, tuple(items)))
+                continue
             counts = reconcile(source, evidence, check_at, apply, db)
             verdict = "offers" if isinstance(evidence, dict) else evidence
             print("Things", "apply" if apply else "dry-run", label, verdict, counts)
         except Exception as exc:
             # Isolate publishers. Never print a response body, authorization or full request.
+            print("::warning::Things check failed", label, type(exc).__name__, getattr(exc, "code", ""))
+            failures += 1
+    snapshot = _park_snapshot(pickups, db)
+    for source, check_at, _ in pickups:
+        label = source["source_url"] + " " + source["edition"]
+        try:
+            counts = reconcile(source, "verified", check_at, apply, db, snapshot=snapshot)
+            print("Things", "apply" if apply else "dry-run", label, "verified", counts)
+        except Exception as exc:
             print("::warning::Things check failed", label, type(exc).__name__, getattr(exc, "code", ""))
             failures += 1
     print("Publisher requests", reader.requests, "304s", reader.unchanged, "body bytes", reader.bytes)

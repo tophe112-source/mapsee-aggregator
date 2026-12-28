@@ -52,6 +52,9 @@ Config per source (JSON list):
     location_overrides optional [{location, venue, uid?}]. Match LOCATION
                      exactly and, if configured, the nonempty VEVENT UID.
                      Keep the original LOCATION in the event fingerprint.
+    reviewed_events  optional UID allowlist for regional calendars. Require
+                     the reviewed title, LOCATION and street in DESCRIPTION.
+                     Use the reviewed public summary instead of contact details.
     url_venues       optional [{pattern, venue}]: a VEVENT that carries neither
                      LOCATION nor GEO, whose URL matches `pattern` (a regex,
                      searched in the absolute URL), is pinned to that `venue`
@@ -1074,14 +1077,31 @@ def _set_hours(event, day, tzid, opening, closing):
 
 
 def _apply_drop_in_hours(event: NormalizedEvent, rule: Dict[str, Any]) -> None:
-    """A one-day LibCal entry can mean 'during branch hours'. Never invent a date."""
+    """Use verified branch hours for a listed all-day activity, never a timed one."""
+    if event.venue_name != rule["location"] or event.name not in rule["titles"]:
+        return
     day = event.start_local or ""
-    if (event.venue_name != rule["location"] or event.name not in rule["titles"]
-            or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day) or day > rule["through"]):
+    if rule.get("midnight_to_2359"):
+        # Communico exports "All Day" as two UTC instants. Compare both in
+        # branch time, including after a DST change, before narrowing hours.
+        if not (ZoneInfo and event.start_utc and event.end_utc):
+            return
+        try:
+            zone = ZoneInfo(rule["tzid"])
+            start, end = (datetime.fromisoformat(t.replace("Z", "+00:00")).astimezone(zone)
+                          for t in (event.start_utc, event.end_utc))
+        except (KeyError, ValueError):
+            return
+        if (start != start.replace(hour=0, minute=0, second=0, microsecond=0)
+                or end != start.replace(hour=23, minute=59)):
+            return
+        day = start.date().isoformat()
+    elif (not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day)
+          or event.end_local != (datetime.fromisoformat(day) + timedelta(days=1)).date().isoformat()):
+        return
+    if day > rule["through"]:
         return
     date = datetime.fromisoformat(day)
-    if event.end_local != (date + timedelta(days=1)).date().isoformat():
-        return
     hours = rule.get("exceptions", {}).get(day, rule["week"][date.weekday()])
     if not hours or not _set_hours(event, day, rule["tzid"], *hours):
         return
@@ -1531,6 +1551,22 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
         had_source_location = bool(loc)
         uid = (ev.get("UID", ("", {}))[0] or "").strip()
         venue = _location_override(src, loc, uid)
+        reviewed = None
+        if "reviewed_events" in src:
+            # The Miller Library feed uses a whole region as LOCATION, even
+            # across cities. Never geocode it or assign a calendar-wide pin.
+            reviewed = src["reviewed_events"].get(uid)
+            if (not uid or not reviewed or loc != reviewed["location"]
+                    or (named_notice or title) != reviewed["title"]
+                    or not _venue_pin(reviewed["venue"])):
+                skipped_title += 1
+                continue
+            if not (is_cancelled or named_notice):
+                address = reviewed["address_match"]
+                if not address or address not in _unescape(ev.get("DESCRIPTION", ("", {}))[0]):
+                    print(f"::warning::[ics] {src['name']}: check the meeting point for {uid}")
+                    continue
+            venue = reviewed["venue"]
         link = (venue or {}).get("event_link")
         geo = _geo_point(ev)
         # Before GEO, as an exact override is: the venue pin is a checked
@@ -1641,8 +1677,12 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
         )
         nev.fingerprint = make_fingerprint(title, date_key, fingerprint_loc)
         if not is_cancelled and src.get("free_programs"):
-            at_branch = bool(had_source_location and venue and venue == src.get("venue"))
+            at_branch = bool(had_source_location and venue and (reviewed or venue == src.get("venue")))
             _program_admission(nev, src["free_programs"], at_branch)
+        if reviewed:
+            nev.description = reviewed["blurb"]
+            if reviewed.get("poster_date") == date_key:
+                nev.poster_image_url = reviewed.get("poster_image_url")
         if not is_cancelled and src.get("date_only_details"):
             _apply_date_only_details(nev, src["date_only_details"])
         if not is_cancelled and src.get("drop_in_hours"):

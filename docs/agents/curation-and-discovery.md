@@ -1,5 +1,24 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Plant exchanges and library swaps (December 28, 2026).** One 106-entry
+  Miller Library export gave 4 swaps and a guided walk. Its LOCATION is
+  regional. Require the UID, title, region and street before pinning a
+  reviewed listing. Use public summaries because the descriptions include
+  personal contacts. The Rainier Beach exchange already had 1 live row.
+  Dolley Madison Library gave 34 dates from 302 entries. The two feeds
+  and curated programs added 57 dates, 46 confirmed free. All 57 appeared
+  once across 18 Nearby checks and replay wrote 0. Takoma Park's 12 puzzle
+  swaps span 00:00–23:59 local in Communico. Limit that one title at that
+  branch to Tuesday hours, 09:00–20:00. Preserve genuinely timed revisions.
+
+- **Park pickup checks (December 28, 2026).** Comparing the same 11
+  published notices, a scoped Supabase read took 1 GET and 2,756 compressed
+  response bytes versus 10 GETs and 5,456 bytes. Results and plans matched.
+  Recheck missing IDs and mismatched source URLs individually. Keep
+  per-source write guards and handle closures before batching. Separate
+  queries confirmed all 52 offers that reached their published deadlines
+  were absent from search and detail.
+
 - **Seattle and DC swaps and repair (December 27, 2026).** One Herndon
   Fortnightly Library export supplied 75 public dates from 500 entries.
   Match the local date before treating a dated FCPL class cancellation

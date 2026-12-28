@@ -573,6 +573,57 @@ class ThingsTest(unittest.TestCase):
                 if status == "verified":
                     self.assertCountEqual(urls, {d["url"] for docs in groups for d in docs})
 
+    def test_verified_parks_share_only_the_read(self):
+        parks = [s for s in ROUNDS if s["source_url"] in things.PARK_PICKUPS]
+        by_url = {"eq." + s["source_url"]: s for s in parks}
+        now = max(things.instant(s["application_start"]) for s in parks)
+        for self.source in parks:
+            self.run_check(now=now)
+        reader = things.Publisher()
+        reader.probe = Mock(return_value="verified")
+        mode = "full"
+        sold, hidden, newer = list(self.rows.values())[:3]
+        sold["status"] = "sold"
+        hidden["hidden_at"] = now.isoformat()
+        later = now + timedelta(hours=26)
+        newer["source_checked_at"] = (later + timedelta(hours=1)).isoformat()
+        protected = copy.deepcopy([sold, hidden, newer])
+
+        def db(method, filters, data=None):
+            if method == "GET" and "source_url" not in filters:
+                self.calls.append("batch")
+                self.assertEqual(filters["owner_id"], "is.null")
+                self.assertEqual(filters["source_license_url"], "eq." + things.PARK_POLICY)
+                self.assertEqual(filters["source_name"], "eq." + parks[0]["source_name"])
+                self.assertEqual(filters["id"], things.ids(self.rows))
+                if mode == "offline":
+                    raise TimeoutError()
+                result = [{k: row[k] for k in filters["select"].split(",")} for row in self.rows.values()]
+                if mode == "partial":
+                    result[0]["source_url"] = parks[-1]["source_url"]
+                    result.pop()
+                return result
+            self.source = by_url[filters["source_url"]]
+            return self.db(method, filters, data)
+
+        for mode, reread in (("full", 0), ("partial", 2), ("offline", len(parks))):
+            self.calls.clear()
+            self.assertEqual(things.sync(parks, True, reader, db, later), 0)
+            self.assertEqual(self.calls.count("batch"), 1)
+            self.assertEqual(self.calls.count("GET"), reread)
+            self.assertEqual([sold, hidden, newer], protected)
+            if mode == "full":
+                self.assertTrue(self.calls.count("PATCH"))
+                self.assertTrue(all(r["source_checked_at"] == later.isoformat()
+                                    for r in list(self.rows.values())[3:]))
+            else:
+                self.assertNotIn("PATCH", self.calls)
+            self.assertNotIn("POST", self.calls)
+        reader.probe.return_value = "deferred"
+        self.calls.clear()
+        self.assertEqual(things.sync(parks, True, reader, db, later), 0)
+        self.assertEqual(self.calls, [])
+
     def test_all_public_pickups_fit_the_database_grid(self):
         for src in ROUNDS:
             things.records(src)

@@ -1,6 +1,7 @@
 """Source-specific ICS location and timezone corrections."""
 import json
 import tempfile
+from types import SimpleNamespace
 from pathlib import Path
 from datetime import datetime, timezone
 from unittest.mock import patch
@@ -422,5 +423,57 @@ with tempfile.TemporaryDirectory() as folder, patch.object(ICS, "datetime", Wint
             assert not actual.records and fingerprint in actual.tombstones
         else:
             assert list(actual.records) == [fingerprint] and not actual.tombstones
+
+takoma = next(s["drop_in_hours"] for s in config if "Takoma Park (Washington, DC)" in s["name"])
+
+
+def puzzle(start, end, title="A Puzzling Swap!", location="Takoma Park Neighborhood Library -"):
+    row = SimpleNamespace(name=title, venue_name=location, start_local=start, end_local=end,
+                          start_utc=start, end_utc=end)
+    ICS._apply_drop_in_hours(row, takoma)
+    return row.start_utc, row.end_utc
+
+
+jan = ("2027-01-05T05:00:00Z", "2027-01-06T04:59:00Z")
+assert puzzle(*jan) == ("2027-01-05T14:00:00Z", "2027-01-06T01:00:00Z")
+assert puzzle("2027-04-06T04:00:00Z", "2027-04-07T03:59:00Z") == (
+    "2027-04-06T13:00:00Z", "2027-04-07T00:00:00Z")
+assert puzzle(*jan, title="Another swap") == puzzle(*jan, location="Other branch") == jan
+for other in (("2027-01-05T15:00:00Z", jan[1]), (jan[0], "2027-01-07T04:59:00Z"),
+              (jan[0], None), ("2027-01-06T05:00:00Z", "2027-01-07T04:59:00Z"),
+              ("2028-01-04T05:00:00Z", "2028-01-05T04:59:00Z")):
+    assert puzzle(*other) == other
+
+# A regional "In-Person" label alone is not a mappable venue. Avoid leaking
+# the calendar's contact block when using its reviewed public meeting point.
+miller = next(s for s in config if "millerlibrary.libcal.com" in s["url"])
+
+
+def swap(uid="LibCal-21891-18187906", title="Kent Seed Swap & Garden Social",
+         day="20270130", location="In-Person, Western Washington",
+         desc="Free. Seed swap. helper@example.org. Held at the garden, 5311 S 237th Pl, Kent, WA.",
+         cancelled=False):
+    body = "\n".join(("BEGIN:VCALENDAR", "BEGIN:VEVENT", "UID:" + uid, "SUMMARY:" + title,
+                      "LOCATION:" + location, "DESCRIPTION:" + desc, "DTSTART:" + day + "T180000Z",
+                      "DTEND:" + day + "T210000Z", "STATUS:" + ("CANCELLED" if cancelled else "CONFIRMED"),
+                      "END:VEVENT", "END:VCALENDAR", ""))
+    store = Store()
+    store.cancel = lambda event, reason: store.rows.append(event) or "cancelled"
+    with patch.object(ICS, "_fetch_ics", return_value=(body, "200")), \
+         patch.object(ICS, "datetime", WinterClock), \
+         patch.object(ICS, "make_location_geocoder") as geocoder:
+        ICS.ingest_ics(store, None, miller)
+        geocoder.return_value.assert_not_called()
+    return store.rows
+
+
+kent, = swap()
+assert kent.coords_exact and kent.city == "Kent" and "@" not in kent.description
+assert kent.source_details == {"free": True} and kent.poster_image_url
+assert not swap(uid="another-id") and not swap(location="In-Person, Oregon")
+assert not swap(title="Different event") and not swap(desc="Moved to a new venue.")
+assert not swap(day="20270131")[0].poster_image_url
+assert not swap(desc="$5. Held at 5311 S 237th Pl, Kent, WA.")[0].source_details
+assert swap(desc="", cancelled=True)[0].fingerprint == kent.fingerprint
 
 print("ICS source overrides passed")
