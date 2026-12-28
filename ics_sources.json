@@ -82750,5 +82750,111 @@
       "Artist Playground": "Kids 6-12 with an adult",
       "Maker Monday: Lego Club": "Ages 5-12 with an adult"
     }
+  },
+  {
+    "name": "Belen — Adult Programming - Belen Public Library",
+    "category": "learning",
+    "url": "https://www.belen-nm.gov/common/modules/iCalendar/iCalendar.aspx?catID=30&feed=calendar",
+    "geocode_suffix": ", Belen, New Mexico",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Adult Programming - Belen Public Library]",
+    "_metro": "Belen, New Mexico",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Belen — Belen Public Library",
+    "category": "learning",
+    "url": "https://www.belen-nm.gov/common/modules/iCalendar/iCalendar.aspx?catID=24&feed=calendar",
+    "geocode_suffix": ", Belen, New Mexico",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Belen Public Library]",
+    "_metro": "Belen, New Mexico",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Belen — Main Calendar",
+    "category": "community",
+    "url": "https://www.belen-nm.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+    "geocode_suffix": ", Belen, New Mexico",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Main Calendar]",
+    "_metro": "Belen, New Mexico",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Belen — Teen Library",
+    "category": "kids",
+    "url": "https://www.belen-nm.gov/common/modules/iCalendar/iCalendar.aspx?catID=27&feed=calendar",
+    "geocode_suffix": ", Belen, New Mexico",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Teen Library]",
+    "_metro": "Belen, New Mexico",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Belen — Children's Library",
+    "category": "kids",
+    "url": "https://www.belen-nm.gov/common/modules/iCalendar/iCalendar.aspx?catID=26&feed=calendar",
+    "geocode_suffix": ", Belen, New Mexico",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Children's Library]",
+    "_metro": "Belen, New Mexico",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Newberry — Newberry Library Branch",
+    "category": "learning",
+    "url": "https://www.newberryfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=35&feed=calendar",
+    "geocode_suffix": ", Newberry, Florida",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Newberry Library Branch]",
+    "_metro": "Newberry, Florida",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Newberry — Community Events",
+    "category": "community",
+    "url": "https://www.newberryfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=22&feed=calendar",
+    "geocode_suffix": ", Newberry, Florida",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Community Events]",
+    "_metro": "Newberry, Florida",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Departamento Artístico Cultural",
+    "category": "arts",
+    "_found": "osm:arts_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/hilton.fernando%40ufsc.br/public/basic.ics",
+    "geocode_suffix": ", Florianópolis, Brazil",
+    "limit": 300,
+    "_metro": "Florianópolis, Brazil"
+  },
+  {
+    "name": "Remonstrantse kerk",
+    "category": "community",
+    "_found": "osm:place_of_worship -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/ufhep0runh5l3l8lu052pfujts%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Bussum",
+    "limit": 300,
+    "_metro": "Amsterdam, Netherlands"
+  },
+  {
+    "name": "De Argonauten",
+    "category": "community",
+    "_found": "osm:community_centre -> ics",
+    "url": "https://calendar.google.com/calendar/ical/mdv8thr283ensn7epfb140li2s%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Hilversum",
+    "limit": 300,
+    "venue": {
+      "name": "De Argonauten",
+      "city": "Hilversum",
+      "postal_code": "1213SE",
+      "lat": 52.2062635,
+      "lon": 5.1728642,
+      "street_hint": "278 Eikbosserweg",
+      "pin_unnamed": false
+    },
+    "_metro": "Amsterdam, Netherlands"
   }
 ]

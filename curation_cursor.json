@@ -1,13 +1,13 @@
 {
  "civic": {
-  "country": "GB",
+  "country": "CA",
   "offset": 2140,
   "offsets": {
    "AE": 13,
    "AT": 480,
    "AU": 0,
    "BE": 436,
-   "CA": 249,
+   "CA": 0,
    "CH": 800,
    "DE": 307,
    "DK": 120,
@@ -29,7 +29,7 @@
    "PT": 480,
    "SE": 240,
    "SI": 292,
-   "US": 2795,
+   "US": 2806,
    "ZA": 400
   },
   "visited": [
@@ -248,8 +248,8 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 79,
-  "metro_key": "BR:Porto Alegre",
+  "metro": 119,
+  "metro_key": "DE:Frankfurt",
   "stuck": {}
  },
  "osm|community_centre,library": {
@@ -264,21 +264,21 @@
  },
  "socrata": {
   "art events": 0,
-  "community events": 0,
-  "events": 500,
+  "community events": 100,
+  "events": 600,
   "farmers markets": 0,
   "festivals": 0,
   "fitness classes": 0,
   "library events": 0,
-  "library programs": 100,
-  "parks events": 0,
+  "library programs": 200,
+  "parks events": 100,
   "races permits": 0,
   "recreation classes": 0,
-  "recreation programs": 100,
+  "recreation programs": 200,
   "road races": 0,
-  "special events": 100,
-  "volunteer": 0,
-  "wellness programs": 100,
-  "youth programs": 100
+  "special events": 200,
+  "volunteer": 100,
+  "wellness programs": 200,
+  "youth programs": 200
  }
 }

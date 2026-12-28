@@ -43768,6 +43768,62 @@
         ]
       },
       "_metro": "Fortaleza, Brazil"
+    },
+    {
+      "name": "Urbs Indis Library and Garden",
+      "category": "learning",
+      "_found": "osm:library -> wix",
+      "listing": [
+        "https://www.urbsindis.com/events"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Urbs Indis Library and Garden",
+        "lat": 12.9775166,
+        "lon": 77.6592194
+      },
+      "_metro": "Bengaluru, India"
+    },
+    {
+      "name": "Dorpshuis Vogelenzang",
+      "category": "community",
+      "_found": "osm:community_centre -> wix+jsonld-event",
+      "listing": [
+        "https://www.dorpshuisvogelenzang.nl/"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Dorpshuis Vogelenzang",
+        "city": "Vogelenzang",
+        "postal_code": "2114ER",
+        "lat": 52.3171758,
+        "lon": 4.5710962,
+        "street_hint": "2a Henk Lensenlaan"
+      },
+      "_metro": "Amsterdam, Netherlands"
+    },
+    {
+      "name": "AKV Soesterkwartier",
+      "category": "community",
+      "_found": "osm:community_centre -> modern-events+jsonld-event",
+      "listing": [
+        "https://www.akvsoesterkwartier.nl/events/"
+      ],
+      "link_pattern": "https://www\\.akvsoesterkwartier\\.nl/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "AKV Soesterkwartier",
+        "city": "Amersfoort",
+        "postal_code": "3812EV",
+        "lat": 52.1636397,
+        "lon": 5.3634225,
+        "street_hint": "121 Dollardstraat"
+      },
+      "_metro": "Utrecht, Netherlands"
     }
   ],
   "_not_included": {

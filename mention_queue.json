@@ -2513,51 +2513,6 @@
       "times_seen": 2,
       "venue": null
     },
-    "one health festival": {
-      "dates": [
-        "2026-11-20",
-        "2026-11-20/2026-11-27"
-      ],
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-08",
-      "name": "One Health Festival",
-      "ref_keys": [
-        "399180e1707e",
-        "434bad2ec0dd",
-        "539a88e372e4",
-        "7bbb761a3472"
-      ],
-      "referrers": [
-        {
-          "source": "ics:trinity-college-dublin-events-(dublin,-ireland)",
-          "start": "2026-11-20",
-          "title": "Climate Change is a Health Emergency: A Call for Ireland to Act!",
-          "url": "https://www.eventbrite.ie/e/climate-change-is-a-health-emergency-a-call-for-ireland-to-act-tickets-1995909097840?aff=oddtdtcreator&_gl=1*lg18xb*_up*MQ..*_ga*MjA2MTMyMjY0MC4xNzkxNTQ4NTcw*_ga_TQVES5V6SH*czE3OTE1NDg1NjgkbzEkZzEkdDE3OTE1NDg3ODQkajYwJGwwJGgw"
-        },
-        {
-          "source": "ics:trinity-college-dublin-events-(dublin,-ireland)",
-          "start": "2026-11-24",
-          "title": "People’s Emergency Briefing – Documentary Screening and Group Discussion",
-          "url": "https://www.eventbrite.com/e/peoples-emergency-briefing-documentary-screening-and-group-discussion-tickets-2002788380961"
-        },
-        {
-          "source": "ics:trinity-college-dublin-events-(dublin,-ireland)",
-          "start": "2026-11-25",
-          "title": "Social Science’s Role within One Health",
-          "url": "https://www.eventbrite.com/e/social-sciences-role-land-food-and-health-interdisciplinary-workshop-tickets-2004234172362"
-        },
-        {
-          "source": "ics:trinity-college-dublin-events-(dublin,-ireland)",
-          "start": "2026-11-26",
-          "title": "Celebrating the Connection Between Botany and Medicine",
-          "url": "https://www.eventbrite.com/e/celebrating-the-connection-between-botany-and-medicine-tickets-2004131843293?aff=oddtdtcreator"
-        }
-      ],
-      "sample": "It launches the inaugural One Health Festival running from 20th November to 27th November 2026, an initiative of the All-Ireland One Health Collaborative Network. It is funded by Trinity School of Medicine, Healthy Trinity within Trinity Sustainability and supported by Wellcome Trust [336423/Z/25/Z]",
-      "state": "pending",
-      "times_seen": 4,
-      "venue": null
-    },
     "oregon contemporary artists' biennial": {
       "dates": [],
       "first_seen": "2026-11-09",

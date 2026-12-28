@@ -51998,6 +51998,74 @@
         "lon": 11.333246
       },
       "_metro": "Florence, Italy"
+    },
+    {
+      "name": "Dordtse Reddingsbrigade",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe+jsonld-event+ics",
+      "base_url": "https://rbdordrecht.nl",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Dordtse Reddingsbrigade",
+        "city": "Dordrecht",
+        "postal_code": "3318AX",
+        "lat": 51.7935134,
+        "lon": 4.6779743,
+        "street_hint": "18 Fanny Blankers-Koenweg"
+      },
+      "_metro": "Rotterdam, Netherlands"
+    },
+    {
+      "name": "Stichting Goud",
+      "category": "community",
+      "_found": "osm:social_facility -> tribe+jsonld-event+ics",
+      "base_url": "https://stichtinggoud.nl",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Stichting Goud",
+        "address": "227 Oudegracht",
+        "city": "Utrecht",
+        "postal_code": "3511NJ",
+        "lat": 52.0876976,
+        "lon": 5.1215299
+      },
+      "_metro": "Utrecht, Netherlands"
+    },
+    {
+      "name": "Astylos",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe+jsonld-event+ics",
+      "base_url": "https://www.astylos.nl",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Astylos",
+        "city": "Tiel",
+        "postal_code": "4003AL",
+        "lat": 51.8958624,
+        "lon": 5.4321877,
+        "street_hint": "10 Predikbroedersweg"
+      },
+      "_metro": "Utrecht, Netherlands"
+    },
+    {
+      "name": "Pop Up Club Neuenhagen",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe+jsonld-event+ics",
+      "base_url": "https://popup-club.org",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Pop Up Club Neuenhagen",
+        "city": "Neuenhagen bei Berlin",
+        "postal_code": "15366",
+        "lat": 52.5214693,
+        "lon": 13.6747041,
+        "street_hint": "108 Rudolf-Breitscheid-Allee"
+      },
+      "_metro": "Berlin, Germany"
     }
   ],
   "_not_included": {
