@@ -1408,6 +1408,86 @@
         "category": "general",
         "price_cents": 0,
         "details": "The ranger desk issues free passes to eligible U.S. service members and dependents, veterans, Gold Star families, and U.S. citizens or permanent residents with a qualifying permanent disability. Bring proof of eligibility to the desk. For the fourth-grade pass, bring the child and a printed Every Kid Outdoors voucher. Eligible 10-year-old homeschoolers can also participate. Other passes may cost money."
+      },
+      {
+        "id": "seattle-guides",
+        "title": "Free printed information on Washington public lands",
+        "category": "general",
+        "price_cents": 0,
+        "details": "Ask at the ranger desk inside the Seattle REI flagship for free printed information about visiting Washington public lands. Selection varies. The desk is normally staffed Wednesday through Sunday, 10 am to 6 pm Pacific."
+      }
+    ]
+  },
+  {
+    "source_name": "National Park Service",
+    "source_url": "https://www.nps.gov/wotr/learn/kidsyouth/junior-ranger.htm",
+    "source_license_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+    "edition": "junior-ranger",
+    "currency": "USD",
+    "application_start": "2026-12-29T17:00:00Z",
+    "expires_at": "2027-01-31T23:59:00-05:00",
+    "lat": 38.937,
+    "lon": -77.266,
+    "address": "Wolf Trap Ranger Station, 1551 Trap Road, Vienna, VA",
+    "notes": "Free year-round pickup. Station hours and staffing vary. Check availability before you go.\nSource — National Park Service. Summarized by Mapsee.",
+    "documents": [
+      {
+        "url": "https://www.nps.gov/wotr/learn/kidsyouth/junior-ranger.htm",
+        "sha256": "abf1cccf1bef3841ffd0f38fdbe5faa5cf25270e2d8f0ec07ba252be7d22b225",
+        "notice_sha256": "a642aef8cdb6083ada47e5293768d8d4b49154c6e97f152a37fdfc5118f317c7"
+      },
+      {
+        "url": "https://www.nps.gov/wotr/planyourvisit/fees.htm",
+        "sha256": "69ce2010cbcc604f9a0e08dc42eb0ed38c7b8e596198fb570fe4e18e064de8ed",
+        "notice_sha256": "76f7ba8391eee62f95194427e17f0e06e4d1bf5d830517ce26d813217eb95cbf"
+      }
+    ],
+    "items": [
+      {
+        "id": "wotr",
+        "title": "Wolf Trap Junior Ranger activity booklet",
+        "category": "kids",
+        "price_cents": 0,
+        "details": "Ask at the ranger station outside the main gate to the Filene Center. Complete the half of the booklet for your age to earn a patch or badge."
+      }
+    ]
+  },
+  {
+    "source_name": "National Park Service",
+    "source_url": "https://www.nps.gov/gwmp/learn/kidsyouth/beajuniorranger.htm",
+    "source_license_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+    "edition": "junior-ranger",
+    "currency": "USD",
+    "application_start": "2026-12-29T17:00:00Z",
+    "expires_at": "2027-01-31T23:59:00-05:00",
+    "lat": 38.961,
+    "lon": -77.146,
+    "address": "Turkey Run Park, Parkway Headquarters, 700 George Washington Memorial Parkway, McLean, VA",
+    "notes": "Free weekday pickup, 8:15 am–4:15 pm Eastern. Check holiday hours and availability before you go.\nSource — National Park Service. Summarized by Mapsee.",
+    "documents": [
+      {
+        "url": "https://www.nps.gov/gwmp/learn/kidsyouth/beajuniorranger.htm",
+        "sha256": "806de452dc15ed2d5e819ae1a47da51fb142041bceeab796b03a829c97edb9d4",
+        "notice_sha256": "40c414225afaf234cf7b3654146bfb38190078a1a4839f1452e3e3f3efba03da"
+      },
+      {
+        "url": "https://www.nps.gov/gwmp/learn/management/staffandoffices.htm",
+        "sha256": "cb90f62d573a313d0a6e74ff1ed321cc57016664927cb2f693792271dba5abc1",
+        "notice_sha256": "4bc5d76fa8002090193a2268c1fadc59a9416a117a306f102f757bcd5029bde6"
+      },
+      {
+        "url": "https://www.nps.gov/gwmp/planyourvisit/fees.htm",
+        "sha256": "863dc9bc7d27e39ab04b9e152be71b07312dab30260921ac00b28bbfd5d5a39d",
+        "notice_sha256": "db6a4294cf95c88e76e5815bf6d652070e7d5657e1525ac426662f2f40952b0c"
+      }
+    ],
+    "items": [
+      {
+        "id": "gwmp",
+        "title": "George Washington Memorial Parkway Junior Ranger book",
+        "category": "kids",
+        "price_cents": 0,
+        "details": "Ask for the Parkway activity book at the Turkey Run Park headquarters desk. Return completed activities to staff or mail them in to earn a badge and certificate."
       }
     ]
   }

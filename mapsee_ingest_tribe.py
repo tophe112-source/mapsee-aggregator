@@ -775,6 +775,12 @@ def to_event(ev: Dict[str, Any], site: Dict[str, Any]) -> Optional[NormalizedEve
     admission = normalize_admission_facts(
         ev.get("cost"), url=ticket_url, currency_hint=site.get("currency"),
         context=f"{name} {description or ''}")
+    # A zero-dollar reservation is not a zero-dollar sharpening service.
+    # Preserve the publisher's actual prices. An explicit empty update
+    # clears a previous free ticket without claiming paid admission.
+    if (admission and admission.get("free") and site.get("service_fee_pattern")
+            and re.search(site["service_fee_pattern"], description or "", re.I)):
+        admission = {}
     description = admission_description(description, admission)
     nev = NormalizedEvent(
         source="tribe",

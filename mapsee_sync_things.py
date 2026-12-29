@@ -51,14 +51,21 @@ PARK_PICKUPS = {
     PARKS + "klse/planyourvisit/walking-tours.htm": (
         ("klse-map",), PARKS + "thingstodo/trail-to-treasure-walking-tour.htm",
         PARKS + "klse/planyourvisit/fees.htm"),
-    # This desk lists paid passes too. Only the four eligibility-based
-    # free programs are summarized, together in one pickup notice.
-    PARKS + "places/outdoor-recreation-information-center.htm": (("seattle-passes",),),
+    # Printed information is available to all. The four free passes have
+    # eligibility rules and stay in their original separate listing.
+    PARKS + "places/outdoor-recreation-information-center.htm": (
+        ("seattle-passes", "seattle-guides"),),
     PARKS + "thingstodo/junior-ranger-booklet-free.htm": (
         ("gree",), PARKS + "gree/planyourvisit/fees.htm"),
+    PARKS + "wotr/learn/kidsyouth/junior-ranger.htm": (
+        ("wotr",), PARKS + "wotr/planyourvisit/fees.htm"),
     # The booklet belongs to Glen Echo, but its weekday counter is in Virginia.
     PARKS + "glec/learn/kidsyouth/beajuniorranger.htm": (
         ("glec",), PARKS + "gwmp/learn/management/staffandoffices.htm",
+        PARKS + "gwmp/planyourvisit/fees.htm"),
+    # Same desk, different book. Share both office and access checks.
+    PARKS + "gwmp/learn/kidsyouth/beajuniorranger.htm": (
+        ("gwmp",), PARKS + "gwmp/learn/management/staffandoffices.htm",
         PARKS + "gwmp/planyourvisit/fees.htm"),
     CAPITAL_RANGERS: (("fowa",), PARKS + "fowa/planyourvisit/fees.htm"),
     PARKS + "keaq/planyourvisit/ranger-programs.htm": (

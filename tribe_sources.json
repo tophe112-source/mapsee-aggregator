@@ -16163,6 +16163,7 @@
       "base_url": "https://seattlereconomy.org",
       "category": "community",
       "free_only": true,
+      "service_fee_pattern": "\\$[1-9]\\d*(?:\\.\\d{2})?\\s*(?:/|per\\s+)(?:knife|blade|scissors?)\\b",
       "within_days": 90,
       "per_page": 50,
       "max_pages": 3,

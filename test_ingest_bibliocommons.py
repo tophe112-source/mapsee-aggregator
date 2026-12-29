@@ -573,6 +573,18 @@ def run_filtered(rows, **site):
     return n, sorted(r["name"] for r in st.records.values()), st, out.getvalue(), sess
 
 
+sale = evt("s1", "Friends Book Sale", f"{soon}T10:00", f"{soon}T13:00")
+sale_opts = dict(skip_title=r"\bBook Sale\b", reviewed_sales=dict(
+    venues={"Friends Book Sale": "Manning"}, through=str(soon), closed=[]))
+n, names, events, _, _ = run_filtered([sale], **sale_opts)
+check("a reviewed book sale keeps the branch booking as a market",
+      n == 1 and next(iter(events.records.values()))["category"] == "market", names)
+for override in [dict(closed=[str(soon)]), dict(through="2020-01-01"),
+                 dict(venues={"Friends Book Sale": "Another branch"}), dict(venues={})]:
+    n, _, _, _, _ = run_filtered([sale], skip_title=sale_opts["skip_title"],
+                                reviewed_sales={**sale_opts["reviewed_sales"], **override})
+    check("other titles, sites, closures and unreviewed years stay filtered", n == 0, override)
+
 n, names, _, log, _ = run_filtered(FILTER_ROWS)
 check("without either key nothing is dropped - both are opt-in per site",
       n == 8 and len(names) == 8, (n, names))

@@ -91,6 +91,16 @@ def row(**over):
 # --------------------------------------------------------------------------- #
 ev = T.to_event(row(), SITE)
 check("a dict venue is read", ev is not None and ev.city == "Boulder", ev and ev.city)
+service_site = next(x for x in json.loads(Path("tribe_sources.json").read_bytes())["sites"]
+                    if x["base_url"] == "https://seattlereconomy.org")
+for text in ("Sharpening $6–$10/knife &amp; $15/scissor.", "There is a $10 per blade fee."):
+    charged = T.to_event(row(cost="Free", description=text), service_site)
+    check("free reservation for paid work drops the zero-price offer",
+          charged.admission_checked and charged.source_details == {}
+          and "$" in charged.description and "Free to attend" not in charged.description)
+for text in ("Repairs are free. Suggested donation $10.", "No cost. $0/knife."):
+    check("actual free repairs keep the offer",
+          T.to_event(row(cost="Free", description=text), service_site).source_details["free"])
 check("a dict venue's coordinates are read",
       ev is not None and ev.latitude == 40.0284, ev and ev.latitude)
 reviewed = dict(SITE, exact_venue_points={"524": [40.0284, -105.2266]})

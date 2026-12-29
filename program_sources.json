@@ -9144,5 +9144,211 @@
       }
     ],
     "_note": "Garden registration page confirms the location, hours and 40-person capacity. Donations optional. The regional calendar also lists this date. Use the direct booking link only."
+  },
+  {
+    "name": "Redmond - Bird Habitat Restoration (2027-01-02)",
+    "title_prefix": "Bird Habitat Restoration",
+    "category": "volunteer",
+    "categories": [
+      "community"
+    ],
+    "url": "https://www.eastsideaudubon.org/calendar/marymoor-restoration/202701",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-02",
+    "season_end": "2027-01-02",
+    "days": "Saturday",
+    "horizon_days": 30,
+    "blurb": "Meet Eastside Audubon in Lot G to restore habitat along the bird loop, rain or shine. Beginners are welcome. Tools and gloves are provided. Bring water and sturdy shoes. Organizers ask that volunteers be fully vaccinated and strongly encourage registration. Budget $1 for parking.",
+    "sites": [
+      {
+        "name": "Marymoor Park Lot G",
+        "address": "6046 W Lake Sammamish Pkwy NE",
+        "city": "Redmond",
+        "region": "WA",
+        "postal_code": "98052",
+        "country": "US",
+        "lat": 47.6609139,
+        "lon": -122.1117244,
+        "coords_exact": true,
+        "start": "09:00",
+        "end": "12:00"
+      }
+    ],
+    "_note": "January work party at Lot G (OSM way 160285658), separate from the bird walk at the mansion. No confirmed admission price."
+  },
+  {
+    "name": "Carnation - Second Saturday Restoration Work Party (2027-01-09)",
+    "title_prefix": "Second Saturday Restoration Work Party",
+    "category": "volunteer",
+    "categories": [
+      "community"
+    ],
+    "url": "https://www.oxbow.org/event/second-saturday-restoration-work-party/2027-01-09/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-09",
+    "season_end": "2027-01-09",
+    "days": "Saturday",
+    "horizon_days": 30,
+    "blurb": "Help restore habitat at Oxbow. Sign up through the volunteer form and follow parking signs from the public entrance on State Route 203. Recommended for ages 14 and up. Younger volunteers must join a trusted adult.",
+    "sites": [
+      {
+        "name": "Oxbow Farm & Conservation Center",
+        "address": "10819 Carnation-Duvall Rd NE",
+        "city": "Carnation",
+        "region": "WA",
+        "postal_code": "98014",
+        "country": "US",
+        "lat": 47.6910018,
+        "lon": -121.9463753,
+        "coords_exact": true,
+        "start": "10:00",
+        "end": "13:00"
+      }
+    ],
+    "_note": "The dated calendar entry and https://www.oxbow.org/visit/ confirm January 9, 2027. Ignore the older dates and artwork in the series description. Pin at public driveway, OSM way 362842091.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Millersville - Anne Arundel Wee-Sale for Secondhand Kids’ Items (2027-04-29)",
+    "title_prefix": "Anne Arundel Wee-Sale for Secondhand Kids’ Items",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "url": "https://wee-sale.com/anne-arundel-sale/",
+    "timezone": "America/New_York",
+    "season_start": "2027-04-29",
+    "season_end": "2027-04-29",
+    "days": "Thursday",
+    "horizon_days": 135,
+    "blurb": "Shop for secondhand children’s items from local consignors. Admission is free during these public hours. No ticket or registration is needed. Merchandise is priced separately.",
+    "sites": [
+      {
+        "name": "Benfield Sports Center",
+        "address": "1031 Benfield Blvd",
+        "city": "Millersville",
+        "region": "MD",
+        "postal_code": "21108",
+        "country": "US",
+        "lat": 39.09388,
+        "lon": -76.63019,
+        "coords_exact": true,
+        "start": "09:30",
+        "end": "19:30"
+      }
+    ],
+    "_note": "Organizer shopping schedule. Excludes advance tickets, private discounts and consignor hours. Venue confirmed at https://www.benfieldsc.com/contact-us.html and OSM way 1188024074.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Millersville - Anne Arundel Wee-Sale for Secondhand Kids’ Items (2027-04-30)",
+    "title_prefix": "Anne Arundel Wee-Sale for Secondhand Kids’ Items",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "url": "https://wee-sale.com/anne-arundel-sale/",
+    "timezone": "America/New_York",
+    "season_start": "2027-04-30",
+    "season_end": "2027-04-30",
+    "days": "Friday",
+    "horizon_days": 135,
+    "blurb": "Shop for secondhand children’s items from local consignors. Admission is free during these public hours. No ticket or registration is needed. Merchandise is priced separately.",
+    "sites": [
+      {
+        "name": "Benfield Sports Center",
+        "address": "1031 Benfield Blvd",
+        "city": "Millersville",
+        "region": "MD",
+        "postal_code": "21108",
+        "country": "US",
+        "lat": 39.09388,
+        "lon": -76.63019,
+        "coords_exact": true,
+        "start": "09:30",
+        "end": "18:30"
+      }
+    ],
+    "_note": "Organizer shopping schedule. Excludes advance tickets, private discounts and consignor hours. Venue confirmed at https://www.benfieldsc.com/contact-us.html and OSM way 1188024074.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Millersville - Anne Arundel Wee-Sale for Secondhand Kids’ Items (2027-05-01)",
+    "title_prefix": "Anne Arundel Wee-Sale for Secondhand Kids’ Items",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "url": "https://wee-sale.com/anne-arundel-sale/",
+    "timezone": "America/New_York",
+    "season_start": "2027-05-01",
+    "season_end": "2027-05-01",
+    "days": "Saturday",
+    "horizon_days": 135,
+    "blurb": "Shop for secondhand children’s items from local consignors. Admission is free during these public hours. No ticket or registration is needed. Merchandise is priced separately. The sale advertises 25% off today.",
+    "sites": [
+      {
+        "name": "Benfield Sports Center",
+        "address": "1031 Benfield Blvd",
+        "city": "Millersville",
+        "region": "MD",
+        "postal_code": "21108",
+        "country": "US",
+        "lat": 39.09388,
+        "lon": -76.63019,
+        "coords_exact": true,
+        "start": "09:00",
+        "end": "16:00"
+      }
+    ],
+    "_note": "Organizer shopping schedule. Excludes advance tickets, private discounts and consignor hours. Venue confirmed at https://www.benfieldsc.com/contact-us.html and OSM way 1188024074.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Millersville - Anne Arundel Wee-Sale for Secondhand Kids’ Items (2027-05-02)",
+    "title_prefix": "Anne Arundel Wee-Sale for Secondhand Kids’ Items",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "url": "https://wee-sale.com/anne-arundel-sale/",
+    "timezone": "America/New_York",
+    "season_start": "2027-05-02",
+    "season_end": "2027-05-02",
+    "days": "Sunday",
+    "horizon_days": 135,
+    "blurb": "Shop for secondhand children’s items from local consignors. Admission is free during these public hours. No ticket or registration is needed. Merchandise is priced separately. The sale advertises 50% off today.",
+    "sites": [
+      {
+        "name": "Benfield Sports Center",
+        "address": "1031 Benfield Blvd",
+        "city": "Millersville",
+        "region": "MD",
+        "postal_code": "21108",
+        "country": "US",
+        "lat": 39.09388,
+        "lon": -76.63019,
+        "coords_exact": true,
+        "start": "09:00",
+        "end": "14:00"
+      }
+    ],
+    "_note": "Organizer shopping schedule. Excludes advance tickets, private discounts and consignor hours. Venue confirmed at https://www.benfieldsc.com/contact-us.html and OSM way 1188024074.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
   }
 ]

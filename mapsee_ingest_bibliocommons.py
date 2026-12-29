@@ -577,8 +577,16 @@ def ingest_site(store: EventStore, session, site: Dict[str, Any]) -> int:
                 by_type += 1
                 continue
             if skip_title and skip_title.search(nev.name):
-                by_title += 1
-                continue
+                # Some Friends groups list dated sales alongside permanent
+                # shops and duplicate calendars. Honor branch holiday closures
+                # even if a recurring slot was generated on that day.
+                sales = site.get("reviewed_sales")
+                if (not sales or not nev.venue_name
+                        or sales["venues"].get(nev.name) != nev.venue_name
+                        or not day or day > sales["through"] or day in sales["closed"]):
+                    by_title += 1
+                    continue
+                nev.category = "market"
             store.upsert(nev)
             kept += 1
 
@@ -596,6 +604,9 @@ def ingest_site(store: EventStore, session, site: Dict[str, Any]) -> int:
         if on_page == 0 and page_beyond and page_beyond == len(rows):
             print(f"[bibliocommons] {label}: past the {horizon}-day horizon at page {page}")
             break
+        # Requests holds the response bytes. Release them and the decoded
+        # entities before reading the next page, including split-page retries.
+        del r, body, ent, rows, location_cache
         if delay:
             time.sleep(delay)
 

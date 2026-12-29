@@ -429,6 +429,19 @@
       "horizon_days": 90,
       "max_pages": 40,
       "skip_title": "\\bBook Sale\\b",
+      "reviewed_sales": {
+        "venues": {
+          "Friends of the Silverdale Library Book Sale": "Silverdale",
+          "East Bremerton Friends of the Library Book Sale": "Bremerton - Sylvan Way"
+        },
+        "through": "2027-12-31",
+        "closed": [
+          "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-25", "2027-05-31",
+          "2027-06-19", "2027-07-04", "2027-09-06", "2027-09-22", "2027-10-11",
+          "2027-11-11", "2027-11-25", "2027-11-26", "2027-12-24", "2027-12-25"
+        ],
+        "_note": "2026-12-29. Check https://www.krl.org/closures/ before extending. Two Silverdale Mondays contradict branch closures. All eight Bainbridge dates already appear under another calendar. Keep that title filtered."
+      },
       "_metro": "Seattle, United States",
       "_found": "manual:2026-10-25 BiblioCommons partner news + search results -> slug probe (gateway.bibliocommons.com/v2/libraries/<slug>/events?limit=1, production UA) -> bibliocommons gateway",
       "_note": "Dry run 2026-10-25 of mapsee_ingest_bibliocommons.py with per-site skip_title/skip_types applied (branch wt/r3-bibliocommons; production UA, 90-day horizon, scratch store, every gateway request >= 1.1 s apart): kept 507, 507 stored after the store's fingerprint merge; skipped 1 past, 608 beyond the horizon, 4 unplaceable, 21 by skip_title; 31 isCancelled tombstoned. Starts 2026-10-25..2027-01-23. 25 distinct venues; all 507 stored rows placed by the gateway's own centrePoint (bbox lat 47.530..47.853, lon -122.733..-122.499). skip_title dropped 21: 'Friends of the Silverdale Library Book Sale' x12, 'East Bremerton Friends of the Library Book Sale' x4, 'Fall Book Sale' x2, 'Poulsbo Friends of the Library Book Sale' x1, 'Little Boston Book Sale' x1 and 1 more titles. Gateway has no robots.txt (404); the tenant's krl.bibliocommons.com/robots.txt is the stock 'Allow: /*' file (Crawl-delay 120, the adapter never reads that host). Not configured under any other host: krl.org, the slug and the library's name appear in no *_sources.json; the ledger holds only krl.org/* branch pages as osm 'no-calendar' probes. Review 2026-10-25: kept; the book-sale skip_title now applies."

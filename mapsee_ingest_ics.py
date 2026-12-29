@@ -25,6 +25,8 @@ Config per source (JSON list):
     geocode_suffix   appended to LOCATION for Photon lookups (", Seattle, WA")
     limit            max future events to keep (default 500)
     within_days      how far ahead an event may start and still be kept
+    advance_sales    optional exact title -> last reviewed date for a
+                     library sale announced beyond the normal horizon
                      (default HORIZON_DAYS, 365); a Google calendar read through
                      the Calendar API also reads this far ahead (default 180 there)
     venue            optional {name, address, city, region, postal_code, country,
@@ -1110,10 +1112,16 @@ def _apply_drop_in_hours(event: NormalizedEvent, rule: Dict[str, Any]) -> None:
         event.source_details = dict(event.source_details or {}, free=True)
 
 
-def _fairfax_notices(events):
+def _fairfax_notices(events, programs=()):
     """Normalize FCPL's dated cancellation prefix before capped-feed matching."""
     for ev in events:
         raw, params = ev.get("SUMMARY", ("", {}))
+        # Only a reviewed program title can follow a bare prefix. A note
+        # such as "CANCELLED last week" must not cancel this week's class.
+        bare = re.fullmatch(r"CANCEL(?:L)?ED\s+(.+)", raw)
+        if bare and bare[1] in programs:
+            ev["SUMMARY"] = ("CANCELLED - " + bare[1], params)
+            continue
         match = re.fullmatch(r"([A-Z]{3}) (\d{1,2}) CLASS CANCELLE?D\s*[-–]\s*(.+)", raw, re.I)
         if not match or ZoneInfo is None:
             continue
@@ -1342,7 +1350,9 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
     legacy_enc = got[2] if len(got) > 2 else None      # tests patch in the older (text, how)
     events = parse_ics(text)
     if is_fairfax:
-        _fairfax_notices(events)
+        _fairfax_notices(events, src.get("free_programs") or {})
+    dcpl = urlparse(src["url"]).hostname == "dclibrary.libnet.info"
+    advance_sales = src.get("advance_sales") or {}
     skip_title = None
     if src.get("skip_title"):
         try:
@@ -1482,7 +1492,13 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
             if not title:
                 cancelled_unnamed += 1
                 continue
-        if skip_title and skip_title.search(title) and not is_cancelled:
+        # Friends also list standing shops and copies of district sales
+        # under other titles. Admit only the two reviewed, geotagged series.
+        dc_sale = (dcpl and title in ("Friends of Tenley Library Book Sale",
+                                     "Friends of the Library District-Wide Book Sale")
+                   and re.fullmatch(r"[0-9]+", ev.get("UID", ("", {}))[0])
+                   and _geo_point(ev) is not None)
+        if skip_title and skip_title.search(title) and not is_cancelled and not dc_sale:
             skipped_title += 1
             continue
         # A CITY CALENDAR IS TWO CALENDARS SHARING A FEED. The discovery side
@@ -1512,7 +1528,7 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
         # NOT FOR A CANCELLATION: a row stored before the horizon existed can be
         # this far out, and the publisher's word is still the one that takes it
         # down. A tombstone writes no row, so it costs the table nothing.
-        if date_key > horizon_key and not is_cancelled:
+        if date_key > horizon_key and not is_cancelled and date_key > advance_sales.get(title, ""):
             beyond += 1                               # counted; see the report below
             continue
         if not adjust_times:
@@ -1676,6 +1692,15 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
                             if venue and isinstance(venue.get("organizer"), dict) else None),
         )
         nev.fingerprint = make_fingerprint(title, date_key, fingerprint_loc)
+        if dc_sale or title in advance_sales:
+            nev.category = "market"
+        if dc_sale:
+            nev.ticket_url = f"https://dclibrary.libnet.info/event/{uid}"
+            nev.venue_name = (loc or "").removesuffix(" -").strip()
+            if (title == "Friends of the Library District-Wide Book Sale"
+                    and date_key in ("2027-02-13", "2027-02-14")):
+                nev.poster_image_url = ("https://static.libnet.info/images/events/"
+                                        "dclibrary/Communico_Friends_Book_Sale.png")
         if not is_cancelled and src.get("free_programs"):
             at_branch = bool(had_source_location and venue and (reviewed or venue == src.get("venue")))
             _program_admission(nev, src["free_programs"], at_branch)

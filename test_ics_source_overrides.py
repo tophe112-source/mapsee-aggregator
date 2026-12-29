@@ -476,4 +476,43 @@ assert not swap(day="20270131")[0].poster_image_url
 assert not swap(desc="$5. Held at 5311 S 237th Pl, Kent, WA.")[0].source_details
 assert swap(desc="", cancelled=True)[0].fingerprint == kent.fingerprint
 
+great = next(s for s in config if s["url"].endswith("cid=6524&cam=3443"))
+dcpl = next(s for s in config if s["name"].startswith("DC Public Library - Tenley"))
+district = "Friends of the Library District-Wide Book Sale"
+
+
+def library_sale(source, title, day="20270213", uid="18219527", geo=True, cancelled=False):
+    body = "\n".join(("BEGIN:VCALENDAR", "BEGIN:VEVENT", "UID:" + uid, "SUMMARY:" + title,
+                      "LOCATION:Tenley-Friendship Neighborhood Library - " if source == dcpl
+                      else "LOCATION:Great Falls Library",
+                      "GEO:38.9475805;-77.0799822" if geo else "DESCRIPTION:Used books",
+                      f"DTSTART:{day}T150000Z", f"DTEND:{day}T190000Z",
+                      "STATUS:CANCELLED" if cancelled else "STATUS:CONFIRMED",
+                      "END:VEVENT", "END:VCALENDAR", ""))
+    store = Store()
+    store.cancel = lambda event, reason: store.rows.append(event) or "cancelled"
+    with patch.object(ICS, "_fetch_ics", return_value=(body, "200")), \
+         patch.object(ICS, "datetime", WinterClock), \
+         patch.object(ICS, "make_location_geocoder", side_effect=fake_geocoder):
+        ICS.ingest_ics(store, None, source)
+    return store.rows
+
+
+dc, = library_sale(dcpl, district)
+assert dc.category == "market" and not dc.source_details
+assert dc.ticket_url == "https://dclibrary.libnet.info/event/18219527"
+assert dc.poster_image_url.endswith("Communico_Friends_Book_Sale.png")
+assert library_sale(dcpl, district, cancelled=True)[0].fingerprint == dc.fingerprint
+assert not library_sale(dcpl, district, uid="invalid") and not library_sale(dcpl, district, geo=False)
+assert not library_sale(dcpl, "Friends Book Sale")
+assert not library_sale(dcpl, district, day="20270313")[0].poster_image_url
+assert not library_sale(dcpl, "Friends of Tenley Library Book Sale")[0].poster_image_url
+spring = "Friends of the Great Falls Library Spring Book Sale"
+assert library_sale(great, spring, day="20270430", geo=False)[0].category == "market"
+assert not library_sale(great, spring, day="20270502", geo=False)
+assert not library_sale(great, "Other sale", day="20270430", geo=False)
+prefixes = [{"SUMMARY": (x, {})} for x in ("CANCELLED Spanish Chat", "CANCELED last week")]
+ICS._fairfax_notices(prefixes, great["free_programs"])
+assert [x["SUMMARY"][0] for x in prefixes] == ["CANCELLED - Spanish Chat", "CANCELED last week"]
+
 print("ICS source overrides passed")

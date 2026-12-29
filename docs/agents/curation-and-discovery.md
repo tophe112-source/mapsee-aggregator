@@ -1,5 +1,24 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Secondhand sales in existing library calendars (December 29, 2026).**
+  The Kitsap feed had 30 filtered sales. Two branch closures and 9 Bainbridge
+  entries for 8 already-listed dates left 19. Releasing each page before
+  decoding the next reduced peak traced Python allocations from 6.74 MB to
+  5.18 MB on the same 8 pages, with all 588 events and 13 cancellations
+  unchanged apart from observation times. Including the sales took 5.22 MB.
+  DCPL added 5 Tenley dates and 23 district sales with the February flyer.
+  Keep the 158 recurring Palisades entries filtered. Great Falls uses the
+  regular 30-day calendar plus 3 advance sale dates. Only match a bare
+  CANCELLED prefix to an exact reviewed class name. Of 50 Seattle REconomy
+  entries, 1 advertised a zero-dollar ticket but charged per blade. Clearing
+  its free offer preserved the price list and a second sync wrote 0 rows.
+
+- **Park pickup desks (December 29, 2026).** Seattle visitor information
+  shares 1 notice with passes. The Parkway activity book and Glen Echo
+  booklets share 2 evidence pages. Wolf Trap needs 2 pages of its own.
+  Three new pickups plus 1 renewal used 8 requests including robots and
+  68,164 response bytes. Public search and detail agreed for all 3.
+
 - **Plant exchanges and library swaps (December 28, 2026).** One 106-entry
   Miller Library export gave 4 swaps and a guided walk. Its LOCATION is
   regional. Require the UID, title, region and street before pinning a

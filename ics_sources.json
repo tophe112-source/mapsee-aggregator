@@ -83081,5 +83081,102 @@
     },
     "_metro": "Seattle, WA",
     "_note": "2026-12-28. One regional calendar supplies 106 entries, including events in Oregon. Require an exact UID, title, region and meeting address. Keep contact details at the source. The Rainier Beach January 23 swap is already listed by Tilth. Recheck the roster before extending past winter. WSU Extension King County dated flyer on the public event listing confirms free entry, time, date, indoor meeting point and street. Kent confirms this is a public site at https://www.kentwa.gov/departments/kent-parks/parks-places/parks-trails/neely-soames-homestead. List only the event. The specific seed inventory is unknown. Flyer from https://stayhappening.com/e/2027-fourth-annual-seed-swap-and-garden-social-E2IT061SJKB. The Arboretum Foundation confirms first Thursdays January to November. UW gives the 50-person cap and requires advance registration February to June at https://botanicgardens.uw.edu/washington-park-arboretum/activities/free-public-tours/. Secret Seattle confirms the January restart. The UW feed does not list free tours. Keep this edition to January."
+  },
+  {
+    "name": "Fairfax County Public Library - Great Falls Library (DC metro)",
+    "url": "https://librarycalendar.fairfaxcounty.gov/ical_subscribe.php?src=p&cid=6524&cam=3443",
+    "category": "learning",
+    "geocode_suffix": ", Great Falls, VA",
+    "within_days": 30,
+    "limit": 120,
+    "skip_title": "^CANCELL?ED\\s+[A-Za-z]|\\b(?:one[- ](?:on|to)[- ]one|1[- ]on[- ]1)\\b|display case|conversion station|digitization|board meeting|advisory board open enrollment|^Walk-In Tech (?:Clinic|Help)$",
+    "venue": {
+      "name": "Great Falls Library",
+      "address": "9830 Georgetown Pike",
+      "city": "Great Falls",
+      "region": "VA",
+      "postal_code": "22066",
+      "country": "US",
+      "lat": 38.9982668,
+      "lon": -77.2869304,
+      "coords_exact": true
+    },
+    "location_overrides": [
+      {
+        "location": "Great Falls Conference Room, Great Falls Library",
+        "venue": {
+          "name": "Great Falls Library",
+          "address": "9830 Georgetown Pike",
+          "city": "Great Falls",
+          "region": "VA",
+          "postal_code": "22066",
+          "country": "US",
+          "lat": 38.9982668,
+          "lon": -77.2869304,
+          "coords_exact": true
+        }
+      },
+      {
+        "location": "Great Falls Conference Room, Great Falls Meeting Room, Great Falls Library",
+        "venue": {
+          "name": "Great Falls Library",
+          "address": "9830 Georgetown Pike",
+          "city": "Great Falls",
+          "region": "VA",
+          "postal_code": "22066",
+          "country": "US",
+          "lat": 38.9982668,
+          "lon": -77.2869304,
+          "coords_exact": true
+        }
+      },
+      {
+        "location": "Great Falls Meeting Room, Great Falls Library",
+        "venue": {
+          "name": "Great Falls Library",
+          "address": "9830 Georgetown Pike",
+          "city": "Great Falls",
+          "region": "VA",
+          "postal_code": "22066",
+          "country": "US",
+          "lat": 38.9982668,
+          "lon": -77.2869304,
+          "coords_exact": true
+        }
+      }
+    ],
+    "url_home": "https://librarycalendar.fairfaxcounty.gov/calendar?cid=6524&cm=3443",
+    "_metro": "Washington, DC",
+    "_note": "2026-12-29. https://www.fairfaxcounty.gov/library/branches/great-falls provides campus 3443 and the building pin. All 286 entries name this branch or one of three room combinations. Skip individual tech help. The April 29 to May 1 Friends book sale has a paid preview and falls outside the free program policy. Adult and children's policies https://research.fairfaxcounty.gov/adult/events and https://research.fairfaxcounty.gov/early-literacy/Virtual-Programs-and-Activities apply to the reviewed titles and audiences. Check registration, including the five-session Artsplay commitment.",
+    "free_programs": {
+      "Noon Years Eve Party": "family friendly celebration",
+      "Play Mah Jongg": "Adults.",
+      "Advanced French Conversation Group": "Adults.",
+      "Early Bird Family Storytime": "All ages with adult.",
+      "Late Worm Family Storytime": "All ages with adult.",
+      "Read to Jackson": "Ages 4-12.",
+      "AI for You: Outsmarting AI Scams": "Registration Recommended. Adults.",
+      "Tots and Tales (ages 18 months - 3 years)": "Ages 18 months - 3 years old with adult.",
+      "Great Falls English Conversation (In Person)": "Adults",
+      "Chair Yoga for Adults": "Adults.",
+      "Playdate Cafe (ages 0-6)": "Ages 0 - 6 with adult.",
+      "Books   YouTube = BookTuber!": "Ages 9 - 13 years old.",
+      "Adult Crafting:  Felt Coffee Cozies": "Adults only.",
+      "Spanish Chat": "Adults.",
+      "Literacy Night with Biscuit": "Read with your grown-up",
+      "Stuffed Animal Sleepover": "All ages welcome!",
+      "Sensory-Friendly Storytime with ITC": "Children and their grownups",
+      "Baby Artsplay with Wolf Trap": "ages 6 months - 2.5 years old",
+      "Morning Book Discussion Group": "Adults.",
+      "Kids Writing Club": "Ages 8 - 12 years old.",
+      "Inside Mahler's Fourth: Songs, Stories, and the Search for Heaven": "All ages welcome.",
+      "Evening Book Group": "Adults.",
+      "Soap Making (Adults and Teens)": "Adults and Teens.",
+      "LEGO in the Library (ages 4-18)": "other kids who love building"
+    },
+    "advance_sales": {
+      "Friends of the Great Falls Library Spring Book Sale": "2027-05-01",
+      "Friends of the Great Falls Library Spring Book Sale: Pre-Sale": "2027-04-29"
+    }
   }
 ]
