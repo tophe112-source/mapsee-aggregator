@@ -52066,6 +52066,56 @@
         "street_hint": "108 Rudolf-Breitscheid-Allee"
       },
       "_metro": "Berlin, Germany"
+    },
+    {
+      "name": "James B. Moran Center for Youth Advocacy",
+      "category": "community",
+      "_found": "osm:ngo -> tribe",
+      "base_url": "https://moran-center.org",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "James B. Moran Center for Youth Advocacy",
+        "address": "1900 Dempster Street",
+        "city": "Evanston",
+        "region": "IL",
+        "postal_code": "60202",
+        "lat": 42.0405455,
+        "lon": -87.6995681
+      },
+      "_metro": "Chicago, United States"
+    },
+    {
+      "name": "Saint Michael and All Angels Episcopal Church",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe+jsonld-event+ics",
+      "base_url": "https://saintmichael.org",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Saint Michael and All Angels Episcopal Church",
+        "lat": 32.8604346,
+        "lon": -96.810105
+      },
+      "_metro": "Dallas, United States"
+    },
+    {
+      "name": "Mano A Mano Jiu Jitsu",
+      "category": "fitness",
+      "_found": "osm:sports_centre -> tribe",
+      "base_url": "https://mamjiujitsu.com",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Mano A Mano Jiu Jitsu",
+        "address": "2391 North Orange Blossom Trail",
+        "city": "Kissimmee",
+        "region": "FL",
+        "postal_code": "34744",
+        "lat": 28.3148952,
+        "lon": -81.4028609
+      },
+      "_metro": "Orlando, United States"
     }
   ],
   "_not_included": {
