@@ -90277,10 +90277,10 @@
     "type": "osm-venue"
   },
   "baynelibrary.org": {
-    "checked": 20260928,
+    "checked": 20261229,
     "name": "Andrew Bayne Memorial Library",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "bayofpigsbrigade2506.com": {
@@ -129762,6 +129762,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "blueskygallery.com": {
+    "checked": 20261229,
+    "name": "Blue Sky, Oregon Center for the Photographic Arts",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "bluespace.com.br": {
     "checked": 20261227,
     "name": "Blue Space",
@@ -137638,6 +137646,15 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "bookspacecolumbus.com": {
+    "cal_url": "https://bookspacecolumbus.com/pages/calendar",
+    "checked": 20261229,
+    "name": "Bookspace Columbus",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "bookspeed.com": {
     "cal_url": "https://www.bookspeed.com/news-events/news/",
     "checked": 20261101,
@@ -143536,6 +143553,22 @@
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
+  },
+  "bpchurch.com": {
+    "cal_key": "bpchurch.com/connect",
+    "checked": 20261229,
+    "name": "BPChurch",
+    "probe": 2,
+    "reason": "osm probe: found jsonld",
+    "status": "found",
+    "type": "osm-venue"
+  },
+  "bpchurch.com/connect": {
+    "checked": 20261229,
+    "name": "BPChurch",
+    "reason": "no schema.org Event blocks found; no link matches link_pattern",
+    "status": "fail",
+    "type": "jsonld"
   },
   "bpcnyc.org/#/directions-contact": {
     "cal_url": "https://www.bpcnyc.org/events",
@@ -189569,6 +189602,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "calvarylowell.org": {
+    "checked": 20261229,
+    "name": "Calvary Christian Reformed Church of Lowell",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "calvarylutheranhillsboro.org": {
     "cal_url": "http://www.calvarylutheranhillsboro.org/calendar.html",
     "checked": 20261107,
@@ -218375,7 +218416,7 @@
     "type": "osm-venue"
   },
   "champion1826.com": {
-    "checked": 20261225,
+    "checked": 20261229,
     "name": "CHAMPION 1826 GYMNASTICS",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -257413,6 +257454,15 @@
     "status": "ok",
     "type": "ics"
   },
+  "climbnobl.com": {
+    "cal_url": "https://www.climbnobl.com/programs#climbing",
+    "checked": 20261229,
+    "name": "New Orleans Boulder Lounge",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "climbonmarswiese.at": {
     "cal_url": "https://marswiese.at/veranstaltungen/",
     "checked": 20261114,
@@ -270676,6 +270726,13 @@
     "status": "fail",
     "type": "jsonld"
   },
+  "communitygardensoftucson.org/events": {
+    "checked": 20261229,
+    "name": "Doris J. Thompson Community Garden",
+    "reason": "no schema.org Event blocks found; no link matches link_pattern",
+    "status": "fail",
+    "type": "jsonld"
+  },
   "communityhalls.hackney.gov.uk/venues/20-mountford-community-hall": {
     "checked": 20261214,
     "name": "Mountford Estate Community Hall",
@@ -278961,6 +279018,26 @@
     "probe": 2,
     "reason": "osm probe: found ics",
     "status": "found",
+    "type": "osm-venue"
+  },
+  "county.milwaukee.gov/EN/Parks/Experience/Sports/Tennis": {
+    "cal_url": "https://county.milwaukee.gov/EN/News--Events/News",
+    "checked": 20261229,
+    "name": "Milwaukee County Park System",
+    "offsite_url": "https://wimilwaukeectyweb.myvscloud.com/webtrac/web/search.html?display=detail&amp;module=FR&amp;sort=Facility&amp;Type=TennisCourt",
+    "probe": 2,
+    "reason": "osm probe: offsite:myvscloud.com",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "county.milwaukee.gov/EN/Parks/Explore/Lakefront/McKinley-Marina": {
+    "cal_url": "https://county.milwaukee.gov/EN/News--Events/News",
+    "checked": 20261229,
+    "name": "McKinley Marina Overlook",
+    "offsite_url": "https://wimilwaukeectyweb.myvscloud.com/webtrac/web/search.html?display=detail&amp;keyword=Boat&amp;module=PM",
+    "probe": 2,
+    "reason": "osm probe: offsite:myvscloud.com",
+    "status": "fail",
     "type": "osm-venue"
   },
   "county.milwaukee.gov/EN/Parks/Explore/Water-Parks--Pools/Swimming-Pools/Pulaski-Pool": {
@@ -288764,7 +288841,7 @@
     "type": "tribe"
   },
   "ctvisit.com/listings/day-lewis-museum": {
-    "checked": 20261216,
+    "checked": 20261229,
     "name": "Day-Lewis Museum",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -334683,7 +334760,7 @@
     "type": "osm-venue"
   },
   "drop-incenter.blogspot.com": {
-    "checked": 20261206,
+    "checked": 20261229,
     "name": "Community Drop-In Center",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -378920,6 +378997,22 @@
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
+  },
+  "evergreenlowell.church": {
+    "cal_key": "evergreenlowell.church/resources",
+    "checked": 20261229,
+    "name": "Evergreen Church",
+    "probe": 2,
+    "reason": "osm probe: found squarespace",
+    "status": "found",
+    "type": "osm-venue"
+  },
+  "evergreenlowell.church/resources": {
+    "checked": 20261229,
+    "name": "Evergreen Church",
+    "reason": "no event articles on the collection page",
+    "status": "fail",
+    "type": "squarespace"
   },
   "evergreenpark-ill.com/Facilities/Facility/Details/Hamilton-B-Maher-Community-Center-12": {
     "cal_key": "evergreenpark-ill.com/common/modules/iCalendar/iCalendar.aspx?catID=24&feed=calendar",
@@ -463378,6 +463471,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "greatersaintjohnsfgbchurch.org": {
+    "checked": 20261229,
+    "name": "Greater Saint John's FGB Church",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "greatersalem.org": {
     "checked": 20261124,
     "name": "Greater Salem Church",
@@ -479101,6 +479202,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "hampdendancearts.com": {
+    "checked": 20261229,
+    "name": "Hampden Dance Arts",
+    "probe": 2,
+    "reason": "osm probe: unreachable (RobotsUnreachable)",
+    "status": "unreachable",
+    "type": "osm-venue"
+  },
   "hampdenmennonite.org": {
     "checked": 20261109,
     "name": "Hampden Mennonite Church",
@@ -486142,6 +486251,15 @@
     "cal_url": "https://www.hawaiicog.org/events",
     "checked": 20261110,
     "name": "Newtown Church of God",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "hawaiifluidart.com/glendale-wi": {
+    "cal_url": "https://hawaiifluidart.com/glendale-wi/host-an-event/",
+    "checked": 20261229,
+    "name": "Hawaii Fluid Art",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -547523,6 +547641,15 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "impact.church": {
+    "cal_url": "https://impact.church/upcoming-events-news/",
+    "checked": 20261229,
+    "name": "Impact: A Wesleyan Church",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "impactactivities.com/fretz": {
     "cal_url": "https://www.impactactivities.com/events",
     "checked": 20261104,
@@ -567208,6 +567335,15 @@
     "cal_url": "https://www.jevoumont.be/la-salle-calendrier-des-locations-et-disponibilites/",
     "checked": 20261128,
     "name": "Cercle d'Agr\u00e9ment de Jevoumont",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "jewarts.com": {
+    "cal_url": "https://www.jewarts.com/wildwoods-programming",
+    "checked": 20261229,
+    "name": "Jewart's Gymnastics",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -633651,7 +633787,7 @@
   },
   "lakehillspres.org": {
     "cal_key": "held:495f50da0cdba9dd",
-    "checked": 20261217,
+    "checked": 20261229,
     "name": "Lake Hills Presbyterian Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -673179,6 +673315,15 @@
     "status": "ok",
     "type": "tribe"
   },
+  "linesdanceacademy.com": {
+    "cal_url": "https://www.linesdanceacademy.com/special-events",
+    "checked": 20261229,
+    "name": "Lines Dance Academy",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "linesforlife.org": {
     "checked": 20261227,
     "name": "Lines for Life",
@@ -684766,6 +684911,15 @@
   "loveiscentral.org": {
     "checked": 20261206,
     "name": "Central Lutheran Church",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "lovejoy.org": {
+    "cal_url": "https://www.lovejoy.org/about/events",
+    "checked": 20261229,
+    "name": "Love Joy Church",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -739750,6 +739904,22 @@
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
+  },
+  "mkeintertribalcircle.org": {
+    "cal_key": "mkeintertribalcircle.org/event-list",
+    "checked": 20261229,
+    "name": "Milwaukee Intertribal Circle",
+    "probe": 2,
+    "reason": "osm probe: found jsonld",
+    "status": "found",
+    "type": "osm-venue"
+  },
+  "mkeintertribalcircle.org/event-list": {
+    "checked": 20261229,
+    "name": "Milwaukee Intertribal Circle",
+    "reason": "1/1 sampled events future",
+    "status": "ok",
+    "type": "jsonld"
   },
   "mkelgbt.org": {
     "cal_key": "calendar.google.com/calendar/ical/c_17579910aab450bcb10b8259e34a7b0fc41286950779599353d74112e23f3577%40group.calendar.google.com/public/basic.ics",
@@ -809190,6 +809360,15 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "nps.gov/wiho/index.htm": {
+    "cal_url": "https://www.nps.gov/wiho/planyourvisit/calendar.htm",
+    "checked": 20261229,
+    "name": "Taft House",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "npseniorliving.com/communities/golden-valley": {
     "cal_url": "https://storypoint.com/community/golden-valley-mn/memory-care/",
     "checked": 20261106,
@@ -816163,7 +816342,7 @@
   },
   "oakpointechurch.org": {
     "cal_key": "calendar.google.com/calendar/ical/e7qo52gl1u5d9v8eq43ko69aq421harj%40import.calendar.google.com/public/basic.ics",
-    "checked": 20261217,
+    "checked": 20261229,
     "name": "Oak Pointe Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -833600,6 +833779,15 @@
   "oregonadventist.org/support/gpcc": {
     "checked": 20261108,
     "name": "Gladstone Park Conference Center",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "oregonartcenter.org": {
+    "cal_url": "https://www.oregonartcenter.org/2026-12x12-gallery",
+    "checked": 20261229,
+    "name": "Oregon Art Center",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -931248,7 +931436,7 @@
   },
   "rivercitymodelers.org": {
     "cal_key": "held:350966fa9f050567",
-    "checked": 20261217,
+    "checked": 20261229,
     "name": "River City Modelers",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -1016826,6 +1017014,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "solonohio.gov/1539/Solon-Community-Garden": {
+    "checked": 20261229,
+    "name": "Solon Community Garden",
+    "probe": 2,
+    "reason": "osm probe: found-but-unusable: ics-without-feed(civicplus)",
+    "status": "probed",
+    "type": "osm-venue"
+  },
   "solos.com": {
     "checked": 20261227,
     "name": "Running club",
@@ -1053971,7 +1054167,7 @@
   },
   "stgeorgecleveland.com": {
     "cal_key": "held:859dbd5810f4db17",
-    "checked": 20261216,
+    "checked": 20261229,
     "name": "Saint George Orthodox Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -1069028,6 +1069224,15 @@
   "stores.barnesandnoble.com/store/2235": {
     "cal_url": "https://stores.barnesandnoble.com/",
     "checked": 20261110,
+    "name": "Barnes & Noble",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "stores.barnesandnoble.com/store/2252": {
+    "cal_url": "https://stores.barnesandnoble.com/",
+    "checked": 20261229,
     "name": "Barnes & Noble",
     "probe": 2,
     "reason": "osm probe: no-calendar",
@@ -1131175,6 +1131380,15 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "thelittlegym.com/wisconsin-glendale": {
+    "cal_url": "https://www.thelittlegym.com/kids-birthday-parties/",
+    "checked": 20261229,
+    "name": "The Little Gym",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "thelittlekingsmovement.org.au": {
     "cal_url": "https://thelittlekingsmovement.org.au/events/",
     "checked": 20261223,
@@ -1156827,11 +1157041,13 @@
     "type": "osm-venue"
   },
   "treeutah.org": {
-    "checked": 20260928,
-    "name": "treeutah.org",
-    "reason": "probe 2026-09-28: no readable calendar (find_calendar: no-calendar; no Events Calendar REST route)",
+    "cal_url": "https://treeutah.org/volunteer/tree-planting-events",
+    "checked": 20261229,
+    "name": "Tree Utah",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
     "status": "fail",
-    "type": "tribe"
+    "type": "osm-venue"
   },
   "trefaldighet.se": {
     "cal_url": "https://www.trefaldighet.se/wp-content/uploads/2026/11/KALENDER-FOR-NOVEMBER-2026.pdf",
@@ -1157746,6 +1157962,15 @@
     "reason": "30 events, 10/10 on page 1 future",
     "status": "ok",
     "type": "tribe"
+  },
+  "triangleaquatics.org": {
+    "cal_url": "https://www.triangleaquatics.org/events/rentals/",
+    "checked": 20261229,
+    "name": "Triangle Aquatic Center",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
   },
   "triangleartsnyc.org": {
     "cal_url": "https://www.triangleartsnyc.org/programs",
@@ -1160960,6 +1161185,15 @@
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
     "status": "unreachable",
+    "type": "osm-venue"
+  },
+  "trumanlibrary.gov": {
+    "cal_url": "https://www.trumanlibrary.gov/events",
+    "checked": 20261229,
+    "name": "Harry S Truman Presidential Library & Museum",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
     "type": "osm-venue"
   },
   "trumba.com/calendars/LIVE.ics": {
@@ -1197004,6 +1197238,14 @@
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
     "status": "unreachable",
+    "type": "osm-venue"
+  },
+  "vibezcreativeartsspace.com": {
+    "checked": 20261229,
+    "name": "Vibez Creative Arts Space",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
     "type": "osm-venue"
   },
   "vibezdanceworks.com": {

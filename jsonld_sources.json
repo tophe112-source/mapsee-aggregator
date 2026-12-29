@@ -43824,6 +43824,27 @@
         "street_hint": "121 Dollardstraat"
       },
       "_metro": "Utrecht, Netherlands"
+    },
+    {
+      "name": "Milwaukee Intertribal Circle",
+      "category": "community",
+      "_found": "osm:community_centre -> wix",
+      "listing": [
+        "https://www.mkeintertribalcircle.org/event-list"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Milwaukee Intertribal Circle",
+        "city": "Greenfield",
+        "region": "WI",
+        "postal_code": "53220",
+        "lat": 42.9598296,
+        "lon": -87.994824,
+        "street_hint": "6510 West Layton Avenue"
+      },
+      "_metro": "Milwaukee, United States"
     }
   ],
   "_not_included": {
