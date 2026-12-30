@@ -43845,6 +43845,23 @@
         "street_hint": "6510 West Layton Avenue"
       },
       "_metro": "Milwaukee, United States"
+    },
+    {
+      "name": "The Villa",
+      "category": "music",
+      "_found": "osm:nightclub -> wix+jsonld-event",
+      "listing": [
+        "https://www.thevilla.no/"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "The Villa",
+        "lat": 59.915635,
+        "lon": 10.74856
+      },
+      "_metro": "Oslo, Norway"
     }
   ],
   "_not_included": {

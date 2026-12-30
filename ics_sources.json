@@ -35789,7 +35789,10 @@
       "through": "2027-12-07",
       "week": [
         null,
-        ["09:00", "20:00"],
+        [
+          "09:00",
+          "20:00"
+        ],
         null,
         null,
         null,
@@ -83178,5 +83181,35 @@
       "Friends of the Great Falls Library Spring Book Sale": "2027-05-01",
       "Friends of the Great Falls Library Spring Book Sale: Pre-Sale": "2027-04-29"
     }
+  },
+  {
+    "name": "Clewiston — Main Calendar",
+    "category": "community",
+    "url": "https://www.clewiston-fl.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+    "geocode_suffix": ", Clewiston, Florida",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Main Calendar]",
+    "_metro": "Clewiston, Florida",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Clewiston — Prep for Reveal",
+    "category": "community",
+    "url": "https://www.clewiston-fl.gov/common/modules/iCalendar/iCalendar.aspx?catID=22&feed=calendar",
+    "geocode_suffix": ", Clewiston, Florida",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Prep for Reveal]",
+    "_metro": "Clewiston, Florida",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Lampasas",
+    "category": "community",
+    "_found": "civic:city -> civicplus",
+    "url": "https://www.lampasas.org/common/modules/iCalendar/iCalendar.aspx?catID=24&feed=calendar",
+    "geocode_suffix": ", Lampasas, Texas",
+    "limit": 300,
+    "_metro": "Lampasas, Texas",
+    "crawl_delay": 10.0
   }
 ]

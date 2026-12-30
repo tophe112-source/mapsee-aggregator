@@ -1377,6 +1377,31 @@
       "within_days": 180,
       "max": 500,
       "_found": "discover gancio:fedidb 2026-12-23"
+    },
+    {
+      "name": "Sporttermine",
+      "base_url": "https://sporttermine-bo.de",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "default_country": "Germany",
+      "_found": "discover gancio:fedidb 2026-12-30"
+    },
+    {
+      "name": "burgos.convoca.la",
+      "base_url": "https://burgos.convoca.la",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-30"
+    },
+    {
+      "name": "Edinburgh Collective Calendar",
+      "base_url": "https://gancio.zoopzoop.zip",
+      "category": "community",
+      "within_days": 180,
+      "max": 500,
+      "_found": "discover gancio:fedidb 2026-12-30"
     }
   ],
   "_tried_and_dead": {

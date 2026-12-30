@@ -52117,6 +52117,18 @@
         "lon": -81.4028609
       },
       "_metro": "Orlando, United States"
+    },
+    {
+      "name": "Cumming",
+      "category": "community",
+      "_found": "civic:city -> tribe+jsonld-event+ics",
+      "base_url": "https://www.cityofcumming.net",
+      "within_days": 365,
+      "max_pages": 15,
+      "default_city": "Cumming",
+      "default_region": "Georgia",
+      "default_country": "US",
+      "_metro": "Cumming, Georgia"
     }
   ],
   "_not_included": {

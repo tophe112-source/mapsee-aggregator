@@ -13128,6 +13128,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "acpaikido.com": {
+    "checked": 20261230,
+    "name": "Associa\u00e7\u00e3o Cultural Portuguesa de Aikido",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "acparis.org": {
     "cal_key": "tickettailor.com/events/americanchurchinparis/2528487",
     "checked": 20261122,
@@ -19947,7 +19955,7 @@
     "type": "osm-venue"
   },
   "agility-kbh.dk": {
-    "checked": 20261218,
+    "checked": 20261230,
     "name": "Dansk Agility Forening K\u00f8benhavn",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -22091,6 +22099,14 @@
     "status": "fail",
     "type": "ics"
   },
+  "aiki-la.org": {
+    "checked": 20261230,
+    "name": "Aiki-LA",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "aikido-bremen.de": {
     "checked": 20261026,
     "name": "Aikido-Institut Bremen e.V.",
@@ -22173,12 +22189,28 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "aikido.co.kr": {
+    "checked": 20261230,
+    "name": "\ub300\ud55c\ud569\uae30\ub3c4\ud68c \uc544\uc774\ud0a4\ub3c4 \ubcf8\ubd80\ub3c4\uc7a5",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "aikidoakademia.pl": {
     "checked": 20261115,
     "name": "Akademia Aikido Kobayashi Tomasz Nowak",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
+    "type": "osm-venue"
+  },
+  "aikidobarreiro.com": {
+    "checked": 20261230,
+    "name": "Aikido Barreiro",
+    "probe": 2,
+    "reason": "osm probe: unreachable (RobotsUnreachable)",
+    "status": "unreachable",
     "type": "osm-venue"
   },
   "aikidocentrumzeist.nl": {
@@ -69535,6 +69567,15 @@
     "cal_url": "https://www.attendo.se:443/aldreomsorg/aktiviteter-skapar-gemenskap/",
     "checked": 20261114,
     "name": "Hagtorp \u00c4ldreboende",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "attendo.se/aldreboende/hitta-aldreboende/stockholm/huddinge/varvsvagen": {
+    "cal_url": "https://www.attendo.se/aldreomsorg/aktiviteter-skapar-gemenskap/",
+    "checked": 20261230,
+    "name": "Attendo Varvsv\u00e4gen",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -124325,6 +124366,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "bjerker.com": {
+    "checked": 20261230,
+    "name": "Galleri Bjerker",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "bjerkreim.kommune.no": {
     "checked": 20261115,
     "name": "Bjerkreim Municipality",
@@ -140765,6 +140814,15 @@
     "cal_url": "https://boulder.church/",
     "checked": 20261113,
     "name": "Boulder Seventh-day Adventist Church",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "boulderaikikai.org": {
+    "cal_url": "https://www.boulderaikikai.org/events",
+    "checked": 20261230,
+    "name": "Boulder Aikikai",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -165368,6 +165426,13 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "burgos.convoca.la": {
+    "checked": 20261230,
+    "name": "burgos.convoca.la",
+    "reason": "3/3 future",
+    "status": "ok",
+    "type": "gancio"
+  },
   "burgspielschar.de": {
     "checked": 20261025,
     "name": "Freilichtb\u00fchne \u201eAlte Burg\u201c Burgspielschar e.V. Burgholzhausen",
@@ -168524,6 +168589,22 @@
   "byoghavn.dk/udstilling": {
     "checked": 20261113,
     "name": "Havnebygmesterens Studiesamling",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "byporten.no/butikker/ark": {
+    "checked": 20261230,
+    "name": "Ark",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "byporten.no/butikker/norli": {
+    "checked": 20261230,
+    "name": "Norli",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -194048,11 +194129,13 @@
     "type": "osm-venue"
   },
   "capitalroots.org": {
-    "checked": 20260928,
-    "name": "capitalroots.org",
-    "reason": "probe 2026-09-28: no readable calendar (find_calendar: no-calendar; no Events Calendar REST route)",
+    "cal_url": "https://www.capitalroots.org/events/",
+    "checked": 20261230,
+    "name": "Capital Roots",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
     "status": "fail",
-    "type": "tribe"
+    "type": "osm-venue"
   },
   "capitalsoccerfields.com": {
     "cal_url": "https://www.capitalsoccerfields.com/calendar",
@@ -249397,6 +249480,13 @@
     "status": "fail",
     "type": "civic-city"
   },
+  "cityofbellbrook.org": {
+    "checked": 20261230,
+    "name": "Bellbrook",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
   "cityofbellevue.com": {
     "checked": 20261211,
     "name": "Bellevue",
@@ -249844,12 +249934,26 @@
     "status": "ok",
     "type": "ics"
   },
+  "cityofcumming.net": {
+    "checked": 20261230,
+    "name": "Cumming",
+    "reason": "1 events, 1/1 on page 1 future",
+    "status": "ok",
+    "type": "tribe"
+  },
   "cityofdanville.org/common/modules/iCalendar/iCalendar.aspx?catID=28&feed=calendar": {
     "checked": 20261227,
     "name": "Danville \u2014 Event Calendar",
     "reason": "13 vevents / 13 future",
     "status": "ok",
     "type": "ics"
+  },
+  "cityofdaytonmn.com": {
+    "checked": 20261230,
+    "name": "Dayton",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
   },
   "cityofdecatural.com": {
     "checked": 20260906,
@@ -250535,6 +250639,13 @@
     "reason": "361 vevents / 355 future",
     "status": "ok",
     "type": "ics"
+  },
+  "cityofhitchcock.org": {
+    "checked": 20261230,
+    "name": "Hitchcock",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
   },
   "cityofholladay.com": {
     "checked": 20260913,
@@ -251439,6 +251550,14 @@
     "status": "fail",
     "type": "civic-city"
   },
+  "cityofmontevallo.com": {
+    "checked": 20261230,
+    "name": "Montevallo",
+    "offsite_url": "https://www.facebook.com/drumtheprogram/?__cft__[0]=AZXZpo_yvpRqvh1B5e6wZwgLziMKpnt0RCfRDdBqt89MHAha6DQ03Zs2Ws9IOzoxMss3UbZEBHDjQwaAvhtusgkX5WOJnNcO6mKsdpAQq5JdfAi5F9yo51_wzls6L8gGhdwpcGlqy547qkMkUi0SFZGjmRvlmxwS4lgZ6Jz15_7Qd7AZOITLQ_p0o_i2u5v3gi8&amp;__tn__=kK-R",
+    "reason": "civic probe: offsite:facebook.com",
+    "status": "fail",
+    "type": "civic-city"
+  },
   "cityofmoore.com": {
     "checked": 20260905,
     "name": "Moore",
@@ -251909,6 +252028,13 @@
     "status": "ok",
     "type": "ics"
   },
+  "cityofpearsall.org": {
+    "checked": 20261230,
+    "name": "Pearsall",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
   "cityofpella.com/common/modules/iCalendar/iCalendar.aspx?catID=20&feed=calendar": {
     "checked": 20261227,
     "name": "Pella \u2014 Parks, Rec & Art Calendar",
@@ -252029,6 +252155,13 @@
   "cityofrincon.com": {
     "checked": 20261106,
     "name": "Rincon",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
+  "cityofriverrouge.com": {
+    "checked": 20261230,
+    "name": "River Rouge",
     "reason": "civic probe: no-calendar",
     "status": "fail",
     "type": "civic-city"
@@ -253339,6 +253472,13 @@
   "cityofwestlake.org": {
     "checked": 20260913,
     "name": "Westlake",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
+  "cityofwestmiamifl.com": {
+    "checked": 20261230,
+    "name": "West Miami",
     "reason": "civic probe: no-calendar",
     "status": "fail",
     "type": "civic-city"
@@ -256866,6 +257006,20 @@
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
+  },
+  "clewiston-fl.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar": {
+    "checked": 20261230,
+    "name": "Clewiston \u2014 Main Calendar",
+    "reason": "45 vevents / 42 future",
+    "status": "ok",
+    "type": "ics"
+  },
+  "clewiston-fl.gov/common/modules/iCalendar/iCalendar.aspx?catID=22&feed=calendar": {
+    "checked": 20261230,
+    "name": "Clewiston \u2014 Prep for Reveal",
+    "reason": "2 vevents / 2 future",
+    "status": "ok",
+    "type": "ics"
   },
   "clf.org": {
     "checked": 20261105,
@@ -289550,10 +289704,10 @@
     "type": "osm-venue"
   },
   "cultivatingcommunity.org": {
-    "checked": 20260928,
-    "name": "cultivatingcommunity.org",
-    "reason": "probe 2026-09-28: Tribe, 1 upcoming",
-    "status": "fail",
+    "checked": 20261230,
+    "name": "Casco Bay Community Garden",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "cultivatingcommunity.org/programs/urban-ag-community-gardens/city-of-portland-community-gardens": {
@@ -293810,6 +293964,13 @@
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
+  },
+  "dadecityfl.com": {
+    "checked": 20261230,
+    "name": "Dade City",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
   },
   "dadeloft.com": {
     "checked": 20261223,
@@ -403544,7 +403705,7 @@
   },
   "firstbaptist-cs.org": {
     "cal_key": "held:8949d0ee176283d1",
-    "checked": 20261217,
+    "checked": 20261230,
     "name": "First Baptist Church of Colorado Springs",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -435047,6 +435208,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "gamespace.fi/fi": {
+    "checked": 20261230,
+    "name": "GameSpace",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "gamgeneve.ch": {
     "cal_key": "held:51099436066697db",
     "checked": 20261227,
@@ -435258,6 +435427,13 @@
     "checked": 20261227,
     "name": "gancio.pl",
     "reason": "20/20 future",
+    "status": "ok",
+    "type": "gancio"
+  },
+  "gancio.zoopzoop.zip": {
+    "checked": 20261230,
+    "name": "Edinburgh Collective Calendar",
+    "reason": "2/2 future",
     "status": "ok",
     "type": "gancio"
   },
@@ -451430,6 +451606,13 @@
     "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
     "status": "empty",
     "type": "tribe"
+  },
+  "globeaz.gov": {
+    "checked": 20261230,
+    "name": "Globe",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
   },
   "globecardiffmusic.com": {
     "checked": 20261223,
@@ -494959,6 +495142,15 @@
     "metro": "Kansas City, United States",
     "name": "Cathedral of the Immaculate Conception",
     "reason": "450 vevents / 450 future; its calendar id is a personal address; the owner decides",
+    "status": "held",
+    "type": "ics"
+  },
+  "held:20b6ba2cec9f2a3f": {
+    "checked": 20261230,
+    "found": "civic:city -> gcal-embed",
+    "metro": "Villa Hills, Kentucky",
+    "name": "Villa Hills",
+    "reason": "55 vevents / 55 future; its calendar id is a personal address; the owner decides",
     "status": "held",
     "type": "ics"
   },
@@ -561667,6 +561859,15 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "jaegeroslo.no": {
+    "cal_url": "https://jaegeroslo.no/program-2/",
+    "checked": 20261230,
+    "name": "J\u00e6ger",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "jaf.dk": {
     "cal_url": "https://www.jaf.dk/klub/jysk-akademisk-faegteklub/sider/h1-style-text-align-center-kalender-h1",
     "checked": 20261113,
@@ -566424,7 +566625,7 @@
     "type": "osm-venue"
   },
   "jerichohistoricalsociety.org/the-old-red-mill.html": {
-    "checked": 20261217,
+    "checked": 20261230,
     "name": "The Old Red Mill",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -589953,7 +590154,7 @@
   },
   "kenholmpool.com": {
     "cal_key": "calendar.google.com/calendar/ical/c2524be1f61fbfaa099a70cdcb789499fdd8561e12a60fc7a733d401862335c7%40group.calendar.google.com/public/basic.ics",
-    "checked": 20261217,
+    "checked": 20261230,
     "name": "Kenholm Pool",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -635568,6 +635769,22 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "lambertsetersenter.no/butikker-og-tjenester/ark-bokhandel": {
+    "checked": 20261230,
+    "name": "Ark",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "lambertsetersenter.no/butikker-og-tjenester/norli": {
+    "checked": 20261230,
+    "name": "Norli",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "lambertuskerkvught.nl": {
     "cal_url": "https://lambertuskerkvught.nl/protestantse-gemeente/activiteiten",
     "checked": 20261019,
@@ -635923,6 +636140,13 @@
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
+  },
+  "lampasas.org/common/modules/iCalendar/iCalendar.aspx?catID=24&feed=calendar": {
+    "checked": 20261230,
+    "name": "Lampasas",
+    "reason": "14 vevents / 14 future",
+    "status": "ok",
+    "type": "ics"
   },
   "lampchc.org": {
     "cal_url": "https://lampchc.org/news-resources/program-events-calendar/lakeshore-calendar/",
@@ -640969,6 +641193,15 @@
     "cal_url": "https://www.lasergame-pennes-mirabeau.fr/laser-game/",
     "checked": 20261028,
     "name": "DeltaGame",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "lasergamericany.cz": {
+    "cal_url": "https://www.lasergamericany.cz/events/",
+    "checked": 20261230,
+    "name": "Lasergame \u0158\u00ed\u010dany",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -659240,6 +659473,15 @@
     "status": "ok",
     "type": "tribe"
   },
+  "lgc.pt": {
+    "cal_url": "https://lgc.pt/fitness-e-actividade-fisica/",
+    "checked": 20261230,
+    "name": "Lisboa Gin\u00e1sio Clube",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "lgclub.ch": {
     "cal_url": "https://lgclub.ch/event/?id=2513",
     "checked": 20261116,
@@ -672224,6 +672466,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "lilylounge.fi": {
+    "checked": 20261230,
+    "name": "LilyLounge",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "lilywharflodge.co.uk": {
     "checked": 20261223,
     "name": "Lily Wharf Lodge",
@@ -673140,6 +673390,14 @@
   "lindenthaler-tierpark.de": {
     "checked": 20261024,
     "name": "Lindenthaler Tierpark",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "linderudsenter.no/store/ark-bokhandel-2": {
+    "checked": 20261230,
+    "name": "Ark",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -718166,6 +718424,13 @@
     "status": "fail",
     "type": "jsonld"
   },
+  "mecca.cz/tickets": {
+    "checked": 20261230,
+    "name": "Mecca",
+    "reason": "no schema.org Event blocks found; 1 link page(s) of 1: 1 fetched (1 answered 404)",
+    "status": "fail",
+    "type": "jsonld"
+  },
   "meccj.or.jp/museum": {
     "checked": 20261129,
     "name": "\u4e2d\u8fd1\u6771\u6587\u5316\u30bb\u30f3\u30bf\u30fc",
@@ -735873,7 +736138,7 @@
     "type": "osm-venue"
   },
   "minoalibrary.org": {
-    "checked": 20261217,
+    "checked": 20261230,
     "name": "Minoa Free Library",
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(libcal)",
@@ -745145,6 +745410,14 @@
     "cal_url": "https://monaliesa.de/veranstaltungen",
     "checked": 20261021,
     "name": "Feministische Bibliothek MONAliesA",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "monalisahuset.no/restauranter/g10": {
+    "checked": 20261230,
+    "name": "G10",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -763066,7 +763339,7 @@
     "type": "osm-venue"
   },
   "muref.org": {
-    "checked": 20261217,
+    "checked": 20261230,
     "name": "Museo de la Revoluci\u00f3n en la Frontera",
     "probe": 2,
     "reason": "osm probe: http403",
@@ -790683,6 +790956,14 @@
     "cal_url": "https://www.neuried.net/leben-freizeit/veranstaltungen/jahrmarkt",
     "checked": 20261028,
     "name": "Langenrothalle",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "neuropi.fi": {
+    "checked": 20261230,
+    "name": "Pirkanmaan neuroyhdistys",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -836888,6 +837169,15 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "osastot.punainenristi.fi/osastot/nokian-osasto": {
+    "cal_url": "https://osastot.punainenristi.fi/osastot/nokian-osasto/ajankohtaista/spr-nokian-osaston-tulevat-tapahtumat",
+    "checked": 20261230,
+    "name": "SPR Nokia Kotipes\u00e4",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "osb.org.br/mosteiro/index.php": {
     "checked": 20261227,
     "name": "Igreja e Mosteiro de S\u00e3o Bento",
@@ -837593,6 +837883,24 @@
     "probe": 2,
     "reason": "osm probe: robots.txt Crawl-delay: 60 (https://oslnokomis.com/robots.txt)",
     "status": "probed",
+    "type": "osm-venue"
+  },
+  "oslo-city.steenstrom.no/butikker-restauranter/ark-bokhandel": {
+    "cal_url": "https://oslo-city.steenstrom.no/hva-skjer-nyheter",
+    "checked": 20261230,
+    "name": "Ark",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "oslo-city.steenstrom.no/butikker-restauranter/norli": {
+    "cal_url": "https://oslo-city.steenstrom.no/hva-skjer-nyheter",
+    "checked": 20261230,
+    "name": "Norli",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
     "type": "osm-venue"
   },
   "oslo-roklubb.no": {
@@ -843891,6 +844199,13 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "pacificwa.gov": {
+    "checked": 20261230,
+    "name": "Pacific",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
   "package-museum.jp": {
     "cal_url": "https://package-museum.jp/topics/1085/",
     "checked": 20261130,
@@ -848711,6 +849026,14 @@
     "cal_url": "https://www.paperole.com/collections/book/coloring",
     "checked": 20261029,
     "name": "Paperole",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "paperpaper.dk": {
+    "checked": 20261230,
+    "name": "Paper Paper",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -857037,7 +857360,7 @@
   },
   "paroquia-areosa.weebly.com": {
     "cal_key": "held:ca871e4395628e98",
-    "checked": 20261218,
+    "checked": 20261230,
     "name": "Igreja de Nossa Senhora da Areosa",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -876268,7 +876591,7 @@
   },
   "phpchurch.org": {
     "cal_key": "held:56c0e3c63fe1e220",
-    "checked": 20261217,
+    "checked": 20261230,
     "name": "Pebble Hill Presbyterian Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -880975,6 +881298,14 @@
     "status": "found",
     "type": "osm-venue"
   },
+  "pirkanmaanallergia.fi": {
+    "checked": 20261230,
+    "name": "Pirkanmaan Allergia-, Iho- ja Astmayhdistys ry",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "pirkkala.fi": {
     "checked": 20261209,
     "name": "Pirkkalan p\u00e4\u00e4kirjasto",
@@ -882197,7 +882528,7 @@
     "type": "osm-venue"
   },
   "pizzeriadalino.square.site/the-brewery": {
-    "checked": 20261217,
+    "checked": 20261230,
     "name": "Chili Line Brewing Company",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -884853,7 +885184,7 @@
     "type": "osm-venue"
   },
   "playthegamereadthestory.com/locations": {
-    "checked": 20261217,
+    "checked": 20261230,
     "name": "Play the Game Read the Story",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -912294,6 +912625,13 @@
     "status": "fail",
     "type": "civic-city"
   },
+  "rayne.org": {
+    "checked": 20261230,
+    "name": "Rayne",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
   "raysmtb.com": {
     "checked": 20261109,
     "name": "Ray's Indoor Mountain Bike Park",
@@ -932209,6 +932547,15 @@
     "status": "empty",
     "type": "squarespace"
   },
+  "riversiderhapsody.com": {
+    "cal_url": "https://riversiderhapsody.com/events",
+    "checked": 20261230,
+    "name": "Riverside Rhapsody Beer Company",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "riverstonebookstore.com": {
     "cal_key": "riverstonebookstore.com/events",
     "checked": 20261224,
@@ -934090,6 +934437,15 @@
     "cal_url": "https://www.roarroc.com/events/vip/",
     "checked": 20261111,
     "name": "ROAR",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "roasenter.no/butikk/ark-bokhandel": {
+    "cal_url": "https://roasenter.no/hva-skjer/",
+    "checked": 20261230,
+    "name": "Ark",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -962843,7 +963199,7 @@
   },
   "sandspringschurchofchrist.com": {
     "cal_key": "held:2d772b3ac8429432",
-    "checked": 20261217,
+    "checked": 20261230,
     "name": "Sand Springs Church of Christ",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -1010169,6 +1010525,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "slicestudio.fi": {
+    "checked": 20261230,
+    "name": "Slice Studio",
+    "probe": 2,
+    "reason": "osm probe: http403",
+    "status": "probed",
+    "type": "osm-venue"
+  },
   "slide-hamburg.de": {
     "checked": 20261024,
     "name": "SLIDE Hamburg Club",
@@ -1030324,6 +1030688,13 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "sporttermine-bo.de": {
+    "checked": 20261230,
+    "name": "Sporttermine",
+    "reason": "8/8 future",
+    "status": "ok",
+    "type": "gancio"
+  },
   "sportundkulturverein.net": {
     "checked": 20261227,
     "name": "ADAC - Sport- und Kulturverein e.V.",
@@ -1048231,7 +1048602,7 @@
   },
   "staugustinecatholic.org": {
     "cal_key": "held:6fe436d90dcd8d42",
-    "checked": 20261217,
+    "checked": 20261230,
     "name": "Saint Augustine Catholic Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -1067351,7 +1067722,7 @@
   },
   "stnickaa.org": {
     "cal_key": "held:1a6b7b6076f3ed56",
-    "checked": 20261217,
+    "checked": 20261230,
     "name": "Saint\u00a0Nicholas Greek\u00a0Orthodox Church",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -1138895,6 +1139266,13 @@
     "status": "empty",
     "type": "jsonld"
   },
+  "thevilla.no": {
+    "checked": 20261230,
+    "name": "The Villa",
+    "reason": "1/1 sampled events future",
+    "status": "ok",
+    "type": "jsonld"
+  },
   "thevillage.com.au/yeronga": {
     "cal_url": "https://thevillage.com.au/category/the-village/news/",
     "checked": 20261123,
@@ -1142478,6 +1142856,24 @@
     "cal_url": "https://www.thonon-leman-tourisme.com/agenda-evenements/",
     "checked": 20261128,
     "name": "Mus\u00e9e du Chablais",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "thonsenter.no/storo/ark-bokhandel": {
+    "cal_url": "https://thonsenter.no/storo/aktiviteter/",
+    "checked": 20261230,
+    "name": "Ark",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "thonsenter.no/storo/norli": {
+    "cal_url": "https://thonsenter.no/storo/aktiviteter/",
+    "checked": 20261230,
+    "name": "Norli",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -1153475,6 +1153871,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "town.waterford.ny.us/government/seniors.html": {
+    "checked": 20261230,
+    "name": "Waterford Senior Center",
+    "probe": 2,
+    "reason": "osm probe: unreachable (RobotsUnreachable)",
+    "status": "unreachable",
+    "type": "osm-venue"
+  },
   "town.wilmington.ma.us/Pages/WilmingtonMA_Museum/index": {
     "checked": 20261224,
     "name": "Wilmington Town Museum",
@@ -1158167,6 +1158571,14 @@
   "tricare.com.au/retirement-living/gold-coast/runaway-bay-retirement-community": {
     "checked": 20261030,
     "name": "Runaway Bay Retirement Community",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "triceratopsbrewing.com": {
+    "checked": 20261230,
+    "name": "Triceratops Brewing Company",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -1165207,6 +1165619,22 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "tulsafiremuseum.org": {
+    "cal_key": "tulsafiremuseum.org/events",
+    "checked": 20261230,
+    "name": "Tulsa Fire Museum",
+    "probe": 2,
+    "reason": "osm probe: found jsonld",
+    "status": "found",
+    "type": "osm-venue"
+  },
+  "tulsafiremuseum.org/events": {
+    "checked": 20261230,
+    "name": "Tulsa Fire Museum",
+    "reason": "6 events / 0 future; 6 link page(s) of 12: 6 fetched",
+    "status": "empty",
+    "type": "jsonld"
+  },
   "tulsalibrary.org/kishner": {
     "cal_url": "https://www.tulsalibrary.org/programs-and-services",
     "checked": 20261015,
@@ -1167318,6 +1167746,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "tvatterimuseet.se": {
+    "checked": 20261230,
+    "name": "Hagalunds tv\u00e4tterimuseum",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "tvaxel.nl": {
     "cal_url": "https://www.tpvaxel.nl/events",
     "checked": 20261115,
@@ -1167665,6 +1168101,14 @@
     "cal_url": "https://www.tveemnes.nl/agenda",
     "checked": 20261118,
     "name": "Tennisvereniging Eemnes",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "tveitasenter.no/butikker-og-tjenester/ark-bokhandel": {
+    "checked": 20261230,
+    "name": "Ark",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -1177983,6 +1178427,15 @@
     "status": "probed",
     "type": "osm-venue"
   },
+  "union.wisc.edu/visit/union-south/the-marquee": {
+    "cal_url": "https://union.wisc.edu/host-your-event",
+    "checked": 20261230,
+    "name": "The Marquee",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "union06.de": {
     "cal_url": "https://www.union06.de/tauchen/veranstaltungen",
     "checked": 20261027,
@@ -1181956,11 +1182409,13 @@
     "type": "tribe"
   },
   "upwithtrees.org": {
-    "checked": 20260928,
-    "name": "upwithtrees.org",
-    "reason": "probe 2026-09-28: no readable calendar (find_calendar: no-calendar; no Events Calendar REST route)",
+    "cal_url": "https://upwithtrees.org/events",
+    "checked": 20261230,
+    "name": "Up With Trees",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
     "status": "fail",
-    "type": "tribe"
+    "type": "osm-venue"
   },
   "upymca.org/locations/lake-wylie": {
     "checked": 20261224,
@@ -1188059,6 +1188514,13 @@
     "reason": "33 events, 10/10 on page 1 future",
     "status": "ok",
     "type": "tribe"
+  },
+  "valleycenterks.org": {
+    "checked": 20261230,
+    "name": "Valley Center",
+    "reason": "civic probe: robots.txt Disallow: / (http://www.valleycenterks.org/robots.txt)",
+    "status": "refused",
+    "type": "civic-city"
   },
   "valleycenterks.org/158/Historical-Museum": {
     "checked": 20261226,
@@ -1206113,6 +1206575,14 @@
     "status": "fail",
     "type": "civic-dmo"
   },
+  "visitar.lisboa.pt/explorar/locais-de-interesse/piscina-do-complexo-desportivo-municipal-do-casal-vistoso": {
+    "checked": 20261230,
+    "name": "Piscina Municipal do Casal Vistoso",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "visitarganil.pt": {
     "checked": 20261114,
     "name": "Arganil",
@@ -1219089,6 +1219559,13 @@
     "status": "fail",
     "type": "tribe"
   },
+  "walledlake.com": {
+    "checked": 20261230,
+    "name": "Walled Lake",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
   "walledoffhotel.paris": {
     "checked": 20261122,
     "name": "The Walled Off Hotel",
@@ -1231962,6 +1232439,13 @@
     "reason": "osm probe: http410",
     "status": "probed",
     "type": "osm-venue"
+  },
+  "westfrankfort-il.com": {
+    "checked": 20261230,
+    "name": "West Frankfort",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
   },
   "westgate-church.org": {
     "cal_url": "https://www.westgate-church.org/events",

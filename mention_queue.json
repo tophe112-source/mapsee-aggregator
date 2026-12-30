@@ -285,6 +285,27 @@
       "times_seen": 1,
       "venue": null
     },
+    "black culture fest": {
+      "dates": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "name": "Black Culture Fest",
+      "ref_keys": [
+        "c754acec4da0"
+      ],
+      "referrers": [
+        {
+          "source": "bibliocommons",
+          "start": "2027-02-23",
+          "title": "The Way To Right Wrongs: A Panel Discussion on Black Women in Journalism",
+          "url": "https://oaklandlibrary.bibliocommons.com/events/6b32bb5b7825e56fabbfc282"
+        }
+      ],
+      "sample": "Presented by Black Culture Fest: A Celebration of the Diaspora.",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
     "brant fan fest": {
       "dates": [],
       "first_seen": "2026-11-08",
@@ -868,6 +889,27 @@
         }
       ],
       "sample": "ere every child truly belongs? This two-part program, presented by the First Third of Life Commission during the Annual Diocesan Convention, begins with an honest panel discussion featuring parents, caregivers, and church leaders. Panelists will share the challenges families of children with disabil",
+      "state": "pending",
+      "times_seen": 1,
+      "venue": null
+    },
+    "django reinhardt festival": {
+      "dates": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "name": "Django Reinhardt Festival",
+      "ref_keys": [
+        "ca8f7f3355da"
+      ],
+      "referrers": [
+        {
+          "source": "tribe",
+          "start": "2027-02-05",
+          "title": "WEMU 5:01 Jazz Series: Djangophonique",
+          "url": "https://bluellamaclub.com/event/501-djangophonique/"
+        }
+      ],
+      "sample": "Their annual Django Reinhardt Festival hosted at The Ark in Ann Arbor, Michigan, has catapulted them into notoriety across the Midwest. RESERVE TABLE",
       "state": "pending",
       "times_seen": 1,
       "venue": null
