@@ -1406,6 +1406,14 @@ TRUMBA_ICS = (
 )
 trumba_source = {"name": "Trumba library", "category": "learning",
                  "url": "https://www.trumba.com/calendars/library.ics"}
+mixed, = ICS.parse_ics("BEGIN:VEVENT\r\nsUmMaRy:One: two\r\n three\r\n"
+                       "dTStart;TzId=UTC;ignored;X-K=a=b:20270102T120000\r\n"
+                       "X-IGNORED;TITLE=other:no\r\nLoCaTiOn:Library\r\n"
+                       "STATUS:CANCELLED\r\nEND:VEVENT\r\n")
+assert mixed == {"SUMMARY": ("One: twothree", {}), "LOCATION": ("Library", {}),
+                 "DTSTART": ("20270102T120000", {"TZID": "UTC", "X-K": "a=b"}),
+                 "STATUS": ("CANCELLED", {})}
+assert mixed["SUMMARY"][1] is not mixed["LOCATION"][1]
 trumba_event = ICS.parse_ics(TRUMBA_ICS)[0]
 check("a folded X-TRUMBA-LINK is retained and used as the event page",
       ICS._event_url(trumba_event, trumba_source) == TRUMBA_LINK)

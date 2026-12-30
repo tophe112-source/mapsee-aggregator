@@ -1490,5 +1490,39 @@
         "details": "Ask for the Parkway activity book at the Turkey Run Park headquarters desk. Return completed activities to staff or mail them in to earn a badge and certificate."
       }
     ]
+  },
+  {
+    "source_name": "National Park Service",
+    "source_url": "https://www.nps.gov/frde/planyourvisit/basicinfo.htm",
+    "source_license_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+    "edition": "visitor-maps",
+    "currency": "USD",
+    "application_start": "2026-12-30T17:00:00Z",
+    "expires_at": "2027-01-31T23:59:00-05:00",
+    "lat": 38.884,
+    "lon": -77.044,
+    "address": "Franklin Delano Roosevelt Memorial, 400 West Basin Drive SW, Washington, DC",
+    "notes": "Check current building hours and availability before visiting.\nSource — National Park Service. Summarized by Mapsee.",
+    "documents": [
+      {
+        "url": "https://www.nps.gov/frde/planyourvisit/basicinfo.htm",
+        "sha256": "679e9110179d9e0418c300570709268db0d976e9b02a4f691d327c7c319d006c",
+        "notice_sha256": "2785c2684fa90a7412d25cfba3223403fcbd6a8eb210c530fbf39fa5f0c7c106"
+      },
+      {
+        "url": "https://www.nps.gov/frde/planyourvisit/fees.htm",
+        "sha256": "34a9476ab85f906f584a14fbeac1becabd20a8ef812e85275242a6301acfd1bb",
+        "notice_sha256": "777475f47c514f7c1d9eee1d39f75d16cd2bf49b9dfcb77454b8304afd9daf2d"
+      }
+    ],
+    "items": [
+      {
+        "id": "frde-maps",
+        "title": "FDR Memorial visitor maps and brochures",
+        "category": "general",
+        "price_cents": 0,
+        "details": "Find free maps and informational brochures indoors by the bookstore, across from the Prologue near the memorial entrance. Other bookstore merchandise costs extra."
+      }
+    ]
   }
 ]

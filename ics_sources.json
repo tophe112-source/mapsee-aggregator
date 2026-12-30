@@ -35755,6 +35755,16 @@
   },
   {
     "name": "DC Public Library - Palisades, Southwest (Washington, DC)",
+    "dcpl_branch_sales": {
+      "Friends Book Sale": {
+        "branch": "Palisades Neighborhood Library",
+        "uids": [
+          "16028351", "16028352", "16028353", "16028354", "16028355", "16028356",
+          "16028358", "16028359", "16028360", "16028361", "16028362", "16028363"
+        ],
+        "_note": "Reviewed January through March 2027. The Friends take donations during these sales. February 13 (16028357) is the district sale 18219492, already included."
+      }
+    },
     "url": "https://dclibrary.libnet.info/feeds?data=eyJmZWVkVHlwZSI6ImljYWwiLCJmaWx0ZXJzIjp7ImxvY2F0aW9uIjpbIjIzMzEiLCIyOTQzIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjkwfX0=",
     "category": "learning",
     "geocode_suffix": ", Washington, DC",
@@ -35767,6 +35777,19 @@
   },
   {
     "name": "DC Public Library - Bellevue (William O. Lockridge), Northeast, Parklands-Turner, Southeast (Washington, DC)",
+    "dcpl_branch_sales": {
+      "Friends of Southeast Library Book Sale": {
+        "branch": "Southeast Neighborhood Library",
+        "uids": ["17646237", "17646239"],
+        "_note": "January 9 and March 13, 2027. The February 13 time is the district sale 18219634."
+      },
+      "Used Book Sale": {
+        "branch": "Northeast Neighborhood Library",
+        "uids": ["17819759"],
+        "poster_date": "2027-02-06",
+        "poster_image_url": "https://static.libnet.info/images/events/dclibrary/00book_sale_image.png"
+      }
+    },
     "url": "https://dclibrary.libnet.info/feeds?data=eyJmZWVkVHlwZSI6ImljYWwiLCJmaWx0ZXJzIjp7ImxvY2F0aW9uIjpbIjIzMDYiLCIyMzE4IiwiMjMxOSIsIjIzMjQiXSwiYWdlcyI6WyJhbGwiXSwidHlwZXMiOlsiYWxsIl0sInRhZ3MiOltdLCJ0ZXJtIjoiIiwiZGF5cyI6OTB9fQ==",
     "category": "learning",
     "geocode_suffix": ", Washington, DC",

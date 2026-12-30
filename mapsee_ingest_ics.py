@@ -27,6 +27,7 @@ Config per source (JSON list):
     within_days      how far ahead an event may start and still be kept
     advance_sales    optional exact title -> last reviewed date for a
                      library sale announced beyond the normal horizon
+    dcpl_branch_sales  reviewed DCPL sales keyed by title, branch and UID
                      (default HORIZON_DAYS, 365); a Google calendar read through
                      the Calendar API also reads this far ahead (default 180 there)
     venue            optional {name, address, city, region, postal_code, country,
@@ -362,6 +363,14 @@ def _parse_dt(value: str, params: Dict[str, str]) -> Tuple[Optional[str], Option
     return iso, None, date_key  # naive local
 
 
+# Reuse just these fixed property names across events. Never intern arbitrary
+# publisher strings or share mutable parameters between properties.
+_EVENT_PROPS = {name: name for name in (
+    "SUMMARY", "LOCATION", "DESCRIPTION", "URL", "UID", "GEO", "DTSTART", "DTEND",
+    "STATUS", "X-TRUMBA-LINK",
+)}
+
+
 def parse_ics(text: str) -> List[Dict[str, Any]]:
     """Minimal VEVENT extractor: SUMMARY/DTSTART/DTEND/LOCATION/DESCRIPTION/URL/UID/GEO/STATUS."""
     events: List[Dict[str, Any]] = []
@@ -378,22 +387,23 @@ def parse_ics(text: str) -> List[Dict[str, Any]]:
         if cur is None or ":" not in line:
             continue
         head, value = line.split(":", 1)
-        parts = head.split(";")
-        prop = parts[0].upper()
+        key, sep, rest = head.partition(";")
+        prop = _EVENT_PROPS.get(key) or _EVENT_PROPS.get(key.upper())
+        if prop is None:
+            continue
         params = {}
-        for p in parts[1:]:
-            if "=" in p:
-                k, v = p.split("=", 1)
-                params[k.upper()] = v
+        if sep:
+            for p in rest.split(";"):
+                if "=" in p:
+                    k, v = p.split("=", 1)
+                    params[k.upper()] = v
         # STATUS is how RFC 5545 says an event is off (CANCELLED) or not yet
         # real (TENTATIVE). It is the ONE cancellation signal a calendar feed
         # can send us — a library or a town hall cannot delete a VEVENT it has
         # already published, so it flips STATUS instead — and this parser was
         # dropping the property on the floor, which made every cancellation
         # invisible to the whole pipeline.
-        if prop in ("SUMMARY", "LOCATION", "DESCRIPTION", "URL", "UID", "GEO", "DTSTART", "DTEND",
-                    "STATUS", "X-TRUMBA-LINK"):
-            cur[prop] = (value, params)
+        cur[prop] = (value, params)
     return events
 
 
@@ -1492,12 +1502,20 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
             if not title:
                 cancelled_unnamed += 1
                 continue
-        # Friends also list standing shops and copies of district sales
-        # under other titles. Admit only the two reviewed, geotagged series.
-        dc_sale = (dcpl and title in ("Friends of Tenley Library Book Sale",
-                                     "Friends of the Library District-Wide Book Sale")
-                   and re.fullmatch(r"[0-9]+", ev.get("UID", ("", {}))[0])
-                   and _geo_point(ev) is not None)
+        # Friends also list standing shops and copies of the district sale.
+        # Do not admit a whole recurring series based on a generic title.
+        branch_sale = None
+        dc_sale = False
+        if dcpl and _geo_point(ev) is not None:
+            sale_id = ev.get("UID", ("", {}))[0]
+            rule = src.get("dcpl_branch_sales", {}).get(title)
+            if (rule and sale_id in rule["uids"]
+                    and (_location(ev) or "").partition(" -")[0] == rule["branch"]):
+                branch_sale = rule
+            dc_sale = (bool(re.fullmatch(r"[0-9]+", sale_id)) and
+                       (branch_sale is not None or title in (
+                           "Friends of Tenley Library Book Sale",
+                           "Friends of the Library District-Wide Book Sale")))
         if skip_title and skip_title.search(title) and not is_cancelled and not dc_sale:
             skipped_title += 1
             continue
@@ -1697,6 +1715,8 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
         if dc_sale:
             nev.ticket_url = f"https://dclibrary.libnet.info/event/{uid}"
             nev.venue_name = (loc or "").removesuffix(" -").strip()
+            if branch_sale and branch_sale.get("poster_date") == date_key:
+                nev.poster_image_url = branch_sale.get("poster_image_url")
             if (title == "Friends of the Library District-Wide Book Sale"
                     and date_key in ("2027-02-13", "2027-02-14")):
                 nev.poster_image_url = ("https://static.libnet.info/images/events/"

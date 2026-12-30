@@ -1,5 +1,22 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **DC branch sales and calendar parsing (December 30, 2026).** Two DCPL
+  feeds returned 753 entries. Matching exact titles, branches and UIDs
+  added 15 secondhand sales alongside 5 district sales. Omit the Palisades
+  and Southeast copies on February 13. The Northeast art is for February 6
+  only. Review the next quarter before extending these lists.
+  Comparing the same 3,746 events across 11 feeds, reusing the 10 supported
+  property names and skipping discarded parameters reduced peak traced
+  allocations from 8,433,336 to 7,065,729 bytes. Median local parse time
+  fell from 60.05 to 43.65 ms in 10 paired trials. All parsed fields matched.
+  Keep a separate mutable parameter dictionary for each property.
+
+- **FDR Memorial pickup (December 30, 2026).** The park and fee notices
+  verified in 3 requests including robots, with 21,040 response bytes.
+  The maps are in the building next to the bookstore, 1.65 miles from
+  downtown DC. No quantity is published. The six Seattle-area auction lots
+  that left the federal feed after closing have no confirmed sale status.
+
 - **Secondhand sales in existing library calendars (December 29, 2026).**
   The Kitsap feed had 30 filtered sales. Two branch closures and 9 Bainbridge
   entries for 8 already-listed dates left 19. Releasing each page before

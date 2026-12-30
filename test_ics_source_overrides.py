@@ -481,10 +481,12 @@ dcpl = next(s for s in config if s["name"].startswith("DC Public Library - Tenle
 district = "Friends of the Library District-Wide Book Sale"
 
 
-def library_sale(source, title, day="20270213", uid="18219527", geo=True, cancelled=False):
+def library_sale(source, title, day="20270213", uid="18219527", geo=True, cancelled=False,
+                 location=None):
     body = "\n".join(("BEGIN:VCALENDAR", "BEGIN:VEVENT", "UID:" + uid, "SUMMARY:" + title,
-                      "LOCATION:Tenley-Friendship Neighborhood Library - " if source == dcpl
-                      else "LOCATION:Great Falls Library",
+                      "LOCATION:" + (location if location is not None else
+                                     "Tenley-Friendship Neighborhood Library - " if source == dcpl
+                                     else "Great Falls Library"),
                       "GEO:38.9475805;-77.0799822" if geo else "DESCRIPTION:Used books",
                       f"DTSTART:{day}T150000Z", f"DTEND:{day}T190000Z",
                       "STATUS:CANCELLED" if cancelled else "STATUS:CONFIRMED",
@@ -507,6 +509,21 @@ assert not library_sale(dcpl, district, uid="invalid") and not library_sale(dcpl
 assert not library_sale(dcpl, "Friends Book Sale")
 assert not library_sale(dcpl, district, day="20270313")[0].poster_image_url
 assert not library_sale(dcpl, "Friends of Tenley Library Book Sale")[0].poster_image_url
+east = next(s for s in config if s["name"].startswith("DC Public Library - Bellevue"))
+room = "Northeast Neighborhood Library - Meeting Room 1 (15-100 Person Capacity)"
+uid = "17819759"
+book, = library_sale(east, "Used Book Sale", "20270206", uid, location=room)
+assert book.poster_image_url.endswith("00book_sale_image.png") and book.category == "market"
+assert not library_sale(east, "Used Book Sale", "20270206", uid, location="")
+assert not library_sale(east, "Used Book Sale", "20270206", uid, location="Elsewhere")
+assert not library_sale(east, "Used Book Sale", "20270206", "17819761", location=room)
+assert not library_sale(east, "Used Book Sale", "20270207", uid, location=room)[0].poster_image_url
+cancelled, = library_sale(east, "Used Book Sale", "20270206", uid, location=room, cancelled=True)
+assert cancelled.fingerprint == book.fingerprint
+assert not library_sale(east, "Friends of Southeast Library Book Sale", uid="17646238",
+                        location="Southeast Neighborhood Library - Meeting Room")
+pali = next(s for s in config if s["name"].startswith("DC Public Library - Palisades"))
+assert not library_sale(pali, "Friends Book Sale", uid="16028357", location="Palisades Neighborhood Library")
 spring = "Friends of the Great Falls Library Spring Book Sale"
 assert library_sale(great, spring, day="20270430", geo=False)[0].category == "market"
 assert not library_sale(great, spring, day="20270502", geo=False)

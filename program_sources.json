@@ -9350,5 +9350,1221 @@
       "price": 0,
       "priceCurrency": "USD"
     }
+  },
+  {
+    "name": "Arlington - Fort Ethan Allen Walking Tour at Madison Community Center (2027-01-30)",
+    "title_prefix": "Fort Ethan Allen Walking Tour",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-01-30",
+    "season_end": "2027-01-30",
+    "days": "Saturday",
+    "horizon_days": 90,
+    "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Parks-Events/2027/Fort-Ethan-Allen-Walking-Tour",
+    "blurb": "Meet in front of the community center for a walking tour of the Civil War fort and a look at the people who lived there. No registration is required.",
+    "sites": [
+      {
+        "name": "Madison Community Center",
+        "address": "3829 N Stafford St",
+        "city": "Arlington",
+        "region": "VA",
+        "postal_code": "22207",
+        "country": "US",
+        "lat": 38.9232779,
+        "lon": -77.1236038,
+        "coords_exact": true,
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "County event page and Enjoy Arlington Winter 2027 guide pages 47-50 agree. Pin from OpenStreetMap way 211210658."
+  },
+  {
+    "name": "Arlington - Friday Wind Down Nature Walk at Long Branch Nature Center (2027-02-19)",
+    "title_prefix": "Friday Wind Down Nature Walk",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-02-19",
+    "season_end": "2027-02-19",
+    "days": "Friday",
+    "horizon_days": 90,
+    "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Parks-Events/2027/Friday-Wind-Down-1",
+    "blurb": "An adult walk with a naturalist to discover local wildlife at the end of the workweek. No registration is required.",
+    "sites": [
+      {
+        "name": "Long Branch Nature Center",
+        "address": "625 S Carlin Springs Rd",
+        "city": "Arlington",
+        "region": "VA",
+        "postal_code": "22204",
+        "country": "US",
+        "lat": 38.8606812,
+        "lon": -77.1222393,
+        "coords_exact": true,
+        "start": "16:30",
+        "end": "17:30"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "County event page and Enjoy Arlington Winter 2027 guide pages 47-50 agree. Pin from OpenStreetMap way 254966925."
+  },
+  {
+    "name": "Arlington - Friday Wind Down Nature Walk at Long Branch Nature Center (2027-03-05)",
+    "title_prefix": "Friday Wind Down Nature Walk",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-03-05",
+    "season_end": "2027-03-05",
+    "days": "Friday",
+    "horizon_days": 90,
+    "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Parks-Events/2027/Friday-Wind-Down-2",
+    "blurb": "An adult walk with a naturalist to discover local wildlife at the end of the workweek. No registration is required.",
+    "sites": [
+      {
+        "name": "Long Branch Nature Center",
+        "address": "625 S Carlin Springs Rd",
+        "city": "Arlington",
+        "region": "VA",
+        "postal_code": "22204",
+        "country": "US",
+        "lat": 38.8606812,
+        "lon": -77.1222393,
+        "coords_exact": true,
+        "start": "16:30",
+        "end": "17:30"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "County event page and Enjoy Arlington Winter 2027 guide pages 47-50 agree. Pin from OpenStreetMap way 254966925."
+  },
+  {
+    "name": "Arlington - Friday Wind Down Nature Walk at Long Branch Nature Center (2027-03-19)",
+    "title_prefix": "Friday Wind Down Nature Walk",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-03-19",
+    "season_end": "2027-03-19",
+    "days": "Friday",
+    "horizon_days": 90,
+    "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Parks-Events/2027/Friday-Wind-Down-3",
+    "blurb": "An adult walk with a naturalist to discover local wildlife at the end of the workweek. No registration is required.",
+    "sites": [
+      {
+        "name": "Long Branch Nature Center",
+        "address": "625 S Carlin Springs Rd",
+        "city": "Arlington",
+        "region": "VA",
+        "postal_code": "22204",
+        "country": "US",
+        "lat": 38.8606812,
+        "lon": -77.1222393,
+        "coords_exact": true,
+        "start": "16:30",
+        "end": "17:30"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "County event page and Enjoy Arlington Winter 2027 guide pages 47-50 agree. Pin from OpenStreetMap way 254966925."
+  },
+  {
+    "name": "Arlington - Friday Wind Down Nature Walk at Long Branch Nature Center (2027-03-26)",
+    "title_prefix": "Friday Wind Down Nature Walk",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-03-26",
+    "season_end": "2027-03-26",
+    "days": "Friday",
+    "horizon_days": 90,
+    "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Parks-Events/2027/Friday-Wind-Down-4",
+    "blurb": "An adult walk with a naturalist to discover local wildlife at the end of the workweek. No registration is required.",
+    "sites": [
+      {
+        "name": "Long Branch Nature Center",
+        "address": "625 S Carlin Springs Rd",
+        "city": "Arlington",
+        "region": "VA",
+        "postal_code": "22204",
+        "country": "US",
+        "lat": 38.8606812,
+        "lon": -77.1222393,
+        "coords_exact": true,
+        "start": "16:30",
+        "end": "17:30"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "County event page and Enjoy Arlington Winter 2027 guide pages 47-50 agree. Pin from OpenStreetMap way 254966925."
+  },
+  {
+    "name": "Arlington - Friday Wind Down Nature Walk at Long Branch Nature Center (2027-02-05)",
+    "title_prefix": "Friday Wind Down Nature Walk",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-02-05",
+    "season_end": "2027-02-05",
+    "days": "Friday",
+    "horizon_days": 90,
+    "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Parks-Events/2027/Friday-Wind-Down",
+    "blurb": "An adult walk with a naturalist to discover local wildlife at the end of the workweek. No registration is required.",
+    "sites": [
+      {
+        "name": "Long Branch Nature Center",
+        "address": "625 S Carlin Springs Rd",
+        "city": "Arlington",
+        "region": "VA",
+        "postal_code": "22204",
+        "country": "US",
+        "lat": 38.8606812,
+        "lon": -77.1222393,
+        "coords_exact": true,
+        "start": "16:30",
+        "end": "17:30"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "County event page and Enjoy Arlington Winter 2027 guide pages 47-50 agree. Pin from OpenStreetMap way 254966925."
+  },
+  {
+    "name": "Arlington - Holiday Animal Meetups at Long Branch Nature Center (2026-12-30)",
+    "title_prefix": "Holiday Animal Meetups",
+    "category": "kids",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2026-12-30",
+    "season_end": "2026-12-30",
+    "days": "Wednesday",
+    "horizon_days": 90,
+    "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Parks-Events/2027/Holiday-HAMs-Holiday-Animal-Meetups-1",
+    "blurb": "A naturalist shares stories about two live or preserved animals. Children must stay with an adult. No registration is required.",
+    "sites": [
+      {
+        "name": "Long Branch Nature Center",
+        "address": "625 S Carlin Springs Rd",
+        "city": "Arlington",
+        "region": "VA",
+        "postal_code": "22204",
+        "country": "US",
+        "lat": 38.8606812,
+        "lon": -77.1222393,
+        "coords_exact": true,
+        "start": "14:00",
+        "end": "15:00"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "County event page and Enjoy Arlington Winter 2027 guide pages 47-50 agree. Pin from OpenStreetMap way 254966925."
+  },
+  {
+    "name": "Arlington - Holiday Animal Meetups at Long Branch Nature Center (2026-12-31)",
+    "title_prefix": "Holiday Animal Meetups",
+    "category": "kids",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2026-12-31",
+    "season_end": "2026-12-31",
+    "days": "Thursday",
+    "horizon_days": 90,
+    "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Parks-Events/2027/Holiday-HAMs-Holiday-Animal-Meetups-2",
+    "blurb": "A naturalist shares stories about two live or preserved animals. Children must stay with an adult. No registration is required.",
+    "sites": [
+      {
+        "name": "Long Branch Nature Center",
+        "address": "625 S Carlin Springs Rd",
+        "city": "Arlington",
+        "region": "VA",
+        "postal_code": "22204",
+        "country": "US",
+        "lat": 38.8606812,
+        "lon": -77.1222393,
+        "coords_exact": true,
+        "start": "14:00",
+        "end": "15:00"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "County event page and Enjoy Arlington Winter 2027 guide pages 47-50 agree. Pin from OpenStreetMap way 254966925."
+  },
+  {
+    "name": "Arlington - Holiday Animal Meetups at Long Branch Nature Center (2027-01-03)",
+    "title_prefix": "Holiday Animal Meetups",
+    "category": "kids",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-01-03",
+    "season_end": "2027-01-03",
+    "days": "Sunday",
+    "horizon_days": 90,
+    "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Parks-Events/2027/Holiday-HAMs-Holiday-Animal-Meetups-3",
+    "blurb": "A naturalist shares stories about two live or preserved animals. Children must stay with an adult. No registration is required.",
+    "sites": [
+      {
+        "name": "Long Branch Nature Center",
+        "address": "625 S Carlin Springs Rd",
+        "city": "Arlington",
+        "region": "VA",
+        "postal_code": "22204",
+        "country": "US",
+        "lat": 38.8606812,
+        "lon": -77.1222393,
+        "coords_exact": true,
+        "start": "14:00",
+        "end": "15:00"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "County event page and Enjoy Arlington Winter 2027 guide pages 47-50 agree. Pin from OpenStreetMap way 254966925."
+  },
+  {
+    "name": "Arlington - Restore Habitat Volunteer Work Party at Long Branch Nature Center (2027-01-17)",
+    "title_prefix": "Restore Habitat Volunteer Work Party",
+    "category": "volunteer",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-01-17",
+    "season_end": "2027-01-17",
+    "days": "Sunday",
+    "horizon_days": 90,
+    "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Parks-Events/2027/Restore-Habitat-1",
+    "blurb": "Help care for habitat by removing invasive plants and protecting native seedlings. Adults, teens and families with children ages 9 and up can participate. Check the county volunteer instructions before attending.",
+    "sites": [
+      {
+        "name": "Long Branch Nature Center",
+        "address": "625 S Carlin Springs Rd",
+        "city": "Arlington",
+        "region": "VA",
+        "postal_code": "22204",
+        "country": "US",
+        "lat": 38.8606812,
+        "lon": -77.1222393,
+        "coords_exact": true,
+        "start": "14:00",
+        "end": "16:00"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "County event page and Enjoy Arlington Winter 2027 guide pages 47-50 agree. Pin from OpenStreetMap way 254966925."
+  },
+  {
+    "name": "Arlington - Restore Habitat Volunteer Work Party at Long Branch Nature Center (2027-02-21)",
+    "title_prefix": "Restore Habitat Volunteer Work Party",
+    "category": "volunteer",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-02-21",
+    "season_end": "2027-02-21",
+    "days": "Sunday",
+    "horizon_days": 90,
+    "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Parks-Events/2027/Restore-Habitat-2",
+    "blurb": "Help care for habitat by removing invasive plants and protecting native seedlings. Adults, teens and families with children ages 9 and up can participate. Check the county volunteer instructions before attending.",
+    "sites": [
+      {
+        "name": "Long Branch Nature Center",
+        "address": "625 S Carlin Springs Rd",
+        "city": "Arlington",
+        "region": "VA",
+        "postal_code": "22204",
+        "country": "US",
+        "lat": 38.8606812,
+        "lon": -77.1222393,
+        "coords_exact": true,
+        "start": "14:00",
+        "end": "16:00"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "County event page and Enjoy Arlington Winter 2027 guide pages 47-50 agree. Pin from OpenStreetMap way 254966925."
+  },
+  {
+    "name": "Arlington - Restore Habitat Volunteer Work Party at Long Branch Nature Center (2027-03-21)",
+    "title_prefix": "Restore Habitat Volunteer Work Party",
+    "category": "volunteer",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-03-21",
+    "season_end": "2027-03-21",
+    "days": "Sunday",
+    "horizon_days": 90,
+    "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Parks-Events/2027/Restore-Habitat-3",
+    "blurb": "Help care for habitat by removing invasive plants and protecting native seedlings. Adults, teens and families with children ages 9 and up can participate. Check the county volunteer instructions before attending.",
+    "sites": [
+      {
+        "name": "Long Branch Nature Center",
+        "address": "625 S Carlin Springs Rd",
+        "city": "Arlington",
+        "region": "VA",
+        "postal_code": "22204",
+        "country": "US",
+        "lat": 38.8606812,
+        "lon": -77.1222393,
+        "coords_exact": true,
+        "start": "14:00",
+        "end": "16:00"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "County event page and Enjoy Arlington Winter 2027 guide pages 47-50 agree. Pin from OpenStreetMap way 254966925."
+  },
+  {
+    "name": "Arlington - Restore Habitat Volunteer Work Party at Gulf Branch Nature Center (2027-01-08)",
+    "title_prefix": "Restore Habitat Volunteer Work Party",
+    "category": "volunteer",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-01-08",
+    "season_end": "2027-01-08",
+    "days": "Friday",
+    "horizon_days": 90,
+    "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Parks-Events/2027/Restore-Habitat-4",
+    "blurb": "Help care for habitat by removing invasive plants and protecting native seedlings. Adults, teens and families with children ages 9 and up can participate. Check the county volunteer instructions before attending.",
+    "sites": [
+      {
+        "name": "Gulf Branch Nature Center",
+        "address": "3608 Military Rd",
+        "city": "Arlington",
+        "region": "VA",
+        "postal_code": "22207",
+        "country": "US",
+        "lat": 38.9193414,
+        "lon": -77.1210543,
+        "coords_exact": true,
+        "start": "09:30",
+        "end": "11:30"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "County event page and Enjoy Arlington Winter 2027 guide pages 47-50 agree. Pin from OpenStreetMap way 304456664."
+  },
+  {
+    "name": "Arlington - Restore Habitat Volunteer Work Party at Gulf Branch Nature Center (2027-02-12)",
+    "title_prefix": "Restore Habitat Volunteer Work Party",
+    "category": "volunteer",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-02-12",
+    "season_end": "2027-02-12",
+    "days": "Friday",
+    "horizon_days": 90,
+    "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Parks-Events/2027/Restore-Habitat-5",
+    "blurb": "Help care for habitat by removing invasive plants and protecting native seedlings. Adults, teens and families with children ages 9 and up can participate. Check the county volunteer instructions before attending.",
+    "sites": [
+      {
+        "name": "Gulf Branch Nature Center",
+        "address": "3608 Military Rd",
+        "city": "Arlington",
+        "region": "VA",
+        "postal_code": "22207",
+        "country": "US",
+        "lat": 38.9193414,
+        "lon": -77.1210543,
+        "coords_exact": true,
+        "start": "09:30",
+        "end": "11:30"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "County event page and Enjoy Arlington Winter 2027 guide pages 47-50 agree. Pin from OpenStreetMap way 304456664."
+  },
+  {
+    "name": "Arlington - Restore Habitat Volunteer Work Party at Gulf Branch Nature Center (2027-03-12)",
+    "title_prefix": "Restore Habitat Volunteer Work Party",
+    "category": "volunteer",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-03-12",
+    "season_end": "2027-03-12",
+    "days": "Friday",
+    "horizon_days": 90,
+    "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Parks-Events/2027/Restore-Habitat-6",
+    "blurb": "Help care for habitat by removing invasive plants and protecting native seedlings. Adults, teens and families with children ages 9 and up can participate. Check the county volunteer instructions before attending.",
+    "sites": [
+      {
+        "name": "Gulf Branch Nature Center",
+        "address": "3608 Military Rd",
+        "city": "Arlington",
+        "region": "VA",
+        "postal_code": "22207",
+        "country": "US",
+        "lat": 38.9193414,
+        "lon": -77.1210543,
+        "coords_exact": true,
+        "start": "09:30",
+        "end": "11:30"
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "County event page and Enjoy Arlington Winter 2027 guide pages 47-50 agree. Pin from OpenStreetMap way 304456664."
+  },
+  {
+    "name": "Seattle - CHASM (January 16, 2027)",
+    "title_prefix": "CHASM – Capitol Hill Autonomous Swap Meet",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "url": "https://qualityfleacenter.com/events/chasm-2027-01",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-16",
+    "season_end": "2027-01-16",
+    "days": "Saturday",
+    "horizon_days": 35,
+    "blurb": "Browse vintage clothing, secondhand goods, handmade crafts and collectibles from local vendors. Entry is by donation. The public doors open at noon.",
+    "sites": [
+      {
+        "name": "Quality Flea Center",
+        "address": "416 15th Ave E",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98112",
+        "lat": 47.622290544085,
+        "lon": -122.312556786675,
+        "coords_exact": true,
+        "start": "12:00",
+        "end": "18:00"
+      }
+    ],
+    "_note": "Use the venue’s January event page and current storefront address. The vendor page uses a different street number in its body. Census matched 416 15th Ave E to ZIP 98112. No claim that individual items are in stock."
+  },
+  {
+    "name": "Puyallup - Early Bird Swap Meet (February 12–13, 2027)",
+    "title_prefix": "59th Early Bird Swap Meet",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "url": "https://www.thefair.com/events/early-bird-swap-meet/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-02-12",
+    "season_end": "2027-02-13",
+    "days": [
+      "Friday",
+      "Saturday"
+    ],
+    "horizon_days": 55,
+    "blurb": "Shop or trade for vintage bikes, vehicles, parts, antiques and collectibles at the Washington State Fair Event Center. Admission is $10. Children under 12 enter at no charge. Use the Gold or Blue Gate. Parking is included.",
+    "sites": [
+      {
+        "name": "Washington State Fair Event Center",
+        "address": "110 9th Ave SW",
+        "city": "Puyallup",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98371",
+        "lat": 47.18441423801,
+        "lon": -122.295144291204,
+        "coords_exact": true,
+        "start": "10:00",
+        "end": "19:00",
+        "days": "Friday"
+      },
+      {
+        "name": "Washington State Fair Event Center",
+        "address": "110 9th Ave SW",
+        "city": "Puyallup",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98371",
+        "lat": 47.18441423801,
+        "lon": -122.295144291204,
+        "coords_exact": true,
+        "start": "08:00",
+        "end": "18:00",
+        "days": "Saturday"
+      }
+    ],
+    "_note": "Official venue schedule, verified against https://www.silverdollarpub.com/. Use public shopping hours, not vendor load-in. Census match at listed address 29.19 miles from Seattle. Venue image names the 56th edition."
+  },
+  {
+    "name": "Tacoma - Remakery Crochet Meet-up – Cotton Washcloths (2027-01-20)",
+    "title_prefix": "Crochet Meet-up – Cotton Washcloths",
+    "category": "community",
+    "categories": [
+      "learning"
+    ],
+    "url": "https://www.remakerytacoma.org/events-1/crochet-meet-up-featuring-wash-rags",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-20",
+    "season_end": "2027-01-20",
+    "days": "Wednesday",
+    "horizon_days": 40,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Bring your own crochet project or learn to make a cotton washcloth. Remakery Tacoma provides yarn, tools and help for beginners in the second-floor Community Hub. All ages are welcome. RSVP with Remakery.",
+    "sites": [
+      {
+        "name": "Tacoma Main Library, Community Hub",
+        "address": "1102 Tacoma Ave S",
+        "city": "Tacoma",
+        "region": "WA",
+        "postal_code": "98402",
+        "country": "US",
+        "lat": 47.25238239999999,
+        "lon": -122.4447519,
+        "coords_exact": true,
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ],
+    "_note": "Verified with Remakery Tacoma. Other branch listings on January 7, 13 and 16 already appear under different titles via Tacoma Public Library."
+  },
+  {
+    "name": "Tacoma - Remakery visible mending (January to March 2027)",
+    "title_prefix": "Visible Mending and Darning",
+    "category": "community",
+    "categories": [
+      "learning"
+    ],
+    "url": "https://www.remakerytacoma.org/events",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-22",
+    "season_end": "2027-03-26",
+    "days": "Friday",
+    "horizon_days": 90,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Bring clothes or accessories to repair, or practice on scrap fabric. Remakery Tacoma provides tools, sewing machines and reclaimed materials. All ages are welcome. Some experience using a needle helps. RSVP with Remakery.",
+    "sites": [
+      {
+        "name": "Tacoma Main Library, Remaker Space",
+        "address": "1102 Tacoma Ave S",
+        "city": "Tacoma",
+        "region": "WA",
+        "postal_code": "98402",
+        "country": "US",
+        "lat": 47.2522704,
+        "lon": -122.4447632,
+        "coords_exact": true,
+        "start": "17:00",
+        "end": "19:00",
+        "season_start": "2027-01-22",
+        "season_end": "2027-01-22",
+        "url": "https://www.remakerytacoma.org/events-1/visible-mending-darning-2027-01-22-17-00"
+      },
+      {
+        "name": "Tacoma Main Library, Remaker Space",
+        "address": "1102 Tacoma Ave S",
+        "city": "Tacoma",
+        "region": "WA",
+        "postal_code": "98402",
+        "country": "US",
+        "lat": 47.2522704,
+        "lon": -122.4447632,
+        "coords_exact": true,
+        "start": "17:00",
+        "end": "19:00",
+        "season_start": "2027-02-26",
+        "season_end": "2027-02-26",
+        "url": "https://www.remakerytacoma.org/events-1/visible-mending-darning-2027-02-26-17-00"
+      },
+      {
+        "name": "Tacoma Main Library, Remaker Space",
+        "address": "1102 Tacoma Ave S",
+        "city": "Tacoma",
+        "region": "WA",
+        "postal_code": "98402",
+        "country": "US",
+        "lat": 47.2522704,
+        "lon": -122.4447632,
+        "coords_exact": true,
+        "start": "17:00",
+        "end": "19:00",
+        "season_start": "2027-03-26",
+        "season_end": "2027-03-26",
+        "url": "https://www.remakerytacoma.org/events-1/visible-mending-darning-2027-03-26-17-00"
+      }
+    ],
+    "_note": "Each occurrence links to a separate confirmed organizer page with its own start, end and RSVP. Use the library building and space name. The mailing address in the footer and the event page use different suite numbers."
+  },
+  {
+    "name": "Tacoma - Remakery Bookbinding – The Pamphlet Stitch (2027-01-27)",
+    "title_prefix": "Bookbinding – The Pamphlet Stitch",
+    "category": "community",
+    "categories": [
+      "learning"
+    ],
+    "url": "https://www.remakerytacoma.org/events-1/bookbinding-intro-1-the-pamphlet-stitch-book",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-27",
+    "season_end": "2027-01-27",
+    "days": "Wednesday",
+    "horizon_days": 40,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "blurb": "Learn two pamphlet stitches and bring home handmade books. Remakery Tacoma supplies tools and reclaimed materials in the second-floor Community Hub. Children 14 and younger need adult supervision. RSVP with Remakery.",
+    "sites": [
+      {
+        "name": "Tacoma Main Library, Community Hub",
+        "address": "1102 Tacoma Ave S",
+        "city": "Tacoma",
+        "region": "WA",
+        "postal_code": "98402",
+        "country": "US",
+        "lat": 47.252382399999995,
+        "lon": -122.4447519,
+        "coords_exact": true,
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ],
+    "_note": "Verified with Remakery Tacoma. Other branch listings on January 7, 13 and 16 already appear under different titles via Tacoma Public Library."
+  },
+  {
+    "name": "East King County - Native Plant Nursery Work Party (winter 2026-27)",
+    "title_prefix": "Native Plant Nursery Work Party",
+    "category": "volunteer",
+    "categories": [
+      "outdoors",
+      "community"
+    ],
+    "url": "https://mtsgreenway.org/get-involved/events/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2026-12-31",
+    "season_end": "2027-01-28",
+    "days": [
+      "Tuesday",
+      "Thursday",
+      "Friday"
+    ],
+    "horizon_days": 35,
+    "blurb": "Register with the Greenway Trust to move plant pots and remove landscape fabric. Park at Tibbetts Beach, then follow signs to the nursery beside the maintenance barn. Display a Discover Pass or ask a volunteer lead. Wear closed-toe shoes. Gloves provided. Children under 13 need an adult. Check park conditions before leaving.",
+    "sites": [
+      {
+        "name": "Greenway Nursery, Lake Sammamish State Park",
+        "address": "2182 NW Sammamish Road",
+        "city": "Issaquah",
+        "region": "WA",
+        "country": "US",
+        "lat": 47.552639,
+        "lon": -122.064376,
+        "coords_exact": true,
+        "start": "11:00",
+        "end": "14:00",
+        "season_start": "2026-12-31",
+        "season_end": "2026-12-31",
+        "url": "https://mtsgreenway.org/event/nursery-event-at-lake-sammamish-state-park-2/",
+        "postal_code": "98027"
+      },
+      {
+        "name": "Greenway Nursery, Lake Sammamish State Park",
+        "address": "2182 NW Sammamish Road",
+        "city": "Issaquah",
+        "region": "WA",
+        "country": "US",
+        "lat": 47.552639,
+        "lon": -122.064376,
+        "coords_exact": true,
+        "start": "11:00",
+        "end": "14:00",
+        "season_start": "2027-01-07",
+        "season_end": "2027-01-07",
+        "url": "https://mtsgreenway.org/event/nursery-event-at-lake-sammamish-state-park-3/",
+        "postal_code": "98027"
+      },
+      {
+        "name": "Greenway Nursery, Lake Sammamish State Park",
+        "address": "2182 NW Sammamish Road",
+        "city": "Issaquah",
+        "region": "WA",
+        "country": "US",
+        "lat": 47.552639,
+        "lon": -122.064376,
+        "coords_exact": true,
+        "start": "09:00",
+        "end": "12:00",
+        "season_start": "2027-01-19",
+        "season_end": "2027-01-19",
+        "url": "https://mtsgreenway.org/event/nursery-event-at-lake-sammamish-state-park-4/",
+        "postal_code": "98027"
+      },
+      {
+        "name": "Greenway Nursery, Lake Sammamish State Park",
+        "address": "2182 NW Sammamish Road",
+        "city": "Issaquah",
+        "region": "WA",
+        "country": "US",
+        "lat": 47.552639,
+        "lon": -122.064376,
+        "coords_exact": true,
+        "start": "09:00",
+        "end": "12:00",
+        "season_start": "2027-01-22",
+        "season_end": "2027-01-22",
+        "url": "https://mtsgreenway.org/event/nursery-event-at-lake-sammamish-state-park-5/",
+        "postal_code": "98027"
+      },
+      {
+        "name": "Greenway Nursery, Lake Sammamish State Park",
+        "address": "2182 NW Sammamish Road",
+        "city": "Issaquah",
+        "region": "WA",
+        "country": "US",
+        "lat": 47.552639,
+        "lon": -122.064376,
+        "coords_exact": true,
+        "start": "09:00",
+        "end": "12:00",
+        "season_start": "2027-01-28",
+        "season_end": "2027-01-28",
+        "url": "https://mtsgreenway.org/event/nursery-event-at-lake-sammamish-state-park-6/",
+        "postal_code": "98027"
+      }
+    ],
+    "_note": "Use the organizer’s nursery coordinates. The park entrance address is from https://parks.wa.gov/find-parks/state-parks/lake-sammamish-state-park. Storm alerts concern trails and the creek bridge. The work party meets by the maintenance barn."
+  },
+  {
+    "name": "East King County - MLK Day of Service Weekend (2027-01-16)",
+    "title_prefix": "MLK Day of Service Weekend",
+    "category": "volunteer",
+    "categories": [
+      "outdoors",
+      "community"
+    ],
+    "url": "https://mtsgreenway.org/get-involved/events/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-16",
+    "season_end": "2027-01-16",
+    "days": "Saturday",
+    "horizon_days": 35,
+    "blurb": "Register with the Greenway Trust to move plant pots and remove landscape fabric. Park at Tibbetts Beach, then follow signs to the nursery beside the maintenance barn. Display a Discover Pass or ask a volunteer lead. Wear closed-toe shoes. Gloves provided. Children under 13 need an adult. Check park conditions before leaving.",
+    "sites": [
+      {
+        "name": "Greenway Nursery, Lake Sammamish State Park",
+        "address": "2182 NW Sammamish Road",
+        "city": "Issaquah",
+        "region": "WA",
+        "country": "US",
+        "lat": 47.552639,
+        "lon": -122.064376,
+        "coords_exact": true,
+        "start": "09:00",
+        "end": "12:00",
+        "season_start": "2027-01-16",
+        "season_end": "2027-01-16",
+        "url": "https://mtsgreenway.org/event/mlk-day-of-service-weekend-nursery-event-at-lake-sammamish-state-park/",
+        "postal_code": "98027"
+      }
+    ],
+    "_note": "Use the organizer’s nursery coordinates. The park entrance address is from https://parks.wa.gov/find-parks/state-parks/lake-sammamish-state-park. Storm alerts concern trails and the creek bridge. The work party meets by the maintenance barn."
+  },
+  {
+    "name": "East King County - Volunteer Mulching (2027-01-29)",
+    "title_prefix": "Volunteer Mulching",
+    "category": "volunteer",
+    "categories": [
+      "outdoors",
+      "community"
+    ],
+    "url": "https://mtsgreenway.org/get-involved/events/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-29",
+    "season_end": "2027-01-29",
+    "days": "Friday",
+    "horizon_days": 35,
+    "blurb": "Register with the Greenway Trust to mulch native plantings. Meet by event signs in the paved trailhead lot. Wear sturdy pants and closed-toe shoes. Gloves provided. Anyone under 13 must come with an adult. Display a Discover Pass or ask staff for a temporary pass.",
+    "sites": [
+      {
+        "name": "Tiger Summit Trailhead",
+        "address": "Tiger Summit Trailhead parking lot, State Route 18",
+        "city": "Issaquah",
+        "region": "WA",
+        "country": "US",
+        "lat": 47.46924371496156,
+        "lon": -121.93619104122122,
+        "coords_exact": true,
+        "start": "09:30",
+        "end": "12:30",
+        "season_start": "2027-01-29",
+        "season_end": "2027-01-29",
+        "url": "https://mtsgreenway.org/event/mulching-tiger-summit-trailhead/"
+      }
+    ],
+    "_note": "Use the organizer’s exact meeting coordinates in the driving directions, about 140 m from the trailhead map pin. Washington DNR lists construction on a separate forest road in early January."
+  },
+  {
+    "name": "Indian Head - Chapman State Park First Weekend Fitness Hike (2027-01-03)",
+    "title_prefix": "Chapman State Park First Weekend Fitness Hike",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-01-03",
+    "season_end": "2027-01-03",
+    "days": "Sunday",
+    "horizon_days": 80,
+    "url": "https://dnr.maryland.gov/publiclands/pages/firstdayhikes.aspx",
+    "blurb": "Meet the ranger at Mount Aventine for a 1.5-mile loop along the Potomac. Entrance is free. Register your group on the linked park form before going and check for weather updates. Bring water and sturdy shoes. Rough terrain with roots and rocks. No pets or strollers.",
+    "sites": [
+      {
+        "name": "Mount Aventine Manor House",
+        "address": "3452 Ferry Pl",
+        "city": "Indian Head",
+        "region": "MD",
+        "postal_code": "20640",
+        "country": "US",
+        "lat": 38.6178854,
+        "lon": -77.115962,
+        "coords_exact": true,
+        "start": "10:30",
+        "end": "12:00"
+      }
+    ],
+    "_note": "The specific Chapman listing says entrance is free. Use the January 3 option confirmed on the linked 2027 registration form. The state page contradicts itself about whether registration is required. Pin from OpenStreetMap way 1375330516.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Bethesda - B-CC Used Book Donation Drop-Off (2027-01-09)",
+    "title_prefix": "B-CC Used Book Donation Drop-Off",
+    "category": "community",
+    "categories": [
+      "learning"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-01-09",
+    "season_end": "2027-01-09",
+    "days": "Saturday",
+    "horizon_days": 80,
+    "url": "https://www.bccbooksale.com/",
+    "blurb": "Donate books outside the school’s front door for the March PTSA sale. Bring clean, dry books or vinyl records. Please leave textbooks, magazines, CDs and DVDs at home. This is a donation window only.",
+    "sites": [
+      {
+        "name": "Bethesda-Chevy Chase High School",
+        "address": "4301 East-West Highway",
+        "city": "Bethesda",
+        "region": "MD",
+        "postal_code": "20814",
+        "country": "US",
+        "lat": 38.9867538,
+        "lon": -77.0896899,
+        "coords_exact": true,
+        "start": "10:00",
+        "end": "14:00"
+      }
+    ],
+    "_note": "PTSA front door donation date and two public shopping days. The donated books have prices. No admission claim. Pin from OpenStreetMap way 49922561."
+  },
+  {
+    "name": "Bethesda - B-CC PTSA Used Book Sale (2027-03-06)",
+    "title_prefix": "B-CC PTSA Used Book Sale",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-03-06",
+    "season_end": "2027-03-06",
+    "days": "Saturday",
+    "horizon_days": 80,
+    "url": "https://www.bccbooksale.com/",
+    "blurb": "Browse donated books across the first floor. Enter through the main doors and follow the signs. Purchases support student programs.",
+    "sites": [
+      {
+        "name": "Bethesda-Chevy Chase High School",
+        "address": "4301 East-West Highway",
+        "city": "Bethesda",
+        "region": "MD",
+        "postal_code": "20814",
+        "country": "US",
+        "lat": 38.9867538,
+        "lon": -77.0896899,
+        "coords_exact": true,
+        "start": "10:00",
+        "end": "17:00"
+      }
+    ],
+    "_note": "PTSA front door donation date and two public shopping days. The donated books have prices. No admission claim. Pin from OpenStreetMap way 49922561."
+  },
+  {
+    "name": "Bethesda - B-CC PTSA Used Book Sale, Bag Day (2027-03-07)",
+    "title_prefix": "B-CC PTSA Used Book Sale, Bag Day",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-03-07",
+    "season_end": "2027-03-07",
+    "days": "Sunday",
+    "horizon_days": 80,
+    "url": "https://www.bccbooksale.com/",
+    "blurb": "Sunday is bag day at the used book sale. Enter through the main doors to shop on the first floor. Purchases support student programs.",
+    "sites": [
+      {
+        "name": "Bethesda-Chevy Chase High School",
+        "address": "4301 East-West Highway",
+        "city": "Bethesda",
+        "region": "MD",
+        "postal_code": "20814",
+        "country": "US",
+        "lat": 38.9867538,
+        "lon": -77.0896899,
+        "coords_exact": true,
+        "start": "10:00",
+        "end": "15:00"
+      }
+    ],
+    "_note": "PTSA front door donation date and two public shopping days. The donated books have prices. No admission claim. Pin from OpenStreetMap way 49922561."
+  },
+  {
+    "name": "Ashburn - Little Flower Children’s Consignment Sale (2027-03-06)",
+    "title_prefix": "Little Flower Children’s Consignment Sale",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-03-06",
+    "season_end": "2027-03-06",
+    "days": "Saturday",
+    "horizon_days": 80,
+    "url": "https://littleflowerconsignments.org/shopping/locations-and-hours/",
+    "blurb": "Free public entry for the morning sale. Shop for gently used clothing, books, toys and baby equipment. Merchandise costs extra. Leave strollers and wagons at home. Shopping pauses at noon.",
+    "sites": [
+      {
+        "name": "St. Theresa School",
+        "address": "21370 St. Theresa Lane",
+        "city": "Ashburn",
+        "region": "VA",
+        "postal_code": "20147",
+        "country": "US",
+        "lat": 39.0257041,
+        "lon": -77.5002311,
+        "coords_exact": true,
+        "start": "09:00",
+        "end": "12:00"
+      }
+    ],
+    "_note": "Public shopping only. Skip all restricted previews, the midday reset and the seller collection period. Pin from OpenStreetMap way 300884725.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Ashburn - Little Flower Half-Price Sale (2027-03-06)",
+    "title_prefix": "Little Flower Half-Price Sale",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-03-06",
+    "season_end": "2027-03-06",
+    "days": "Saturday",
+    "horizon_days": 80,
+    "url": "https://littleflowerconsignments.org/shopping/locations-and-hours/",
+    "blurb": "Free entry. Most remaining children’s consignment items are half price. Check tags for exclusions. The venue asks shoppers to leave strollers and wagons at home.",
+    "sites": [
+      {
+        "name": "St. Theresa School",
+        "address": "21370 St. Theresa Lane",
+        "city": "Ashburn",
+        "region": "VA",
+        "postal_code": "20147",
+        "country": "US",
+        "lat": 39.0257041,
+        "lon": -77.5002311,
+        "coords_exact": true,
+        "start": "12:30",
+        "end": "14:00"
+      }
+    ],
+    "_note": "Public shopping only. Skip all restricted previews, the midday reset and the seller collection period. Pin from OpenStreetMap way 300884725.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Ashburn - Little Flower Clear the Racks (2027-03-06)",
+    "title_prefix": "Little Flower Clear the Racks",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-03-06",
+    "season_end": "2027-03-06",
+    "days": "Saturday",
+    "horizon_days": 80,
+    "url": "https://littleflowerconsignments.org/shopping/locations-and-hours/",
+    "blurb": "Fill a bag with remaining consignment items for $5. Proceeds support Divine Mercy Outreach. The organizers ask shoppers to leave strollers and wagons at home.",
+    "sites": [
+      {
+        "name": "St. Theresa School",
+        "address": "21370 St. Theresa Lane",
+        "city": "Ashburn",
+        "region": "VA",
+        "postal_code": "20147",
+        "country": "US",
+        "lat": 39.0257041,
+        "lon": -77.5002311,
+        "coords_exact": true,
+        "start": "16:00",
+        "end": "17:00"
+      }
+    ],
+    "_note": "Public shopping only. Skip all restricted previews, the midday reset and the seller collection period. Pin from OpenStreetMap way 300884725."
+  },
+  {
+    "name": "Elkridge - CAMOM Children’s Consignment Sale (2027-03-13)",
+    "title_prefix": "CAMOM Children’s Consignment Sale",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-03-13",
+    "season_end": "2027-03-13",
+    "days": "Saturday",
+    "horizon_days": 80,
+    "url": "https://camom.org/consignment",
+    "blurb": "Shop for new and secondhand children’s clothing, toys, books and equipment. Admission is free during public shopping. Items are priced separately. The sale breaks at 11:30 am.",
+    "sites": [
+      {
+        "name": "Trinity Episcopal Church",
+        "address": "7474 Washington Blvd",
+        "city": "Elkridge",
+        "region": "MD",
+        "postal_code": "21075",
+        "country": "US",
+        "lat": 39.1801607,
+        "lon": -76.7703164,
+        "coords_exact": true,
+        "start": "08:00",
+        "end": "11:30"
+      }
+    ],
+    "_note": "Public hours only. Skip the early VIP pass and seller intake. The linked flyer redirects to a host that refuses access. Pin from OpenStreetMap way 150673826.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Elkridge - CAMOM Half-Price Consignment Sale (2027-03-13)",
+    "title_prefix": "CAMOM Half-Price Consignment Sale",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-03-13",
+    "season_end": "2027-03-13",
+    "days": "Saturday",
+    "horizon_days": 80,
+    "url": "https://camom.org/consignment",
+    "blurb": "Shop the afternoon half-price session for children’s clothing and gear. Admission is free. Items cost extra.",
+    "sites": [
+      {
+        "name": "Trinity Episcopal Church",
+        "address": "7474 Washington Blvd",
+        "city": "Elkridge",
+        "region": "MD",
+        "postal_code": "21075",
+        "country": "US",
+        "lat": 39.1801607,
+        "lon": -76.7703164,
+        "coords_exact": true,
+        "start": "12:00",
+        "end": "13:00"
+      }
+    ],
+    "_note": "Public hours only. Skip the early VIP pass and seller intake. The linked flyer redirects to a host that refuses access. Pin from OpenStreetMap way 150673826.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
   }
 ]

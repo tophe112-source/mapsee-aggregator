@@ -59,6 +59,8 @@ PARK_PICKUPS = {
         ("gree",), PARKS + "gree/planyourvisit/fees.htm"),
     PARKS + "wotr/learn/kidsyouth/junior-ranger.htm": (
         ("wotr",), PARKS + "wotr/planyourvisit/fees.htm"),
+    PARKS + "frde/planyourvisit/basicinfo.htm": (
+        ("frde-maps",), PARKS + "frde/planyourvisit/fees.htm"),
     # The booklet belongs to Glen Echo, but its weekday counter is in Virginia.
     PARKS + "glec/learn/kidsyouth/beajuniorranger.htm": (
         ("glec",), PARKS + "gwmp/learn/management/staffandoffices.htm",
