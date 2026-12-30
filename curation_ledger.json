@@ -10737,6 +10737,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "access-care.co.jp/office/haneda": {
+    "checked": 20261230,
+    "name": "(\u682a)\u30a2\u30af\u30bb\u30b9 \u7fbd\u7530\u4e8b\u696d\u6240",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "access-ifd.de": {
     "checked": 20261027,
     "name": "Access \u2013 Inklusion im Arbeitsleben",
@@ -95379,6 +95387,15 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "beerproject.be/pages/port-sud-taproom": {
+    "checked": 20261230,
+    "name": "BBP Port Sud",
+    "offsite_url": "https://www.facebook.com/bbp.portsud/events",
+    "probe": 2,
+    "reason": "osm probe: offsite:facebook.com",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "beerproject.be/taproom/port-sud": {
     "cal_url": "https://beerproject.be/products/bbp-advent-calendar-26",
     "checked": 20261115,
@@ -138146,6 +138163,14 @@
     "reason": "civic probe: no-calendar",
     "status": "fail",
     "type": "civic-city"
+  },
+  "boonghaespais.com": {
+    "checked": 20261230,
+    "name": "Boongha Dance Studio",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
   },
   "boonvillemo.org": {
     "checked": 20261217,
@@ -191239,6 +191264,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "campdefutbolvallvidrera.com": {
+    "checked": 20261230,
+    "name": "Camp de Futbol Vallvidrera",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "campdesmilles.org": {
     "cal_url": "https://www.campdesmilles.org/agenda.html",
     "checked": 20261028,
@@ -232180,6 +232213,15 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "chuebu-boulder.ch": {
+    "cal_url": "https://chuebu-boulder.ch/de/events",
+    "checked": 20261230,
+    "name": "Ch\u00fcbu",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "chugiakbaptistalaska.org": {
     "checked": 20261113,
     "name": "Chugiak Baptist Church",
@@ -263145,6 +263187,14 @@
     "status": "fail",
     "type": "civic-city"
   },
+  "cm.be": {
+    "checked": 20261230,
+    "name": "cm",
+    "probe": 2,
+    "reason": "osm probe: http403",
+    "status": "probed",
+    "type": "osm-venue"
+  },
   "cm.grandprairiechamber.org/list/member/woman-s-club-of-grand-prairie-1120": {
     "checked": 20261010,
     "name": "Women's Building",
@@ -289851,6 +289901,14 @@
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
     "status": "unreachable",
+    "type": "osm-venue"
+  },
+  "cultura.gencat.cat/arxius/acvoc": {
+    "checked": 20261230,
+    "name": "Arxiu Comarcal del Valles Occidental",
+    "probe": 2,
+    "reason": "osm probe: robots.txt Disallow: / (http://cultura.gencat.cat/robots.txt)",
+    "status": "refused",
     "type": "osm-venue"
   },
   "cultura.gencat.cat/cepse": {
@@ -392305,6 +392363,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "familiezorg.be": {
+    "checked": 20261230,
+    "name": "Familiezorg",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "famillesservices.com": {
     "checked": 20261128,
     "name": "Familles Services",
@@ -460922,10 +460988,10 @@
     "type": "osm-venue"
   },
   "gracieuse.ch": {
-    "checked": 20260920,
+    "checked": 20261230,
     "name": "Domaine de la Gracieuse",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "graciousstreetmethodist.org.uk": {
@@ -469678,7 +469744,7 @@
     "type": "osm-venue"
   },
   "grupposage.it/residenza-olimpia": {
-    "checked": 20261220,
+    "checked": 20261230,
     "name": "Residenza Olimpia",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -558104,6 +558170,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "isc-gym.at": {
+    "checked": 20261230,
+    "name": "ISC",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "isc-thebridge.com": {
     "checked": 20261018,
     "name": "Zeemanshuis The Bridge",
@@ -582505,11 +582579,11 @@
     "type": "jsonld"
   },
   "kapsurlavenir.be": {
-    "checked": 20261218,
+    "checked": 20261230,
     "name": "Kap sur l\u2019avenir",
     "probe": 2,
-    "reason": "osm probe: unreachable (RobotsUnreachable)",
-    "status": "unreachable",
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
     "type": "osm-venue"
   },
   "kapsurlavenir.be/les-activites": {
@@ -584780,6 +584854,14 @@
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
     "status": "unreachable",
+    "type": "osm-venue"
+  },
+  "kath-kirche-loerrach.de/pfarrgemeinden/st-fridolin/buecherei": {
+    "checked": 20261230,
+    "name": "Gemeindeb\u00fccherei St. Fridolin",
+    "probe": 2,
+    "reason": "osm probe: robots.txt Disallow: / (https://www.kath-kirche-loerrach.de/robots.txt)",
+    "status": "refused",
     "type": "osm-venue"
   },
   "kath-kirche-loerrach.de/pfarrgemeinden/st-peter-und-paul/unsere-kirche-2": {
@@ -590872,6 +590954,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "kerberos-records.com": {
+    "checked": 20261230,
+    "name": "Kerberos - Records - Prober\u00e4ume",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "kerbycentre.com": {
     "checked": 20261223,
     "name": "Kerby Centre",
@@ -595366,10 +595456,10 @@
     "type": "osm-venue"
   },
   "kinbaku.at": {
-    "checked": 20260907,
+    "checked": 20261230,
     "name": "Kinbaku Studio Vienna",
-    "reason": "no schema.org Event blocks found",
-    "status": "fail",
+    "reason": "4/4 sampled events future",
+    "status": "ok",
     "type": "jsonld"
   },
   "kinbakulounge.dk": {
@@ -597740,6 +597830,14 @@
   "kinkicolor.de": {
     "checked": 20261021,
     "name": "Kinki Color",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "kinkonka.co.jp": {
+    "checked": 20261230,
+    "name": "\u516d\u672c\u6728\u9ad8\u7d1a\u30af\u30e9\u30d6 \u747e\u9d7e\u82b1 (\u30ad\u30f3\u30b3\u30f3\u30ab)",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -610627,6 +610725,15 @@
     "cal_url": "https://www.kobe-bunka.jp/event/",
     "checked": 20261019,
     "name": "\u4e2d\u592e\u533a\u6587\u5316\u30bb\u30f3\u30bf\u30fc",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "kobe-eiga.net": {
+    "cal_url": "https://kobe-eiga.net/programs/",
+    "checked": 20261230,
+    "name": "\u795e\u6238\u6620\u753b\u8cc7\u6599\u9928",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -700570,6 +700677,15 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "malawarszawa.pl": {
+    "cal_url": "https://malawarszawa.pl/zorganizuj-swoj-event-impreza-polaczona-ze-spektaklem-teatralnym/",
+    "checked": 20261230,
+    "name": "Ma\u0142a Warszawa",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "malayheritage.org.sg": {
     "checked": 20261115,
     "name": "Malay Heritage Centre",
@@ -703777,6 +703893,14 @@
   "mansionhamilton.com": {
     "checked": 20261029,
     "name": "MANSION",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "mantabouldergym.com": {
+    "checked": 20261230,
+    "name": "Manta boulder gym",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -734880,6 +735004,15 @@
     "reason": "4 vevents / 4 future",
     "status": "ok",
     "type": "ics"
+  },
+  "miltonweberkulturzentrum.juedischegemeindegraz.at": {
+    "cal_url": "https://miltonweberkulturzentrum.juedischegemeindegraz.at/events/",
+    "checked": 20261230,
+    "name": "Milton Weber Kulturzentrum",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
   },
   "miltton.com/miltton-house": {
     "cal_url": "https://miltton.com/promptready/",
@@ -772212,6 +772345,14 @@
     "probe": 2,
     "reason": "osm probe: found-but-unusable: ics-without-feed(events-manager)",
     "status": "probed",
+    "type": "osm-venue"
+  },
+  "museumoflearning.org/de/about-us/johann-jacobs-museum": {
+    "checked": 20261230,
+    "name": "Johann Jacobs Museum",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
     "type": "osm-venue"
   },
   "museumoflondonarchaeology.org.uk": {
@@ -858858,6 +858999,13 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "parroquiasantagenovevasevilla.com": {
+    "checked": 20261230,
+    "name": "Parroquia de Nuestra Se\u00f1ora de las Mercedes y Santa Genoveva",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
+    "type": "tribe"
+  },
   "parroquiasantamariadeladehesa.es": {
     "cal_url": "https://parroquiasantamariadeladehesa.es/clausura-de-actividades-programa-de-mayores-hasta-despues-del-verano/",
     "checked": 20261116,
@@ -881408,6 +881556,14 @@
     "probe": 2,
     "reason": "osm probe: found jsonld",
     "status": "found",
+    "type": "osm-venue"
+  },
+  "piropo.co.jp": {
+    "checked": 20261230,
+    "name": "\u9280\u5ea7\u9ad8\u7d1a\u30af\u30e9\u30d6 \u30d4\u30ed\u30dd",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
     "type": "osm-venue"
   },
   "piscinacubiertasilla.com": {
@@ -961054,7 +961210,7 @@
     "type": "osm-venue"
   },
   "samac.jp": {
-    "checked": 20261227,
+    "checked": 20261230,
     "name": "\u5d6f\u5ce8\u5d50\u5c71\u6587\u83ef\u9928",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -965897,10 +966053,11 @@
     "type": "osm-venue"
   },
   "santamariaintrastevere.it": {
-    "checked": 20260921,
+    "checked": 20261230,
     "name": "Basilica di Santa Maria in Trastevere",
-    "reason": "osm probe: no-calendar",
-    "status": "fail",
+    "probe": 2,
+    "reason": "osm probe: unreachable (ReadTimeout)",
+    "status": "unreachable",
     "type": "osm-venue"
   },
   "santamarialablanca.weebly.com": {
@@ -986542,6 +986699,15 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "senevita.ch/de/standorte/altersresidenz-bornblick-olten": {
+    "cal_url": "https://www.senevita.ch/de/standorte/altersresidenz-bornblick-olten/aktuelles/veranstaltungen/",
+    "checked": 20261230,
+    "name": "Senevita Bornblick",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "senevita.ch/de/standorte/betreutes-wohnen-dorfmatt-muensingen": {
     "cal_url": "https://www.senevita.ch/de/standorte/betreutes-wohnen-dorfmatt-muensingen/aktuelles/veranstaltungen/",
     "checked": 20261128,
@@ -988705,6 +988871,15 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "sereniorizzonti.it/it/residenza/rsa-i-mulini": {
+    "cal_url": "https://sereniorizzonti.it/it/",
+    "checked": 20261230,
+    "name": "RSA Lambrate I Mulini",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "serenityhhcinc.com/home-health-care-faqs": {
     "checked": 20261106,
     "name": "Serenity Home Health Care System, Inc.",
@@ -989074,6 +989249,22 @@
   "servusplace.ca": {
     "checked": 20261029,
     "name": "Servus Place",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "seryne.co.jp": {
+    "checked": 20261230,
+    "name": "\u516d\u672c\u6728\u9ad8\u7d1a\u30af\u30e9\u30d6 \u30bb\u30ea\u30fc\u30cd",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "seryne.co.jp/lounge": {
+    "checked": 20261230,
+    "name": "\u516d\u672c\u6728\u9ad8\u7d1a\u30af\u30e9\u30d6 \u30bb\u30ea\u30fc\u30cd\u30e9\u30a6\u30f3\u30b8",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -1003487,6 +1003678,14 @@
     "probe": 2,
     "reason": "osm probe: http404",
     "status": "probed",
+    "type": "osm-venue"
+  },
+  "sint-pieters-leeuw.be/ldc-t-paviljoentje": {
+    "checked": 20261230,
+    "name": "Lokaal dienstencentrum 't Paviljoentje",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
     "type": "osm-venue"
   },
   "sint-pieters-leeuw.be/leven-welzijn/sociaal-huis-ocmw/zorg-en-welzijn/lokale-dienstencentra/ldc-%E2%80%99t-paviljoentje": {
@@ -1024225,6 +1024424,14 @@
     "cal_url": "https://www.spaziocinema.info/cinema",
     "checked": 20261129,
     "name": "Anteo Spazio Cinema",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "spaziocines.es": {
+    "checked": 20261230,
+    "name": "Spazio Cines",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -1093513,6 +1093720,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "sykz.co.jp/shisetsu/216": {
+    "checked": 20261230,
+    "name": "\u662d\u5cf6\u30b1\u30a2\u30d1\u30fc\u30af\u305d\u3088\u98a8",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "sylacauga.net": {
     "checked": 20260918,
     "name": "Sylacauga",
@@ -1107560,6 +1107775,15 @@
     "status": "ok",
     "type": "tribe"
   },
+  "teatrocervantes.com": {
+    "cal_url": "https://www.teatrocervantes.com/es/programacion/",
+    "checked": 20261230,
+    "name": "Teatro Cervantes",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "teatrochicoanysio.com.br": {
     "cal_url": "https://teatrochicoanysio.com.br/eventos/",
     "checked": 20261220,
@@ -1109538,6 +1109762,15 @@
     "reason": "no schema.org Event blocks found",
     "status": "fail",
     "type": "jsonld"
+  },
+  "technischesmuseum.at/museum/archiv_und_bibliothek/bibliothek_fuer_technikgeschichte": {
+    "cal_url": "https://www.technischesmuseum.at/besuchen/kalender",
+    "checked": 20261230,
+    "name": "Bibliothek des Technischen Museum",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
   },
   "technologiestiftung-berlin.de": {
     "cal_url": "https://www.technologiestiftung-berlin.de/veranstaltungen",
@@ -1149497,6 +1149730,15 @@
     "status": "unreachable",
     "type": "osm-venue"
   },
+  "toneelhuis.be": {
+    "cal_url": "https://toneelhuis.be/nl/programma/",
+    "checked": 20261230,
+    "name": "Bourlaschouwburg",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "toneelmakerij.nl": {
     "cal_url": "https://toneelmakerij.nl/agenda/",
     "checked": 20261016,
@@ -1177859,6 +1178101,15 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "unicampania.it": {
+    "cal_url": "https://unicampania.it/index.php/home/eventi",
+    "checked": 20261230,
+    "name": "Biblioteca del Dipartimento d'Ingegneria - Universit\u00e0 degli Studi della Campania",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "unicef.de/mitmachen/ehrenamtlich-aktiv/-/arbeitsgruppe-dortmund": {
     "checked": 20261026,
     "name": "Unicef",
@@ -1195097,6 +1195348,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "vergader-hier.be": {
+    "checked": 20261230,
+    "name": "Conferentiecentrum TPC Antwerpen",
+    "probe": 2,
+    "reason": "osm probe: robots.txt Disallow: / (https://www.vergader-hier.be/robots.txt)",
+    "status": "refused",
+    "type": "osm-venue"
+  },
   "vergadercentrumvredenburg.nl": {
     "cal_url": "https://www.vergadercentrumvredenburg.nl/arrangementen/",
     "checked": 20261017,
@@ -1210719,6 +1210978,15 @@
   "vivage.com/communities/clear-creek": {
     "checked": 20261106,
     "name": "Clear Creek Care Center",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "vivagym.com/es-es/gimnasios/barcelona/terrassa/terrassa-can-palet": {
+    "cal_url": "https://www.vivagym.com/es-es/gimnasios/barcelona/terrassa/terrassa-can-palet/activity-calendar/",
+    "checked": 20261230,
+    "name": "Gimnasio VivaGym Terrassa Can Palet",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -1227346,6 +1227614,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "webopac.csbno.net/library/rho-burba": {
+    "checked": 20261230,
+    "name": "Villa Burba - biblioteca ragazzi",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "webopac.csbno.net/library/rho-lucernate-2": {
     "checked": 20261117,
     "name": "Biblioteca di Lucernate",
@@ -1237753,6 +1238029,15 @@
     "status": "fail",
     "type": "civic-city"
   },
+  "wien.gv.at/freizeit/amalienbad": {
+    "cal_url": "https://www.wien.gv.at/veranstaltungen/",
+    "checked": 20261230,
+    "name": "Amalienbad",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "wien.gv.at/freizeit/baeder/uebersicht/hallenbaeder/amalienbad.html": {
     "cal_url": "https://www.wien.gv.at/veranstaltungen/",
     "checked": 20261114,
@@ -1244076,6 +1244361,16 @@
     "name": "Weesper Korfbal Vereniging \"ARGUS\"",
     "probe": 2,
     "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "wl4.pl": {
+    "cal_url": "https://wl4.pl/events/",
+    "checked": 20261230,
+    "name": "Przestrze\u0144 Sztuki WL4 Mleczny Piotr",
+    "offsite_url": "https://www.facebook.com/wl4artspace/events/?ref=page_internal",
+    "probe": 2,
+    "reason": "osm probe: offsite:facebook.com",
     "status": "fail",
     "type": "osm-venue"
   },
@@ -1267051,6 +1267346,13 @@
     "reason": "osm probe: robots.txt Disallow: / (https://linktr.ee/robots.txt)",
     "status": "refused",
     "type": "osm-venue"
+  },
+  "zulintemple.sg": {
+    "checked": 20261230,
+    "name": "Zu Lin Temple",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
+    "type": "tribe"
   },
   "zulte.be": {
     "checked": 20261223,

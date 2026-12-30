@@ -43862,6 +43862,25 @@
         "lon": 10.74856
       },
       "_metro": "Oslo, Norway"
+    },
+    {
+      "name": "Kinbaku Studio Vienna",
+      "category": "community",
+      "_found": "osm:club -> modern-events+jsonld-event",
+      "listing": [
+        "https://kinbaku.at/"
+      ],
+      "link_pattern": "https://kinbaku\\.at/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Kinbaku Studio Vienna",
+        "address": "10 Schottenfeldgasse",
+        "city": "Wien",
+        "postal_code": "1070",
+        "lat": 48.1976973,
+        "lon": 16.3439722
+      },
+      "_metro": "Vienna, Austria"
     }
   ],
   "_not_included": {

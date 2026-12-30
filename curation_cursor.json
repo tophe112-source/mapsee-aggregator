@@ -248,8 +248,8 @@
  "gancio": {},
  "mobilizon": {},
  "osm": {
-  "metro": 18,
-  "metro_key": "AT:Vienna",
+  "metro": 58,
+  "metro_key": "ZA:Johannesburg",
   "stuck": {}
  },
  "osm|community_centre,library": {
