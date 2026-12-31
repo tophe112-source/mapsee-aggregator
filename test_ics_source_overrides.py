@@ -277,6 +277,37 @@ for title in ("Waterfront Park Firepit Socials", "Green Lake Litter Patrol",
               "Dia de los Muertos Celebration", "Family Movie Night"):
     assert not seattle_refuses(title), title
 
+# Public shopping occupies only the middle of this collection window.
+def seattle_swap(start="090000", end="140000", uid="215018795", activity="93642"):
+    fixture = f"""BEGIN:VCALENDAR
+BEGIN:VEVENT
+UID:http://uid.trumba.com/event/{uid}
+SUMMARY:Tot &amp\\; Babies Clothing Swap
+DTSTART;TZID=America/Los_Angeles:20270327T{start}
+DTEND;TZID=America/Los_Angeles:20270327T{end}
+LOCATION:Meadowbrook Community Center
+GEO:47.7057159;-122.2916598
+URL:https://anc.apm.activecommunities.com/seattle/activity/search/detail/{activity}?onlineSiteId=0&from_original_cui=true
+END:VEVENT
+END:VCALENDAR"""
+    with patch.object(ICS, "_fetch_ics", return_value=(fixture, "200")), \
+         patch.object(ICS, "datetime", AuditClock), \
+         patch.object(ICS, "make_location_geocoder", side_effect=fake_geocoder):
+        rows = Store()
+        ICS.ingest_ics(rows, None, dict(seattle, within_days=210))
+        return rows.rows[0]
+
+
+swap = seattle_swap()
+assert (swap.start_utc, swap.end_utc) == ("2027-03-27T18:30:00Z", "2027-03-27T20:30:00Z")
+assert "before 11 am" in swap.description
+assert swap.admission_checked and swap.source_details["free"]
+assert swap.fingerprint == "30983c51baa64a5b979f22b50ddaddaf27836c83"
+for other in (seattle_swap(uid="123"), seattle_swap(activity="123"), seattle_swap(end="143000")):
+    assert other.start_utc == "2027-03-27T16:00:00Z"
+    assert not other.description
+assert seattle_swap(start="100000").start_utc == "2027-03-27T17:00:00Z"
+
 # Capitol Heights' calendar and registration form agree on hours the ICS omits.
 town = next(s for s in config if "capitolheightsmd.gov" in s["url"])
 coat = """BEGIN:VCALENDAR

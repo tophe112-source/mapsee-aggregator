@@ -1,5 +1,18 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Public hours and pickup rules (December 31, 2026).** Seattle registration
+  93642 and the winter guide agree on 11:30–1:30 for shopping. The Trumba
+  entry spans 9–2 including intake. Only narrow this UID while its published
+  start, end, title, location and link match. A changed time wins. Across
+  9,410 timestamps in 4,705 entries from 13 feeds, precompiled date patterns
+  and ISO formatting took 32.25 ms versus 45.16 ms median in 10 paired
+  local runs. All local, UTC and date values matched.
+  One DDOT notice covers 2 DC distribution sites. A changed or removed
+  notice pauses both available pickups. A partial response defers them.
+  Bainbridge has a second heading inside a video modal. Check all 3 notices
+  for Washington pickup, free booklet and access. The 3 new listings used
+  64,873 wire bytes including both robots files. No live quantities.
+
 - **DC branch sales and calendar parsing (December 30, 2026).** Two DCPL
   feeds returned 753 entries. Matching exact titles, branches and UIDs
   added 15 secondhand sales alongside 5 district sales. Omit the Palisades

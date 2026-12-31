@@ -520,6 +520,54 @@ class ThingsTest(unittest.TestCase):
         self.assertEqual(self.run_check(probe(), now + timedelta(hours=30))["renew"], 0)
         self.assertEqual(self.calls, ["GET"])
 
+    def test_park_video_title_is_not_a_second_notice(self):
+        template = (b'<div id="main" role="main" class="MainContent">%s'
+                    b'Last updated: Dec 2026</div></html>')
+        page = b'<h1 class="page-title">Memorial</h1>'
+        modal = b'<h1 class="modal-title" id="video">Embed</h1>'
+        self.assertTrue(things.park_digest(template % (page + modal)))
+        self.assertIsNone(things.park_digest(template % modal))
+        self.assertIsNone(things.park_digest(template % (page + modal + page)))
+
+    @patch("mapsee_sync_things.time.sleep")
+    def test_one_ddot_notice_for_two_walk_in_sites(self, sleep):
+        self.source = copy.deepcopy(next(s for s in ROUNDS if s["source_url"] == things.SEATS))
+        now = things.instant(self.source["application_start"])
+        docs = self.source["documents"]
+        body = (b'<div id="content-start"><h1 class="title">DDOT</h1>'
+                b'<article data-history-node-id="480952"><div class="field-name-body">'
+                b'<table>DMV and MPD</table></div></article></div></html>')
+        docs[0]["notice_sha256"] = things.seat_digest(body)
+        reader = things.Publisher()
+        reader.robots.check = Mock(return_value=dict(status="ok", allowed=True, crawl_delay=0))
+
+        def probe(content=body, status=200):
+            reader.get = Mock(return_value=SimpleNamespace(content=content, status_code=status))
+            verdict = reader.probe(docs)
+            reader.get.assert_called_once_with(things.SEATS, headers={})
+            return verdict
+
+        self.assertEqual(self.run_check(probe(), now)["add"], 2)
+        first, second = self.rows.values()
+        self.assertNotEqual(first["place_name"], second["place_name"])
+        self.assertTrue(all(r["kind"] == "give" and "CC BY" in r["description"] for r in self.rows.values()))
+        self.assertEqual(self.run_check(probe(b'<!--nav-->' + body), now)["add"], 0)
+        self.assertEqual(self.calls, ["GET"])
+        for verdict in (probe(body[:-9]), probe(body + body), probe(status=503), probe(status=403)):
+            self.assertEqual(verdict, "deferred")
+            self.assertEqual(self.run_check(verdict, now + timedelta(hours=26)), {})
+            self.assertEqual(self.calls, [])
+        second["status"] = "reserved"
+        for verdict in (probe(body.replace(b"DMV", b"Closed")), probe(status=404), probe(status=410)):
+            self.assertEqual(verdict, "changed")
+            self.assertEqual(self.run_check(verdict, now)["hold"], 1)
+            self.assertEqual(self.run_check(probe(), now)["renew"], 1)
+            self.assertEqual(second["status"], "reserved")
+        with self.assertRaises(ValueError):
+            things.records(dict(self.source, source_license_url=things.POLICY))
+        with self.assertRaises(ValueError):
+            things.Publisher().get(things.SEATS + "?other")
+
     def test_park_pickups_require_exact_evidence_and_free_price(self):
         sources = [s for s in ROUNDS if s["source_url"] in things.PARK_PICKUPS]
         self.assertEqual({s["source_url"] for s in sources}, set(things.PARK_PICKUPS))

@@ -1524,5 +1524,83 @@
         "details": "Find free maps and informational brochures indoors by the bookstore, across from the Prologue near the memorial entrance. Other bookstore merchandise costs extra."
       }
     ]
+  },
+  {
+    "source_name": "National Park Service",
+    "source_url": "https://www.nps.gov/miin/learn/historyculture/bainbridgeisland.htm",
+    "source_license_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+    "edition": "junior-ranger",
+    "currency": "USD",
+    "application_start": "2026-12-31T17:00:00Z",
+    "expires_at": "2027-01-31T23:59:00-08:00",
+    "lat": 47.615,
+    "lon": -122.507,
+    "address": "Bainbridge Island Japanese American Exclusion Memorial, 4192 Eagle Harbor Drive, Bainbridge Island, WA",
+    "notes": "Check staffing and booklet availability before visiting. Memorial admission is free. Ferry fares may apply.\nSource — National Park Service. Summarized by Mapsee.",
+    "documents": [
+      {
+        "url": "https://www.nps.gov/miin/learn/historyculture/bainbridgeisland.htm",
+        "sha256": "42790573b5bba657affe77b4b08bea0964546c509af3b1c6020463e62f9be14d",
+        "notice_sha256": "451b37c2b06314f00e26762f3dc994886e14248ab91d61cbd12f10e247850c16"
+      },
+      {
+        "url": "https://www.nps.gov/miin/learn/kidsyouth/beajuniorranger.htm",
+        "sha256": "f1603080e1920bc9b2e2e4d6be64089c921b735e62ad6a02e3a915ae7af1f1ea",
+        "notice_sha256": "dfd86eda7115baa95e3c085c02cfa0dd58ffb4457e6e076c87a9310110cb7324"
+      },
+      {
+        "url": "https://www.nps.gov/miin/planyourvisit/visiting-the-bainbridge-island-memorial.htm",
+        "sha256": "58789bf214eea76ee0ed4c3e7ca6f2b8b38dc2d97625de06d55382ba1883e09e",
+        "notice_sha256": "7f8bb6b3da34bcafdf5b64120ea03a7c684de36ab3e7742ac108095798cf81ba"
+      }
+    ],
+    "items": [
+      {
+        "id": "bainbridge",
+        "title": "Bainbridge Island Junior Ranger booklet",
+        "category": "kids",
+        "price_cents": 0,
+        "details": "Ask for the free activity booklet inside the memorial visitor center at Pritchard Park. The center opens Friday to Sunday from 10 am to 4 pm when staffed and closes while the ranger is out on the grounds. Weekday staffing varies."
+      }
+    ]
+  },
+  {
+    "source_name": "District Department of Transportation",
+    "source_url": "https://ddot.dc.gov/freecarseat",
+    "source_license_url": "https://dc.gov/page/terms-and-conditions-use",
+    "edition": "project-safe-child",
+    "currency": "USD",
+    "application_start": "2026-12-31T17:00:00Z",
+    "expires_at": "2027-01-31T23:59:00-05:00",
+    "notes": "DC residents need valid government-issued ID. DDOT lists ages 4 and up and at least 30 lb for its booster program. Check eligibility, seat fit, hours and availability with a certified technician before visiting. Arrange vouchers for other car seats in advance through DDOT.\nMapsee summary of DDOT’s Car Safety Seat Program. © 2022 District of Columbia. CC BY 3.0 US https://creativecommons.org/licenses/by/3.0/us/\nProvided as is, without warranty.",
+    "documents": [
+      {
+        "url": "https://ddot.dc.gov/freecarseat",
+        "sha256": "57ffd76fb3be16fab8dfd087648667bdedacd89d40f16298b73cc1e3fd6e3112",
+        "notice_sha256": "b8010b1171cf72c4aa25f30576d9a746941d6dcadc0dcfa0197803b8fb573272"
+      }
+    ],
+    "items": [
+      {
+        "id": "dmv",
+        "title": "Free booster seats and car seat voucher redemption at DMV",
+        "category": "kids",
+        "price_cents": 0,
+        "address": "DC DMV Inspection Station, 1001 Half Street SW, Washington, DC",
+        "lat": 38.878,
+        "lon": -77.011,
+        "details": "Walk in for booster seat distribution or to redeem a car seat voucher with a technician. Check the inspection station’s current schedule."
+      },
+      {
+        "id": "mpd",
+        "title": "Free booster seats and car seat voucher redemption at MPD",
+        "category": "kids",
+        "price_cents": 0,
+        "address": "Metropolitan Police Department, 2850 New York Avenue NE, Washington, DC",
+        "lat": 38.918,
+        "lon": -76.965,
+        "details": "Walk in on Tuesdays or Thursdays from 10 am to 6 pm for booster seat distribution or to redeem a car seat voucher with a technician."
+      }
+    ]
   }
 ]

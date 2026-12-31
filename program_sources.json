@@ -10566,5 +10566,522 @@
       "price": 0,
       "priceCurrency": "USD"
     }
+  },
+  {
+    "name": "Seattle - RE: Work sustainable fashion pop-up (January 16–17, 2027)",
+    "title_prefix": "RE: Work Sustainable Fashion Market",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "url": "https://www.eventbrite.com/e/re-work-sustainable-fashion-market-tickets-2007969232026",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-16",
+    "season_end": "2027-01-17",
+    "days": [
+      "Saturday",
+      "Sunday"
+    ],
+    "horizon_days": 25,
+    "blurb": "Shop Seattle designers’ vintage and upcycled clothing, including pieces made from surplus fabric. Reserve a free ticket through LaLu Lifestyle. Purchases cost extra. Flash tattoos are offered on Sunday only.",
+    "sites": [
+      {
+        "name": "Populus Seattle",
+        "address": "100 S King St",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98104",
+        "lat": 47.59834712078,
+        "lon": -122.334107799069,
+        "coords_exact": true,
+        "start": "11:00",
+        "end": "17:00",
+        "poster_image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200451046%2F2710319597701%2F1%2Foriginal.20261227-232355?w=1880&auto=format%2Ccompress&q=75&sharp=10&s=ffcee89cd13a2798e616e427d281ea9a"
+      }
+    ],
+    "_note": "The organizer’s daily schedule and poster both specify 11 a.m.–5 p.m. each day. The venue calendar shows an overnight span on Sunday in error. The ticket listing showed USD 0 for both low and high prices on December 31. Census matched the hotel address. The larger poster variant loads as JPEG, while the 6 MB original returns binary content.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Kent - All Motorsports Swap Meet (February 6, 2027)",
+    "title_prefix": "8th Annual All Motorsports Swap Meet",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "url": "https://pacificraceways.com/schedule/8th-annual-swap-meet/",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-02-06",
+    "season_end": "2027-02-06",
+    "days": "Saturday",
+    "horizon_days": 45,
+    "blurb": "Look for secondhand car parts, tools, collectibles and racing gear, or browse vehicles for sale on Auto Row. Buyer admission is $10. The venue suggests bringing cash. Sellers can reserve space in advance.",
+    "sites": [
+      {
+        "name": "Pacific Raceways",
+        "address": "31001 144th Ave SE",
+        "city": "Kent",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98042",
+        "lat": 47.329487712682,
+        "lon": -122.149727818791,
+        "coords_exact": true,
+        "start": "09:00",
+        "end": "15:00",
+        "poster_image_url": "https://pacificraceways.com/wp-content/uploads/2026/11/February-Swap-Meet-2027-4.5-x-4.375-in-1.png"
+      }
+    ],
+    "_note": "The February 2027 flyer beneath the generic page image matches the street address on the venue contact page and the Census address match. Use shopper hours and admission. No individual inventory is guaranteed."
+  },
+  {
+    "name": "Seattle - Punk Rock Flea Market (April 30–May 2, 2027)",
+    "title_prefix": "Punk Rock Flea Market",
+    "category": "market",
+    "categories": [
+      "community",
+      "music"
+    ],
+    "url": "https://www.punkrockfleamarketseattle.com/pages/upcoming-seattle",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-04-30",
+    "season_end": "2027-05-02",
+    "days": [
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "horizon_days": 135,
+    "blurb": "Browse independent vendors, meet local makers and hear live music over May Day weekend. All ages are welcome. Admission is $1.",
+    "sites": [
+      {
+        "name": "Quality Flea Center",
+        "address": "416 15th Ave E",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98112",
+        "lat": 47.622290544085,
+        "lon": -122.312556786675,
+        "coords_exact": true,
+        "start": "14:00",
+        "end": "20:00",
+        "days": "Friday"
+      },
+      {
+        "name": "Quality Flea Center",
+        "address": "416 15th Ave E",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98112",
+        "lat": 47.622290544085,
+        "lon": -122.312556786675,
+        "coords_exact": true,
+        "start": "12:00",
+        "end": "20:00",
+        "days": "Saturday"
+      },
+      {
+        "name": "Quality Flea Center",
+        "address": "416 15th Ave E",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98112",
+        "lat": 47.622290544085,
+        "lon": -122.312556786675,
+        "coords_exact": true,
+        "start": "12:00",
+        "end": "18:00",
+        "days": "Sunday"
+      }
+    ],
+    "_note": "Official organizer dates and separate public opening hours. The same Census-matched venue as the January CHASM sale. The undated illustration does not identify this edition."
+  },
+  {
+    "name": "Seattle - Meadowbrook Craft Group (winter 2027)",
+    "title_prefix": "Drop-in Craft Group",
+    "category": "community",
+    "categories": [
+      "arts"
+    ],
+    "url": "https://parkways.seattle.gov/wp-content/uploads/sites/25/2026/11/Winter-2027-Brochure_digital-version-remediated.pdf#page=52",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-09",
+    "season_end": "2027-03-13",
+    "days": "Saturday",
+    "horizon_days": 80,
+    "blurb": "Join other crafters ages 16 and up at this free Seattle Parks drop-in on the second Saturday of the month. Look for program 99377. Check with the center for changes during school breaks.",
+    "sites": [
+      {
+        "name": "Meadowbrook Community Center",
+        "address": "10517 35th Ave NE",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "United States",
+        "postal_code": "98125",
+        "lat": 47.7057189,
+        "lon": -122.2916462,
+        "coords_exact": true,
+        "start": "10:30",
+        "end": "16:30",
+        "_coords": "OpenStreetMap way 221295297, Meadowbrook Community Center."
+      }
+    ],
+    "_note": "Winter 2027 recreation guide p. 52 lists free drop-in 99377, January 9–March 13, 10:30 a.m.–4:30 p.m. The center schedule specifies second Saturdays. Its opening meridiem is a typo. The printed times fit the 9 a.m.–5 p.m. Saturday hours. Pin from facility_hours_sources.json, OSM way 221295297. https://www.seattle.gov/parks/community-centers/meadowbrook-community-center",
+    "nth": 2,
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "free_for": "ages 16 and up"
+  },
+  {
+    "name": "Arlington - St. Ann Used Book Sale (2027-02-07)",
+    "title_prefix": "St. Ann Used Book Sale",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-02-07",
+    "season_end": "2027-02-07",
+    "days": "Sunday",
+    "horizon_days": 80,
+    "url": "https://www.arlnow.com/events/giant-annual-used-book-sale-at-st-ann-101504/",
+    "blurb": "Browse secondhand books for children, teens and adults in the parish hall. Free admission. Books and baked goods cost extra. The $10 bag sale begins at 1 pm.",
+    "sites": [
+      {
+        "name": "Saint Ann Catholic Church, Parish Hall",
+        "address": "5300 N 10th St",
+        "city": "Arlington",
+        "region": "VA",
+        "postal_code": "22205",
+        "country": "US",
+        "lat": 38.8811397,
+        "lon": -77.1273761,
+        "coords_exact": true,
+        "start": "08:00",
+        "end": "14:00"
+      }
+    ],
+    "_note": "Public ARLnow calendar submission includes the parish link and a photograph of sale tables without a date. Address confirmed on the parish calendar page. Pin from OpenStreetMap way 238145900.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "West Friendship - Spring Tot Swap Children’s Consignment Sale (2027-03-12)",
+    "title_prefix": "Spring Tot Swap Children’s Consignment Sale",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-03-12",
+    "season_end": "2027-03-12",
+    "days": "Friday",
+    "horizon_days": 80,
+    "url": "https://howardcountyfairmd.com/event/fall-tot-swap/",
+    "blurb": "Shop for new and secondhand children’s clothing, toys, books and equipment. No ticket is required for these public hours. Merchandise costs extra. Leave backpacks and large bags at home.",
+    "sites": [
+      {
+        "name": "Howard County Fairgrounds",
+        "address": "2210 Fairgrounds Rd",
+        "city": "West Friendship",
+        "region": "MD",
+        "postal_code": "21794",
+        "country": "US",
+        "lat": 39.3117422,
+        "lon": -76.9676366,
+        "coords_exact": true,
+        "start": "09:00",
+        "end": "19:00"
+      }
+    ],
+    "_note": "The fairground calendar and organizer agree on public shopping times. Friday uses a legacy fall slug. Skip the presale, early team access and pickup windows. Pin from OpenStreetMap way 156841991."
+  },
+  {
+    "name": "West Friendship - Spring Tot Swap Children’s Consignment Sale (2027-03-13)",
+    "title_prefix": "Spring Tot Swap Children’s Consignment Sale",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-03-13",
+    "season_end": "2027-03-13",
+    "days": "Saturday",
+    "horizon_days": 80,
+    "url": "https://howardcountyfairmd.com/event/spring-tot-swap/",
+    "blurb": "Shop for new and secondhand children’s clothing, toys, books and equipment. No ticket is required for these public hours. Merchandise costs extra. Leave backpacks and large bags at home.",
+    "sites": [
+      {
+        "name": "Howard County Fairgrounds",
+        "address": "2210 Fairgrounds Rd",
+        "city": "West Friendship",
+        "region": "MD",
+        "postal_code": "21794",
+        "country": "US",
+        "lat": 39.3117422,
+        "lon": -76.9676366,
+        "coords_exact": true,
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ],
+    "_note": "The fairground calendar and organizer agree on public shopping times. Friday uses a legacy fall slug. Skip the presale, early team access and pickup windows. Pin from OpenStreetMap way 156841991."
+  },
+  {
+    "name": "West Friendship - Spring Tot Swap Children’s Consignment Sale (2027-03-14)",
+    "title_prefix": "Spring Tot Swap Children’s Consignment Sale",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-03-14",
+    "season_end": "2027-03-14",
+    "days": "Sunday",
+    "horizon_days": 80,
+    "url": "https://howardcountyfairmd.com/event/spring-tot-swap-2/",
+    "blurb": "Sunday is discount day. Public shopping starts at 10 am. Shop for new and secondhand children’s clothing, toys, books and equipment. No ticket is required for these public hours. Merchandise costs extra. Leave backpacks and large bags at home.",
+    "sites": [
+      {
+        "name": "Howard County Fairgrounds",
+        "address": "2210 Fairgrounds Rd",
+        "city": "West Friendship",
+        "region": "MD",
+        "postal_code": "21794",
+        "country": "US",
+        "lat": 39.3117422,
+        "lon": -76.9676366,
+        "coords_exact": true,
+        "start": "10:00",
+        "end": "16:00"
+      }
+    ],
+    "_note": "The fairground calendar and organizer agree on public shopping times. Friday uses a legacy fall slug. Skip the presale, early team access and pickup windows. Pin from OpenStreetMap way 156841991."
+  },
+  {
+    "name": "Sterling - DC Big Flea Antiques Event (2027-01-16)",
+    "title_prefix": "DC Big Flea Antiques Event",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-01-16",
+    "season_end": "2027-01-16",
+    "days": "Saturday",
+    "horizon_days": 80,
+    "url": "https://dtcexpocenter.com/event/dc-big-flea-january-2027/",
+    "blurb": "Browse vintage clothing, secondhand furniture, jewelry and repurposed goods on the lower level at Dulles Town Center. A $15 ticket covers both days. Children 12 and younger enter at no charge.",
+    "sites": [
+      {
+        "name": "DTC Expo & Event Center, Lower Level",
+        "address": "21050 Dulles Town Cir",
+        "city": "Sterling",
+        "region": "VA",
+        "postal_code": "20166",
+        "country": "US",
+        "lat": 39.0305599,
+        "lon": -77.4231524,
+        "coords_exact": true,
+        "start": "09:00",
+        "end": "18:00",
+        "poster_image_url": "https://dtcexpocenter.com/wp-content/uploads/2026/12/Dulles-Big-Flea-Antiques-Event-Flyer-sm.png"
+      }
+    ],
+    "_note": "Use the venue schedule and matching D’Amore flyer for daily hours and the lower-level entrance. The ticket checkout gives a later end for the weekend. Pin from OpenStreetMap node 13625502525."
+  },
+  {
+    "name": "Sterling - DC Big Flea Antiques Event (2027-01-17)",
+    "title_prefix": "DC Big Flea Antiques Event",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/New_York",
+    "season_start": "2027-01-17",
+    "season_end": "2027-01-17",
+    "days": "Sunday",
+    "horizon_days": 80,
+    "url": "https://dtcexpocenter.com/event/dc-big-flea-january-2027/",
+    "blurb": "Browse vintage clothing, secondhand furniture, jewelry and repurposed goods on the lower level at Dulles Town Center. A $15 ticket covers both days. Children 12 and younger enter at no charge.",
+    "sites": [
+      {
+        "name": "DTC Expo & Event Center, Lower Level",
+        "address": "21050 Dulles Town Cir",
+        "city": "Sterling",
+        "region": "VA",
+        "postal_code": "20166",
+        "country": "US",
+        "lat": 39.0305599,
+        "lon": -77.4231524,
+        "coords_exact": true,
+        "start": "10:00",
+        "end": "16:00",
+        "poster_image_url": "https://dtcexpocenter.com/wp-content/uploads/2026/12/Dulles-Big-Flea-Antiques-Event-Flyer-sm.png"
+      }
+    ],
+    "_note": "Use the venue schedule and matching D’Amore flyer for daily hours and the lower-level entrance. The ticket checkout gives a later end for the weekend. Pin from OpenStreetMap node 13625502525."
+  },
+  {
+    "name": "Seattle - Seward Park Audubon Center walking program 99603 (winter 2027)",
+    "title_prefix": "Sound Steps Walk",
+    "category": "outdoors",
+    "categories": [
+      "community",
+      "fitness"
+    ],
+    "url": "https://www.seattle.gov/documents/Departments/ParksAndRecreation/Programs/LifelongRecreation/LLR-WINTER_2027_ADA.pdf#page=46",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-04",
+    "season_end": "2027-03-15",
+    "days": "Monday",
+    "horizon_days": 90,
+    "blurb": "Meet outside the Audubon Center by the main parking lot. Choose a 2.4-mile lakeside loop or a walk on the wooded trails. For adults 50 and older. Register with Seattle Parks for activity 99603 online or through a community center. Confirm weather changes before heading out.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "sites": [
+      {
+        "name": "Seward Park Audubon Center",
+        "address": "5902 Lake Washington Blvd S",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98118",
+        "lat": 47.549637,
+        "lon": -122.2562951,
+        "coords_exact": true,
+        "start": "10:00",
+        "end": "11:30",
+        "exclude_dates": [
+          "2027-01-18",
+          "2027-02-15"
+        ]
+      }
+    ],
+    "_note": "Seattle Parks Lifelong Recreation Winter 2027, pages 2, 41, 45–46 and 50. Skip holiday closures and uncertain midwinter break dates. OpenStreetMap relation 17052605."
+  },
+  {
+    "name": "Seattle - Discovery Park Visitor Center walking program 99600 (winter 2027)",
+    "title_prefix": "Sound Steps Walk",
+    "category": "outdoors",
+    "categories": [
+      "community",
+      "fitness"
+    ],
+    "url": "https://www.seattle.gov/documents/Departments/ParksAndRecreation/Programs/LifelongRecreation/LLR-WINTER_2027_ADA.pdf#page=46",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-08",
+    "season_end": "2027-03-19",
+    "days": "Friday",
+    "horizon_days": 90,
+    "blurb": "Meet in front of the visitor center. Expect a moderate walk with hills and possible stairs. For adults 50 and older. Register with Seattle Parks for activity 99600 online or through a community center. Confirm weather changes before heading out.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "sites": [
+      {
+        "name": "Discovery Park Visitor Center",
+        "address": "3801 Discovery Park Blvd",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98199",
+        "lat": 47.6576375,
+        "lon": -122.4063801,
+        "coords_exact": true,
+        "start": "10:00",
+        "end": "11:30",
+        "exclude_dates": [
+          "2027-02-19"
+        ]
+      }
+    ],
+    "_note": "Seattle Parks Lifelong Recreation Winter 2027, pages 2, 41, 45–46 and 50. Skip holiday closures and uncertain midwinter break dates. OpenStreetMap way 159547037."
+  },
+  {
+    "name": "Seattle - Lincoln Park North Parking Lot walking program 100576 (winter 2027)",
+    "title_prefix": "Sound Steps Walking Challenge",
+    "category": "outdoors",
+    "categories": [
+      "community",
+      "fitness"
+    ],
+    "url": "https://www.seattle.gov/documents/Departments/ParksAndRecreation/Programs/LifelongRecreation/LLR-WINTER_2027_ADA.pdf#page=45",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-06",
+    "season_end": "2027-01-06",
+    "days": "Wednesday",
+    "horizon_days": 90,
+    "blurb": "Meet in the middle of the north parking lot for a three-mile walk over paved paths, hills and shoreline trails. Registered walkers can pick up the 2027 Lifelong Recreation calendar. For adults 50 and older. Register with Seattle Parks for activity 100576 online or through a community center. Confirm weather changes before heading out.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "sites": [
+      {
+        "name": "Lincoln Park North Parking Lot",
+        "address": "8011 Fauntleroy Way SW",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98136",
+        "lat": 47.5302214,
+        "lon": -122.3930689,
+        "coords_exact": true,
+        "start": "10:00",
+        "end": "11:30"
+      }
+    ],
+    "_note": "Seattle Parks Lifelong Recreation Winter 2027, pages 2, 41, 45–46 and 50. Skip holiday closures and uncertain midwinter break dates. OpenStreetMap way 31065591."
+  },
+  {
+    "name": "Seattle - Meadowbrook Community Center walking program 100577 (winter 2027)",
+    "title_prefix": "Meadowbrook Pond Walk",
+    "category": "outdoors",
+    "categories": [
+      "community",
+      "fitness"
+    ],
+    "url": "https://www.seattle.gov/documents/Departments/ParksAndRecreation/Programs/LifelongRecreation/LLR-WINTER_2027_ADA.pdf#page=45",
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-07",
+    "season_end": "2027-01-07",
+    "days": "Thursday",
+    "horizon_days": 90,
+    "blurb": "Meet at the community center for an easy one- to two-mile walk around the pond. Registered walkers can pick up the 2027 Lifelong Recreation calendar. For adults 50 and older. Register with Seattle Parks for activity 100577 online or through a community center. Confirm weather changes before heading out.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "sites": [
+      {
+        "name": "Meadowbrook Community Center",
+        "address": "10517 35th Ave NE",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98125",
+        "lat": 47.7057189,
+        "lon": -122.2916462,
+        "coords_exact": true,
+        "start": "10:00",
+        "end": "11:00"
+      }
+    ],
+    "_note": "Seattle Parks Lifelong Recreation Winter 2027, pages 2, 41, 45–46 and 50. Skip holiday closures and uncertain midwinter break dates. OpenStreetMap way 221295297."
   }
 ]

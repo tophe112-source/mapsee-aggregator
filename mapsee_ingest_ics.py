@@ -25,11 +25,12 @@ Config per source (JSON list):
     geocode_suffix   appended to LOCATION for Photon lookups (", Seattle, WA")
     limit            max future events to keep (default 500)
     within_days      how far ahead an event may start and still be kept
+                     (default HORIZON_DAYS, 365). The Calendar API uses 180
+                     unless configured.
     advance_sales    optional exact title -> last reviewed date for a
                      library sale announced beyond the normal horizon
     dcpl_branch_sales  reviewed DCPL sales keyed by title, branch and UID
-                     (default HORIZON_DAYS, 365); a Google calendar read through
-                     the Calendar API also reads this far ahead (default 180 there)
+    public_hours       narrow one exact published interval to public hours by UID
     venue            optional {name, address, city, region, postal_code, country,
                      lat, lon, aliases, street_hint, pin_unnamed, coords_exact} used for a
                      VEVENT that carries neither LOCATION nor GEO (unless
@@ -339,13 +340,17 @@ def _unescape(v: str) -> str:
     return v.replace("\\n", "\n").replace("\\N", "\n").replace("\\,", ",").replace("\\;", ";").replace("\\\\", "\\")
 
 
+_ICS_DATE = re.compile(r"\d{8}")
+_ICS_TIME = re.compile(r"(\d{8})T(\d{6})(Z?)")
+
+
 def _parse_dt(value: str, params: Dict[str, str]) -> Tuple[Optional[str], Optional[str], Optional[str]]:
     """(start_local, start_utc, date_key) from a DTSTART value + its params."""
     value = value.strip()
-    if params.get("VALUE") == "DATE" or re.fullmatch(r"\d{8}", value):
+    if params.get("VALUE") == "DATE" or _ICS_DATE.fullmatch(value):
         d = f"{value[0:4]}-{value[4:6]}-{value[6:8]}"
         return d, None, d
-    m = re.fullmatch(r"(\d{8})T(\d{6})(Z?)", value)
+    m = _ICS_TIME.fullmatch(value)
     if not m:
         return None, None, None
     d, t, z = m.groups()
@@ -357,7 +362,8 @@ def _parse_dt(value: str, params: Dict[str, str]) -> Tuple[Optional[str], Option
     if tzid and ZoneInfo is not None:
         try:
             dt = datetime.fromisoformat(iso).replace(tzinfo=ZoneInfo(tzid))
-            return dt.isoformat(), dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), date_key
+            utc = dt.astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
+            return dt.isoformat(), utc, date_key
         except Exception:
             pass
     return iso, None, date_key  # naive local
@@ -1732,6 +1738,18 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
             _apply_date_only_details(nev, src["date_only_details"])
         if not is_cancelled and src.get("drop_in_hours"):
             _apply_drop_in_hours(nev, src["drop_in_hours"])
+        # Collection and setup can start earlier than public shopping.
+        # Keep the original identity. A reschedule supersedes the correction.
+        if not is_cancelled and src.get("public_hours"):
+            window = src["public_hours"].get(uid)
+            if (window and title == window["title"] and loc == window["location"]
+                    and date_key == window["day"] and url == window["url"]
+                    and [start_utc, end_utc] == window["published_utc"]
+                    and _set_hours(nev, date_key, window["tzid"], *window["hours"])):
+                nev.description = window["note"]
+                if window.get("free") is True:
+                    nev.admission_checked = True
+                    nev.source_details = dict(nev.source_details or {}, free=True)
         # A configured calendar home is an info fallback, not an individual
         # event page to fetch repeatedly for optional source-detail enrichment.
         if details_reader and url and not is_cancelled:

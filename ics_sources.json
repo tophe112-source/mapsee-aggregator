@@ -4,6 +4,20 @@
     "url": "https://www.trumba.com/calendars/seattlegov-city-wide.ics",
     "category": "community",
     "geocode_suffix": ", Seattle, WA",
+    "public_hours": {
+      "http://uid.trumba.com/event/215018795": {
+        "title": "Tot &amp; Babies Clothing Swap",
+        "location": "Meadowbrook Community Center",
+        "url": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/93642?onlineSiteId=0&from_original_cui=true",
+        "published_utc": ["2027-03-27T16:00:00Z", "2027-03-27T21:00:00Z"],
+        "day": "2027-03-27",
+        "tzid": "America/Los_Angeles",
+        "hours": ["11:30", "13:30"],
+        "free": true,
+        "note": "Shop for baby and toddler clothing for free from 11:30 am to 1:30 pm. Everyone is welcome. Drop off donations on Friday, March 26 or before 11 am on Saturday.",
+        "_evidence": "Seattle Parks registration 93642 and the Winter 2027 citywide guide, page 52, agree on public hours. The city calendar includes the collection period."
+      }
+    },
     "location_overrides": [
       {
         "uid": "http://uid.trumba.com/event/215652278",

@@ -38,6 +38,9 @@ CARDS = {AKISHIMA + f"kurashi/sumai/1001689/1001744/{number}.html": number
 MORETON = "https://www.moretonbay.qld.gov.au/"
 NURSERIES = MORETON + "Services/Environment/Community-Nurseries"
 NURSERIES_POLICY = MORETON + "Council/Governance/Copyright"
+DDOT = "https://ddot.dc.gov/"
+SEATS = DDOT + "freecarseat"
+DC_POLICY = "https://dc.gov/page/terms-and-conditions-use"
 PARKS = "https://www.nps.gov/"
 PARK_POLICY = PARKS + "aboutus/disclaimer.htm"
 # One notice confirms no activity fee and names the participating desks.
@@ -61,6 +64,11 @@ PARK_PICKUPS = {
         ("wotr",), PARKS + "wotr/planyourvisit/fees.htm"),
     PARKS + "frde/planyourvisit/basicinfo.htm": (
         ("frde-maps",), PARKS + "frde/planyourvisit/fees.htm"),
+    # The same booklet is also distributed at Minidoka in Idaho.
+    # Require the Washington station, the free booklet and the local fee notice.
+    PARKS + "miin/learn/historyculture/bainbridgeisland.htm": (
+        ("bainbridge",), PARKS + "miin/learn/kidsyouth/beajuniorranger.htm",
+        PARKS + "miin/planyourvisit/visiting-the-bainbridge-island-memorial.htm"),
     # The booklet belongs to Glen Echo, but its weekday counter is in Virginia.
     PARKS + "glec/learn/kidsyouth/beajuniorranger.htm": (
         ("glec",), PARKS + "gwmp/learn/management/staffandoffices.htm",
@@ -95,10 +103,29 @@ def park_digest(body):
     if body.count(start) != 1 or body.count(b"Last updated:") != 1:
         return None
     main, _, footer = body.partition(start)[2].partition(b"Last updated:")
-    if b"</html>" not in footer or main.count(b"<h1") != 1:
+    # A video embed at Bainbridge adds a modal heading. Still reject a
+    # second page title, duplicate document, or a modal without a title.
+    headings = main.count(b"<h1") - main.count(b'<h1 class="modal-title"')
+    if b"</html>" not in footer or headings != 1:
         return None
     text = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", main.decode("utf-8"))
     text = " ".join(html.unescape(re.sub(r"<[^>]*>", " ", text)).split())
+    return hashlib.sha256(text.encode()).hexdigest() if text else None
+
+
+def seat_digest(body):
+    """One DDOT program notice covers both distribution sites, including eligibility."""
+    start = b'<div id="content-start">'
+    if body.count(start) != 1 or body.count(b"</article>") != 1:
+        return None
+    main, _, footer = body.partition(start)[2].partition(b"</article>")
+    if (b"</html>" not in footer or main.count(b'<article data-history-node-id="480952"') != 1
+            or main.count(b'<h1 ') != 1 or b'field-name-body' not in main
+            or main.count(b"<table") != 1 or main.count(b"</table>") != 1):
+        return None
+    # Email masking and the site's navigation change on each request.
+    # Only the visible text is evidence. Never retain the contact information.
+    text = " ".join(html.unescape(re.sub(r"<[^>]*>", " ", main.decode("utf-8"))).split())
     return hashlib.sha256(text.encode()).hexdigest() if text else None
 
 
@@ -200,12 +227,13 @@ class Publisher:
         host = urlsplit(url).netloc
         moreton = url in (NURSERIES, MORETON + "robots.txt")
         park = url in PARK_PAGES or url == PARKS + "robots.txt"
-        if (not (url.startswith(CITY) or url in (BOARD, AKISHIMA + "robots.txt") or url in CARDS or moreton or park)
+        seats = url in (SEATS, DDOT + "robots.txt")
+        if (not (url.startswith(CITY) or url in (BOARD, AKISHIMA + "robots.txt") or url in CARDS or moreton or park or seats)
                 or host in self.blocked):
             raise ValueError("unapproved URL or publisher refused requests")
         self.requests += 1
         req = Request(url, headers={"User-Agent": UA, **(headers or {})})
-        if url == BOARD or url in CARDS or moreton or park:
+        if url == BOARD or url in CARDS or moreton or park or seats:
             req.add_header(*ACCEPT_GZIP)
         try:
             with self.opener.open(req, timeout=timeout) as response:
@@ -268,9 +296,9 @@ class Publisher:
             self.unchanged += 1
             return "verified"
         if response.status_code in (404, 410):
-            # A removed park page pauses pickup until the same program
+            # A removed program page pauses pickup until the same program
             # is verified again. It isn't evidence of a completed sale.
-            if url in PARK_PAGES:
+            if url in PARK_PAGES or url == SEATS:
                 return "changed"
             return "gone"
         body = response.content
@@ -282,6 +310,11 @@ class Publisher:
             return card_stock(body, doc)
         if url == NURSERIES:
             return voucher_status(body, doc)
+        if url == SEATS:
+            digest = seat_digest(body)
+            if not digest:
+                return "deferred"
+            return "verified" if digest == doc["notice_sha256"] else "changed"
         if url in PARK_PAGES:
             digest = park_digest(body)
             if not digest:
@@ -321,6 +354,12 @@ def records(source):
                 or source["currency"] != "USD" or tuple(i["id"] for i in source["items"]) != codes
                 or any(i["price_cents"] != 0 for i in source["items"])):
             raise ValueError("check free park pickups and admission evidence")
+    elif source["source_url"] == SEATS:
+        if (len(docs) != 1 or source["source_license_url"] != DC_POLICY
+                or len(docs[0]["notice_sha256"]) != 64 or source["currency"] != "USD"
+                or tuple(i["id"] for i in source["items"]) != ("dmv", "mpd")
+                or any(i["price_cents"] != 0 for i in source["items"])):
+            raise ValueError("check DDOT free distribution sites and eligibility")
     elif source["source_url"] == NURSERIES:
         if (len(docs) != 1 or source["source_license_url"] != NURSERIES_POLICY
                 or len(source["items"]) != 1 or source["currency"] != "AUD"
@@ -373,7 +412,7 @@ def records(source):
             kind="give" if price == 0 else "sell", price_cents=price, currency=source["currency"],
             title=item["title"], category=item["category"], condition=None,
             description=item["details"] + "\n" + source["notes"],
-            place_name=(pickup["address"] if source["source_url"] == NURSERIES or source["source_url"] in PARK_PICKUPS
+            place_name=(pickup["address"] if source["source_url"] in (NURSERIES, SEATS) or source["source_url"] in PARK_PICKUPS
                         else source["source_name"] + "（" + pickup["address"] + "）"),
             lat=pickup["lat"], lon=pickup["lon"])
     return result
