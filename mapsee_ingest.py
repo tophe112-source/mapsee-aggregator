@@ -1107,7 +1107,7 @@ class EventStore:
                 # Native admission fields replace only pricing facts. A thinner
                 # source must not discard another reader's performer details.
                 details = dict(previous)
-                for key in ("free", "offer", "restricted"):
+                for key in ("free", "offer", "restricted", "deal"):
                     details.pop(key, None)
                 details.update(ev.source_details or {})
                 rec["source_details"] = details

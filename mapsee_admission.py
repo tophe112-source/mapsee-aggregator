@@ -5,7 +5,7 @@ free entry. This module never fetches a detail page or infers currency from a ve
 """
 from __future__ import annotations
 
-from datetime import datetime
+from datetime import datetime, timezone
 from decimal import Decimal, InvalidOperation
 import re
 from typing import Any, Optional
@@ -75,6 +75,88 @@ def _valid_from(value: Any) -> Optional[str]:
     except ValueError:
         return None
     return value if parsed.tzinfo is not None and parsed.utcoffset() is not None else None
+
+
+# Keep the publisher's tier name short, exact and unqualified. Each expression
+# must also earn 0227's discount tag. Neither two different prices nor the
+# existence of a ticket sales window demonstrates a discount.
+_DISCOUNT_TIER = re.compile(
+    r"(?:(?:general admission|tickets?) [-–] )?"
+    r"(?:early[- ]?bird|half[- ]price|2[- ]for[- ]1|two[- ]for[- ]one|"
+    r"[1-9][0-9]? ?% ?(?:off|discount|de (?:descuento|remise|réduction)|rabatt|sconto)|"
+    r"discount(?:ed)?|reduced (?:price|admission|entry))"
+    r"(?: (?:[-–] )?(?:general admission|tickets?|admission|entry|discount|price))?", re.I)
+_DEAL_VETO = re.compile(
+    r"\b(?:sold[- ]?out|unavailable|no longer available|fully booked|expired|"
+    r"(?:invite|invitation|members?|students?|residents?|subscribers?)[- ]only|"
+    r"(?:for|to) (?:current )?(?:members?|students?|residents?|subscribers?)|"
+    r"must be a member|membership required|no discounts?|not discounted|"
+    r"discounts? (?:do not|don't) apply)\b", re.I)
+
+
+def _deal_instant(value: Any) -> Optional[datetime]:
+    # fromisoformat accepts overflowing offset minutes. -00:00 can indicate
+    # unknown local offset. A date without an offset is never a deadline.
+    if not _valid_from(value) or value.endswith("-00:00"):
+        return None
+    if not value.endswith("Z") and (value[-2:] > "59" or value[-5:] > "14:00"):
+        return None
+    return datetime.fromisoformat(value.replace("Z", "+00:00"))
+
+
+def public_deal(raw: Any, *, context: str = "", ticket_url: Optional[str] = None,
+                now: Optional[datetime] = None) -> Optional[dict]:
+    """One explicit, dated discount tier, independent of universal admission.
+
+    Read flat publisher Offer records only. An aggregate or nested price does
+    not establish which terms, availability and window go with the price.
+    """
+    offers = raw if isinstance(raw, list) else [raw]
+    if len(offers) > 64:
+        return None
+    # The catalog has one ticket link and one deal field. Never attach the
+    # first seller's link to another seller's discount, or choose a winner
+    # when two named tiers disagree about price, availability or timing.
+    deal = None
+    for tier in offers:
+        if not isinstance(tier, dict) or tier.get("@type", "Offer") not in (
+                "Offer", "https://schema.org/Offer", "http://schema.org/Offer"):
+            continue
+        name = tier.get("name")
+        if not isinstance(name, str) or len(name) > 80 or not _DISCOUNT_TIER.fullmatch(name):
+            continue
+        if ticket_url and tier.get("url", ticket_url) != ticket_url:
+            return None
+        if deal is None and (_restricted(context) or _DEAL_VETO.search(context)):
+            return None
+        # Omit tiers with other pricing, eligibility, stock or time conditions
+        # that a single public offer cannot represent. Do not drop fine print.
+        if any(key not in {"@type", "@id", "url", "name", "price", "priceCurrency",
+                           "availability", "validFrom", "validThrough", "seller", "image"}
+               for key in tier):
+            return None
+        if "availability" in tier and not re.fullmatch(
+                r"(?:https?://schema\.org/)?(?:InStock|LimitedAvailability)", str(tier["availability"])):
+            return None
+        price = str(tier.get("price"))
+        currency = _currency(tier.get("priceCurrency"))
+        if (not re.fullmatch(r"[0-9]{1,8}(?:\.[0-9]{1,2})?", price)
+                or Decimal(price) <= 0 or currency in (None, "XXX", "XTS")):
+            return None
+        end = _deal_instant(tier.get("validThrough"))
+        if end is None or end <= (now or datetime.now(timezone.utc)):
+            return None
+        candidate = {"name": name, "price": price, "currency": currency,
+                     "valid_through": tier["validThrough"]}
+        if "validFrom" in tier:
+            start = _deal_instant(tier["validFrom"])
+            if start is None or start >= end:
+                return None
+            candidate["valid_from"] = tier["validFrom"]
+        if deal is not None and candidate != deal:
+            return None  # conflicting terms cannot be collapsed into one tier
+        deal = candidate
+    return deal
 
 
 def normalize_admission_facts(raw: Any, *, url: Optional[str] = None,

@@ -89,7 +89,7 @@ except ImportError:  # pragma: no cover
     sys.exit("This script needs 'requests'.  Install it with:  pip install requests")
 
 from mapsee_ingest import NormalizedEvent, EventStore, make_fingerprint, notice_reason, strip_notice
-from mapsee_admission import admission_description, normalize_admission_facts
+from mapsee_admission import admission_description, normalize_admission_facts, public_deal
 
 UA = "Mozilla/5.0 (compatible; MapseeAggregator/1.0; +https://mapsee.me; events@mapsee.me)"
 CURSOR_PATH = os.environ.get("JSONLD_CURSOR", "jsonld_cursor.json")
@@ -1087,12 +1087,20 @@ def to_event(item: Dict[str, Any], page_url: str, category: str, session,
     ticket_url = ((first_offer.get("url") if isinstance(first_offer, dict) else None)
                   or item.get("url") or page_url)
     description = _clean(item.get("description"))
-    admission = normalize_admission_facts(
-        raw_offers, url=ticket_url, context=f"{name} {description or ''}")
+    context = f"{name} {description or ''}"
+    admission = normalize_admission_facts(raw_offers, url=ticket_url, context=context)
+    details = dict(admission or {})
+    deal = public_deal(raw_offers, context=context, ticket_url=ticket_url)
+    if deal:
+        details["deal"] = deal
+        # Put the source wording ahead of the sync's prose cap so 0227 sees
+        # the same tier as the reader. This is a ticket window, not show time.
+        window = (f"from {deal['valid_from']} " if "valid_from" in deal else "") + f"through {deal['valid_through']}"
+        line = f"{deal['name']} · {deal['currency']} {deal['price']} · {window}"
+        description = line + ("\n\n" + description if description else "")
     description = admission_description(description, admission)
     # Retain named participants already published in this downloaded Event.
     # CMS type placeholders and unrelated book authors are not participants.
-    details = dict(admission or {})
     named_performers = []
     raw_performers = _ld_get(item, "performer")
     if isinstance(raw_performers, dict):

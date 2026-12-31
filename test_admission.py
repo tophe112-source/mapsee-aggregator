@@ -1,5 +1,60 @@
 """Admission regression cases: no inferred public eligibility or missing prices."""
-from mapsee_admission import normalize_admission_facts as facts, admission_description
+from datetime import datetime, timezone
+from mapsee_admission import normalize_admission_facts as facts, admission_description, public_deal
+from offers_0227 import tags
+
+
+def check_deals():
+    now = datetime(2026, 12, 31, 18, tzinfo=timezone.utc)
+    tier = {"@type": "Offer", "name": "Early bird", "price": "12.50", "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock", "validThrough": "2026-12-31T11:00:00-08:00"}
+    expected = {"name": "Early bird", "price": "12.50", "currency": "USD",
+                "valid_through": "2026-12-31T11:00:00-08:00"}
+    count = 0
+
+    def check(raw, want=None, context="Concert"):
+        nonlocal count
+        actual = public_deal(raw, context=context, now=now, ticket_url="https://example.org/tickets")
+        assert actual == want, (raw, context, actual, want)
+        count += 1
+
+    for label in ("Early bird", "Early-bird tickets", "20% off", "2 for 1", "Half price",
+                  "Discounted admission", "20% de descuento", "30% Rabatt", "10% de réduction"):
+        check(dict(tier, name=label), dict(expected, name=label))
+        assert tags("", label) == {"discount"}, label
+    regular = {"priceCurrency": "USD", "price": 20, "name": "General admission"}
+    check([regular, tier], expected)
+    check([regular, dict(regular, price=10)])
+    check([tier, dict(tier, price=10)])
+    check([tier, dict(tier, availability="SoldOut")])
+    check([regular, dict(tier, url="https://another.example.org/discount")])
+    check([tier] * 65)
+    check({"offers": [tier]})
+    check(dict(tier, validFrom="2026-12-31T18:30:00Z"), dict(expected, valid_from="2026-12-31T18:30:00Z"))
+    for field in ("name", "price", "priceCurrency", "validThrough"):
+        check({k: v for k, v in tier.items() if k != field})
+    for patch in ({"@type": "AggregateOffer"}, {"lowPrice": 1, "highPrice": 10},
+                  {"priceSpecification": {"price": 1}}, {"eligibleCustomerType": "Members"},
+                  {"eligibleRegion": "US"}, {"description": "Only with a student ID"},
+                  {"priceValidUntil": "2026-12-30"}, {"availabilityEnds": "2026-12-31T17:30:00Z"}):
+        check(dict(tier, **patch))
+    for field, values in {
+        "name": ("Tickets", "VIP", "Members early bird", "Early bird sold out",
+                 "No discount", "0% off", "20% off for students", "Discount\n", "15%\noff", []),
+        "price": (0, -1, True, None, "12.345", "not a price", "0.00", "NaN"),
+        "priceCurrency": ("$", "US", "XXX", []),
+        "availability": ("SoldOut", "https://schema.org/OutOfStock", "https://other.test/InStock", None, []),
+        "validThrough": (True, "2026-12-31", "2026-12-31T19:00:00", "2027-02-29T00:00:00Z",
+                         "2026-12-31T17:00:00Z", "2026-12-31T10:00:00-08:00", "2027-01-01T23:00:00+14:30",
+                         "2027-01-01T23:00:00+05:65", "2027-01-01T23:00:00-00:00"),
+        "validFrom": ("2026-12-31", "2026-12-31T19:00:00Z", "2027-01-01T00:00:00Z"),
+    }.items():
+        for value in values:
+            check(dict(tier, **{field: value}))
+    for context in ("Members only", "Sold out", "No discounts", "Free admission for residents",
+                    "Early bird no longer available", "Membership required", "Special price for students"):
+        check(tier, context=context)
+    print(f"Named ticket deals: {count} checks passed")
 
 
 def main():
@@ -99,3 +154,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    check_deals()

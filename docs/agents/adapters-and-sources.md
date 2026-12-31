@@ -3,6 +3,18 @@
 > Part of mapsee-aggregator's agent notes — see `AGENTS.md` for the map. Read this file when the bug is about: Luma, parkrun, businesses vs events, a malformed record, schema.org by accident, webcal, JSON-LD, Overpass slots, seattlecenter, a helper's inherited contract.
 > Every note below was measured before it was written; keep the numbers when you edit.
 
+- **A named ticket discount can close before the show (2026-12-31).**
+  The JSON-LD adapter keeps a single explicitly named, priced public tier in
+  `source_details.deal`. Its zoned `validThrough` and optional `validFrom`
+  survive unchanged as `valid_through` and `valid_from`. The Worker checks
+  both at read time. The tier's own name precedes the 800-character prose
+  cap for migration 0227. The 75 deal checks in `test_admission.py` include
+  9 names that earn the discount tag, a closed window, conflicting terms
+  and an unrelated seller link. All 270 JSON-LD checks passed, including
+  the persisted change from an early bird to 20% off and then a withdrawal
+  under the same fingerprint with `--only-new`. These are offline fixtures.
+  The adapter makes 0 extra requests. Live yield remains unmeasured.
+
 - **ORGANIZER LINKS NEED A VERIFIED SOURCE (2026-12-16).**
   Meetup can encode a Unicode group name as `cafeteria-la-xarradeta-%EF%B8%8F`.
   Match the native event path before accepting the group URL. During normal

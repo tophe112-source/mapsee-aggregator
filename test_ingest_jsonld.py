@@ -97,6 +97,7 @@ from mapsee_admission import normalize_admission_facts
 from mapsee_supabase_sync import _to_utc_if_naive
 from mapsee_supabase_sync import to_row, needs_detail_sync
 from mapsee_ingest import EventStore, make_fingerprint
+from offers_0227 import tags
 import os
 import tempfile
 
@@ -1109,6 +1110,49 @@ def main():
     check_true("a known positive price leads with the free-tag veto",
                paid_ev is not None
                and paid_ev.description.startswith("Some admission options are not free."))
+    print("dated discount tiers survive storage and clear on the next owner refresh")
+    deadline = (_D - timedelta(days=30)).strftime("%Y-%m-%dT09:00:00-07:00")
+    opening = (_D - timedelta(days=45)).strftime("%Y-%m-%dT09:00:00Z")
+    tier = dict(paid_offer, name="Early bird", validThrough=deadline, validFrom=opening)
+    expected = {"name": "Early bird", "price": "12.50", "currency": "USD",
+                "valid_through": deadline, "valid_from": opening}
+    title = "Evening concert"
+    with tempfile.TemporaryDirectory() as tmp:
+        path = os.path.join(tmp, "deals.json")
+        store = EventStore(path)
+        early = with_offers([dict(paid_offer, price=25), tier], "Original text. " * 80, title)
+        store.upsert(early)
+        store.save()
+        store = EventStore(path)
+        rec = store.records[early.fingerprint]
+        row = to_row(rec, "fixture-host")
+        check("exact tier and offset survive the real JSON store and sync",
+              row["source_details"].get("deal"), expected)
+        check("mixed offers retain their existing admission semantics",
+              {k: v for k, v in row["source_details"].items() if k != "deal"},
+              normalize_admission_facts([dict(paid_offer, price=25), tier]))
+        check_true("the tier survives the prose cap with dates, source and other text",
+                   all(s in row["description"] for s in
+                       ("Early bird", "USD 12.50", opening, deadline, "Original text.", paid_offer["url"])))
+        check("the stored text earns only the discount tag", tags(title, row["description"]), {"discount"})
+        check_true("a seen, unclaimed deal is refreshed even under only-new",
+                   needs_detail_sync(rec, {early.fingerprint: False}))
+        store.upsert(with_offers(dict(tier, name="20% off", price=10), "New terms.", title))
+        revised = store.records[early.fingerprint]
+        check("a new price replaces the prior tier", revised["source_details"].get("deal"),
+              dict(expected, name="20% off", price="10"))
+        check_true("the old price is gone", "Early bird" not in revised["description"])
+        store.upsert(with_offers(None, "Original concert.", title))
+        store.save()
+        rec = EventStore(path).records[early.fingerprint]
+        cleared = to_row(rec, "fixture-host")
+        check("an owner withdrawal clears source details on the same event",
+              (cleared["external_id"], cleared["source_details"]), (row["external_id"], None))
+        check_true("the explicit clear also passes only-new", needs_detail_sync(rec, {early.fingerprint: False}))
+        check("no stale discount remains in the tagger", tags(title, cleared["description"]), set())
+        unavailable = with_offers(dict(tier, availability="SoldOut"), "Tickets gone.", title)
+        check_true("sold-out tiers add neither a deal nor discount wording",
+                   "deal" not in unavailable.source_details and not tags(title, unavailable.description))
     mixed_ev = with_offers([free_offer, paid_offer])
     check("mixed free and paid Offers veto global free without a guessed price",
           mixed_ev.source_details if mixed_ev else None, {"free": False})
