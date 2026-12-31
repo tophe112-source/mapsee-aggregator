@@ -302,6 +302,7 @@ swap = seattle_swap()
 assert (swap.start_utc, swap.end_utc) == ("2027-03-27T18:30:00Z", "2027-03-27T20:30:00Z")
 assert "before 11 am" in swap.description
 assert swap.admission_checked and swap.source_details["free"]
+assert swap.description.startswith("Free to attend.")  # public offer filter reads prose
 assert swap.fingerprint == "30983c51baa64a5b979f22b50ddaddaf27836c83"
 for other in (seattle_swap(uid="123"), seattle_swap(activity="123"), seattle_swap(end="143000")):
     assert other.start_utc == "2027-03-27T16:00:00Z"

@@ -1748,8 +1748,10 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
                     and _set_hours(nev, date_key, window["tzid"], *window["hours"])):
                 nev.description = window["note"]
                 if window.get("free") is True:
+                    from mapsee_admission import admission_description
                     nev.admission_checked = True
                     nev.source_details = dict(nev.source_details or {}, free=True)
+                    nev.description = admission_description(nev.description, nev.source_details)
         # A configured calendar home is an info fallback, not an individual
         # event page to fetch repeatedly for optional source-detail enrichment.
         if details_reader and url and not is_cancelled:
