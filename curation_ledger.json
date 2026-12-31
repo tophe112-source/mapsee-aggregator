@@ -5509,6 +5509,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "99loop.co.za": {
+    "checked": 20261231,
+    "name": "99 Loop Gallery",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "99w.com": {
     "cal_url": "https://www.99w.com/events.php",
     "checked": 20261107,
@@ -18741,7 +18749,7 @@
     "type": "osm-venue"
   },
   "africanbrothers.co.za": {
-    "checked": 20260930,
+    "checked": 20261231,
     "name": "African Brothers Football Academy",
     "reason": "http 404",
     "status": "fail",
@@ -106274,7 +106282,7 @@
   },
   "bethshalomtemple.com": {
     "cal_key": "calendar.google.com/calendar/ical/o6802imd4p4kqudggdu3iiqqls%40group.calendar.google.com/public/basic.ics",
-    "checked": 20261224,
+    "checked": 20261231,
     "name": "Temple Beth Shalom",
     "probe": 2,
     "reason": "osm probe: found ics",
@@ -138180,11 +138188,13 @@
     "type": "civic-city"
   },
   "boorhaanol.org.za": {
-    "checked": 20260930,
+    "cal_url": "https://boorhaanol.org.za/posts/post_f023059d-79ee-4130-bb1d-fc44cb8a59e7",
+    "checked": 20261231,
     "name": "Masjid Boorhaanol Islam",
-    "reason": "0 events / 0 future",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
     "status": "fail",
-    "type": "tribe"
+    "type": "osm-venue"
   },
   "boortmeerbeek.be": {
     "checked": 20261223,
@@ -166836,6 +166846,14 @@
     "cal_url": "https://buscantalternatives.org/programa-mujer/",
     "checked": 20261116,
     "name": "Asociaci\u00f3n \"Buscant Alternatives\" - Lloc de Vida",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "buscapleitos.com.mx": {
+    "checked": 20261231,
+    "name": "Buscapleitos Tap Room",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -234806,6 +234824,14 @@
     "status": "fail",
     "type": "civic-city"
   },
+  "ci.king.nc.us": {
+    "checked": 20261231,
+    "name": "King",
+    "offsite_url": "https://kingnc.recdesk.com/Community/Facility",
+    "reason": "civic probe: offsite:recdesk.com",
+    "status": "fail",
+    "type": "civic-city"
+  },
   "ci.la-marque.tx.us": {
     "checked": 20260913,
     "name": "La Marque",
@@ -250405,6 +250431,13 @@
     "status": "ok",
     "type": "ics"
   },
+  "cityoffircrest.net": {
+    "checked": 20261231,
+    "name": "Fircrest",
+    "reason": "79 events, 10/10 on page 1 future",
+    "status": "ok",
+    "type": "tribe"
+  },
   "cityofflinflon.ca": {
     "checked": 20261101,
     "name": "Flin Flon",
@@ -252208,6 +252241,13 @@
     "status": "fail",
     "type": "civic-city"
   },
+  "cityofrobinson.com": {
+    "checked": 20261231,
+    "name": "Robinson",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
   "cityofrochelle.net": {
     "checked": 20261227,
     "name": "Rochelle",
@@ -252876,6 +252916,13 @@
     "status": "fail",
     "type": "civic-city"
   },
+  "cityofsavannah.org": {
+    "checked": 20261231,
+    "name": "Savannah",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
   "cityofsearcy.org": {
     "checked": 20260913,
     "name": "Searcy",
@@ -253536,6 +253583,13 @@
   "cityofwestwego.com": {
     "checked": 20261207,
     "name": "Westwego",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
+  "cityofwetumpka.com": {
+    "checked": 20261231,
+    "name": "Wetumpka",
     "reason": "civic probe: no-calendar",
     "status": "fail",
     "type": "civic-city"
@@ -261119,11 +261173,13 @@
     "type": "osm-venue"
   },
   "clubviewtennis.co.za": {
-    "checked": 20260930,
+    "cal_url": "https://clubview.courtq.co.za/events",
+    "checked": 20261231,
     "name": "Clubview Tennis Club",
-    "reason": "http 404",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
     "status": "fail",
-    "type": "tribe"
+    "type": "osm-venue"
   },
   "clubvixen.com.au": {
     "checked": 20261030,
@@ -277863,10 +277919,10 @@
     "type": "osm-venue"
   },
   "corruptionwatch.org.za": {
-    "checked": 20260929,
+    "checked": 20261231,
     "name": "Corruption Watch",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "corseaux.ch/net/Net_Corseaux.asp?v-vm=&NoOFS=5883&NumStr=30.10.20.02": {
@@ -281067,10 +281123,10 @@
     "type": "jsonld"
   },
   "cpoa.co.za": {
-    "checked": 20260930,
-    "name": "CPOA The Manor",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "checked": 20261231,
+    "name": "CPOA Head Office",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "cpoa.co.za/estate_property/berghof-luxury-retirement-village": {
@@ -288530,10 +288586,10 @@
     "type": "osm-venue"
   },
   "ctholocaust.co.za": {
-    "checked": 20260930,
+    "checked": 20261231,
     "name": "Cape Town Holocaust Centre",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "cthope.com": {
@@ -300698,10 +300754,10 @@
     "type": "tribe"
   },
   "dbvsquash.co.za": {
-    "checked": 20260930,
+    "checked": 20261231,
     "name": "Durbanville Squash Club",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "dbwm.tu-berlin.de/menue/startseite": {
@@ -307905,6 +307961,13 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "demopolisal.gov": {
+    "checked": 20261231,
+    "name": "Demopolis",
+    "reason": "1 events, 1/1 on page 1 future",
+    "status": "ok",
+    "type": "tribe"
+  },
   "demorgan.org.uk": {
     "checked": 20261101,
     "name": "De Morgan Museum",
@@ -311209,7 +311272,7 @@
   },
   "derbyunited.com": {
     "cal_key": "ringersrollerrink.com",
-    "checked": 20261224,
+    "checked": 20261231,
     "name": "Derby United Headquarters",
     "probe": 2,
     "reason": "osm probe: found tribe",
@@ -322238,7 +322301,7 @@
     "type": "osm-venue"
   },
   "districtsix.co.za": {
-    "checked": 20260930,
+    "checked": 20261231,
     "name": "District Six Museum",
     "reason": "http 500",
     "status": "fail",
@@ -388886,7 +388949,7 @@
     "type": "squarespace"
   },
   "factoryofdreams.com/salon.php?id=3": {
-    "checked": 20261224,
+    "checked": 20261231,
     "name": "Factory of Dreams",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -409005,6 +409068,13 @@
     "reason": "no event articles on the collection page",
     "status": "fail",
     "type": "squarespace"
+  },
+  "floresvilletx.gov": {
+    "checked": 20261231,
+    "name": "Floresville",
+    "reason": "75 events, 10/10 on page 1 future",
+    "status": "ok",
+    "type": "tribe"
   },
   "florey.edu.au": {
     "cal_url": "https://florey.edu.au/melbourne-neuroscience-phd-program/",
@@ -451070,10 +451140,10 @@
     "type": "osm-venue"
   },
   "glenmethodist.co.za": {
-    "checked": 20260930,
+    "checked": 20261231,
     "name": "Glen Methodist",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "glenmontumc.org": {
@@ -455889,6 +455959,13 @@
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
+  },
+  "gonzales.texas.gov": {
+    "checked": 20261231,
+    "name": "Gonzales",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
   },
   "gonzalesla.com": {
     "checked": 20260919,
@@ -490734,10 +490811,10 @@
     "type": "osm-venue"
   },
   "hectornorristrackcycling.co.za": {
-    "checked": 20260929,
+    "checked": 20261231,
     "name": "Hector Norris Park",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "hectorvilleparish.com.au": {
@@ -512804,6 +512881,14 @@
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
+  },
+  "hiawatha-iowa.com": {
+    "checked": 20261231,
+    "name": "Hiawatha",
+    "offsite_url": "https://anc.apm.activecommunities.com/hiawathaparksandrec/activity/search?onlineSiteId=0&activity_select_param=2&viewMode=list",
+    "reason": "civic probe: offsite:activecommunities.com",
+    "status": "fail",
+    "type": "civic-city"
   },
   "hibajameel.com": {
     "checked": 20261106,
@@ -553200,6 +553285,14 @@
     "status": "refused",
     "type": "osm-venue"
   },
+  "instagram.com/paroquiasaojoselr": {
+    "checked": 20261231,
+    "name": "Igreja de S\u00e3o Roque",
+    "probe": 2,
+    "reason": "osm probe: robots.txt Disallow: / (https://www.instagram.com/robots.txt)",
+    "status": "refused",
+    "type": "osm-venue"
+  },
   "instagram.com/passiongastronomia": {
     "checked": 20261118,
     "name": "Passion Gastronomia de Eventos",
@@ -558733,10 +558826,10 @@
     "type": "tribe"
   },
   "iskconza.com": {
-    "checked": 20260930,
+    "checked": 20261231,
     "name": "ISKCON Hare Krishna Temple",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "iskenderpasa.nl": {
@@ -652967,7 +653060,7 @@
     "type": "civic-city"
   },
   "lemongrovecommunitygarden.us": {
-    "checked": 20261224,
+    "checked": 20261231,
     "name": "Lemon Grove Community Garden",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -671409,10 +671502,10 @@
     "type": "osm-venue"
   },
   "lifteddancefactory.co.za": {
-    "checked": 20260930,
+    "checked": 20261231,
     "name": "Lifted Dance Factory",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "liftinternationalchurch.ch/events": {
@@ -752023,6 +752116,13 @@
     "status": "ok",
     "type": "ics"
   },
+  "moreheadtourism.com": {
+    "checked": 20261231,
+    "name": "Morehead",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-dmo"
+  },
   "morehouse.org.uk": {
     "cal_url": "https://www.morehouse.org.uk/upcoming-events/",
     "checked": 20261031,
@@ -786420,6 +786520,15 @@
   "navyclubedinburgh.co.uk": {
     "checked": 20261101,
     "name": "Royal Navy & Royal Marines Club",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "navylifesw.com": {
+    "cal_url": "https://www.navylifesw.com/events",
+    "checked": 20261231,
+    "name": "Admiral Kidd Carering and Conference Center",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -864083,10 +864192,10 @@
     "type": "osm-venue"
   },
   "pdtcoc.co.za": {
-    "checked": 20260930,
+    "checked": 20261231,
     "name": "Downtown Church of Christ",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "pdx-church.com": {
@@ -919090,10 +919199,10 @@
     "type": "osm-venue"
   },
   "reforestamosmexico.org": {
-    "checked": 20261001,
+    "checked": 20261231,
     "name": "Reforestamos M\u00e9xico",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "reforestproject.com": {
@@ -928653,6 +928762,14 @@
     "reason": "3 vevents / 3 future",
     "status": "ok",
     "type": "ics"
+  },
+  "richlandms.org": {
+    "checked": 20261231,
+    "name": "Richland",
+    "offsite_url": "https://cityofrichland.recdesk.com/Community/Home",
+    "reason": "civic probe: offsite:recdesk.com",
+    "status": "fail",
+    "type": "civic-city"
   },
   "richmix.org.uk": {
     "cal_key": "richmix.org.uk/live-events/brick-lane-jazz-festival-2027",
@@ -943396,7 +943513,7 @@
     "type": "osm-venue"
   },
   "rruchurch.co.za": {
-    "checked": 20260929,
+    "checked": 20261231,
     "name": "Randpark Ridge United Church",
     "reason": "http 404",
     "status": "fail",
@@ -946295,6 +946412,13 @@
   },
   "russellvilleal.org": {
     "checked": 20261106,
+    "name": "Russellville",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
+  "russellvilleky.org": {
+    "checked": 20261231,
     "name": "Russellville",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -1031979,6 +1032103,13 @@
     "status": "ok",
     "type": "tribe"
   },
+  "springlakeparkmn.gov/calendar/ical/%2A/calendar.ics": {
+    "checked": 20261231,
+    "name": "Spring Lake Park",
+    "reason": "12 vevents / 9 future",
+    "status": "ok",
+    "type": "ics"
+  },
   "springlakes.co.uk": {
     "cal_url": "https://springlakes.co.uk/groups-parties/weddings-events/",
     "checked": 20261101,
@@ -1106594,7 +1106725,7 @@
     "type": "osm-venue"
   },
   "teampata.org": {
-    "checked": 20260930,
+    "checked": 20261231,
     "name": "Paediatric-Adolescent Treatment Africa (PATA)",
     "reason": "http 404",
     "status": "fail",
@@ -1122798,10 +1122929,10 @@
     "type": "jsonld"
   },
   "theatreonthesquare.co.za": {
-    "checked": 20260929,
+    "checked": 20261231,
     "name": "Theatre on the Square",
-    "reason": "http 503",
-    "status": "fail",
+    "reason": "48 events, 10/10 on page 1 future",
+    "status": "ok",
     "type": "tribe"
   },
   "theatreonyx.fr": {
@@ -1126286,6 +1126417,14 @@
     "reason": "osm probe: no-calendar",
     "status": "fail",
     "type": "osm-venue"
+  },
+  "thecityofpinson.com": {
+    "checked": 20261231,
+    "name": "Pinson",
+    "offsite_url": "https://secure.rec1.com/AL/pinson-al/",
+    "reason": "civic probe: offsite:rec1.com",
+    "status": "fail",
+    "type": "civic-city"
   },
   "thecityofprichard.org": {
     "checked": 20260913,
@@ -1147122,11 +1147261,12 @@
     "type": "civic-city"
   },
   "tlalnepantla.gob.mx": {
-    "checked": 20260929,
-    "name": "Tlalnepantla de Baz Municipality",
-    "reason": "civic probe: no-calendar",
+    "checked": 20261231,
+    "name": "Centro de la cultura y las artes Jos\u00e9 Emilio Pacheco",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
     "status": "fail",
-    "type": "civic-city"
+    "type": "osm-venue"
   },
   "tlalpan.cdmx.gob.mx/centros/centro-de-artes-y-oficios-cao-tiempo-nuevo": {
     "checked": 20261227,
@@ -1149312,6 +1149452,13 @@
     "reason": "osm probe: unreachable (RobotsUnreachable)",
     "status": "unreachable",
     "type": "osm-venue"
+  },
+  "tolleson.az.gov/common/modules/iCalendar/iCalendar.aspx?catID=22&feed=calendar": {
+    "checked": 20261231,
+    "name": "Tolleson \u2014 Employee",
+    "reason": "168 vevents / 168 future",
+    "status": "ok",
+    "type": "ics"
   },
   "tolleson.libnet.info/feeds?data=eyJmZWVkVHlwZSI6ImljYWwiLCJmaWx0ZXJzIjp7ImxvY2F0aW9uIjpbImFsbCJdLCJhZ2VzIjpbImFsbCJdLCJ0eXBlcyI6WyJhbGwiXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjo2MH19": {
     "checked": 20261227,

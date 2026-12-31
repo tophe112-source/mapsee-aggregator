@@ -35759,8 +35759,18 @@
       "Friends Book Sale": {
         "branch": "Palisades Neighborhood Library",
         "uids": [
-          "16028351", "16028352", "16028353", "16028354", "16028355", "16028356",
-          "16028358", "16028359", "16028360", "16028361", "16028362", "16028363"
+          "16028351",
+          "16028352",
+          "16028353",
+          "16028354",
+          "16028355",
+          "16028356",
+          "16028358",
+          "16028359",
+          "16028360",
+          "16028361",
+          "16028362",
+          "16028363"
         ],
         "_note": "Reviewed January through March 2027. The Friends take donations during these sales. February 13 (16028357) is the district sale 18219492, already included."
       }
@@ -35780,12 +35790,17 @@
     "dcpl_branch_sales": {
       "Friends of Southeast Library Book Sale": {
         "branch": "Southeast Neighborhood Library",
-        "uids": ["17646237", "17646239"],
+        "uids": [
+          "17646237",
+          "17646239"
+        ],
         "_note": "January 9 and March 13, 2027. The February 13 time is the district sale 18219634."
       },
       "Used Book Sale": {
         "branch": "Northeast Neighborhood Library",
-        "uids": ["17819759"],
+        "uids": [
+          "17819759"
+        ],
         "poster_date": "2027-02-06",
         "poster_image_url": "https://static.libnet.info/images/events/dclibrary/00book_sale_image.png"
       }
@@ -83234,5 +83249,25 @@
     "limit": 300,
     "_metro": "Lampasas, Texas",
     "crawl_delay": 10.0
+  },
+  {
+    "name": "Tolleson — Employee",
+    "category": "community",
+    "url": "https://www.tolleson.az.gov/common/modules/iCalendar/iCalendar.aspx?catID=22&feed=calendar",
+    "geocode_suffix": ", Tolleson, Arizona",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Employee]",
+    "_metro": "Tolleson, Arizona",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Spring Lake Park",
+    "category": "community",
+    "_found": "civic:city -> ics",
+    "url": "https://springlakeparkmn.gov/calendar/ical/%2A/calendar.ics",
+    "geocode_suffix": ", Spring Lake Park, Minnesota",
+    "limit": 300,
+    "_metro": "Spring Lake Park, Minnesota",
+    "crawl_delay": 15.0
   }
 ]

@@ -52129,6 +52129,57 @@
       "default_region": "Georgia",
       "default_country": "US",
       "_metro": "Cumming, Georgia"
+    },
+    {
+      "name": "Floresville",
+      "category": "community",
+      "_found": "civic:city -> tribe+jsonld-event",
+      "base_url": "https://www.floresvilletx.gov",
+      "within_days": 365,
+      "max_pages": 15,
+      "default_city": "Floresville",
+      "default_region": "Texas",
+      "default_country": "US",
+      "_metro": "Floresville, Texas",
+      "crawl_delay": 10.0
+    },
+    {
+      "name": "Demopolis",
+      "category": "community",
+      "_found": "civic:city -> tribe",
+      "base_url": "https://demopolisal.gov",
+      "within_days": 365,
+      "max_pages": 15,
+      "default_city": "Demopolis",
+      "default_region": "Alabama",
+      "default_country": "US",
+      "_metro": "Demopolis, Alabama"
+    },
+    {
+      "name": "Fircrest",
+      "category": "community",
+      "_found": "civic:city -> tribe+jsonld-event+ics",
+      "base_url": "https://www.cityoffircrest.net",
+      "within_days": 365,
+      "max_pages": 15,
+      "default_city": "Fircrest",
+      "default_region": "Washington",
+      "default_country": "US",
+      "_metro": "Fircrest, Washington"
+    },
+    {
+      "name": "Theatre on the Square",
+      "category": "theater",
+      "_found": "osm:theatre -> tribe+jsonld-event+ics",
+      "base_url": "https://theatreonthesquare.co.za",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Theatre on the Square",
+        "lat": -26.1072368,
+        "lon": 28.0554391
+      },
+      "_metro": "Johannesburg, South Africa"
     }
   ],
   "_not_included": {
