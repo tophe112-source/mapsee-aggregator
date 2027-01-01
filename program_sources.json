@@ -9074,78 +9074,6 @@
     "_note": "The December 7 notice at https://www.sustainableballard.org/menders-needed/ names the two January Wednesday evenings. The project page confirms free repairs. Church address from https://stpucc.org/ with Census match. Do not extend to unconfirmed dates."
   },
   {
-    "name": "Seattle - Kubota Garden public tour (2027-01-23)",
-    "title_prefix": "Guided Garden Walk",
-    "category": "outdoors",
-    "categories": [
-      "learning",
-      "community"
-    ],
-    "url": "https://www.kubotagarden.org/event-details/public-tour-january-2027-01-23-10-00",
-    "timezone": "America/Los_Angeles",
-    "season_start": "2027-01-23",
-    "season_end": "2027-01-23",
-    "days": "Saturday",
-    "horizon_days": 70,
-    "admission": {
-      "price": 0,
-      "priceCurrency": "USD"
-    },
-    "blurb": "Reserve a free spot with the garden and meet at the entry plaza. The guided walk covers about 1.5 miles of gravel paths with changes in grade. Groups of eight or more should request a private tour.",
-    "sites": [
-      {
-        "name": "Kubota Garden",
-        "address": "9817 55th Ave S",
-        "city": "Seattle",
-        "region": "WA",
-        "postal_code": "98118",
-        "country": "US",
-        "lat": 47.5134676,
-        "lon": -122.2658737,
-        "coords_exact": true,
-        "start": "10:00",
-        "end": "12:00"
-      }
-    ],
-    "_note": "Garden registration page confirms the location, hours and 40-person capacity. Donations optional. The regional calendar also lists this date. Use the direct booking link only."
-  },
-  {
-    "name": "Seattle - Kubota Garden public tour (2027-02-27)",
-    "title_prefix": "Guided Garden Walk",
-    "category": "outdoors",
-    "categories": [
-      "learning",
-      "community"
-    ],
-    "url": "https://www.kubotagarden.org/event-details/public-tour-february-2027-02-27-10-00",
-    "timezone": "America/Los_Angeles",
-    "season_start": "2027-02-27",
-    "season_end": "2027-02-27",
-    "days": "Saturday",
-    "horizon_days": 70,
-    "admission": {
-      "price": 0,
-      "priceCurrency": "USD"
-    },
-    "blurb": "Reserve a free spot with the garden and meet at the entry plaza. The guided walk covers about 1.5 miles of gravel paths with changes in grade. Groups of eight or more should request a private tour.",
-    "sites": [
-      {
-        "name": "Kubota Garden",
-        "address": "9817 55th Ave S",
-        "city": "Seattle",
-        "region": "WA",
-        "postal_code": "98118",
-        "country": "US",
-        "lat": 47.5134676,
-        "lon": -122.2658737,
-        "coords_exact": true,
-        "start": "10:00",
-        "end": "12:00"
-      }
-    ],
-    "_note": "Garden registration page confirms the location, hours and 40-person capacity. Donations optional. The regional calendar also lists this date. Use the direct booking link only."
-  },
-  {
     "name": "Redmond - Bird Habitat Restoration (2027-01-02)",
     "title_prefix": "Bird Habitat Restoration",
     "category": "volunteer",
@@ -11083,5 +11011,552 @@
       }
     ],
     "_note": "Seattle Parks Lifelong Recreation Winter 2027, pages 2, 41, 45–46 and 50. Skip holiday closures and uncertain midwinter break dates. OpenStreetMap way 221295297."
+  },
+  {
+    "name": "Issaquah - Just Between Friends Kids’ Consignment Sale (2027-04-09)",
+    "title_prefix": "Just Between Friends Kids’ Consignment Sale",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-04-09",
+    "season_end": "2027-04-09",
+    "days": "Friday",
+    "horizon_days": 115,
+    "url": "https://www.jbfsale.com/seattleeast/",
+    "blurb": "Browse secondhand children’s clothes, books, toys and baby gear. Reserve a shopping ticket through Seattle East Just Between Friends. These are general shopping hours.",
+    "sites": [
+      {
+        "name": "Pickering Barn",
+        "address": "1730 10th Ave NW",
+        "city": "Issaquah",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98027",
+        "lat": 47.5500533,
+        "lon": -122.0493771,
+        "coords_exact": true,
+        "start": "09:00",
+        "end": "19:00"
+      }
+    ],
+    "_note": "Organizer’s April 2027 schedule. Excludes presale, special access and Saturday evening prime time. No dated poster on the page. OpenStreetMap way 164657206."
+  },
+  {
+    "name": "Issaquah - Just Between Friends Kids’ Consignment Sale (2027-04-10)",
+    "title_prefix": "Just Between Friends Kids’ Consignment Sale",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-04-10",
+    "season_end": "2027-04-10",
+    "days": "Saturday",
+    "horizon_days": 115,
+    "url": "https://www.jbfsale.com/seattleeast/",
+    "blurb": "Browse secondhand children’s clothes, books, toys and baby gear. Reserve a shopping ticket through Seattle East Just Between Friends. These are general shopping hours.",
+    "sites": [
+      {
+        "name": "Pickering Barn",
+        "address": "1730 10th Ave NW",
+        "city": "Issaquah",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98027",
+        "lat": 47.5500533,
+        "lon": -122.0493771,
+        "coords_exact": true,
+        "start": "09:00",
+        "end": "16:00"
+      }
+    ],
+    "_note": "Organizer’s April 2027 schedule. Excludes presale, special access and Saturday evening prime time. No dated poster on the page. OpenStreetMap way 164657206."
+  },
+  {
+    "name": "Issaquah - Just Between Friends Kids’ Consignment Sale (2027-04-11)",
+    "title_prefix": "Just Between Friends Kids’ Consignment Sale",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-04-11",
+    "season_end": "2027-04-11",
+    "days": "Sunday",
+    "horizon_days": 115,
+    "url": "https://www.jbfsale.com/seattleeast/",
+    "blurb": "Browse secondhand children’s clothes, books, toys and baby gear. Reserve a shopping ticket through Seattle East Just Between Friends. Sunday is discount day.",
+    "sites": [
+      {
+        "name": "Pickering Barn",
+        "address": "1730 10th Ave NW",
+        "city": "Issaquah",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98027",
+        "lat": 47.5500533,
+        "lon": -122.0493771,
+        "coords_exact": true,
+        "start": "10:00",
+        "end": "14:00"
+      }
+    ],
+    "_note": "Organizer’s April 2027 schedule. Excludes presale, special access and Saturday evening prime time. No dated poster on the page. OpenStreetMap way 164657206."
+  },
+  {
+    "name": "Puyallup - Mike & Key Electronics Swap Meet and Hamfest (2027-03-13)",
+    "title_prefix": "Mike & Key Electronics Swap Meet and Hamfest",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-03-13",
+    "season_end": "2027-03-13",
+    "days": "Saturday",
+    "horizon_days": 115,
+    "url": "https://mikeandkey.org/flea.php",
+    "blurb": "Enter at the Gold Gate to browse used and vintage radios, test equipment, electronics and parts. Tickets go on sale at 8 am. Doors open at 9 am. Admission is $15. Children under 16 with an adult get in at no charge.",
+    "sites": [
+      {
+        "name": "Washington State Fairgrounds Pavilion",
+        "address": "110 9th Ave SW",
+        "city": "Puyallup",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98371",
+        "lat": 47.1835557,
+        "lon": -122.2939822,
+        "coords_exact": true,
+        "start": "09:00",
+        "end": "15:00"
+      }
+    ],
+    "_note": "The club’s flyer at https://mikeandkey.org/docs/fleamarket/FLYER2027.pdf confirms the 45th annual sale. The exam is a separate activity. OpenStreetMap way 370808540."
+  },
+  {
+    "name": "Monroe - ABATE of Washington Motorcycle Swap Meet (2027-03-28)",
+    "title_prefix": "ABATE of Washington Motorcycle Swap Meet",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-03-28",
+    "season_end": "2027-03-28",
+    "days": "Sunday",
+    "horizon_days": 115,
+    "url": "https://www.choosemonroe.com/event.aspx?id=559301",
+    "blurb": "Buy, sell or trade motorcycles, used parts, riding gear and accessories at the Event Center and Pavilion. Check admission with the organizer before visiting.",
+    "sites": [
+      {
+        "name": "Evergreen State Fair Park",
+        "address": "14405 179th Ave SE",
+        "city": "Monroe",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98272",
+        "lat": 47.8686124,
+        "lon": -121.9892891,
+        "coords_exact": true,
+        "start": "09:00",
+        "end": "15:00"
+      }
+    ],
+    "_note": "Choose Monroe date and hours match the ABATE calendar and motorcycle show listing. The tourism board’s poster host disallows /U/. OpenStreetMap relation 453342."
+  },
+  {
+    "name": "Bellevue - Crossroads Lunar New Year Celebration (2027-02-06)",
+    "title_prefix": "Crossroads Lunar New Year Celebration",
+    "category": "community",
+    "categories": [
+      "arts"
+    ],
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-02-06",
+    "season_end": "2027-02-06",
+    "days": "Saturday",
+    "horizon_days": 115,
+    "url": "https://bellevuewa.gov/events/crossroads-lunar-new-year-celebration",
+    "blurb": "Celebrate the Year of the Goat with performances, crafts, games and a community resource fair. All ages are welcome. Registration is encouraged but optional. Local vendors sell food and drinks.",
+    "sites": [
+      {
+        "name": "Crossroads Community Center",
+        "address": "16000 NE 10th St",
+        "city": "Bellevue",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98008",
+        "lat": 47.619426166333,
+        "lon": -122.12761708822,
+        "coords_exact": true,
+        "start": "10:00",
+        "end": "14:00"
+      }
+    ],
+    "_note": "City event page confirms free admission and supplies the venue coordinates. Only a generic lake header.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Sammamish - Sammamish Lunar New Year Celebration (2027-01-30)",
+    "title_prefix": "Sammamish Lunar New Year Celebration",
+    "category": "community",
+    "categories": [
+      "arts"
+    ],
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-30",
+    "season_end": "2027-01-30",
+    "days": "Saturday",
+    "horizon_days": 115,
+    "url": "https://www.sammamish.us/news/events/events/lunar-new-year/lunar-new-year-2027/",
+    "blurb": "Join a family celebration with performances, cultural booths and food. Check the city calendar for program updates.",
+    "sites": [
+      {
+        "name": "Skyline High School",
+        "address": "1122 228th Ave SE",
+        "city": "Sammamish",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98075",
+        "lat": 47.5999189,
+        "lon": -122.0323232,
+        "coords_exact": true,
+        "start": "13:00",
+        "end": "16:00"
+      }
+    ],
+    "_note": "City’s live calendar lists 1–4 pm and free entry, replacing the earlier noon placeholder. OpenStreetMap way 685293416. No matching flyer.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Mercer Island - Mercer Island Lunar New Year Celebration (2027-01-31)",
+    "title_prefix": "Mercer Island Lunar New Year Celebration",
+    "category": "community",
+    "categories": [
+      "arts"
+    ],
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-31",
+    "season_end": "2027-01-31",
+    "days": "Sunday",
+    "horizon_days": 115,
+    "url": "https://www.michinese.org/post/save-the-date-for-2027-lunar-new-year-celebration",
+    "blurb": "Enjoy traditional performances and hands-on activities for the Year of the Goat with the Mercer Island Chinese Association and the city. No registration required.",
+    "sites": [
+      {
+        "name": "Mercer Island Community and Event Center",
+        "address": "8236 SE 24th St",
+        "city": "Mercer Island",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98040",
+        "lat": 47.5899845,
+        "lon": -122.2275394,
+        "coords_exact": true,
+        "start": "10:00",
+        "end": "14:00"
+      }
+    ],
+    "_note": "Organizer confirms the time and free admission. Artwork host refused access. OpenStreetMap way 35833586.",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Edmonds - 9th Annual Tribute to Rev. Dr. Martin Luther King Jr. (2027-01-18)",
+    "title_prefix": "9th Annual Tribute to Rev. Dr. Martin Luther King Jr.",
+    "category": "community",
+    "categories": [
+      "arts"
+    ],
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-01-18",
+    "season_end": "2027-01-18",
+    "days": "Monday",
+    "horizon_days": 115,
+    "url": "https://www.eventbrite.com/e/the-9th-annual-tribute-to-rev-dr-martin-luther-king-jr-tickets-2005121253646",
+    "blurb": "Enjoy youth performances, dance, music and children’s arts and crafts at this all-ages community tribute. Reserve a free ticket with Lift Every Voice Legacy.",
+    "sites": [
+      {
+        "name": "Edmonds Waterfront Center",
+        "poster_image_url": "https://www.edmondswaterfrontcenter.org/wp-content/uploads/2026/12/LEVL_MLK_tribute_2027_EWC-Ad_color.jpg",
+        "address": "220 Railroad Ave",
+        "city": "Edmonds",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98020",
+        "lat": 47.811311640924,
+        "lon": -122.384523656578,
+        "coords_exact": true,
+        "start": "09:30",
+        "end": "12:00"
+      }
+    ],
+    "_note": "Eventbrite listing by the organizer, Census street match. Venue’s January flyer confirms date, 9:30 to noon, free admission and location. https://www.edmondswaterfrontcenter.org/events/the-9th-annual-tribute-to-rev-dr-martin-luther-king-jr/",
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "name": "Seattle - Chinatown–International District Lunar New Year Celebration (2027-02-27)",
+    "title_prefix": "Chinatown–International District Lunar New Year Celebration",
+    "category": "community",
+    "categories": [
+      "arts"
+    ],
+    "timezone": "America/Los_Angeles",
+    "season_start": "2027-02-27",
+    "season_end": "2027-02-27",
+    "days": "Saturday",
+    "horizon_days": 115,
+    "url": "https://www.seattlechinatownid.com/experiences/lunar-new-year",
+    "blurb": "Watch dance and music performances on the park stage, explore vendors on South King Street and join the neighborhood food walk. Food and merchandise cost extra.",
+    "sites": [
+      {
+        "name": "Hing Hay Park",
+        "address": "423 Maynard Ave S",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US",
+        "postal_code": "98104",
+        "lat": 47.5985967,
+        "lon": -122.3257164,
+        "coords_exact": true,
+        "start": "11:00",
+        "end": "17:00"
+      }
+    ],
+    "_note": "CIDBIA’s 2027 Year of the Ram event page. No admission assumption. OpenStreetMap way 26397746."
+  },
+  {
+    "name": "Washington - DC Anime Club Swap Meet (2027-01-30)",
+    "title_prefix": "Anime Swap Meet",
+    "category": "market",
+    "categories": [
+      "community"
+    ],
+    "url": "https://www.eventbrite.com/e/anime-swap-meet-tickets-2005592208284",
+    "timezone": "America/New_York",
+    "season_start": "2027-01-30",
+    "season_end": "2027-01-30",
+    "days": "Saturday",
+    "horizon_days": 45,
+    "blurb": "Sign in at Room 401 on the fourth floor. Bring anime, manga, comics or video game items to trade without money. Children under 13 must attend with a parent or legal guardian. Reserve a free spot through Eventbrite.",
+    "sites": [
+      {
+        "name": "Martin Luther King Jr. Memorial Library",
+        "address": "901 G St NW",
+        "city": "Washington",
+        "region": "DC",
+        "country": "United States",
+        "postal_code": "20001",
+        "lat": 38.8986914,
+        "lon": -77.0247662,
+        "coords_exact": true,
+        "start": "14:00",
+        "end": "17:00",
+        "_coords": "OpenStreetMap way 48041501, confirmed by the organizer’s ticket address."
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "Eventbrite listed both ticket prices at USD 0. DC Anime Club confirms free entry, room and age rules at https://www.meetup.com/dc-anime-club/events/317628658/. Its image is the club logo. No item stock is promised."
+  },
+  {
+    "name": "Berwyn Heights - Lake Artemesia bird walk (2027-01-07)",
+    "title_prefix": "Luther Goldman Trail Bird Walk",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "url": "https://pgaudubon.squarespace.com/events/8wryts6zc8s7alw-nb9px-czwsg-h2td5-r2rar-lcs5p-9z4ew-at7na",
+    "timezone": "America/New_York",
+    "season_start": "2027-01-07",
+    "season_end": "2027-01-07",
+    "days": "Thursday",
+    "horizon_days": 45,
+    "blurb": "Meet in the Lake Artemesia parking lot at Berwyn Road and Ballew Avenue, across from 5411 Berwyn Road. Join local birders on the trail. Beginners are welcome and no reservations are needed.",
+    "sites": [
+      {
+        "name": "Lake Artemesia parking lot",
+        "address": "Berwyn Rd and Ballew Ave",
+        "city": "Berwyn Heights",
+        "region": "MD",
+        "country": "United States",
+        "postal_code": "20740",
+        "lat": 38.9931424,
+        "lon": -76.920598,
+        "coords_exact": true,
+        "start": "15:00",
+        "end": "17:00",
+        "_coords": "OpenStreetMap way 148854622, parking at the intersection named in the walk directions."
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "Event time and meeting point from Prince George’s Audubon Society. The co-host confirms free public admission at https://patuxentbirdclub.org/calendar-5/. No dated poster."
+  },
+  {
+    "name": "Berwyn Heights - Lake Artemesia bird walk (2027-01-21)",
+    "title_prefix": "Luther Goldman Trail Bird Walk",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "url": "https://pgaudubon.squarespace.com/events/bird-walk-luther-goldman-birding-trail-at-lake-artemesia",
+    "timezone": "America/New_York",
+    "season_start": "2027-01-21",
+    "season_end": "2027-01-21",
+    "days": "Thursday",
+    "horizon_days": 45,
+    "blurb": "Meet in the Lake Artemesia parking lot at Berwyn Road and Ballew Avenue, across from 5411 Berwyn Road. Join local birders on the trail. Beginners are welcome and no reservations are needed.",
+    "sites": [
+      {
+        "name": "Lake Artemesia parking lot",
+        "address": "Berwyn Rd and Ballew Ave",
+        "city": "Berwyn Heights",
+        "region": "MD",
+        "country": "United States",
+        "postal_code": "20740",
+        "lat": 38.9931424,
+        "lon": -76.920598,
+        "coords_exact": true,
+        "start": "15:00",
+        "end": "17:00",
+        "_coords": "OpenStreetMap way 148854622, parking at the intersection named in the walk directions."
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "Event time and meeting point from Prince George’s Audubon Society. The co-host confirms free public admission at https://patuxentbirdclub.org/calendar-5/. No dated poster."
+  },
+  {
+    "name": "Bowie - Governor Bridge Natural Area bird walk (2027-01-16)",
+    "title_prefix": "Morning Bird Walk",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "url": "https://pgaudubon.squarespace.com/events/b2wxfmar99zpwbx-5pyaf-gjr5f-w7xt2-4llg8-87la9",
+    "timezone": "America/New_York",
+    "season_start": "2027-01-16",
+    "season_end": "2027-01-16",
+    "days": "Saturday",
+    "horizon_days": 45,
+    "blurb": "Meet in the parking area just inside the park entrance on Governor Bridge Road. Look for birds in woodlands and around the ponds with the Patuxent Bird Club and Prince George’s Audubon Society. No reservations are needed.",
+    "sites": [
+      {
+        "name": "Governor Bridge Natural Area",
+        "address": "7600 Governor Bridge Rd",
+        "city": "Bowie",
+        "region": "MD",
+        "country": "United States",
+        "postal_code": "20716",
+        "lat": 38.9462047,
+        "lon": -76.6986956,
+        "coords_exact": true,
+        "start": "07:30",
+        "end": "12:30",
+        "_coords": "OpenStreetMap node 3836541503, entrance parking."
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "Event time and meeting point from Prince George’s Audubon Society. The co-host confirms free public admission at https://patuxentbirdclub.org/calendar-5/. No dated poster."
+  },
+  {
+    "name": "Great Falls - Riverbend Park bird walks (first Fridays, April–October 2027)",
+    "title_prefix": "Guided Bird Walk",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "url": "https://www.nvbirdalliance.org/bird-walks",
+    "timezone": "America/New_York",
+    "season_start": "2027-04-02",
+    "season_end": "2027-10-15",
+    "days": "Friday",
+    "horizon_days": 300,
+    "blurb": "Free admission for everyone. Call Riverbend Park to register before attending. Meet in the Nature Center parking lot at the end of Jeffery Road. The visitor center has a separate entrance. Beginners are welcome. Children need an adult with them.",
+    "sites": [
+      {
+        "name": "Riverbend Park Nature Center",
+        "address": "8814 Jeffery Rd",
+        "city": "Great Falls",
+        "region": "VA",
+        "country": "United States",
+        "postal_code": "22066",
+        "lat": 39.02218,
+        "lon": -77.25041,
+        "coords_exact": true,
+        "start": "08:00",
+        "end": "11:00",
+        "_coords": "OpenStreetMap way 118670934 beside Nature Center way 971397631. The walk uses the Jeffery Road parking lot."
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "The Northern Virginia Bird Alliance partner calendar specifies 8–11 a.m. on the first and third Fridays, April 2 through October 15, 2027, no fee. The older county calendar covers 2026 only. No dated flyer.",
+    "nth": 1,
+    "free_for": "everyone"
+  },
+  {
+    "name": "Great Falls - Riverbend Park bird walks (third Fridays, April–October 2027)",
+    "title_prefix": "Guided Bird Walk",
+    "category": "outdoors",
+    "categories": [
+      "community"
+    ],
+    "url": "https://www.nvbirdalliance.org/bird-walks",
+    "timezone": "America/New_York",
+    "season_start": "2027-04-02",
+    "season_end": "2027-10-15",
+    "days": "Friday",
+    "horizon_days": 300,
+    "blurb": "Free admission for everyone. Call Riverbend Park to register before attending. Meet in the Nature Center parking lot at the end of Jeffery Road. The visitor center has a separate entrance. Beginners are welcome. Children need an adult with them.",
+    "sites": [
+      {
+        "name": "Riverbend Park Nature Center",
+        "address": "8814 Jeffery Rd",
+        "city": "Great Falls",
+        "region": "VA",
+        "country": "United States",
+        "postal_code": "22066",
+        "lat": 39.02218,
+        "lon": -77.25041,
+        "coords_exact": true,
+        "start": "08:00",
+        "end": "11:00",
+        "_coords": "OpenStreetMap way 118670934 beside Nature Center way 971397631. The walk uses the Jeffery Road parking lot."
+      }
+    ],
+    "admission": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "_note": "The Northern Virginia Bird Alliance partner calendar specifies 8–11 a.m. on the first and third Fridays, April 2 through October 15, 2027, no fee. The older county calendar covers 2026 only. No dated flyer.",
+    "nth": 3,
+    "free_for": "everyone"
   }
 ]

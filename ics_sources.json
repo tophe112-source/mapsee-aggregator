@@ -83283,5 +83283,563 @@
     "limit": 300,
     "_metro": "Spring Lake Park, Minnesota",
     "crawl_delay": 15.0
+  },
+  {
+    "name": "Everett Public Library - Adult Services (Everett, WA)",
+    "url": "https://www.epls.org/common/modules/iCalendar/iCalendar.aspx?catID=26&feed=calendar",
+    "category": "community",
+    "geocode_suffix": ", Everett, WA",
+    "limit": 300,
+    "skip_title": "\\bFINAL RETURN DAY\\b",
+    "location_overrides": [
+      {
+        "location": "Evergreen Branch - 9512 Evergreen Way Everett WA 98204",
+        "venue": {
+          "name": "Everett Public Library, Evergreen Branch",
+          "coords_exact": true,
+          "city": "Everett",
+          "region": "WA",
+          "country": "US",
+          "address": "9512 Evergreen Way",
+          "postal_code": "98204",
+          "lat": 47.9123821,
+          "lon": -122.2383662
+        }
+      },
+      {
+        "location": "Evergreen Branch > Activity Room - 9512 Evergreen Way Everett WA 98204",
+        "venue": {
+          "name": "Everett Public Library, Evergreen Branch - Activity Room",
+          "coords_exact": true,
+          "city": "Everett",
+          "region": "WA",
+          "country": "US",
+          "address": "9512 Evergreen Way",
+          "postal_code": "98204",
+          "lat": 47.9123821,
+          "lon": -122.2383662
+        }
+      },
+      {
+        "location": "Evergreen Branch > Meeting Room - 9512 Evergreen Way Everett WA 98204",
+        "venue": {
+          "name": "Everett Public Library, Evergreen Branch - Meeting Room",
+          "coords_exact": true,
+          "city": "Everett",
+          "region": "WA",
+          "country": "US",
+          "address": "9512 Evergreen Way",
+          "postal_code": "98204",
+          "lat": 47.9123821,
+          "lon": -122.2383662
+        }
+      },
+      {
+        "location": "Evergreen Branch > Room A - 9512 Evergreen Way Everett WA 98204",
+        "venue": {
+          "name": "Everett Public Library, Evergreen Branch - Room A",
+          "coords_exact": true,
+          "city": "Everett",
+          "region": "WA",
+          "country": "US",
+          "address": "9512 Evergreen Way",
+          "postal_code": "98204",
+          "lat": 47.9123821,
+          "lon": -122.2383662
+        }
+      },
+      {
+        "location": "Evergreen Branch > Room B - 9512 Evergreen Way Everett WA 98204",
+        "venue": {
+          "name": "Everett Public Library, Evergreen Branch - Room B",
+          "coords_exact": true,
+          "city": "Everett",
+          "region": "WA",
+          "country": "US",
+          "address": "9512 Evergreen Way",
+          "postal_code": "98204",
+          "lat": 47.9123821,
+          "lon": -122.2383662
+        }
+      },
+      {
+        "location": "Evergreen Branch, - 9512 Evergreen Way Everett WA 98204",
+        "venue": {
+          "name": "Everett Public Library, Evergreen Branch",
+          "coords_exact": true,
+          "city": "Everett",
+          "region": "WA",
+          "country": "US",
+          "address": "9512 Evergreen Way",
+          "postal_code": "98204",
+          "lat": 47.9123821,
+          "lon": -122.2383662
+        }
+      },
+      {
+        "location": "Main Library - 2702 Hoyt Ave Everett WA 98201",
+        "venue": {
+          "name": "Everett Public Library, Main Library",
+          "coords_exact": true,
+          "city": "Everett",
+          "region": "WA",
+          "country": "US",
+          "address": "2702 Hoyt Ave",
+          "postal_code": "98201",
+          "lat": 47.9816385,
+          "lon": -122.210675
+        }
+      },
+      {
+        "location": "Main Library > Activity Room - 2702 Hoyt Ave Everett WA 98201",
+        "venue": {
+          "name": "Everett Public Library, Main Library - Activity Room",
+          "coords_exact": true,
+          "city": "Everett",
+          "region": "WA",
+          "country": "US",
+          "address": "2702 Hoyt Ave",
+          "postal_code": "98201",
+          "lat": 47.9816385,
+          "lon": -122.210675
+        }
+      },
+      {
+        "location": "Main Library > Auditorium - 2702 Hoyt Ave. Everett WA 98201",
+        "venue": {
+          "name": "Everett Public Library, Main Library - Auditorium",
+          "coords_exact": true,
+          "city": "Everett",
+          "region": "WA",
+          "country": "US",
+          "address": "2702 Hoyt Ave",
+          "postal_code": "98201",
+          "lat": 47.9816385,
+          "lon": -122.210675
+        }
+      }
+    ],
+    "civic_programs": {
+      "Evergreen Branch Craft Night (Evergreen Branch)": {
+        "page_prefix": "https://www.epls.org/calendar.aspx?EID=",
+        "published_hours": "6-7:30 PM",
+        "times": [
+          "18:00:00",
+          "19:30:00"
+        ],
+        "image": "https://www.epls.org/ImageRepository/Document?documentID=6151",
+        "locations": [
+          "Evergreen Branch > Room A - 9512 Evergreen Way Everett WA 98204"
+        ],
+        "dates": {
+          "8038": "2027-01-28",
+          "8555": "2027-02-25",
+          "8556": "2027-03-25",
+          "8557": "2027-04-22",
+          "8558": "2027-05-27",
+          "8559": "2027-06-24",
+          "8560": "2027-07-22",
+          "8561": "2027-08-26",
+          "8562": "2027-09-23",
+          "8563": "2027-10-28",
+          "8565": "2027-12-23"
+        },
+        "blurb": "Adults and teens can bring a project and their own supplies to Evergreen Room A. Please leave glitter at home.",
+        "free_uids": [
+          "8038"
+        ]
+      },
+      "Thursday Evening Writing Group (Main Library)": {
+        "page_prefix": "https://www.epls.org/calendar.aspx?EID=",
+        "published_hours": "5:00 PM - 7:30 PM",
+        "times": [
+          "17:00:00",
+          "19:30:00"
+        ],
+        "image": "https://www.epls.org/ImageRepository/Document?documentID=6157",
+        "locations": [
+          "Main Library - 2702 Hoyt Ave Everett WA 98201",
+          "Main Library > Activity Room - 2702 Hoyt Ave Everett WA 98201"
+        ],
+        "dates": {
+          "8325": "2027-01-07",
+          "8326": "2027-01-14",
+          "8327": "2027-01-21",
+          "8328": "2027-01-28",
+          "8329": "2027-02-04",
+          "8330": "2027-02-11",
+          "8331": "2027-02-18",
+          "8332": "2027-02-25",
+          "8333": "2027-03-04",
+          "8334": "2027-03-11",
+          "8335": "2027-03-18",
+          "8336": "2027-03-25",
+          "8337": "2027-04-01",
+          "8338": "2027-04-08",
+          "8339": "2027-04-15",
+          "8340": "2027-04-22",
+          "8341": "2027-04-29",
+          "8342": "2027-05-06",
+          "8343": "2027-05-13",
+          "8344": "2027-05-20",
+          "8345": "2027-05-27",
+          "8346": "2027-06-03",
+          "8347": "2027-06-10",
+          "8348": "2027-06-17",
+          "8349": "2027-06-24",
+          "8350": "2027-07-01",
+          "8351": "2027-07-08",
+          "8352": "2027-07-15",
+          "8353": "2027-07-22",
+          "8354": "2027-07-29",
+          "8355": "2027-08-05",
+          "8356": "2027-08-12",
+          "8357": "2027-08-19",
+          "8358": "2027-08-26",
+          "8359": "2027-09-02",
+          "8360": "2027-09-09",
+          "8361": "2027-09-16",
+          "8362": "2027-09-23",
+          "8363": "2027-09-30",
+          "8364": "2027-10-07",
+          "8365": "2027-10-14",
+          "8366": "2027-10-21",
+          "8367": "2027-10-28",
+          "8368": "2027-11-04",
+          "8370": "2027-11-18",
+          "8372": "2027-12-02",
+          "8373": "2027-12-09",
+          "8374": "2027-12-16",
+          "8375": "2027-12-23",
+          "8376": "2027-12-30"
+        }
+      },
+      "Lawyers in the Library Legal Clinic with Snohomish County Legal Services (Evergreen Branch)": {
+        "page_prefix": "https://www.epls.org/calendar.aspx?EID=",
+        "published_hours": "4-6 PM",
+        "times": [
+          "16:00:00",
+          "18:00:00"
+        ],
+        "image": "https://www.epls.org/ImageRepository/Document?documentID=6067",
+        "locations": [
+          "Evergreen Branch > Meeting Room - 9512 Evergreen Way Everett WA 98204"
+        ],
+        "dates": {
+          "8397": "2027-01-14",
+          "8398": "2027-02-11",
+          "8399": "2027-03-11",
+          "8400": "2027-04-08",
+          "8401": "2027-05-13",
+          "8402": "2027-06-10",
+          "8403": "2027-07-08",
+          "8404": "2027-08-12",
+          "8405": "2027-09-09",
+          "8406": "2027-10-14",
+          "8408": "2027-12-09"
+        },
+        "blurb": "By appointment only. Sign up at epls.org/SignMeUp. Qualifying low-income Snohomish County residents can request a short civil legal consultation in the Evergreen Meeting Room.",
+        "free_uids": [
+          "8397"
+        ]
+      },
+      "Veteran Support Group (Evergreen Branch)": {
+        "page_prefix": "https://www.epls.org/calendar.aspx?EID=",
+        "published_hours": "4-5:30 PM",
+        "times": [
+          "16:00:00",
+          "17:30:00"
+        ],
+        "image": "https://www.epls.org/ImageRepository/Document?documentID=6159",
+        "locations": [
+          "Evergreen Branch - 9512 Evergreen Way Everett WA 98204"
+        ],
+        "dates": {
+          "8417": "2027-01-05",
+          "8418": "2027-01-12",
+          "8419": "2027-01-19",
+          "8420": "2027-01-26",
+          "8421": "2027-02-02",
+          "8422": "2027-02-09",
+          "8423": "2027-02-16",
+          "8424": "2027-02-23",
+          "8425": "2027-03-02",
+          "8426": "2027-03-09",
+          "8427": "2027-03-16",
+          "8428": "2027-03-23",
+          "8429": "2027-03-30",
+          "8430": "2027-04-06",
+          "8431": "2027-04-13",
+          "8432": "2027-04-20",
+          "8433": "2027-04-27",
+          "8434": "2027-05-04",
+          "8435": "2027-05-11",
+          "8436": "2027-05-18",
+          "8437": "2027-05-25",
+          "8438": "2027-06-01",
+          "8439": "2027-06-08",
+          "8440": "2027-06-15",
+          "8441": "2027-06-22",
+          "8442": "2027-06-29",
+          "8443": "2027-07-06",
+          "8444": "2027-07-13",
+          "8445": "2027-07-20",
+          "8446": "2027-07-27",
+          "8447": "2027-08-03",
+          "8448": "2027-08-10",
+          "8449": "2027-08-17",
+          "8450": "2027-08-24",
+          "8451": "2027-08-31",
+          "8452": "2027-09-07",
+          "8453": "2027-09-14",
+          "8454": "2027-09-21",
+          "8455": "2027-09-28",
+          "8456": "2027-10-05",
+          "8457": "2027-10-12",
+          "8458": "2027-10-19",
+          "8459": "2027-10-26",
+          "8460": "2027-11-02",
+          "8461": "2027-11-09",
+          "8462": "2027-11-16",
+          "8463": "2027-11-23",
+          "8464": "2027-11-30",
+          "8465": "2027-12-07",
+          "8466": "2027-12-14",
+          "8467": "2027-12-21",
+          "8468": "2027-12-28"
+        },
+        "free_uids": [
+          "8417"
+        ]
+      },
+      "SnoCo Movie Club @ EPLS (Main Library)": {
+        "page_prefix": "https://www.epls.org/calendar.aspx?EID=",
+        "published_hours": "2:00 PM - 4:30 PM (Auditorium)",
+        "times": [
+          "14:00:00",
+          "16:30:00"
+        ],
+        "image": "https://www.epls.org/ImageRepository/Document?documentID=6206",
+        "locations": [
+          "Main Library > Auditorium - 2702 Hoyt Ave. Everett WA 98201"
+        ],
+        "dates": {
+          "8469": "2027-01-23"
+        },
+        "blurb": "Watch Who Framed Roger Rabbit? in the Main Library auditorium.",
+        "free_uids": [
+          "8469"
+        ]
+      },
+      "Talk Time: Practice Speaking English (Evergreen Branch)": {
+        "page_prefix": "https://www.epls.org/calendar.aspx?EID=",
+        "published_hours": "1:00 PM - 3:00 PM",
+        "times": [
+          "13:00:00",
+          "15:00:00"
+        ],
+        "image": "https://www.epls.org/ImageRepository/Document?documentID=6153",
+        "locations": [
+          "Evergreen Branch - 9512 Evergreen Way Everett WA 98204"
+        ],
+        "dates": {
+          "8483": "2027-01-07",
+          "8484": "2027-01-14",
+          "8485": "2027-01-21",
+          "8486": "2027-01-28",
+          "8487": "2027-02-04",
+          "8488": "2027-02-11",
+          "8489": "2027-02-18",
+          "8490": "2027-02-25",
+          "8491": "2027-03-04",
+          "8492": "2027-03-11",
+          "8493": "2027-03-18",
+          "8494": "2027-03-25",
+          "8495": "2027-04-01",
+          "8496": "2027-04-08",
+          "8497": "2027-04-15",
+          "8498": "2027-04-22",
+          "8499": "2027-04-29",
+          "8500": "2027-05-06",
+          "8501": "2027-05-13",
+          "8502": "2027-05-20",
+          "8503": "2027-05-27",
+          "8504": "2027-06-03",
+          "8505": "2027-06-10",
+          "8506": "2027-06-17",
+          "8507": "2027-06-24",
+          "8508": "2027-07-01",
+          "8509": "2027-07-08",
+          "8510": "2027-07-15",
+          "8511": "2027-07-22",
+          "8512": "2027-07-29",
+          "8513": "2027-08-05",
+          "8514": "2027-08-12",
+          "8515": "2027-08-19",
+          "8516": "2027-08-26",
+          "8517": "2027-09-02",
+          "8518": "2027-09-09",
+          "8519": "2027-09-16",
+          "8520": "2027-09-23",
+          "8521": "2027-09-30",
+          "8522": "2027-10-07",
+          "8523": "2027-10-14",
+          "8524": "2027-10-21",
+          "8525": "2027-10-28",
+          "8526": "2027-11-04",
+          "8528": "2027-11-18",
+          "8530": "2027-12-02",
+          "8531": "2027-12-09",
+          "8532": "2027-12-16",
+          "8533": "2027-12-23",
+          "8534": "2027-12-30"
+        },
+        "free_uids": [
+          "8483"
+        ]
+      },
+      "Evergreen Branch Book Club: \"Theo of Golden\"": {
+        "page_prefix": "https://www.epls.org/calendar.aspx?EID=",
+        "published_hours": "2:00 PM - 3:00 PM",
+        "times": [
+          "14:00:00",
+          "15:00:00"
+        ],
+        "image": "https://www.epls.org/ImageRepository/Document?documentID=6143",
+        "locations": [
+          "Evergreen Branch > Room A - 9512 Evergreen Way Everett WA 98204"
+        ],
+        "dates": {
+          "8536": "2027-01-09"
+        }
+      },
+      "Spring Seed Share (Main Library)": {
+        "page_prefix": "https://www.epls.org/calendar.aspx?EID=",
+        "published_hours": "10:00 AM - 1:00 PM",
+        "times": [
+          "10:00:00",
+          "13:00:00"
+        ],
+        "image": "https://www.epls.org/ImageRepository/Document?documentID=6147",
+        "locations": [
+          "Main Library - 2702 Hoyt Ave Everett WA 98201"
+        ],
+        "dates": {
+          "8540": "2027-03-20"
+        },
+        "blurb": "Drop by the tent at the main library’s coffee shop entrance to share seeds, seedlings and bulbs with local gardeners. You can bring saved seeds or opened seed packets, or take seeds home. The tent is accessible.",
+        "free_uids": [
+          "8540"
+        ]
+      },
+      "Main Library Craft Night (Main Library)": {
+        "page_prefix": "https://www.epls.org/calendar.aspx?EID=",
+        "published_hours": "6-7:30 PM",
+        "times": [
+          "18:00:00",
+          "19:30:00"
+        ],
+        "image": "https://www.epls.org/ImageRepository/Document?documentID=6152",
+        "locations": [
+          "Main Library > Auditorium - 2702 Hoyt Ave. Everett WA 98201"
+        ],
+        "dates": {
+          "8542": "2027-01-21",
+          "8543": "2027-02-18",
+          "8544": "2027-03-18",
+          "8545": "2027-04-15",
+          "8546": "2027-05-20",
+          "8547": "2027-06-17",
+          "8548": "2027-07-15",
+          "8549": "2027-08-19",
+          "8550": "2027-09-16",
+          "8551": "2027-10-21",
+          "8552": "2027-11-18",
+          "8553": "2027-12-16"
+        },
+        "blurb": "Adults and teens can bring a project and their own supplies to the Main Library auditorium. Please leave glitter at home.",
+        "free_uids": [
+          "8542"
+        ]
+      },
+      "Crochet and Knit Club (Evergreen Branch)": {
+        "page_prefix": "https://www.epls.org/calendar.aspx?EID=",
+        "published_hours": "3:30 PM - 7:30 PM",
+        "times": [
+          "15:30:00",
+          "19:30:00"
+        ],
+        "image": "https://www.epls.org/ImageRepository/Document?documentID=6172",
+        "locations": [
+          "Evergreen Branch > Room B - 9512 Evergreen Way Everett WA 98204"
+        ],
+        "dates": {
+          "8612": "2027-01-21",
+          "8613": "2027-02-18",
+          "8614": "2027-03-18",
+          "8615": "2027-04-15",
+          "8616": "2027-05-20",
+          "8617": "2027-06-17",
+          "8618": "2027-07-15",
+          "8620": "2027-09-16",
+          "8621": "2027-10-21",
+          "8622": "2027-11-18",
+          "8623": "2027-12-16"
+        },
+        "blurb": "Bring yarn and a crochet hook or knitting needles to Evergreen Room B.",
+        "free_uids": [
+          "8612"
+        ]
+      },
+      "Good Death / Good Life Café (Evergreen Branch)": {
+        "page_prefix": "https://www.epls.org/calendar.aspx?EID=",
+        "published_hours": "6:00 PM - 7:30 PM",
+        "times": [
+          "18:00:00",
+          "19:30:00"
+        ],
+        "image": "https://www.epls.org/ImageRepository/Document?documentID=6188",
+        "locations": [
+          "Evergreen Branch - 9512 Evergreen Way Everett WA 98204"
+        ],
+        "dates": {
+          "8626": "2027-01-21",
+          "8627": "2027-02-18",
+          "8628": "2027-03-18",
+          "8629": "2027-04-15",
+          "8630": "2027-05-20",
+          "8631": "2027-06-17",
+          "8632": "2027-07-15",
+          "8633": "2027-08-19",
+          "8634": "2027-09-16",
+          "8635": "2027-10-21",
+          "8636": "2027-11-18",
+          "8637": "2027-12-16"
+        },
+        "blurb": "A conversation for adults ages 18 and up. All backgrounds welcome. Refreshments provided.",
+        "free_uids": [
+          "8626"
+        ]
+      },
+      "Saturday D&D Group (Evergreen Branch)": {
+        "page_prefix": "https://www.epls.org/calendar.aspx?EID=",
+        "published_hours": "12:30-4:30 PM",
+        "times": [
+          "12:30:00",
+          "16:30:00"
+        ],
+        "image": "https://www.epls.org/ImageRepository/Document?documentID=6027",
+        "locations": [
+          "Evergreen Branch, - 9512 Evergreen Way Everett WA 98204"
+        ],
+        "dates": {
+          "8705": "2027-01-02"
+        },
+        "blurb": "Join a Dungeons & Dragons game for teens and adults at Evergreen Branch. Beginners are welcome."
+      }
+    },
+    "_metro": "Seattle, WA",
+    "_found": "manual:2027-01-01 public CivicPlus calendar, category 26",
+    "_note": "237 entries on Jan 1. Skip two art return deadlines. Pins from OSM ways 793266953 and 1232503700. Publisher art checked against 213 occurrences, including the January film only. No per-event requests. Prices apply only to the reviewed UIDs."
   }
 ]

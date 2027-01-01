@@ -21,6 +21,8 @@ Config (jsonld_sources.json):
           "max_events": 100 },
         ... ] }
     Optional per site:
+      dated_details   reviewed event paths mapped to a last check date (YYYY-MM-DD).
+                      For series whose index links only the next occurrence.
       venue       fixed name/address/city/region/postal_code/country/lat/lon for a
                   single-venue calendar. FILLS gaps, never overrides real data —
                   and on a site whose Event blocks carry only a placeholder
@@ -1062,8 +1064,17 @@ def to_event(item: Dict[str, Any], page_url: str, category: str, session,
     # sync's Census pass can place them and the naive-time→UTC conversion knows
     # the timezone. lat/lon there skips THIS adapter's Photon lookup; the sync's
     # Census pass still refines the pin from the address, as it does for every
-    # event feed, so they are a good starting point and not the last word.
+    # event feed. An opt-in entrance pin may bypass that pass only when
+    # the publisher itself confirms the venue and full street address.
+    exact = False
     if venue_default:
+        exact = (venue_default.get("coords_exact") is True
+                 and lat is None and lon is None
+                 and venue_default.get("lat") is not None and venue_default.get("lon") is not None
+                 and bool(venue) and venue == venue_default.get("name")
+                 and all(parts.get(k) and parts[k] == venue_default.get(k)
+                         for k in ("address", "city", "region", "postal_code"))
+                 and (not parts.get("country") or parts["country"] == venue_default.get("country")))
         venue = venue or _clean(venue_default.get("name"))
         for k in ("address", "city", "region", "postal_code", "country"):
             if not parts.get(k) and venue_default.get(k):
@@ -1140,6 +1151,7 @@ def to_event(item: Dict[str, Any], page_url: str, category: str, session,
         venue_name=venue,
         latitude=float(lat) if lat is not None else None,
         longitude=float(lon) if lon is not None else None,
+        coords_exact=exact,
         address=parts["address"], city=parts["city"], region=parts["region"],
         country=parts["country"], postal_code=parts["postal_code"],
         category=category,
@@ -1277,6 +1289,20 @@ def ingest_site(store: EventStore, session, site: Dict[str, Any], *, start_offse
             if u not in seen:
                 seen.add(u)
                 urls.append(u)
+    # A series index may advertise just one date while registration is
+    # open for several. Use the normal detail path, including robots,
+    # cancellations and the existing budget. Published links take priority.
+    if site.get("dated_details") and site.get("listing"):
+        base = site["listing"][0]
+        today = datetime.now(timezone.utc).date().isoformat()
+        for path, through in site["dated_details"].items():
+            if (not re.fullmatch(r"/[a-zA-Z0-9_-]+/[a-zA-Z0-9_-]+", path)
+                    or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", through) or through < today):
+                continue
+            url = urljoin(base, path)
+            if url not in seen:
+                seen.add(url)
+                urls.append(url)
     if len(urls) > cap:
         print(f"[jsonld] {name}: {len(urls)} event links found but max_events={cap} "
               f"— NOT reading {len(urls) - cap}; raise max_events to cover the calendar")

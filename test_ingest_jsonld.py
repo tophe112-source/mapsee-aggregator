@@ -723,6 +723,39 @@ def check_address_lines():
                    and queries == [])
 
 
+def check_dated_details():
+    entrance = dict(name="Garden", address="10 First Ave", city="Seattle", region="WA",
+                    postal_code="98118", country="US", lat=47.51, lon=-122.26, coords_exact=True)
+    address = "10 First Ave, Seattle, WA 98118, USA"
+    def tour(place):
+        item = dict(name="Garden Tour", startDate=SOON, location=place)
+        return mapsee_ingest_jsonld.to_event(item, "https://garden.example/tour/first",
+                                            "outdoors", None, entrance, None)
+    assert tour(dict(name="Garden", address=address)).coords_exact
+    assert not tour(dict(name="Garden", address=address.replace("10", "20"))).coords_exact
+    assert not tour(dict(name="Garden")).coords_exact
+    assert not tour(dict(name="Annex", address=address)).coords_exact
+    assert not tour(dict(name="Garden", address=address,
+                         geo=dict(latitude=47.52, longitude=-122.27))).coords_exact
+
+    # Share detail requests across indexes. A reviewed path can fill a gap
+    # but cannot displace a published link, escape the host or live forever.
+    first = "https://garden.example/calendar"
+    other = "https://garden.example/events"
+    site = dict(listing=[first, other], link_pattern=r"/tour/[a-z]+",
+                dated_details={"/tour/first": SOON[:10], "/tour/old": "2020-01-01",
+                               "//other.example/tour/new": SOON[:10],
+                               "/tour/second": SOON[:10], "/tour/third": SOON[:10]},
+                max_events=2)
+    pages = _Pages({first: "/tour/first", other: "/tour/first"})
+    with patch.object(mapsee_ingest_jsonld.time, "sleep"), \
+            patch.object(pages, "get", wraps=pages.get) as get, \
+            contextlib.redirect_stdout(io.StringIO()):
+        mapsee_ingest_jsonld.ingest_site(_Rows(), pages, site)
+    assert [call.args[0] for call in get.call_args_list] == [
+        first, other, "https://garden.example/tour/first", "https://garden.example/tour/second"]
+
+
 def check_site_line():
     # The 10-21 ICS log flushed 8 KB covering 117.7 min and 54 sources, and no
     # line said which one took the time; JSON-LD's per-site lines are the same.
@@ -1218,6 +1251,7 @@ def main():
     check_pacing()
     check_naive_utc()
     check_address_lines()
+    check_dated_details()
     check_site_line()
 
     print()

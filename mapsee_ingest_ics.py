@@ -31,6 +31,7 @@ Config per source (JSON list):
                      library sale announced beyond the normal horizon
     dcpl_branch_sales  reviewed DCPL sales keyed by title, branch and UID
     public_hours       narrow one exact published interval to public hours by UID
+    civic_programs     reviewed flyers and details for dated CivicPlus programs
     venue            optional {name, address, city, region, postal_code, country,
                      lat, lon, aliases, street_hint, pin_unnamed, coords_exact} used for a
                      VEVENT that carries neither LOCATION nor GEO (unless
@@ -1094,6 +1095,31 @@ def _set_hours(event, day, tzid, opening, closing):
     return True
 
 
+def _civic_program(event, rules, uid, location):
+    """Use a reviewed flyer only while the place, date and hours still match."""
+    rule = rules.get(event.name)
+    if (not rule or not uid.isdecimal() or not event.start_utc or not event.end_utc
+            or location not in rule["locations"] or not event.ticket_url
+            or event.ticket_url != rule["page_prefix"] + uid):
+        return
+    start = datetime.fromisoformat(event.start_local)
+    end = datetime.fromisoformat(event.end_local)
+    day = start.date().isoformat()
+    if (end.date() != start.date() or rule["dates"].get(uid) != day
+            or [start.time().isoformat(), end.time().isoformat()] != rule["times"]
+            or event.description != rule["published_hours"] + " " + event.ticket_url):
+        return
+    event.poster_image_url = rule["image"]
+    if rule.get("blurb"):
+        event.description = rule["blurb"]
+    # A sample price does not establish admission for the rest of a series.
+    if uid in rule.get("free_uids", ()):
+        from mapsee_admission import admission_description
+        event.admission_checked = True
+        event.source_details = dict(event.source_details or {}, free=True)
+        event.description = admission_description(event.description, event.source_details)
+
+
 def _apply_drop_in_hours(event: NormalizedEvent, rule: Dict[str, Any]) -> None:
     """Use verified branch hours for a listed all-day activity, never a timed one."""
     if event.venue_name != rule["location"] or event.name not in rule["titles"]:
@@ -1738,6 +1764,8 @@ def ingest_ics(store: EventStore, session, src: Dict[str, Any], *, start_offset=
             _apply_date_only_details(nev, src["date_only_details"])
         if not is_cancelled and src.get("drop_in_hours"):
             _apply_drop_in_hours(nev, src["drop_in_hours"])
+        if not is_cancelled and src.get("civic_programs") and venue:
+            _civic_program(nev, src["civic_programs"], uid, fingerprint_loc)
         # Collection and setup can start earlier than public shopping.
         # Keep the original identity. A reschedule supersedes the correction.
         if not is_cancelled and src.get("public_hours"):

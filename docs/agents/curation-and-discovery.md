@@ -1,5 +1,17 @@
 # Finding sources: catalogs, discovery, verification, refusals and licences
 
+- **Shared calendar requests and DC pickups (January 1, 2027).** Kubota's two
+  Wix indexes both advertised the same 12 links. Replaying both indexes in
+  one queue took 17 requests instead of 26, including 3 extra tour dates.
+  Keep the entrance pin only with a matching venue and complete address.
+  Census moved 4 pins about 80 m east. Everett's adult feed yielded 235
+  dates from 237 entries, including 1 already listed. Its 12 reviewed flyers
+  cover 213 dates. Match the UID, date, hours, URL, title and room before
+  using artwork. Free admission needs separate confirmation for each UID.
+  Two DC articles plus robots took 60,231 wire bytes for 7 helmet fitting
+  sites. A changed article pauses available listings, a failed read defers
+  them and a reserved listing stays reserved. No live quantities.
+
 - **Public hours and pickup rules (December 31, 2026).** Seattle registration
   93642 and the winter guide agree on 11:30–1:30 for shopping. The Trumba
   entry spans 9–2 including intake. Only narrow this UID while its published

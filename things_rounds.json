@@ -1602,5 +1602,99 @@
         "details": "Walk in on Tuesdays or Thursdays from 10 am to 6 pm for booster seat distribution or to redeem a car seat voucher with a technician."
       }
     ]
+  },
+  {
+    "source_name": "District Department of Transportation",
+    "source_url": "https://ddot.dc.gov/page/bicycle-program",
+    "source_license_url": "https://dc.gov/page/terms-and-conditions-use",
+    "edition": "child-bike-helmets",
+    "currency": "USD",
+    "application_start": "2027-01-01T17:00:00Z",
+    "expires_at": "2027-01-31T23:59:00-05:00",
+    "notes": "Mapsee summary of DDOT’s Bicycle Program and the Metropolitan Police Department district directory. © 2022, 2023 District of Columbia. CC BY 3.0 US https://creativecommons.org/licenses/by/3.0/us/\nStation directory — https://mpdc.dc.gov/book/telephone-and-contact-directory/telephone-and-contact-directory-3\nProvided as is, without warranty.",
+    "documents": [
+      {
+        "url": "https://ddot.dc.gov/page/bicycle-program",
+        "sha256": "5154f97677127bd166ddb7b15c6e83859b4245c8b1a67c48cdffa1dea8402e0f",
+        "notice_sha256": "0cb97e87647f9c91352fc39e87adaf3bfa8826618d6ba94495eb169d549a79bf"
+      },
+      {
+        "url": "https://mpdc.dc.gov/book/telephone-and-contact-directory/telephone-and-contact-directory-3",
+        "sha256": "e6e2c90e1e6b49ed2393c75639f90cd0eb0c41570530c443ff07f3e46234a23d",
+        "notice_sha256": "8150afcfc5b8d014674f56df596930b903417a94d24e877626f12d8a90a3f844"
+      }
+    ],
+    "items": [
+      {
+        "id": "mpd-1d",
+        "title": "Children’s bicycle helmet giveaway and fitting at MPD District 1",
+        "category": "kids",
+        "price_cents": 0,
+        "address": "MPD District 1 station, 101 M Street SW, Washington, DC",
+        "lat": 38.877,
+        "lon": -77.013,
+        "details": "DDOT directs children under 16 to District police stations for free helmet fittings with an adult present. Contact the station before visiting to confirm eligibility, hours and available sizes. The program does not report current stock."
+      },
+      {
+        "id": "mpd-2d",
+        "title": "Children’s bicycle helmet giveaway and fitting at MPD District 2",
+        "category": "kids",
+        "price_cents": 0,
+        "address": "MPD District 2 station, 3320 Idaho Avenue NW, Washington, DC",
+        "lat": 38.935,
+        "lon": -77.075,
+        "details": "DDOT directs children under 16 to District police stations for free helmet fittings with an adult present. Contact the station before visiting to confirm eligibility, hours and available sizes. The program does not report current stock."
+      },
+      {
+        "id": "mpd-3d",
+        "title": "Children’s bicycle helmet giveaway and fitting at MPD District 3",
+        "category": "kids",
+        "price_cents": 0,
+        "address": "MPD District 3 station, 1620 V Street NW, Washington, DC",
+        "lat": 38.918,
+        "lon": -77.038,
+        "details": "DDOT directs children under 16 to District police stations for free helmet fittings with an adult present. Contact the station before visiting to confirm eligibility, hours and available sizes. The program does not report current stock."
+      },
+      {
+        "id": "mpd-4d",
+        "title": "Children’s bicycle helmet giveaway and fitting at MPD District 4",
+        "category": "kids",
+        "price_cents": 0,
+        "address": "MPD District 4 station, 6001 Georgia Avenue NW, Washington, DC",
+        "lat": 38.963,
+        "lon": -77.027,
+        "details": "DDOT directs children under 16 to District police stations for free helmet fittings with an adult present. Contact the station before visiting to confirm eligibility, hours and available sizes. The program does not report current stock."
+      },
+      {
+        "id": "mpd-5d",
+        "title": "Children’s bicycle helmet giveaway and fitting at MPD District 5",
+        "category": "kids",
+        "price_cents": 0,
+        "address": "MPD District 5 station, 1805 Bladensburg Road NE, Washington, DC",
+        "lat": 38.915,
+        "lon": -76.974,
+        "details": "DDOT directs children under 16 to District police stations for free helmet fittings with an adult present. Contact the station before visiting to confirm eligibility, hours and available sizes. The program does not report current stock."
+      },
+      {
+        "id": "mpd-6d",
+        "title": "Children’s bicycle helmet giveaway and fitting at MPD District 6",
+        "category": "kids",
+        "price_cents": 0,
+        "address": "MPD District 6 station, 5002 Hayes Street NE, Washington, DC",
+        "lat": 38.9,
+        "lon": -76.93,
+        "details": "DDOT directs children under 16 to District police stations for free helmet fittings with an adult present. Contact the station before visiting to confirm eligibility, hours and available sizes. The program does not report current stock."
+      },
+      {
+        "id": "mpd-7d",
+        "title": "Children’s bicycle helmet giveaway and fitting at MPD District 7",
+        "category": "kids",
+        "price_cents": 0,
+        "address": "MPD District 7 station, 2455 Alabama Avenue SE, Washington, DC",
+        "lat": 38.853,
+        "lon": -76.97,
+        "details": "DDOT directs children under 16 to District police stations for free helmet fittings with an adult present. Contact the station before visiting to confirm eligibility, hours and available sizes. The program does not report current stock."
+      }
+    ]
   }
 ]

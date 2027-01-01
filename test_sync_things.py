@@ -537,7 +537,7 @@ class ThingsTest(unittest.TestCase):
         body = (b'<div id="content-start"><h1 class="title">DDOT</h1>'
                 b'<article data-history-node-id="480952"><div class="field-name-body">'
                 b'<table>DMV and MPD</table></div></article></div></html>')
-        docs[0]["notice_sha256"] = things.seat_digest(body)
+        docs[0]["notice_sha256"] = things.district_digest(body, things.SEATS)
         reader = things.Publisher()
         reader.robots.check = Mock(return_value=dict(status="ok", allowed=True, crawl_delay=0))
 
@@ -567,6 +567,47 @@ class ThingsTest(unittest.TestCase):
             things.records(dict(self.source, source_license_url=things.POLICY))
         with self.assertRaises(ValueError):
             things.Publisher().get(things.SEATS + "?other")
+
+    @patch("mapsee_sync_things.time.sleep")
+    def test_helmet_program_and_directory_must_both_match(self, sleep):
+        self.source = copy.deepcopy(next(s for s in ROUNDS if s["source_url"] == things.HELMETS))
+        now = things.instant(self.source["application_start"])
+        docs = self.source["documents"]
+        reader = things.Publisher()
+        reader.robots.check = Mock(return_value=dict(status="ok", allowed=True, crawl_delay=0))
+        template = (b'<div id="content-start"><h1 class="title">DC</h1>'
+                    b'<article data-history-node-id="%s"><div class="field-name-body">'
+                    b'%s</div></article></div></html>')
+        notice = template % (b"474622", b"Child helmets")
+        stations = template % (b"201652", b"Station directory")
+        for doc, body in zip(docs, [notice, stations]):
+            doc["notice_sha256"] = things.district_digest(body, doc["url"])
+
+        def probe(first=notice, last=stations, status=200):
+            reader.get = Mock(side_effect=[SimpleNamespace(content=first, status_code=200),
+                                           SimpleNamespace(content=last, status_code=status)])
+            return reader.probe(docs)
+
+        self.assertEqual(self.run_check(probe(), now)["add"], 7)
+        self.assertEqual(reader.get.call_count, 2)
+        self.assertEqual(len({r["place_name"] for r in self.rows.values()}), 7)
+        self.assertEqual(self.run_check(probe(), now)["add"], 0)
+        self.assertEqual(self.calls, ["GET"])
+        for v in (probe(last=stations[:-9]), probe(last=notice), probe(status=503)):
+            self.assertEqual(v, "deferred")
+            self.assertEqual(self.run_check(v, now + timedelta(hours=28)), {})
+            self.assertEqual(self.calls, [])
+        next(iter(self.rows.values()))["status"] = "reserved"
+        for v in (probe(first=notice.replace(b"Child", b"Ended")), probe(status=410),
+                  probe(last=stations.replace(b"Station", b"Moved"))):
+            self.assertEqual(v, "changed")
+            self.assertEqual(self.run_check(v, now)["hold"], 6)
+            self.assertEqual(self.run_check(probe(), now)["renew"], 6)
+        with self.assertRaises(ValueError):
+            things.records(dict(self.source, documents=docs[:1]))
+        with self.assertRaises(ValueError):
+            reader = things.Publisher()
+            reader.get(things.MPD + "other")
 
     def test_park_pickups_require_exact_evidence_and_free_price(self):
         sources = [s for s in ROUNDS if s["source_url"] in things.PARK_PICKUPS]

@@ -564,4 +564,33 @@ prefixes = [{"SUMMARY": (x, {})} for x in ("CANCELLED Spanish Chat", "CANCELED l
 ICS._fairfax_notices(prefixes, great["free_programs"])
 assert [x["SUMMARY"][0] for x in prefixes] == ["CANCELLED - Spanish Chat", "CANCELED last week"]
 
+# A CivicPlus feed carries just the hours and the event URL. Keep reviewed
+# flyers and prices tied to this occurrence even if its title is reused.
+everett = next(s for s in config if s["name"].startswith("Everett Public Library - Adult"))
+seed = "\r\n".join((
+    "BEGIN:VCALENDAR", "BEGIN:VEVENT", "UID:8540",
+    "SUMMARY:Spring Seed Share (Main Library)",
+    "DESCRIPTION:10:00 AM - 1:00 PM https://www.epls.org/calendar.aspx?EID=8540",
+    "URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26",
+    "DTSTART;TZID=America/Los_Angeles:20270320T100000",
+    "DTEND;TZID=America/Los_Angeles:20270320T130000",
+    "LOCATION:Main Library - 2702 Hoyt Ave Everett WA 98201",
+    "END:VEVENT", "END:VCALENDAR", "",
+))
+for fixture in (seed, seed.replace("8540", "8541"), seed.replace("T130000", "T140000"),
+                seed.replace("20270320", "20270321"), seed.replace("10:00 AM", "Sold out"),
+                seed.replace("Main Library - 2702 Hoyt Ave Everett WA 98201",
+                             "Evergreen Branch - 9512 Evergreen Way Everett WA 98204")):
+    with patch.object(ICS, "_fetch_ics", return_value=(fixture, "200")), \
+            patch.object(ICS, "datetime", AuditClock), \
+            patch.object(ICS, "make_location_geocoder", side_effect=fake_geocoder):
+        store = Store()
+        calls = len(geocode_calls)
+        assert ICS.ingest_ics(store, None, everett) == 1
+        assert len(geocode_calls) == calls
+        event = store.rows[0]
+        assert bool(event.poster_image_url) == (fixture == seed)
+        assert bool((event.source_details or {}).get("free")) == (fixture == seed)
+        assert ("seedlings" in event.description) == (fixture == seed)
+
 print("ICS source overrides passed")

@@ -7039,11 +7039,12 @@
       "name": "Kubota Garden Foundation - tours and garden events (Rainier Beach)",
       "category": "outdoors",
       "listing": [
-        "https://www.kubotagarden.org/event-list"
+        "https://www.kubotagarden.org/event-list",
+        "https://www.kubotagarden.org/event"
       ],
       "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
       "url_template": "/event-details/{}",
-      "max_events": 40,
+      "max_events": 100,
       "skip_title": "[Oo]nline",
       "venue": {
         "name": "Kubota Garden",
@@ -7052,12 +7053,19 @@
         "region": "WA",
         "postal_code": "98118",
         "country": "US",
-        "lat": 47.5128166,
-        "lon": -122.266071
+        "lat": 47.5134676,
+        "lon": -122.2658737,
+        "coords_exact": true
       },
       "_metro": "Seattle, WA",
       "_found": "manual:2026-10-10 kubotagarden.org (Wix events app)",
-      "_note": "Wix: the event-list page embeds all 16 event slugs; event-details pages carry schema.org Event JSON-LD with location 'Kubota Garden, 9817 55th Ave S' and AggregateOffer lowPrice 0.00 (checked on fall-color-tour-2026-10-17-10-00). robots.txt: '*' Allow / except *?lightbox=. skip_title drops the online houseplant sale."
+      "_note": "Both Wix indexes listed the same 12 slugs on 2027-01-01. Share one detail queue and check the additional tour dates until each passes. Exclude the online plant sale. Garden entrance pin at the plaza.",
+      "dated_details": {
+        "/event-details/public-tour-january-2027-01-23-10-00": "2027-01-23",
+        "/event-details/public-tour-february-2027-02-27-10-00": "2027-02-27",
+        "/event-details/public-tour-march-2027-03-27-10-00": "2027-03-27",
+        "/event-details/public-tour-april-2027-04-24-10-00": "2027-04-24"
+      }
     },
     {
       "name": "DNDA / Youngstown Cultural Arts Center - community calendar (Delridge, West Seattle)",
@@ -26934,27 +26942,6 @@
         "postal_code": "98026",
         "lat": 47.8072488,
         "lon": -122.3401835
-      },
-      "_metro": "Seattle, United States"
-    },
-    {
-      "name": "Kubota Garden",
-      "category": "outdoors",
-      "_found": "osm:garden -> wix",
-      "listing": [
-        "https://www.kubotagarden.org/event"
-      ],
-      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
-      "url_template": "/event-details/{}",
-      "max_events": 100,
-      "venue": {
-        "name": "Kubota Garden",
-        "address": "9817 55th Avenue South",
-        "city": "Seattle",
-        "region": "WA",
-        "postal_code": "98118",
-        "lat": 47.5129667,
-        "lon": -122.2673621
       },
       "_metro": "Seattle, United States"
     },
