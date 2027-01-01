@@ -3439,10 +3439,11 @@
     "tucson festival of books": {
       "dates": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2027-01-01",
       "name": "Tucson Festival of Books",
       "ref_keys": [
-        "17ebc1cc9052"
+        "17ebc1cc9052",
+        "feee67e8c8d2"
       ],
       "referrers": [
         {
@@ -3450,11 +3451,17 @@
           "start": "2027-01-21",
           "title": "Teen Advisory Board (TAB)",
           "url": "https://pima.bibliocommons.com/events/6b2c5e87c3c08a00336e4bb9"
+        },
+        {
+          "source": "bibliocommons",
+          "start": "2027-02-18",
+          "title": "Teen Advisory Board (TAB)",
+          "url": "https://pima.bibliocommons.com/events/6b35982cf78e139f78f95cbe"
         }
       ],
       "sample": "Come share your ideas, meet other teens, get creative, and explore an exciting opportunity to be part of the Tucson Festival of Books! Join us at Kirk-Bear Canyon Library! New participants are encouraged to register online.",
       "state": "pending",
-      "times_seen": 1,
+      "times_seen": 2,
       "venue": null
     },
     "tucson jazz festival": {
@@ -3821,7 +3828,7 @@
     "winter wonder week": {
       "dates": [],
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-20",
+      "last_seen": "2027-01-01",
       "name": "Winter Wonder Week",
       "ref_keys": [
         "2ed74daf8fec",
@@ -3856,7 +3863,7 @@
         }
       ],
       "sample": "Discover how simple shapes and small details can bring your imagination to life during Winter Wonder Week!",
-      "state": "covered",
+      "state": "pending",
       "times_seen": 4,
       "venue": null
     },

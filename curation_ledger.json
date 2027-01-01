@@ -6281,6 +6281,15 @@
     "status": "found",
     "type": "osm-venue"
   },
+  "aafje.nl/locaties/hof-van-kralingen": {
+    "cal_url": "https://www.aafje.nl/revalideren/revalideren-in-een-van-onze-huizen/",
+    "checked": 20270101,
+    "name": "Hof van Kralingen",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "aafk.dk": {
     "cal_url": "https://www.aafk.dk/events",
     "checked": 20261113,
@@ -20859,7 +20868,7 @@
     "type": "osm-venue"
   },
   "ahbc.nl": {
-    "checked": 20261228,
+    "checked": 20270101,
     "name": "AH&BC",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -24497,8 +24506,8 @@
     "type": "osm-venue"
   },
   "akranes.is": {
-    "checked": 20260921,
-    "name": "Akranes",
+    "checked": 20270101,
+    "name": "Akraneskaupsta\u00f0ur",
     "reason": "civic probe: no-calendar",
     "status": "fail",
     "type": "civic-city"
@@ -24897,8 +24906,8 @@
     "type": "osm-venue"
   },
   "akureyri.is": {
-    "checked": 20260921,
-    "name": "Akureyri",
+    "checked": 20270101,
+    "name": "Akureyrarb\u00e6r",
     "reason": "civic probe: no-calendar",
     "status": "fail",
     "type": "civic-city"
@@ -28344,7 +28353,7 @@
     "type": "osm-venue"
   },
   "alftanes.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "\u00c1lftanes",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -49533,11 +49542,12 @@
     "type": "osm-venue"
   },
   "arasnangael.ie": {
-    "checked": 20261001,
+    "checked": 20270101,
     "name": "\u00c1ras na nGael",
-    "reason": "no schema.org Event blocks found",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
     "status": "fail",
-    "type": "jsonld"
+    "type": "osm-venue"
   },
   "arasriviera.ch": {
     "checked": 20261018,
@@ -49935,7 +49945,7 @@
     "type": "osm-venue"
   },
   "arborg.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Sveitarf\u00e9lagi\u00f0 \u00c1rborg",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -126844,7 +126854,7 @@
     "type": "osm-venue"
   },
   "blaskogabyggd.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Bl\u00e1sk\u00f3gabygg\u00f0",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -127183,7 +127193,7 @@
     "type": "osm-venue"
   },
   "blauwwit81.nl": {
-    "checked": 20261001,
+    "checked": 20270101,
     "name": "Blauw-Wit '81",
     "reason": "http 404",
     "status": "fail",
@@ -128749,7 +128759,7 @@
     "type": "civic-city"
   },
   "blonduos.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Bl\u00f6ndu\u00f3s",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -132587,6 +132597,15 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "boekenvoordeel.nl/winkel/tilburg-heuvelstraat-69-a": {
+    "cal_url": "https://www.boekenvoordeel.nl/agendas-en-kalenders",
+    "checked": 20270101,
+    "name": "Boekenvoordeel",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "boekenvoordeel.nl/winkel/waalwijk-de-els-64": {
     "cal_url": "https://www.boekenvoordeel.nl/agendas-en-kalenders",
     "checked": 20261212,
@@ -134450,7 +134469,7 @@
     "type": "osm-venue"
   },
   "bolungarvik.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Bolungarv\u00edk",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -138839,7 +138858,7 @@
     "type": "osm-venue"
   },
   "borgarbyggd.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Borgarbygg\u00f0",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -290905,7 +290924,7 @@
     "type": "osm-venue"
   },
   "cultuurcentrumbaarle.eu": {
-    "checked": 20261001,
+    "checked": 20270101,
     "name": "Cultuurcentrum Baarle",
     "reason": "http 404",
     "status": "fail",
@@ -294738,7 +294757,7 @@
     "type": "osm-venue"
   },
   "dalabyggd.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Dalabygg\u00f0",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -295357,8 +295376,15 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "dalvik.is": {
+    "checked": 20270101,
+    "name": "Dalv\u00edk",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
   "dalvikurbyggd.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Dalv\u00edkurbygg\u00f0",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -306835,7 +306861,7 @@
     "type": "osm-venue"
   },
   "deleenhoef.nl": {
-    "checked": 20260930,
+    "checked": 20270101,
     "name": "De Leenhoef",
     "reason": "http 404",
     "status": "fail",
@@ -306850,10 +306876,10 @@
     "type": "osm-venue"
   },
   "deleeuwerikgalder.nl": {
-    "checked": 20261001,
+    "checked": 20270101,
     "name": "De Leeuwerik",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "delegacionbenitojuarez.gob.mx/nuestra-demarcacion/complejo-olimpico-mexico-68": {
@@ -329357,6 +329383,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "dorpshuisdeil.nl": {
+    "checked": 20270101,
+    "name": "'t Duifhuis",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "dorpshuisdeklabbe.nl": {
     "cal_url": "https://www.dorpshuisdeklabbe.nl/evenementen3.html",
     "checked": 20261019,
@@ -329418,10 +329452,10 @@
     "type": "osm-venue"
   },
   "dorpshuisgenderen.nl": {
-    "checked": 20261001,
+    "checked": 20270101,
     "name": "Dorpshuis Genderen",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "dorpshuisgnm.nl": {
@@ -350862,7 +350896,7 @@
     "type": "osm-venue"
   },
   "egilsstadir.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Egilssta\u00f0ir",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -382158,7 +382192,7 @@
     "type": "osm-venue"
   },
   "eyjafjardarsveit.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Eyjafjar\u00f0arsveit",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -407084,7 +407118,7 @@
     "type": "civic-city"
   },
   "fjallabyggd.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Fjallabygg\u00f0",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -407107,7 +407141,7 @@
     "type": "osm-venue"
   },
   "fjardabyggd.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Fjar\u00f0abygg\u00f0",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -407538,10 +407572,10 @@
     "type": "osm-venue"
   },
   "flamboyante.nl": {
-    "checked": 20260930,
+    "checked": 20270101,
     "name": "La Flamboyante",
-    "reason": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connecti",
-    "status": "fail",
+    "reason": "42 events, 10/10 on page 1 future",
+    "status": "ok",
     "type": "tribe"
   },
   "flamenco-shows.com": {
@@ -408732,7 +408766,7 @@
     "type": "osm-venue"
   },
   "fljotsdalsherad.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Flj\u00f3tsdalsh\u00e9ra\u00f0",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -409472,7 +409506,7 @@
     "type": "ics"
   },
   "fludir.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Hrunamannahreppur",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -420355,6 +420389,16 @@
     "reason": "civic probe: no-calendar",
     "status": "fail",
     "type": "civic-city"
+  },
+  "free-n-style.com": {
+    "cal_url": "https://free-n-style.com/evenementen/",
+    "checked": 20270101,
+    "name": "Studio Free&Style",
+    "offsite_url": "https://www.facebook.com/events/1085357362577506/?onload_action=open_invite_flow",
+    "probe": 2,
+    "reason": "osm probe: offsite:facebook.com",
+    "status": "fail",
+    "type": "osm-venue"
   },
   "freeartsofmovement.com/standort/erlebniskraftwerk": {
     "checked": 20261228,
@@ -436079,7 +436123,7 @@
     "type": "osm-venue"
   },
   "gardabaer.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Gar\u00f0ab\u00e6r",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -454154,7 +454198,7 @@
     "type": "osm-venue"
   },
   "gogg.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Gr\u00edmsnes- og Grafningshreppur",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -467251,7 +467295,7 @@
     "type": "civic-city"
   },
   "grindavik.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Grindav\u00edkurb\u00e6r",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -469446,7 +469490,7 @@
     "type": "osm-venue"
   },
   "grundarfjordur.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Grundarfj\u00f6r\u00f0ur",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -475707,8 +475751,8 @@
     "type": "squarespace"
   },
   "hafnarfjordur.is": {
-    "checked": 20260921,
-    "name": "Hafnarfj\u00f6r\u00f0ur",
+    "checked": 20270101,
+    "name": "Q103725",
     "reason": "civic probe: no-calendar",
     "status": "fail",
     "type": "civic-city"
@@ -497634,6 +497678,15 @@
     "status": "held",
     "type": "ics"
   },
+  "held:590296e2242fa20d": {
+    "checked": 20270101,
+    "found": "civic:city -> gcal-embed",
+    "metro": "Fl\u00f3ahreppur, Iceland",
+    "name": "Fl\u00f3ahreppur",
+    "reason": "0 vevents / 0 future; a valid empty Google Calendar API calendar, and a missing one answers 404 notFound, which raises GcalError, so this one exists",
+    "status": "empty",
+    "type": "ics"
+  },
   "held:5986e918e894ac01": {
     "checked": 20261024,
     "found": "osm:place_of_worship -> ics",
@@ -505976,10 +506029,10 @@
     "type": "osm-venue"
   },
   "helmvaarders.nl": {
-    "checked": 20260930,
+    "checked": 20270101,
     "name": "De Helmvaarders",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "helotes-tx.gov": {
@@ -511293,6 +511346,15 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "hetsporthuisabcoude.nl": {
+    "cal_url": "https://hetsporthuisabcoude.nl/ontmoeten/seniorenactiviteiten-in-calypso-splash/",
+    "checked": 20270101,
+    "name": "Het Sporthuis Abcoude",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "hettheater.nl": {
     "checked": 20261228,
     "name": "Het Theater",
@@ -511627,7 +511689,7 @@
     "type": "civic-city"
   },
   "heuvelrugkerken.nl/overlangbroek.htm": {
-    "checked": 20261228,
+    "checked": 20270101,
     "name": "St. Hyacinthus",
     "probe": 2,
     "reason": "osm probe: unreachable (RobotsUnreachable)",
@@ -515364,6 +515426,16 @@
     "name": "Hillsong D\u00fcsseldorf",
     "probe": 2,
     "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "hillsong.com/netherlands/amsterdam": {
+    "cal_url": "https://hillsong.com/netherlands/all/events/",
+    "checked": 20270101,
+    "name": "Hillsong Church Amsterdam",
+    "offsite_url": "https://www.eventbrite.co.uk/e/hillsong-nl-christmas-eve-spectacular-tickets-2003560974810",
+    "probe": 2,
+    "reason": "osm probe: offsite:eventbrite",
     "status": "fail",
     "type": "osm-venue"
   },
@@ -528455,7 +528527,7 @@
     "type": "osm-venue"
   },
   "horgarsveit.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "H\u00f6rg\u00e1rsveit",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -528784,7 +528856,7 @@
     "type": "civic-city"
   },
   "hornafjordur.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Sveitarf\u00e9lagi\u00f0 Hornafj\u00f6r\u00f0ur",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -534678,10 +534750,10 @@
     "type": "osm-venue"
   },
   "hubovra.nl": {
-    "checked": 20260930,
+    "checked": 20270101,
     "name": "Scouting Hubovra",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "1 events, 1/1 on page 1 future",
+    "status": "ok",
     "type": "tribe"
   },
   "hucb.org.uk": {
@@ -536557,14 +536629,14 @@
     "type": "osm-venue"
   },
   "hunabyggd.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "H\u00fanabygg\u00f0",
     "reason": "civic probe: no-calendar",
     "status": "fail",
     "type": "civic-city"
   },
   "hunathing.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "H\u00fana\u00feing vestra",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -537383,7 +537455,7 @@
     "type": "osm-venue"
   },
   "husavik.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "H\u00fasav\u00edk",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -537761,7 +537833,7 @@
     "type": "civic-city"
   },
   "hvalfjardarsveit.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Hvalfjar\u00f0arsveit",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -537847,7 +537919,7 @@
     "type": "osm-venue"
   },
   "hveragerdi.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Hverager\u00f0isb\u00e6r",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -538025,7 +538097,7 @@
     "type": "osm-venue"
   },
   "hvolsvollur.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Rang\u00e1r\u00feing eystra",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -545054,6 +545126,15 @@
   "ijyunokikai.sakura.ne.jp/ijyunokikai20150803/tamagawa_en.html": {
     "checked": 20261211,
     "name": "\u7389\u5ddd\u5712",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "ijzerenman.nl/strandpaviljoen/zakelijke-events": {
+    "cal_url": "https://www.ijzerenman.nl/agenda-nieuws",
+    "checked": 20270101,
+    "name": "Strandpaviljoen",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -558107,7 +558188,7 @@
     "type": "osm-venue"
   },
   "isafjordur.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "\u00cdsafjar\u00f0arb\u00e6r",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -592406,11 +592487,13 @@
     "type": "osm-venue"
   },
   "kfchamont99.be": {
-    "checked": 20260930,
+    "cal_url": "https://www.kfchamont99.be/blog/?page_id=2904",
+    "checked": 20270101,
     "name": "KFC Hamont 99",
-    "reason": "not json",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
     "status": "fail",
-    "type": "tribe"
+    "type": "osm-venue"
   },
   "kfcheikant.be": {
     "cal_url": "https://www.kfcheikant.be/evenementen",
@@ -606603,7 +606686,7 @@
     "type": "osm-venue"
   },
   "klaustur.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Skaft\u00e1rhreppur",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -614404,7 +614487,7 @@
     "type": "osm-venue"
   },
   "kopavogur.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "K\u00f3pavogur",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -614762,10 +614845,10 @@
     "type": "osm-venue"
   },
   "korfbalclub-jes.nl": {
-    "checked": 20260930,
+    "checked": 20270101,
     "name": "Korfbalclub JES",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "kori.doshisha.ac.jp/sg/intr/yuai": {
@@ -616640,10 +616723,10 @@
     "type": "osm-venue"
   },
   "kpjtennisvenhorst.nl": {
-    "checked": 20260930,
+    "checked": 20270101,
     "name": "KPJ Tennis Venhorst",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "kpl.lib.mo.us": {
@@ -637789,7 +637872,7 @@
     "type": "osm-venue"
   },
   "langanesbyggd.is/is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Langanesbygg\u00f0",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -728808,7 +728891,7 @@
     "type": "osm-venue"
   },
   "mfakloosterveste.nl": {
-    "checked": 20260930,
+    "checked": 20270101,
     "name": "MFA Kloosterveste",
     "reason": "http 404",
     "status": "fail",
@@ -753688,7 +753771,7 @@
     "type": "osm-venue"
   },
   "mosfellsbaer.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Mosfellsb\u00e6r",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -762157,7 +762240,7 @@
     "type": "osm-venue"
   },
   "mulathing.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "M\u00fala\u00feing",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -781815,7 +781898,7 @@
     "type": "osm-venue"
   },
   "nak-nl.org/amsterdam/haarlem": {
-    "checked": 20261221,
+    "checked": 20270101,
     "name": "Nieuw-Apostolische Kerk",
     "probe": 2,
     "reason": "osm probe: http404",
@@ -804177,7 +804260,7 @@
     "type": "osm-venue"
   },
   "nordurthing.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Nor\u00f0ur\u00feing",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -825117,7 +825200,7 @@
     "type": "osm-venue"
   },
   "olfus.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "\u00d6lfus",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -829238,10 +829321,10 @@
     "type": "osm-venue"
   },
   "ontmoetingscentrum.nl": {
-    "checked": 20261001,
+    "checked": 20270101,
     "name": "Ontmoetingscentrum Raamsdonk",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "4 events, 4/4 on page 1 future",
+    "status": "ok",
     "type": "tribe"
   },
   "ontmoetingscentrum.sint-denijs.be": {
@@ -927148,14 +927231,14 @@
     "type": "civic-city"
   },
   "reykjanesbaer.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Reykjanesb\u00e6r",
     "reason": "civic probe: no-calendar",
     "status": "fail",
     "type": "civic-city"
   },
   "reykjavik.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Reykjav\u00edkurborg",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -936969,6 +937052,14 @@
     "cal_url": "https://www.philamuseum.org/events",
     "checked": 20261105,
     "name": "Rodin Museum",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
+  "rodiziodossuperherois.com.br": {
+    "checked": 20270101,
+    "name": "Rodizio dos Super Herois",
     "probe": 2,
     "reason": "osm probe: no-calendar",
     "status": "fail",
@@ -962787,6 +962878,13 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "sandgerdi.is": {
+    "checked": 20270101,
+    "name": "Sandger\u00f0i",
+    "reason": "civic probe: no-calendar",
+    "status": "fail",
+    "type": "civic-city"
+  },
   "sandhillsretirement.ca": {
     "checked": 20261029,
     "name": "Sandhills Senior Living",
@@ -974988,6 +975086,16 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "schouwburgconcertzaaltilburg.nl": {
+    "cal_url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda",
+    "checked": 20270101,
+    "name": "Schouwburg & Concertzaal Tilburg",
+    "offsite_url": "https://www.facebook.com/schouwburgconcertzaaltilburg/",
+    "probe": 2,
+    "reason": "osm probe: offsite:facebook.com",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "schouwburgkortrijk.be": {
     "cal_url": "https://www.schouwburgkortrijk.be/nl/programma",
     "checked": 20261028,
@@ -977679,11 +977787,13 @@
     "type": "osm-venue"
   },
   "scipweb.nl": {
-    "checked": 20260927,
+    "cal_url": "https://scipweb.nl/agenda/",
+    "checked": 20270101,
     "name": "SCIP",
-    "reason": "0 events / 0 future",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
     "status": "fail",
-    "type": "tribe"
+    "type": "osm-venue"
   },
   "scitech.org.au": {
     "cal_url": "https://www.scitech.org.au/whats-on/",
@@ -979195,10 +979305,10 @@
     "type": "osm-venue"
   },
   "scoutinglucas.nl": {
-    "checked": 20261001,
+    "checked": 20270101,
     "name": "Scouting Lucas",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "scoutingmaarn.nl": {
@@ -986152,7 +986262,7 @@
     "type": "osm-venue"
   },
   "seltjarnarnes.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Seltjarnarnes",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -1007481,7 +1007591,7 @@
     "type": "civic-city"
   },
   "skagafjordur.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Skagafj\u00f6r\u00f0ur",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -1008131,7 +1008241,7 @@
     "type": "osm-venue"
   },
   "skeidgnup.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Skei\u00f0a- og Gn\u00fapverjahreppur",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -1013905,7 +1014015,7 @@
     "type": "osm-venue"
   },
   "snb.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Sn\u00e6fellsb\u00e6r",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -1080819,7 +1080929,7 @@
     "type": "osm-venue"
   },
   "stykkisholmur.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Stykkish\u00f3lmur",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -1081514,7 +1081624,7 @@
     "type": "osm-venue"
   },
   "sudurnesjabaer.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Su\u00f0urnesjab\u00e6r",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -1089698,7 +1089808,7 @@
     "type": "osm-venue"
   },
   "svgardur.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Gar\u00f0ur",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -1104909,10 +1105019,10 @@
     "type": "osm-venue"
   },
   "tcdelfzijl.nl": {
-    "checked": 20260930,
+    "checked": 20270101,
     "name": "Tennisclub Delfzijl",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "tcdelusthoven.be": {
@@ -1120748,12 +1120858,11 @@
     "type": "osm-venue"
   },
   "theaterzuidplein.nl": {
-    "cal_key": "theaterzuidplein.nl/agenda",
-    "checked": 20261201,
+    "checked": 20270101,
     "name": "Theater Zuidplein",
     "probe": 2,
-    "reason": "osm probe: found jsonld",
-    "status": "found",
+    "reason": "osm probe: http403",
+    "status": "probed",
     "type": "osm-venue"
   },
   "theaterzuidplein.nl/agenda": {
@@ -1137903,6 +1138012,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "thesportbox.nl": {
+    "checked": 20270101,
+    "name": "The Sports box",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "thesporties.com.au": {
     "checked": 20261227,
     "name": "Warilla Sports Club",
@@ -1142029,7 +1142146,7 @@
     "type": "osm-venue"
   },
   "thingeyjarsveit.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "\u00deingeyjarsveit",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -1196741,7 +1196858,7 @@
     "type": "osm-venue"
   },
   "vestmannaeyjar.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Vestmannaeyjab\u00e6r",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -1196778,7 +1196895,7 @@
     "type": "ics"
   },
   "vesturbyggd.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Vesturbygg\u00f0",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -1200005,7 +1200122,7 @@
     "type": "osm-venue"
   },
   "vik.is/is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "M\u00fdrdalshreppur",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -1206952,7 +1207069,7 @@
     "type": "osm-venue"
   },
   "visitakureyri.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Akureyri",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -1212949,7 +1213066,7 @@
     "type": "osm-venue"
   },
   "vogar.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Vogar",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -1214575,7 +1214692,7 @@
     "type": "osm-venue"
   },
   "vopnafjardarhreppur.is": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Vopnafjar\u00f0arhreppur",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -1216184,6 +1216301,13 @@
     "status": "probed",
     "type": "osm-venue"
   },
+  "vughtseijsclub.nl": {
+    "checked": 20270101,
+    "name": "Vughtse IJsclub",
+    "reason": "1 events, 1/1 on page 1 future",
+    "status": "ok",
+    "type": "tribe"
+  },
   "vughtsmuseum.nl": {
     "checked": 20261018,
     "name": "Vughts Museum",
@@ -1216746,10 +1216870,10 @@
     "type": "osm-venue"
   },
   "vvhelpman.nl": {
-    "checked": 20260930,
+    "checked": 20270101,
     "name": "VV Helpman",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "vvhelvoirt.nl": {
@@ -1231848,7 +1231972,7 @@
     "type": "osm-venue"
   },
   "west.is/en": {
-    "checked": 20260921,
+    "checked": 20270101,
     "name": "Borgarnes",
     "reason": "civic probe: no-calendar",
     "status": "fail",
@@ -1239521,6 +1239645,14 @@
     "status": "fail",
     "type": "osm-venue"
   },
+  "wijm.nl": {
+    "checked": 20270101,
+    "name": "Watersportvereniging IJzeren Man",
+    "probe": 2,
+    "reason": "osm probe: no-calendar",
+    "status": "fail",
+    "type": "osm-venue"
+  },
   "wijzijnproud.nl": {
     "checked": 20261016,
     "name": "PROUD",
@@ -1244028,10 +1244160,10 @@
     "type": "osm-venue"
   },
   "wispelhuis.nl": {
-    "checked": 20260930,
+    "checked": 20270101,
     "name": "Het Wispelhuis",
-    "reason": "0 events / 0 future",
-    "status": "fail",
+    "reason": "0 events / 0 future; The Events Calendar REST answers 200 with 0 upcoming",
+    "status": "empty",
     "type": "tribe"
   },
   "wispelhuis.nl/evenementen/?ical=1": {

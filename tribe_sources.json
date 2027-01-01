@@ -52180,6 +52180,71 @@
         "lon": 28.0554391
       },
       "_metro": "Johannesburg, South Africa"
+    },
+    {
+      "name": "La Flamboyante",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe",
+      "base_url": "https://www.flamboyante.nl",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "La Flamboyante",
+        "city": "Dordrecht",
+        "postal_code": "3311EG",
+        "lat": 51.8163438,
+        "lon": 4.670688,
+        "street_hint": "9 Munt"
+      },
+      "_metro": "Rotterdam, Netherlands"
+    },
+    {
+      "name": "Scouting Hubovra",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe+jsonld-event+ics",
+      "base_url": "https://www.hubovra.nl",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Scouting Hubovra",
+        "city": "Weert",
+        "postal_code": "6003AK",
+        "lat": 51.2661705,
+        "lon": 5.6896692,
+        "street_hint": "2 Pylsstraatje"
+      },
+      "_metro": "Eindhoven, Netherlands"
+    },
+    {
+      "name": "Vughtse IJsclub",
+      "category": "fitness",
+      "_found": "osm:sports_centre -> tribe+jsonld-event+ics",
+      "base_url": "https://www.vughtseijsclub.nl",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Vughtse IJsclub",
+        "lat": 51.6538624,
+        "lon": 5.2598245
+      },
+      "_metro": "Eindhoven, Netherlands"
+    },
+    {
+      "name": "Ontmoetingscentrum Raamsdonk",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe",
+      "base_url": "https://ontmoetingscentrum.nl",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Ontmoetingscentrum Raamsdonk",
+        "city": "Raamsdonk",
+        "postal_code": "4944XD",
+        "lat": 51.6871383,
+        "lon": 4.9054401,
+        "street_hint": "5 Kerkplein"
+      },
+      "_metro": "Tilburg, Netherlands"
     }
   ],
   "_not_included": {
