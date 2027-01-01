@@ -52245,6 +52245,89 @@
         "street_hint": "5 Kerkplein"
       },
       "_metro": "Tilburg, Netherlands"
+    },
+    {
+      "name": "Nord-Berliner Schützengemeinschaft",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe+jsonld-event+ics",
+      "base_url": "https://nbsg.de",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Nord-Berliner Schützengemeinschaft",
+        "city": "Berlin",
+        "postal_code": "13465",
+        "country": "DE",
+        "lat": 52.6448252,
+        "lon": 13.2928026,
+        "street_hint": "65 Senheimer Straße"
+      },
+      "_metro": "Berlin, Germany"
+    },
+    {
+      "name": "Makerhafen",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe+jsonld-event+ics",
+      "base_url": "https://makerhafen.de",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Makerhafen",
+        "city": "Hamburg",
+        "postal_code": "22761",
+        "lat": 53.5624686,
+        "lon": 9.9256866,
+        "street_hint": "21 Stahltwiete"
+      },
+      "_metro": "Hamburg, Germany"
+    },
+    {
+      "name": "ev. Kirchengemeinde",
+      "category": "community",
+      "_found": "osm:place_of_worship -> tribe+jsonld-event+ics",
+      "base_url": "https://www.ekg-wallau.de",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "ev. Kirchengemeinde",
+        "address": "1 Pfarrbornstraße",
+        "city": "Hofheim am Taunus",
+        "postal_code": "65719",
+        "lat": 50.0620446,
+        "lon": 8.3720966
+      },
+      "_metro": "Frankfurt, Germany"
+    },
+    {
+      "name": "Pôle culturel Michel Legrand",
+      "category": "community",
+      "_found": "osm:community_centre -> tribe",
+      "base_url": "https://www.ville-noisiel.fr",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "Pôle culturel Michel Legrand",
+        "city": "Noisiel",
+        "postal_code": "77186",
+        "lat": 48.8444319,
+        "lon": 2.6149194,
+        "street_hint": "34 Cours des Roches"
+      },
+      "_metro": "Paris, France"
+    },
+    {
+      "name": "A l'Orée du Bois",
+      "category": "arts",
+      "_found": "osm:arts_centre -> tribe",
+      "base_url": "https://www.mairie-limours.fr",
+      "within_days": 120,
+      "max_pages": 10,
+      "venue": {
+        "name": "A l'Orée du Bois",
+        "lat": 48.6455857,
+        "lon": 2.0872629
+      },
+      "_metro": "Paris, France"
     }
   ],
   "_not_included": {

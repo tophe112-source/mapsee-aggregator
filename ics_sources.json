@@ -9,10 +9,16 @@
         "title": "Tot &amp; Babies Clothing Swap",
         "location": "Meadowbrook Community Center",
         "url": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/93642?onlineSiteId=0&from_original_cui=true",
-        "published_utc": ["2027-03-27T16:00:00Z", "2027-03-27T21:00:00Z"],
+        "published_utc": [
+          "2027-03-27T16:00:00Z",
+          "2027-03-27T21:00:00Z"
+        ],
         "day": "2027-03-27",
         "tzid": "America/Los_Angeles",
-        "hours": ["11:30", "13:30"],
+        "hours": [
+          "11:30",
+          "13:30"
+        ],
         "free": true,
         "note": "Shop for baby and toddler clothing for free from 11:30 am to 1:30 pm. Everyone is welcome. Drop off donations on Friday, March 26 or before 11 am on Saturday.",
         "_evidence": "Seattle Parks registration 93642 and the Winter 2027 citywide guide, page 52, agree on public hours. The city calendar includes the collection period."
@@ -83841,5 +83847,32 @@
     "_metro": "Seattle, WA",
     "_found": "manual:2027-01-01 public CivicPlus calendar, category 26",
     "_note": "237 entries on Jan 1. Skip two art return deadlines. Pins from OSM ways 793266953 and 1232503700. Publisher art checked against 213 occurrences, including the January film only. No per-event requests. Prices apply only to the reviewed UIDs."
+  },
+  {
+    "name": "Jugend-Kultur-Haus planet-x",
+    "category": "community",
+    "_found": "osm:community_centre -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/6dbb180a1389e316bfaaba300a4909343351adf67a0e6ea2c0cb4c437e0b1616%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Marbach am Neckar",
+    "limit": 300,
+    "venue": {
+      "name": "Jugend-Kultur-Haus planet-x",
+      "city": "Marbach am Neckar",
+      "postal_code": "71672",
+      "lat": 48.9350974,
+      "lon": 9.2654928,
+      "street_hint": "7 Am Leiselstein",
+      "pin_unnamed": false
+    },
+    "_metro": "Stuttgart, Germany"
+  },
+  {
+    "name": "Villejuif Altitude",
+    "category": "community",
+    "_found": "osm:club -> gcal-embed",
+    "url": "https://calendar.google.com/calendar/ical/681a33673e7d40d4b208e08c0f6e2b05c2e97261e5b710c2030174d9589df264%40group.calendar.google.com/public/basic.ics",
+    "geocode_suffix": ", Paris, France",
+    "limit": 300,
+    "_metro": "Paris, France"
   }
 ]

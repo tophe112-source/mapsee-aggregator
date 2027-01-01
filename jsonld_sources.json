@@ -43868,6 +43868,114 @@
         "lon": 16.3439722
       },
       "_metro": "Vienna, Austria"
+    },
+    {
+      "name": "Evangelische Kirchengemeinde Klosterfelde",
+      "category": "community",
+      "_found": "osm:community_centre -> jsonld-event",
+      "listing": [
+        "https://www.gemeinde-klosterfelde.de/veranstaltungen/3039207/2027/01/03/kein-gottesdienst-in-klosterfelde"
+      ],
+      "link_pattern": "https://www\\.gemeinde\\-klosterfelde\\.de/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Evangelische Kirchengemeinde Klosterfelde",
+        "city": "Berlin",
+        "postal_code": "13583",
+        "lat": 52.5387261,
+        "lon": 13.1815258,
+        "street_hint": "116 Seegefelder Straße"
+      },
+      "_metro": "Berlin, Germany"
+    },
+    {
+      "name": "Kulturkeller Westend",
+      "category": "community",
+      "_found": "osm:community_centre -> wix",
+      "listing": [
+        "https://www.kulturkeller.com/"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Kulturkeller Westend",
+        "city": "München",
+        "postal_code": "80339",
+        "lat": 48.1384893,
+        "lon": 11.5397393,
+        "street_hint": "76 Westendstraße"
+      },
+      "_metro": "Munich, Germany"
+    },
+    {
+      "name": "Evangelische Gemeinde Elim Grimma",
+      "category": "community",
+      "_found": "osm:community_centre -> jsonld-event",
+      "listing": [
+        "https://www.elim-grimma.de/termine/37116-plauder-cafe"
+      ],
+      "link_pattern": "https://www\\.elim\\-grimma\\.de/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Evangelische Gemeinde Elim Grimma",
+        "city": "Grimma",
+        "postal_code": "04668",
+        "country": "DE",
+        "lat": 51.2290426,
+        "lon": 12.7247231,
+        "street_hint": "5 Colditzer Straße"
+      },
+      "_metro": "Leipzig, Germany"
+    },
+    {
+      "name": "Kulturinsel Stuttgart",
+      "category": "community",
+      "_found": "osm:community_centre -> wix",
+      "listing": [
+        "https://www.kulturinsel-stuttgart.org/programm"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Kulturinsel Stuttgart",
+        "lat": 48.7974711,
+        "lon": 9.2264063
+      },
+      "_metro": "Stuttgart, Germany"
+    },
+    {
+      "name": "Herz-Jesu",
+      "category": "community",
+      "_found": "osm:place_of_worship -> jsonld-event",
+      "listing": [
+        "https://herz-jesu-nuernberg.de/aktuelles/veranstaltungen/veranstaltung-im-detail/Der-beschaedigte-Duerer-und-andere-fraenkische-Spezialitaeten-2027.01.18/?instancedate=1800282600000"
+      ],
+      "link_pattern": "https://herz\\-jesu\\-nuernberg\\.de/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Herz-Jesu",
+        "lat": 49.4402827,
+        "lon": 11.0879762
+      },
+      "_metro": "Nuremberg, Germany"
+    },
+    {
+      "name": "Centre de Culture Provençale",
+      "category": "community",
+      "_found": "osm:community_centre -> modern-events+jsonld-event",
+      "listing": [
+        "https://roudelet-felibren.fr/agenda/"
+      ],
+      "link_pattern": "https://roudelet\\-felibren\\.fr/(?:event|events)/[a-z0-9\\-]+/?",
+      "max_events": 150,
+      "venue": {
+        "name": "Centre de Culture Provençale",
+        "lat": 43.3515115,
+        "lon": 5.441613
+      },
+      "_metro": "Marseille, France"
     }
   ],
   "_not_included": {
