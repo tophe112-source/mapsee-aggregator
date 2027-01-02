@@ -43976,6 +43976,23 @@
         "lon": 5.441613
       },
       "_metro": "Marseille, France"
+    },
+    {
+      "name": "Hunter Baillie Memorial Presbyterian Church",
+      "category": "community",
+      "_found": "osm:place_of_worship -> wix",
+      "listing": [
+        "https://www.hunterbaillie.com/event-list"
+      ],
+      "link_pattern": "\"slug\":\"([a-zA-Z0-9-]+)\"",
+      "url_template": "/event-details/{}",
+      "max_events": 100,
+      "venue": {
+        "name": "Hunter Baillie Memorial Presbyterian Church",
+        "lat": -33.8832554,
+        "lon": 151.16932
+      },
+      "_metro": "Sydney, Australia"
     }
   ],
   "_not_included": {

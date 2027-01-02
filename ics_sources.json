@@ -83874,5 +83874,35 @@
     "geocode_suffix": ", Paris, France",
     "limit": 300,
     "_metro": "Paris, France"
+  },
+  {
+    "name": "Belle Isle",
+    "category": "community",
+    "_found": "civic:city -> ics",
+    "url": "https://www.belleislefl.gov/calendar/ical/%2A/calendar.ics",
+    "geocode_suffix": ", Belle Isle, Florida",
+    "limit": 300,
+    "_metro": "Belle Isle, Florida",
+    "crawl_delay": 15.0
+  },
+  {
+    "name": "St. Joseph — Community Events",
+    "category": "community",
+    "url": "https://www.stjosephmn.gov/common/modules/iCalendar/iCalendar.aspx?catID=25&feed=calendar",
+    "geocode_suffix": ", St. Joseph, Minnesota",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[Community Events]",
+    "_metro": "St. Joseph, Minnesota",
+    "crawl_delay": 10.0
+  },
+  {
+    "name": "Aspen — City of Aspen Community Event Calendar",
+    "category": "community",
+    "url": "https://www.aspen.gov/common/modules/iCalendar/iCalendar.aspx?catID=59&feed=calendar",
+    "geocode_suffix": ", Aspen, Colorado",
+    "limit": 300,
+    "_found": "civic:city -> civicplus[City of Aspen Community Event Calendar]",
+    "_metro": "Aspen, Colorado",
+    "crawl_delay": 10.0
   }
 ]

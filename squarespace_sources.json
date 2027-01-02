@@ -11667,6 +11667,20 @@
         "lon": -92.97405
       },
       "_metro": "Minneapolis, United States"
+    },
+    {
+      "name": "Augang Plaza",
+      "category": "community",
+      "_found": "osm:events_venue -> squarespace",
+      "collection": "https://www.ausgangplaza.com/evenements",
+      "max_events": 200,
+      "venue": {
+        "name": "Augang Plaza",
+        "address": "6524 Rue Saint-Hubert",
+        "lat": 45.536327,
+        "lon": -73.6037951
+      },
+      "_metro": "Montreal, Canada"
     }
   ],
   "_not_included": {
